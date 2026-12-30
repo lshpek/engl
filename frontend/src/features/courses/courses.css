@@ -1,0 +1,45 @@
+.course-hero {
+  background:
+    radial-gradient(110% 120% at 100% 0%, rgba(244, 199, 121, 0.18) 0%, rgba(244, 199, 121, 0) 48%),
+    radial-gradient(100% 120% at 0% 100%, rgba(134, 199, 174, 0.26) 0%, rgba(134, 199, 174, 0) 56%),
+    linear-gradient(155deg, #152920 0%, #0b1712 54%, #08110d 100%);
+  border: 1px solid rgba(134, 199, 174, 0.24);
+  box-shadow:
+    inset 0 1px 0 rgba(255, 255, 255, 0.1),
+    0 28px 70px -36px rgba(0, 0, 0, 0.95);
+}
+
+.course-hero::after {
+  content: "";
+  position: absolute;
+  inset: 0;
+  border-radius: inherit;
+  pointer-events: none;
+  background-image:
+    linear-gradient(rgba(255, 255, 255, 0.05) 1px, transparent 1px),
+    linear-gradient(90deg, rgba(255, 255, 255, 0.05) 1px, transparent 1px);
+  background-size: 26px 26px;
+  mask-image: linear-gradient(180deg, rgba(0, 0, 0, 0.75) 0%, transparent 72%);
+  -webkit-mask-image: linear-gradient(180deg, rgba(0, 0, 0, 0.75) 0%, transparent 72%);
+}
+
+.course-hero > * {
+  position: relative;
+  z-index: 1;
+}
+
+.course-target {
+  color: #f2c879;
+}
+
+.course-glow {
+  box-shadow: 0 0 28px rgba(134, 199, 174, 0.3);
+}
+
+.course-runner {
+  background: linear-gradient(90deg, rgba(134, 199, 174, 0.7), rgba(242, 200, 121, 0.72));
+}
+
+.course-sheen {
+  background: linear-gradient(115deg, transparent 35%, rgba(255, 255, 255, 0.055) 48%, transparent 62%);
+}

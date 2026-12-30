@@ -1,0 +1,188 @@
+{
+  "order_idx": 1,
+  "cefr_level": "A1",
+  "slug": "a1-unit-01-morning-coffee",
+  "title": "Morning Coffee & Survival",
+  "grammar_topic": "Verb 'to be' & Polite Requests (I'd like...)",
+  "grammar_micro_note": "Для вежливого заказа используй 'I'd like...' (я бы хотел), а не прямое 'I want'. Ловушка: 'I'm want coffee' — ошибка, глагол 'to be' не ставится перед обычным глаголом. Шаблон: I'd like a [noun], please.",
+  "story_text": "It is eight in the morning. Alex is in a small coffee shop near his college. He is tired, so he needs a hot drink. 'Good morning! I'd like a large coffee to go, please,' he says. The barista smiles and asks, 'Anything else?' 'Yes, a fresh croissant, please. How much is it?' 'It is five dollars.' Alex pays by card, says thank you, and walks to class.",
+  "story_translation": "Сейчас восемь утра. Алекс в маленькой кофейне рядом со своим колледжем. Он устал, поэтому ему нужен горячий напиток. «Доброе утро! Мне большой кофе с собой, пожалуйста», — говорит он. Бариста улыбается и спрашивает: «Что-нибудь ещё?» «Да, свежий круассан, пожалуйста. Сколько это стоит?» «Пять долларов». Алекс платит картой, благодарит и идёт на пары.",
+  "sparring_prompt_seed": {
+    "scenario_title": "Order Coffee Before Class",
+    "ai_role": "Friendly barista in a busy morning coffee shop",
+    "user_goal_ru": "Закажи напиток с собой, уточни цену и оплати картой, используя 3 целевые фразы.",
+    "opening_line_en": "Good morning! What can I get for you today?",
+    "opening_line_ru": "Доброе утро! Что вам сегодня приготовить?",
+    "forbidden_grammar": [
+      "Present Perfect",
+      "Conditionals",
+      "Passive Voice"
+    ],
+    "max_words_per_sentence": 8
+  },
+  "lexicon_items": [
+    {
+      "headword": "coffee",
+      "pos": "noun",
+      "cefr_level": "A1",
+      "ipa": "/ˈkɒfi/",
+      "chunk_en": "a coffee to go",
+      "chunk_ru": "кофе с собой",
+      "cloze_sentence_en": "I'd like a large ___ , please.",
+      "cloze_target": "coffee to go",
+      "sentence_ru": "Мне, пожалуйста, большой кофе с собой.",
+      "usage_tip_ru": "В США говорят 'to go', в Британии чаще 'takeaway'.",
+      "source": "ngsl",
+      "register": "neutral",
+      "slot_pattern": "a + coffee + to go",
+      "situation_tags": [
+        "кафе",
+        "покупки"
+      ],
+      "contrasts": [
+        "takeaway — британский вариант",
+        "to stay — здесь, не с собой"
+      ],
+      "source_layers": [
+        "ngsl",
+        "subtlex"
+      ]
+    },
+    {
+      "headword": "like",
+      "pos": "verb",
+      "cefr_level": "A1",
+      "ipa": "/aɪd laɪk/",
+      "chunk_en": "I'd like...",
+      "chunk_ru": "я бы хотел / мне, пожалуйста...",
+      "cloze_sentence_en": "___ a bottle of cold water, please.",
+      "cloze_target": "I'd like",
+      "sentence_ru": "Мне, пожалуйста, бутылку холодной воды.",
+      "usage_tip_ru": "I'd like = I would like. Звучит вежливо и естественно.",
+      "source": "ngsl_s",
+      "register": "neutral",
+      "slot_pattern": "I'd like + noun",
+      "situation_tags": [
+        "вежливость",
+        "заказ"
+      ],
+      "contrasts": [
+        "I want — прямо",
+        "I'd love — сильнее"
+      ],
+      "source_layers": [
+        "ngsl_s",
+        "ngsl",
+        "subtlex"
+      ]
+    },
+    {
+      "headword": "much",
+      "pos": "determiner",
+      "cefr_level": "A1",
+      "ipa": "/haʊ mʌtʃ/",
+      "chunk_en": "How much is it?",
+      "chunk_ru": "Сколько это стоит?",
+      "cloze_sentence_en": "Excuse me, ___ is it?",
+      "cloze_target": "how much",
+      "sentence_ru": "Извините, сколько это стоит?",
+      "usage_tip_ru": "Для одного предмета — 'is it', для нескольких — 'are they'.",
+      "source": "ngsl",
+      "register": "neutral",
+      "slot_pattern": "How much + be + noun?",
+      "situation_tags": [
+        "покупки",
+        "цена"
+      ],
+      "contrasts": [
+        "How many — для исчисляемых",
+        "What's the price? — другой вопрос"
+      ],
+      "source_layers": [
+        "ngsl",
+        "subtlex"
+      ]
+    },
+    {
+      "headword": "pay",
+      "pos": "verb",
+      "cefr_level": "A1",
+      "ipa": "/peɪ baɪ kɑːrd/",
+      "chunk_en": "pay by card",
+      "chunk_ru": "оплатить картой",
+      "cloze_sentence_en": "Can I ___ here?",
+      "cloze_target": "pay by card",
+      "sentence_ru": "Можно я оплачу здесь картой?",
+      "usage_tip_ru": "Запомни предлог: 'by card', но 'in cash' (наличными).",
+      "source": "ngsl",
+      "register": "neutral",
+      "slot_pattern": "pay by card / in cash",
+      "situation_tags": [
+        "оплата",
+        "кафе"
+      ],
+      "contrasts": [
+        "pay for + object — платить за что-то",
+        "pay back — вернуть долг"
+      ],
+      "source_layers": [
+        "ngsl",
+        "subtlex"
+      ]
+    },
+    {
+      "headword": "anything",
+      "pos": "pronoun",
+      "cefr_level": "A1",
+      "ipa": "/ˈeniθɪŋ els/",
+      "chunk_en": "Anything else?",
+      "chunk_ru": "Что-нибудь ещё?",
+      "cloze_sentence_en": "Here is your tea. ___?",
+      "cloze_target": "Anything else",
+      "sentence_ru": "Вот ваш чай. Что-нибудь ещё?",
+      "usage_tip_ru": "Классический вопрос кассира. Ответ: 'No, that's all, thanks.'",
+      "source": "ngsl",
+      "register": "neutral",
+      "slot_pattern": "Anything else?",
+      "situation_tags": [
+        "кафе",
+        "обслуживание"
+      ],
+      "contrasts": [
+        "something — в утверждениях",
+        "nothing — отрицание"
+      ],
+      "source_layers": [
+        "ngsl",
+        "subtlex"
+      ]
+    },
+    {
+      "headword": "tired",
+      "pos": "adjective",
+      "cefr_level": "A1",
+      "ipa": "/ˈtaɪərd/",
+      "chunk_en": "feel really tired",
+      "chunk_ru": "чувствовать сильную усталость",
+      "cloze_sentence_en": "I ___ after a long day.",
+      "cloze_target": "feel really tired",
+      "sentence_ru": "Я чувствую сильную усталость после долгого дня.",
+      "usage_tip_ru": "Не путай 'tired' (уставший человек) и 'tiring' (утомительное дело).",
+      "source": "ngsl",
+      "register": "neutral",
+      "slot_pattern": "feel + adjective",
+      "situation_tags": [
+        "самочувствие",
+        "кафе"
+      ],
+      "contrasts": [
+        "tiring — утомительный",
+        "tired of — устал от"
+      ],
+      "source_layers": [
+        "ngsl",
+        "subtlex"
+      ]
+    }
+  ]
+}

@@ -1,0 +1,22 @@
+{
+  "name": "@local/colab-gpu",
+  "version": "1.0.0",
+  "private": true,
+  "type": "module",
+  "description": "Google Colab GPU via the official colab-mcp: run code and renders on Colab (L4/A100) from the agent.",
+  "exports": {
+    "./locale/*.json": "./locale/*.json",
+    "./icon": "./icon.svg"
+  },
+  "files": [
+    "cordis.patch.yml",
+    "locale/*.json",
+    "icon.svg",
+    "README.md"
+  ],
+  "dsh": {
+    "bundle": {
+      "patch": "./cordis.patch.yml"
+    }
+  }
+}

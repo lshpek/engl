@@ -1,0 +1,47 @@
+# Secrets
+.env
+backend/.env
+frontend/.env
+.env.local
+backend/.env.local
+frontend/.env.local
+
+# Python
+backend/.venv/
+__pycache__/
+*.py[cod]
+.pytest_cache/
+
+# Node
+frontend/node_modules/
+frontend/dist/
+
+# Local QA artifacts
+_logs/
+_backups/
+_deliverables/
+
+# Local user data, databases and test artifacts (never commit)
+backend/data/
+backend/.pytest_tmp/
+backend/.pytest_cache*/
+*.db
+*.db-wal
+*.db-shm
+*.sqlite
+*.sqlite3
+*.pyc
+*.pyo
+*.tsbuildinfo
+
+# Local env files (examples are tracked)
+.env.*
+!.env.example
+backend/.env.*
+!backend/.env.example
+frontend/.env.*
+!frontend/.env.example
+
+# OS / editor
+.DS_Store
+Thumbs.db

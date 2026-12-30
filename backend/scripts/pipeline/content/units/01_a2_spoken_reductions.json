@@ -1,0 +1,394 @@
+{
+  "order_idx": 4,
+  "cefr_level": "A2",
+  "slug": "a2-spoken-reductions",
+  "title": "A2 · Spoken Reductions: Fast Speech Decoded",
+  "grammar_topic": "Редукции и стяжение форм в разговорной речи",
+  "grammar_micro_note": "Носители регулярно стягивают going to → gonna, want to → wanna, have got to → gotta. Это нормальная устная речь, а не «испорченный» английский: понимать её нужно, но в официальном письме используйте полные формы. Сокращения вроде kinda и sorta смягчают оценку; dunno и gimme звучат очень небрежно — выбирайте их только в кругу друзей.",
+  "story_text": "Ben: Hey, are you gonna come to the gym tonight? Anna: I dunno yet. I gotta finish work first. Ben: No worries. I'm gonna grab a coffee. Wanna join? Anna: Sure, lemme check my schedule. I used to go at six, but I'm supposed to call my sister first. Ben: Fair enough. I'm kinda tired too, so we might as well meet at seven. Anna: Sounds good. Text me when you know.",
+  "story_translation": "Бен: Привет, ты собираешься сегодня в зал? Анна: Пока не знаю. Мне сначала надо закончить работу. Бен: Не переживай. Я собираюсь взять кофе. Составишь компанию? Анна: Конечно, дай мне проверить расписание. Раньше я ходила в шесть, но сначала мне надо позвонить сестре. Бен: Ладно, справедливо. Я сам что-то устал, так что можно с тем же успехом встретиться в семь. Анна: Звучит хорошо. Напиши, когда будешь знать.",
+  "sparring_prompt_seed": {
+    "scenario_title": "Making Casual Plans by Text",
+    "ai_role": "Friendly classmate who is arranging an evening out",
+    "user_goal_ru": "Договорись о встрече, используя три разговорные редукции, и вежливо перенеси время.",
+    "opening_line_en": "Hey! Are you gonna join us for coffee after work?",
+    "opening_line_ru": "Привет! Ты собираешься с нами на кофе после работы?",
+    "forbidden_grammar": [
+      "Past Perfect",
+      "Passive Voice",
+      "Subjunctive"
+    ],
+    "max_words_per_sentence": 9
+  },
+  "lexicon_items": [
+    {
+      "headword": "gonna",
+      "pos": "phrase",
+      "cefr_level": "A2",
+      "ipa": "/ˈɡʌnə/",
+      "chunk_en": "be gonna + verb",
+      "chunk_ru": "собираться что-то сделать (разг.)",
+      "cloze_sentence_en": "Are you ___ come to the party tonight?",
+      "cloze_target": "gonna",
+      "sentence_ru": "Ты собираешься прийти на вечеринку сегодня?",
+      "usage_tip_ru": "Gonna = going to. Только в неформальной устной речи и переписке; в письме начальнику — going to.",
+      "source": "ngsl_s",
+      "register": "spoken",
+      "slot_pattern": "subject + be gonna + bare verb",
+      "situation_tags": [
+        "spoken only",
+        "планы",
+        "друзья"
+      ],
+      "contrasts": [
+        "going to — полная форма",
+        "will — решение в момент речи"
+      ],
+      "source_layers": [
+        "ngsl_s",
+        "subtlex"
+      ]
+    },
+    {
+      "headword": "wanna",
+      "pos": "phrase",
+      "cefr_level": "A2",
+      "ipa": "/ˈwɑːnə/",
+      "chunk_en": "wanna + verb / wanna + noun",
+      "chunk_ru": "хотеть (что-то сделать) (разг.)",
+      "cloze_sentence_en": "___ grab a coffee after class?",
+      "cloze_target": "Wanna",
+      "sentence_ru": "Хочешь взять кофе после занятий?",
+      "usage_tip_ru": "Wanna = want to / want a. Только неформально; вежливее — would you like to…?",
+      "source": "ngsl_s",
+      "register": "spoken",
+      "slot_pattern": "wanna + bare verb",
+      "situation_tags": [
+        "spoken only",
+        "приглашения",
+        "друзья"
+      ],
+      "contrasts": [
+        "want to — полная форма, нейтрально",
+        "would like to — вежливо"
+      ],
+      "source_layers": [
+        "ngsl_s",
+        "subtlex"
+      ]
+    },
+    {
+      "headword": "gotta",
+      "pos": "phrase",
+      "cefr_level": "A2",
+      "ipa": "/ˈɡɑːtə/",
+      "chunk_en": "gotta + verb",
+      "chunk_ru": "нужно, обязан (разг.)",
+      "cloze_sentence_en": "I ___ finish this report before noon.",
+      "cloze_target": "gotta",
+      "sentence_ru": "Мне нужно закончить этот отчёт до полудня.",
+      "usage_tip_ru": "Gotta = have got to / have to. В разговорной речи have часто опускается, но в формальном стиле используйте have to или must.",
+      "source": "ngsl_s",
+      "register": "spoken",
+      "slot_pattern": "subject + gotta + bare verb",
+      "situation_tags": [
+        "spoken only",
+        "работа",
+        "обязанности"
+      ],
+      "contrasts": [
+        "have got to — полная форма",
+        "have to — нейтрально",
+        "must — сильная необходимость"
+      ],
+      "source_layers": [
+        "ngsl_s",
+        "subtlex"
+      ]
+    },
+    {
+      "headword": "kinda",
+      "pos": "adverb",
+      "cefr_level": "A2",
+      "ipa": "/ˈkaɪndə/",
+      "chunk_en": "kinda + adjective/noun",
+      "chunk_ru": "вроде, немного (разг.)",
+      "cloze_sentence_en": "The test was ___ difficult, but I passed.",
+      "cloze_target": "kinda",
+      "sentence_ru": "Тест был вроде сложным, но я сдал.",
+      "usage_tip_ru": "Kinda = kind of = somewhat. Смягчает оценку и звучит неформально; в формальной речи — somewhat или rather.",
+      "source": "ngsl_s",
+      "register": "spoken",
+      "slot_pattern": "kinda + adjective",
+      "situation_tags": [
+        "spoken only",
+        "мнения",
+        "разговор"
+      ],
+      "contrasts": [
+        "kind of — полная запись",
+        "a little — нейтрально"
+      ],
+      "source_layers": [
+        "ngsl_s",
+        "subtlex"
+      ]
+    },
+    {
+      "headword": "sorta",
+      "pos": "adverb",
+      "cefr_level": "A2",
+      "ipa": "/ˈsɔːrtə/",
+      "chunk_en": "sorta + adjective/noun",
+      "chunk_ru": "вроде, как бы (разг.)",
+      "cloze_sentence_en": "I'm ___ tired after that long shift.",
+      "cloze_target": "sorta",
+      "sentence_ru": "Я что-то устал после этой длинной смены.",
+      "usage_tip_ru": "Sorta = sort of. Чаще в США; в нейтральной речи — somewhat / rather. Типично для неформального разговора.",
+      "source": "ngsl_s",
+      "register": "spoken",
+      "slot_pattern": "sorta + adjective",
+      "situation_tags": [
+        "spoken only",
+        "самочувствие",
+        "разговор"
+      ],
+      "contrasts": [
+        "sort of — полная запись",
+        "somewhat — формальнее"
+      ],
+      "source_layers": [
+        "ngsl_s",
+        "subtlex"
+      ]
+    },
+    {
+      "headword": "dunno",
+      "pos": "phrase",
+      "cefr_level": "A2",
+      "ipa": "/dəˈnoʊ/",
+      "chunk_en": "I/you dunno",
+      "chunk_ru": "не знаю (разг.)",
+      "cloze_sentence_en": "Where's the key? — I ___.",
+      "cloze_target": "dunno",
+      "sentence_ru": "Где ключ? — Не знаю.",
+      "usage_tip_ru": "Dunno = don't know. Звучит очень небрежно; для вежливого ответа — I'm not sure или I don't know yet.",
+      "source": "ngsl_s",
+      "register": "spoken",
+      "slot_pattern": "I/you + dunno",
+      "situation_tags": [
+        "spoken only",
+        "ответы",
+        "разговор"
+      ],
+      "contrasts": [
+        "I don't know — нейтрально",
+        "I'm not sure — вежливее"
+      ],
+      "source_layers": [
+        "ngsl_s",
+        "subtlex"
+      ]
+    },
+    {
+      "headword": "lemme",
+      "pos": "phrase",
+      "cefr_level": "A2",
+      "ipa": "/ˈlemi/",
+      "chunk_en": "lemme + verb",
+      "chunk_ru": "дай(те) мне / позволь(те) мне (разг.)",
+      "cloze_sentence_en": "___ check my calendar first.",
+      "cloze_target": "Lemme",
+      "sentence_ru": "Дай-ка я сначала проверю календарь.",
+      "usage_tip_ru": "Lemme = let me. Часто в быстрых просьбах; в формальной речи — let me.",
+      "source": "ngsl_s",
+      "register": "spoken",
+      "slot_pattern": "lemme + bare verb",
+      "situation_tags": [
+        "spoken only",
+        "просьбы",
+        "разговор"
+      ],
+      "contrasts": [
+        "let me — полная форма",
+        "allow me — формально"
+      ],
+      "source_layers": [
+        "ngsl_s",
+        "subtlex"
+      ]
+    },
+    {
+      "headword": "gimme",
+      "pos": "phrase",
+      "cefr_level": "A2",
+      "ipa": "/ˈɡɪmi/",
+      "chunk_en": "gimme + noun",
+      "chunk_ru": "дай(те) мне (разг.)",
+      "cloze_sentence_en": "___ a second, I'll grab the keys.",
+      "cloze_target": "Gimme",
+      "sentence_ru": "Дай секунду, я схвачу ключи.",
+      "usage_tip_ru": "Gimme = give me. Очень неформально и иногда звучит требовательно. Для вежливой просьбы — Could you give me…?",
+      "source": "ngsl_s",
+      "register": "slang",
+      "slot_pattern": "gimme + noun",
+      "situation_tags": [
+        "spoken only",
+        "просьбы",
+        "друзья"
+      ],
+      "contrasts": [
+        "give me — нейтрально",
+        "Could you give me…? — вежливо"
+      ],
+      "source_layers": [
+        "ngsl_s",
+        "subtlex"
+      ]
+    },
+    {
+      "headword": "I'd rather",
+      "pos": "phrase",
+      "cefr_level": "A2",
+      "ipa": "/aɪd ˈræðər/",
+      "chunk_en": "I'd rather + bare verb",
+      "chunk_ru": "я бы предпочёл / лучше",
+      "cloze_sentence_en": "___ stay home tonight than go out.",
+      "cloze_target": "I'd rather",
+      "sentence_ru": "Я бы лучше остался дома сегодня, чем пошёл куда-то.",
+      "usage_tip_ru": "I'd rather = I would rather. I'd rather + глагол без to. Сравнение: rather than + глагол. I'd rather you didn't… — вежливое неодобрение.",
+      "source": "ngsl_s",
+      "register": "neutral",
+      "slot_pattern": "I'd rather + bare verb (+ than + bare verb)",
+      "situation_tags": [
+        "spoken only",
+        "предпочтения",
+        "планы"
+      ],
+      "contrasts": [
+        "I prefer — другая конструкция: prefer + -ing/to",
+        "I'd better — лучше сделать, совет"
+      ],
+      "source_layers": [
+        "ngsl_s",
+        "ngsl",
+        "subtlex"
+      ]
+    },
+    {
+      "headword": "you might as well",
+      "pos": "phrase",
+      "cefr_level": "A2",
+      "ipa": "/juː maɪt əz ˈwel/",
+      "chunk_en": "might as well + bare verb",
+      "chunk_ru": "можно с тем же успехом; почему бы и нет",
+      "cloze_sentence_en": "The train is gone. We ___ take a taxi now.",
+      "cloze_target": "might as well",
+      "sentence_ru": "Поезд ушёл. Можно с тем же успехом взять такси.",
+      "usage_tip_ru": "Might as well = нет причин этого не делать. Часто о решении, когда альтернатива не лучше.",
+      "source": "ngsl_s",
+      "register": "spoken",
+      "slot_pattern": "subject + might as well + bare verb",
+      "situation_tags": [
+        "spoken only",
+        "решения",
+        "планы"
+      ],
+      "contrasts": [
+        "should — должен/следует",
+        "had better — сильнее, с риском последствий"
+      ],
+      "source_layers": [
+        "ngsl_s",
+        "subtlex"
+      ]
+    },
+    {
+      "headword": "I used to",
+      "pos": "phrase",
+      "cefr_level": "A2",
+      "ipa": "/aɪ ˈjuːst tuː/",
+      "chunk_en": "used to + bare verb",
+      "chunk_ru": "раньше делал (а теперь нет)",
+      "cloze_sentence_en": "I ___ play football every Sunday before university.",
+      "cloze_target": "used to",
+      "sentence_ru": "Раньше я каждое воскресенье играл в футбол до университета.",
+      "usage_tip_ru": "Used to + глагол — привычка или состояние в прошлом. Полная форма I used to. Не путайте с be used to + -ing (привычка сейчас).",
+      "source": "ngsl_s",
+      "register": "neutral",
+      "slot_pattern": "subject + used to + bare verb",
+      "situation_tags": [
+        "spoken only",
+        "прошлое",
+        "привычки"
+      ],
+      "contrasts": [
+        "be used to + -ing — привыкнуть",
+        "would + verb — повторялось, но не состояния"
+      ],
+      "source_layers": [
+        "ngsl_s",
+        "ngsl",
+        "subtlex"
+      ]
+    },
+    {
+      "headword": "we're supposed to",
+      "pos": "phrase",
+      "cefr_level": "A2",
+      "ipa": "/wɪr səˈpoʊst tuː/",
+      "chunk_en": "be supposed to + bare verb",
+      "chunk_ru": "предполагается; по плану или правилам",
+      "cloze_sentence_en": "___ submit the form by Friday.",
+      "cloze_target": "We're supposed to",
+      "sentence_ru": "По плану мы должны отправить форму до пятницы.",
+      "usage_tip_ru": "We're supposed to = we are supposed to: так говорят о том, что ожидается по правилам или договорённости. В разговоре we're звучит как /wɪr/.",
+      "source": "ngsl_s",
+      "register": "neutral",
+      "slot_pattern": "subject + be supposed to + bare verb",
+      "situation_tags": [
+        "spoken only",
+        "правила",
+        "работа"
+      ],
+      "contrasts": [
+        "should — совет/оценка",
+        "must — строгая обязанность"
+      ],
+      "source_layers": [
+        "ngsl_s",
+        "ngsl",
+        "subtlex"
+      ]
+    },
+    {
+      "headword": "it's bound to",
+      "pos": "phrase",
+      "cefr_level": "A2",
+      "ipa": "/ɪts ˈbaʊnd tuː/",
+      "chunk_en": "be bound to + bare verb",
+      "chunk_ru": "непременно / обязательно случится",
+      "cloze_sentence_en": "If you keep practising, ___ get easier.",
+      "cloze_target": "it's bound to",
+      "sentence_ru": "Если продолжишь практиковаться, это непременно станет легче.",
+      "usage_tip_ru": "It's bound to = it is bound to. Be bound to + глагол — высокая вероятность, а не обязанность. Часто it's bound to / we're bound to.",
+      "source": "ngsl_s",
+      "register": "neutral",
+      "slot_pattern": "it/we + be bound to + bare verb",
+      "situation_tags": [
+        "spoken only",
+        "прогнозы",
+        "мотивация"
+      ],
+      "contrasts": [
+        "must — обязанность или уверенность",
+        "be likely to — вероятность без оттенка неизбежности"
+      ],
+      "source_layers": [
+        "ngsl_s",
+        "ngsl",
+        "subtlex"
+      ]
+    }
+  ]
+}

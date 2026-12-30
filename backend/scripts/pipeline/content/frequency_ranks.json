@@ -1,0 +1,612 @@
+{
+  "generated_at_utc": "2026-12-27T20:31:49.944578+00:00",
+  "priority": [
+    "subtlex",
+    "ngsl_s",
+    "ngsl"
+  ],
+  "sources": {
+    "subtlex": "https://www.ugent.be/pp/experimentele-psychologie/en/research/documents/subtlexus/subtlexus5.zip",
+    "ngsl_s": "https://www.newgeneralservicelist.com/s/NGSL-Spoken_12_stats.csv",
+    "ngsl": "https://www.newgeneralservicelist.com/s/NGSL_12_stats.csv"
+  },
+  "note": "SUBTLEX-US is used first. For multiword chunks the rarest content-word SUBTLEX rank is a transparent frequency-band proxy.",
+  "ranks": {
+    "excuse": {
+      "rank": 394,
+      "basis": "subtlex"
+    },
+    "near": {
+      "rank": 1011,
+      "basis": "subtlex"
+    },
+    "straight": {
+      "rank": 784,
+      "basis": "subtlex"
+    },
+    "turn": {
+      "rank": 443,
+      "basis": "subtlex"
+    },
+    "next": {
+      "rank": 319,
+      "basis": "subtlex"
+    },
+    "far": {
+      "rank": 504,
+      "basis": "subtlex"
+    },
+    "wake": {
+      "rank": 1050,
+      "basis": "subtlex"
+    },
+    "bus": {
+      "rank": 1103,
+      "basis": "subtlex"
+    },
+    "gym": {
+      "rank": 3359,
+      "basis": "subtlex"
+    },
+    "time": {
+      "rank": 83,
+      "basis": "subtlex"
+    },
+    "listen": {
+      "rank": 386,
+      "basis": "subtlex"
+    },
+    "bed": {
+      "rank": 557,
+      "basis": "subtlex"
+    },
+    "coffee": {
+      "rank": 716,
+      "basis": "subtlex"
+    },
+    "like": {
+      "rank": 45,
+      "basis": "subtlex"
+    },
+    "much": {
+      "rank": 153,
+      "basis": "subtlex"
+    },
+    "pay": {
+      "rank": 452,
+      "basis": "subtlex"
+    },
+    "anything": {
+      "rank": 171,
+      "basis": "subtlex"
+    },
+    "tired": {
+      "rank": 792,
+      "basis": "subtlex"
+    },
+    "gonna": {
+      "rank": 77,
+      "basis": "subtlex"
+    },
+    "wanna": {
+      "rank": 259,
+      "basis": "subtlex"
+    },
+    "gotta": {
+      "rank": 254,
+      "basis": "subtlex"
+    },
+    "kinda": {
+      "rank": 1798,
+      "basis": "subtlex"
+    },
+    "sorta": {
+      "rank": 13171,
+      "basis": "subtlex"
+    },
+    "dunno": {
+      "rank": 10450,
+      "basis": "subtlex"
+    },
+    "lemme": {
+      "rank": 19791,
+      "basis": "subtlex"
+    },
+    "gimme": {
+      "rank": 3688,
+      "basis": "subtlex"
+    },
+    "i'd rather": {
+      "rank": 791,
+      "basis": "subtlex:proxy:rather"
+    },
+    "you might as well": {
+      "rank": 69,
+      "basis": "subtlex:proxy:well"
+    },
+    "i used to": {
+      "rank": 350,
+      "basis": "subtlex:proxy:used"
+    },
+    "we're supposed to": {
+      "rank": 434,
+      "basis": "subtlex:proxy:supposed"
+    },
+    "it's bound to": {
+      "rank": 3268,
+      "basis": "subtlex:proxy:bound"
+    },
+    "what i mean is": {
+      "rank": 130,
+      "basis": "subtlex:proxy:mean"
+    },
+    "to be fair": {
+      "rank": 977,
+      "basis": "subtlex:proxy:fair"
+    },
+    "fair enough": {
+      "rank": 977,
+      "basis": "subtlex:proxy:fair"
+    },
+    "sounds good": {
+      "rank": 844,
+      "basis": "subtlex:proxy:sounds"
+    },
+    "that makes sense": {
+      "rank": 707,
+      "basis": "subtlex:proxy:sense"
+    },
+    "that said": {
+      "rank": 141,
+      "basis": "subtlex:proxy:said"
+    },
+    "on the flip side": {
+      "rank": 4610,
+      "basis": "subtlex:proxy:flip"
+    },
+    "having said that": {
+      "rank": 407,
+      "basis": "subtlex:proxy:having"
+    },
+    "could you run that by me again?": {
+      "rank": 388,
+      "basis": "subtlex:proxy:run"
+    },
+    "let me rephrase that": {
+      "rank": 17758,
+      "basis": "subtlex:proxy:rephrase"
+    },
+    "figure out": {
+      "rank": 726,
+      "basis": "subtlex:proxy:figure"
+    },
+    "set up": {
+      "rank": 502,
+      "basis": "subtlex:proxy:set"
+    },
+    "pick up": {
+      "rank": 593,
+      "basis": "subtlex:proxy:pick"
+    },
+    "sort out": {
+      "rank": 686,
+      "basis": "subtlex:proxy:sort"
+    },
+    "kick off": {
+      "rank": 1201,
+      "basis": "subtlex:proxy:kick"
+    },
+    "wrap up": {
+      "rank": 3707,
+      "basis": "subtlex:proxy:wrap"
+    },
+    "end up": {
+      "rank": 431,
+      "basis": "subtlex:proxy:end"
+    },
+    "turn out": {
+      "rank": 443,
+      "basis": "subtlex:proxy:turn"
+    },
+    "get used to": {
+      "rank": 350,
+      "basis": "subtlex:proxy:used"
+    },
+    "fall behind": {
+      "rank": 795,
+      "basis": "subtlex:proxy:fall"
+    },
+    "catch up on": {
+      "rank": 732,
+      "basis": "subtlex:proxy:catch"
+    },
+    "break down": {
+      "rank": 526,
+      "basis": "subtlex:proxy:break"
+    },
+    "run out of": {
+      "rank": 388,
+      "basis": "subtlex:proxy:run"
+    },
+    "rule out": {
+      "rank": 1643,
+      "basis": "subtlex:proxy:rule"
+    },
+    "narrow down": {
+      "rank": 6705,
+      "basis": "subtlex:proxy:narrow"
+    },
+    "double down on": {
+      "rank": 1437,
+      "basis": "subtlex:proxy:double"
+    },
+    "put off": {
+      "rank": 204,
+      "basis": "subtlex:proxy:put"
+    },
+    "call off": {
+      "rank": 184,
+      "basis": "subtlex:proxy:call"
+    },
+    "bring up": {
+      "rank": 419,
+      "basis": "subtlex:proxy:bring"
+    },
+    "find out": {
+      "rank": 175,
+      "basis": "subtlex:proxy:find"
+    },
+    "give up": {
+      "rank": 160,
+      "basis": "subtlex:proxy:give"
+    },
+    "look up": {
+      "rank": 140,
+      "basis": "subtlex:proxy:look"
+    },
+    "take off": {
+      "rank": 138,
+      "basis": "subtlex:proxy:off"
+    },
+    "work out": {
+      "rank": 178,
+      "basis": "subtlex:proxy:work"
+    },
+    "hold on": {
+      "rank": 464,
+      "basis": "subtlex:proxy:hold"
+    },
+    "carry on": {
+      "rank": 1283,
+      "basis": "subtlex:proxy:carry"
+    },
+    "stuff": {
+      "rank": 381,
+      "basis": "subtlex"
+    },
+    "guy": {
+      "rank": 190,
+      "basis": "subtlex"
+    },
+    "pretty": {
+      "rank": 342,
+      "basis": "subtlex"
+    },
+    "guess": {
+      "rank": 303,
+      "basis": "subtlex"
+    },
+    "maybe": {
+      "rank": 233,
+      "basis": "subtlex"
+    },
+    "probably": {
+      "rank": 462,
+      "basis": "subtlex"
+    },
+    "anyway": {
+      "rank": 617,
+      "basis": "subtlex"
+    },
+    "a lot of": {
+      "rank": 231,
+      "basis": "subtlex:proxy:lot"
+    },
+    "thing": {
+      "rank": 143,
+      "basis": "subtlex"
+    },
+    "happen": {
+      "rank": 428,
+      "basis": "subtlex"
+    },
+    "make a decision": {
+      "rank": 1346,
+      "basis": "subtlex:proxy:decision"
+    },
+    "take responsibility": {
+      "rank": 1903,
+      "basis": "subtlex:proxy:responsibility"
+    },
+    "raise a concern": {
+      "rank": 2407,
+      "basis": "subtlex:proxy:concern"
+    },
+    "meet a deadline": {
+      "rank": 7438,
+      "basis": "subtlex:proxy:deadline"
+    },
+    "draw a conclusion": {
+      "rank": 5432,
+      "basis": "subtlex:proxy:conclusion"
+    },
+    "strike a balance": {
+      "rank": 3880,
+      "basis": "subtlex:proxy:balance"
+    },
+    "raise the bar": {
+      "rank": 1485,
+      "basis": "subtlex:proxy:raise"
+    },
+    "buy time": {
+      "rank": 567,
+      "basis": "subtlex:proxy:buy"
+    },
+    "cut corners": {
+      "rank": 8116,
+      "basis": "subtlex:proxy:corners"
+    },
+    "bridge the gap": {
+      "rank": 10772,
+      "basis": "subtlex:proxy:gap"
+    },
+    "stem from": {
+      "rank": 13966,
+      "basis": "subtlex:proxy:stem"
+    },
+    "account for": {
+      "rank": 1601,
+      "basis": "subtlex:proxy:account"
+    },
+    "boil down to": {
+      "rank": 7692,
+      "basis": "subtlex:proxy:boil"
+    },
+    "trigger": {
+      "rank": 3413,
+      "basis": "subtlex"
+    },
+    "pave the way for": {
+      "rank": 47111,
+      "basis": "subtlex:proxy:pave"
+    },
+    "backfire": {
+      "rank": 26208,
+      "basis": "subtlex"
+    },
+    "viable": {
+      "rank": 13388,
+      "basis": "subtlex"
+    },
+    "sound": {
+      "rank": 697,
+      "basis": "subtlex"
+    },
+    "substantial": {
+      "rank": 10357,
+      "basis": "subtlex"
+    },
+    "marginal": {
+      "rank": 35389,
+      "basis": "subtlex"
+    },
+    "negligible": {
+      "rank": 43978,
+      "basis": "subtlex"
+    },
+    "far-fetched": {
+      "rank": 24554,
+      "basis": "subtlex"
+    },
+    "counterintuitive": {
+      "rank": 105164,
+      "basis": "subtlex"
+    },
+    "plausible": {
+      "rank": 18411,
+      "basis": "subtlex"
+    },
+    "overrated": {
+      "rank": 12734,
+      "basis": "subtlex"
+    },
+    "underrated": {
+      "rank": 33471,
+      "basis": "subtlex"
+    },
+    "inevitable": {
+      "rank": 7477,
+      "basis": "subtlex"
+    },
+    "dubious": {
+      "rank": 18859,
+      "basis": "subtlex"
+    },
+    "a double-edged sword": {
+      "rank": 62928,
+      "basis": "subtlex:proxy:edged"
+    },
+    "at odds with": {
+      "rank": 3230,
+      "basis": "subtlex:proxy:odds"
+    },
+    "weigh up": {
+      "rank": 6590,
+      "basis": "subtlex:proxy:weigh"
+    },
+    "actually": {
+      "rank": 483,
+      "basis": "subtlex"
+    },
+    "eventually": {
+      "rank": 3061,
+      "basis": "subtlex"
+    },
+    "sensible": {
+      "rank": 6773,
+      "basis": "subtlex"
+    },
+    "sensitive": {
+      "rank": 2785,
+      "basis": "subtlex"
+    },
+    "consistent": {
+      "rank": 7418,
+      "basis": "subtlex"
+    },
+    "pretend": {
+      "rank": 1864,
+      "basis": "subtlex"
+    },
+    "fabric": {
+      "rank": 8470,
+      "basis": "subtlex"
+    },
+    "accurate": {
+      "rank": 6042,
+      "basis": "subtlex"
+    },
+    "resume": {
+      "rank": 7973,
+      "basis": "subtlex"
+    },
+    "do": {
+      "rank": 30,
+      "basis": "subtlex"
+    },
+    "make": {
+      "rank": 126,
+      "basis": "subtlex"
+    },
+    "say": {
+      "rank": 106,
+      "basis": "subtlex"
+    },
+    "tell": {
+      "rank": 113,
+      "basis": "subtlex"
+    },
+    "remind": {
+      "rank": 2057,
+      "basis": "subtlex"
+    },
+    "remember": {
+      "rank": 293,
+      "basis": "subtlex"
+    },
+    "rob": {
+      "rank": 4107,
+      "basis": "subtlex"
+    },
+    "steal": {
+      "rank": 1416,
+      "basis": "subtlex"
+    },
+    "affect": {
+      "rank": 4587,
+      "basis": "subtlex"
+    },
+    "effect": {
+      "rank": 2613,
+      "basis": "subtlex"
+    },
+    "raise": {
+      "rank": 1485,
+      "basis": "subtlex"
+    },
+    "rise": {
+      "rank": 2675,
+      "basis": "subtlex"
+    },
+    "play a role": {
+      "rank": 3189,
+      "basis": "subtlex:proxy:role"
+    },
+    "conduct research": {
+      "rank": 4826,
+      "basis": "subtlex:proxy:conduct"
+    },
+    "provide evidence": {
+      "rank": 3334,
+      "basis": "subtlex:proxy:provide"
+    },
+    "address an issue": {
+      "rank": 1950,
+      "basis": "subtlex:proxy:issue"
+    },
+    "adopt an approach": {
+      "rank": 8518,
+      "basis": "subtlex:proxy:adopt"
+    },
+    "pose a challenge": {
+      "rank": 6771,
+      "basis": "subtlex:proxy:pose"
+    },
+    "reach a consensus": {
+      "rank": 19381,
+      "basis": "subtlex:proxy:consensus"
+    },
+    "take into account": {
+      "rank": 1601,
+      "basis": "subtlex:proxy:account"
+    },
+    "assess the impact": {
+      "rank": 18488,
+      "basis": "subtlex:proxy:assess"
+    },
+    "the findings suggest": {
+      "rank": 12265,
+      "basis": "subtlex:proxy:findings"
+    },
+    "cut to the chase": {
+      "rank": 3264,
+      "basis": "subtlex:proxy:chase"
+    },
+    "read between the lines": {
+      "rank": 1806,
+      "basis": "subtlex:proxy:lines"
+    },
+    "move the goalposts": {
+      "rank": 199020,
+      "basis": "subtlex:proxy:goalposts"
+    },
+    "a slippery slope": {
+      "rank": 12946,
+      "basis": "subtlex:proxy:slope"
+    },
+    "at the end of the day": {
+      "rank": 431,
+      "basis": "subtlex:proxy:end"
+    },
+    "in the grand scheme of things": {
+      "rank": 6322,
+      "basis": "subtlex:proxy:scheme"
+    },
+    "beside the point": {
+      "rank": 3839,
+      "basis": "subtlex:proxy:beside"
+    },
+    "the bigger picture": {
+      "rank": 1410,
+      "basis": "subtlex:proxy:bigger"
+    },
+    "a matter of time": {
+      "rank": 331,
+      "basis": "subtlex:proxy:matter"
+    },
+    "on the face of it": {
+      "rank": 402,
+      "basis": "subtlex:proxy:face"
+    }
+  }
+}

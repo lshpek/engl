@@ -1,0 +1,683 @@
+{
+  "version": "2026.12.28.1",
+  "verified_on": "2026-12-28",
+  "goal": {
+    "target_level": "B2",
+    "title": "B2 · Свободная речь",
+    "summary": "Понимать сложные тексты и разговорную речь, спонтанно говорить и обосновывать свою позицию.",
+    "descriptor": "Ориентир: вы понимаете главную идею сложного текста, говорите достаточно свободно для регулярного общения с носителями и пишете подробные связные тексты.",
+    "hours_note": "От нуля до B2 — ориентировочно 500–600 учебных часов по шкале Cambridge English. Это не дедлайн: важнее регулярность."
+  },
+  "unit_focus": {
+    "a1-unit-01-morning-coffee": ["speaking", "vocabulary"],
+    "a1-unit-02-daily-routine": ["speaking", "listening"],
+    "a1-unit-03-city-directions": ["speaking", "listening"],
+    "a2-spoken-reductions": ["pronunciation", "listening"],
+    "a2-conversation-chunks": ["speaking", "vocabulary"],
+    "a2-subtlex-everyday": ["vocabulary", "listening"],
+    "b1-phrasal-verbs-core": ["grammar", "vocabulary"],
+    "b1-collocations-action": ["vocabulary", "speaking"],
+    "b1-cause-effect": ["grammar", "speaking"],
+    "b1-false-friends": ["vocabulary"],
+    "b1-contrast-pairs": ["vocabulary", "pronunciation"],
+    "b2-evaluative-nuance": ["speaking", "vocabulary"],
+    "b2-academic-collocations": ["vocabulary", "writing"],
+    "c1-idiomatic-discourse": ["vocabulary", "listening"]
+  },
+  "strands": [
+    {
+      "id": "meaning_input",
+      "title": "Понимание",
+      "share": "25%",
+      "description": "Слушать и читать чуть выше текущего уровня: короткие истории, видео BBC, подкасты и лёгкое удовольствие от понятного материала.",
+      "app": "Слушать и читать · Видео"
+    },
+    {
+      "id": "meaning_output",
+      "title": "Высказывание",
+      "share": "25%",
+      "description": "Сразу пускать язык в речь и письмо: ролевые диалоги, пересказ, короткие тексты с обратной связью.",
+      "app": "Разговор · Письмо"
+    },
+    {
+      "id": "language_focus",
+      "title": "Форма",
+      "share": "25%",
+      "description": "Точечно добирать лексику и грамматику по частотности: карточки слов, заметка к теме, 6 Minute Grammar.",
+      "app": "Слова · Заметка к теме"
+    },
+    {
+      "id": "fluency",
+      "title": "Беглость",
+      "share": "25%",
+      "description": "Автоматизировать изученное: повторять за диктором, рассказывать всё быстрее и снова слушать знакомое.",
+      "app": "Произношение · Скорость речи"
+    }
+  ],
+  "methods": [
+    {
+      "id": "comprehensible-input",
+      "title": "Слушаем и читаем чуть выше уровня",
+      "summary": "Материал, где понятно почти всё, но встречается немного нового.",
+      "body": "Короткая история со звуком даёт контекст, перевод и разбор фраз. Внешние видео подбираются по уровню, а не по принципу «посложнее». Опора на знакомое снижает тревогу и помогает языку усваиваться из контекста.",
+      "app": "Слушать и читать",
+      "source": "Krashen, S. D. (1985). The Input Hypothesis: Issues and Implications. Longman.",
+      "source_url": ""
+    },
+    {
+      "id": "retrieval",
+      "title": "Вспоминаем сами, а не перечитываем",
+      "summary": "Сначала вспомнить, потом подсмотреть.",
+      "body": "Карточки возвращают слово прямо перед забыванием. Пропуск в предложении и перевод с русского заставляют извлечь слово из памяти, а не просто перечитать его. Это сильнее повторного чтения — эффект тестирования.",
+      "app": "Слова",
+      "source": "Roediger, H. L. & Karpicke, J. D. (2006). Test-enhanced learning. Psychological Science, 17(3), 249–255.",
+      "source_url": ""
+    },
+    {
+      "id": "noticing",
+      "title": "Замечаем, как устроена фраза",
+      "summary": "Короткая заметка о грамматике перед практикой.",
+      "body": "Короткая заметка к теме показывает одну закономерность и типичную ловушку, а пропуск в предложении закрепляет выбор формы в контексте. Так грамматика становится заметной в живой речи, а не набором правил в вакууме.",
+      "app": "Заметка к теме · Пропуски",
+      "source": "Schmidt, R. (1990). The role of consciousness in second language learning. Applied Linguistics, 11(2), 129–158.",
+      "source_url": ""
+    },
+    {
+      "id": "pushed-output",
+      "title": "Говорим сами, а не только узнаём",
+      "summary": "Задача, для которой одного слова мало.",
+      "body": "Разговор ставит цель и роль, поэтому приходится строить фразы самому. Если формулировки не хватает, собеседник подскажет, как сказать точнее. Гипотеза о языке сразу проверяется.",
+      "app": "Разговор",
+      "source": "Swain, M. (1995). Three functions of output in second language learning. In G. Cook & B. Seidlhofer (Eds.), Principle and Practice in Applied Linguistics.",
+      "source_url": ""
+    },
+    {
+      "id": "shadowing",
+      "title": "Повторяем за диктором",
+      "summary": "Слушать → повторять вслед → записать и сравнить.",
+      "body": "Произношение соединяет образец, запись своего голоса и разбор. Повторяйте ритм и связки вместе с диктором, а не по кусочкам. Внешние ролики по произношению помогают услышать новые звуки и связки слов.",
+      "app": "Произношение",
+      "source": "Hamada, Y. (2016). Shadowing: What is it? How to use it? Where is it from? The Language Teacher, 40(3).",
+      "source_url": ""
+    },
+    {
+      "id": "fluency-432",
+      "title": "Один пересказ — три раза быстрее",
+      "summary": "Один и тот же пересказ трижды, с сокращением времени.",
+      "body": "Тренировка скорости речи заставляет повторить одну мысль быстрее и без пауз. Повторная речь дольше удерживает содержание и автоматизирует фразы. Это тренировка выполнения, а не новый материал.",
+      "app": "Скорость речи",
+      "source": "Nation, P. (1989). Improving speaking fluency. System, 17(3), 377–384.",
+      "source_url": ""
+    },
+    {
+      "id": "extensive",
+      "title": "Больше лёгкого слушания и чтения",
+      "summary": "Больше лёгкого материала — больше привычки к языку.",
+      "body": "Короткие интервью ELLLO, Real Easy English и понятные подкасты дают много живого языка без словаря на каждой фразе. Если знакомых слов меньше 95%, выберите материал попроще.",
+      "app": "Видео",
+      "source": "Hu, M. & Nation, P. (2000). Unknown vocabulary density and reading comprehension. Reading in a Foreign Language, 13(1), 403–430.",
+      "source_url": ""
+    }
+  ],
+  "stages": [
+    {
+      "level": "A1",
+      "name": "Первые фразы",
+      "tagline": "Познакомиться, заказать, спросить дорогу",
+      "can_do": [
+        "Представиться и рассказать о себе и распорядке дня простыми фразами.",
+        "Заказать еду и напиток, спросить дорогу и понять короткий ответ.",
+        "Понимать медленную речь о бытовых вещах и отвечать короткими фразами."
+      ],
+      "hours": "≈ 90–100 ч от нуля (ориентир)",
+      "checkpoint": [
+        "Расскажите о своём дне 6–8 фразами без подсказки.",
+        "Разыграйте заказ завтрака и вопрос дороги в «Живом диалоге».",
+        "Узнавайте не меньше 80% слов из своей темы в пропусках."
+      ],
+      "courses": [
+        {"provider_id": "usalearns", "module_id": "usalearns-1st", "when": "2–3 урока в неделю", "why": "Основной курс: база лексики, грамматика и произношение в одном маршруте."},
+        {"provider_id": "bbc", "module_id": "bbc-pronunciation", "when": "2 раза в неделю по 5 минут", "why": "Ставим звуки: th, связки и слабые формы."},
+        {"provider_id": "voa", "module_id": "voa-ll1", "when": "1 урок в неделю", "why": "Дополнительное лёгкое аудирование с историей."},
+        {"provider_id": "bbc", "module_id": "bbc-real-easy", "when": "1 раз в неделю", "why": "Простые живые диалоги о еде, рутине и планах."}
+      ],
+      "plan": [
+        {"when": "Ежедневно", "minutes": 10, "title": "Повторение слов", "detail": "Карточки слов активной темы: сначала вспомните ответ, потом переверните.", "kind": "srs"},
+        {"when": "Пн–Чт", "minutes": 25, "title": "План на сегодня", "detail": "Слушать и читать → Произношение → Разговор. Короткая версия тоже считается.", "kind": "quest"},
+        {"when": "Вт · Чт · Сб", "minutes": 15, "title": "USA Learns: 1st English Course", "detail": "Один урок: видео → упражнения → устный ответ.", "kind": "course"},
+        {"when": "Сб", "minutes": 15, "title": "Видео и повтор", "detail": "Easy English Conversations или VOA: сначала без субтитров, затем с субтитрами.", "kind": "video"},
+        {"when": "Вс", "minutes": 15, "title": "Контрольная точка", "detail": "Пройдите чек-лист ступени и отметьте просмотренные видео.", "kind": "checkpoint"}
+      ]
+    },
+    {
+      "level": "A2",
+      "name": "Разговорный порог",
+      "tagline": "Держать бытовой разговор и понимать быструю речь",
+      "can_do": [
+        "Поддерживать простой разговор на знакомые темы и реагировать на реплику.",
+        "Понимать основную мысль коротких видео и объявлений.",
+        "Рассказывать о прошлом и планах, объяснять причину и следствие простыми связками."
+      ],
+      "hours": "≈ 180–200 ч от нуля (ориентир)",
+      "checkpoint": [
+        "Запишите в «Произношении» своё представление и один пересказ дня.",
+        "Посмотрите эпизод Real Easy English без субтитров и назовите главную мысль.",
+        "Объясните ситуацию из жизни с because и so в 3–4 фразах."
+      ],
+      "courses": [
+        {"provider_id": "usalearns", "module_id": "usalearns-2nd", "when": "2–3 урока в неделю", "why": "Основной курс: видео-истории о работе, жилье и семье."},
+        {"provider_id": "bbc", "module_id": "bbc-real-easy", "when": "1–2 раза в неделю", "why": "Разговорный вход: понятные носители о повседневных делах."},
+        {"provider_id": "bbc", "module_id": "bbc-pronunciation", "when": "3 раза в неделю по 5–7 минут", "why": "Schwa, linking и слабые формы — разбираем беглую речь."},
+        {"provider_id": "voa", "module_id": "voa-ll2", "when": "1 урок в неделю", "why": "Дополнительное аудирование с короткими историями."}
+      ],
+      "plan": [
+        {"when": "Ежедневно", "minutes": 10, "title": "Повторение слов", "detail": "Слова: слова и фразы активной темы, затем трудные места из Блокнота.", "kind": "srs"},
+        {"when": "Пн–Чт", "minutes": 30, "title": "План на сегодня", "detail": "Слушать и читать → Произношение → Разговор. Одна и та же тема в четырёх навыках.", "kind": "quest"},
+        {"when": "Вт · Чт · Сб", "minutes": 20, "title": "USA Learns: 2nd English Course", "detail": "Один эпизод: видео → задания → пересказ главной мысли.", "kind": "course"},
+        {"when": "Пн · Ср · Пт", "minutes": 10, "title": "Pronunciation Workshop", "detail": "Короткое видео → повторить примеры вслух → записать себя.", "kind": "video"},
+        {"when": "Сб", "minutes": 20, "title": "Пересказ без пауз", "detail": "Одна мысль трижды: 30 → 20 → 15 секунд. Дальше — в раздел «Беглость».", "kind": "output"},
+        {"when": "Вс", "minutes": 15, "title": "Контрольная точка", "detail": "Пройдите чек-лист ступени и выберите один слабый навык на следующую неделю.", "kind": "checkpoint"}
+      ]
+    },
+    {
+      "level": "B1",
+      "name": "Самостоятельность",
+      "tagline": "Понимать главное, обсуждать идеи и пересказывать",
+      "can_do": [
+        "Понимать главное в 6-минутных аудио и новостях о знакомых темах.",
+        "Участвовать в обсуждении: объяснять причину и следствие, приводить пример.",
+        "Пересказывать историю или аргумент за 1–2 минуты и писать связный абзац."
+      ],
+      "hours": "≈ 350–400 ч от нуля (ориентир)",
+      "checkpoint": [
+        "Послушайте выпуск 6 Minute English без пауз и перескажите 3 факта.",
+        "Объясните cause and effect одной ситуации, используя 3 связки.",
+        "Напишите 100–120 слов с 5 новыми коллокациями и исправьте ошибки."
+      ],
+      "courses": [
+        {"provider_id": "bbc", "module_id": "bbc-6min", "when": "3 раза в неделю по 15 минут", "why": "Основной аудио-курс уровня: слушание, лексика и обсуждение."},
+        {"provider_id": "bbc", "module_id": "bbc-grammar", "when": "2 раза в неделю", "why": "Грамматика в контексте — одна конструкция за выпуск."},
+        {"provider_id": "bbc", "module_id": "bbc-english-we-speak", "when": "3 коротких выпуска в неделю", "why": "Живые выражения и идиомы для собственной речи."},
+        {"provider_id": "britishcouncil", "module_id": "bc-learnenglish", "when": "1 раздел в неделю", "why": "Систематическая практика Listening/Grammar по уровням."},
+        {"provider_id": "elllo", "module_id": "elllo-library", "when": "по 10 минут в лёгкие дни", "why": "Дополнительное обширное слушание с разными акцентами."}
+      ],
+      "plan": [
+        {"when": "Ежедневно", "minutes": 12, "title": "Повторение слов", "detail": "Слова и ошибки из Блокнота. Не пропускайте разбор трудных слов.", "kind": "srs"},
+        {"when": "Пн–Чт", "minutes": 30, "title": "План на сегодня", "detail": "Слушать и читать → Произношение → Разговор. В разговоре используйте 2 новые фразы.", "kind": "quest"},
+        {"when": "Пн · Ср · Пт", "minutes": 15, "title": "6 Minute English", "detail": "Без субтитров → главная мысль → с субтитрами → 3 выражения в заметки.", "kind": "video"},
+        {"when": "Вт · Чт", "minutes": 15, "title": "Grammar / The English We Speak", "detail": "Один выпуск + 3 своих предложения с конструкцией или идиомой.", "kind": "video"},
+        {"when": "Сб", "minutes": 20, "title": "Письмо или пересказ", "detail": "100 слов или три подхода 30 → 20 → 15 секунд. Обратная связь — Write & Improve.", "kind": "writing"},
+        {"when": "Вс", "minutes": 15, "title": "Контрольная точка", "detail": "Пройдите чек-лист ступени и отметьте просмотренные видео.", "kind": "checkpoint"}
+      ]
+    },
+    {
+      "level": "B2",
+      "name": "Свободная аргументация",
+      "tagline": "Говорить спонтанно, аргументировать и понимать нюансы",
+      "can_do": [
+        "Понимать главную идею сложного текста и разговорной речи, включая новости и подкасты.",
+        "Говорить без заметных усилий, отстаивать позицию и учитывать контраргументы.",
+        "Писать понятный подробный текст: письмо, эссе, отзыв — и редактировать его."
+      ],
+      "hours": "≈ 500–600 ч от нуля (ориентир)",
+      "checkpoint": [
+        "Перескажите TED-выступление и выразите своё несогласие за 2–3 минуты.",
+        "Напишите formal email 120–150 слов и исправьте его по обратной связи Write & Improve.",
+        "Поймите выпуск Learning English from the News без пауз, с одним повтором."
+      ],
+      "courses": [
+        {"provider_id": "bbc", "module_id": "bbc-news", "when": "3 раза в неделю по 20 минут", "why": "Основной курс уровня: новости, лексика и разбор аргументов."},
+        {"provider_id": "bbc", "module_id": "bbc-english-we-speak", "when": "2–3 раза в неделю", "why": "Нюансы и разговорные выражения для оценки идей."},
+        {"provider_id": "britishcouncil", "module_id": "bc-learnenglish", "when": "1–2 раза в неделю", "why": "Уровневые задания Listening, Reading, Writing и Grammar."},
+        {"provider_id": "cambridge", "module_id": "cambridge-write-improve", "when": "1 раз в неделю", "why": "Обратная связь по письму и работа над ошибками."},
+        {"provider_id": "ted", "module_id": "ted-talks", "when": "1 раз в неделю", "why": "Выступления с субтитрами — образец аргументации и публичной речи."},
+        {"provider_id": "elllo", "module_id": "elllo-library", "when": "по 10–15 минут", "why": "Разные акценты для обширного слушания."}
+      ],
+      "plan": [
+        {"when": "Ежедневно", "minutes": 15, "title": "Повторение слов", "detail": "Слова и собственные заметки. Повторяйте, пока слова не начнут вспоминаться легко.", "kind": "srs"},
+        {"when": "Пн–Чт", "minutes": 35, "title": "План на сегодня", "detail": "Слушать и читать → Произношение → Разговор. В разговоре защищайте позицию и задавайте вопросы.", "kind": "quest"},
+        {"when": "Пн · Ср · Пт", "minutes": 20, "title": "News Review / Learning English from the News", "detail": "Сначала без субтитров → главная идея → 3–4 слова в Словарь → своё возражение.", "kind": "video"},
+        {"when": "Вт · Чт", "minutes": 20, "title": "British Council podcast или TED", "detail": "15–20 минут слушания и один устный ответ в 6–8 предложений.", "kind": "video"},
+        {"when": "Сб", "minutes": 30, "title": "Письмо в Write & Improve", "detail": "120–150 слов → обратная связь → исправить и переписать вывод.", "kind": "writing"},
+        {"when": "Вс", "minutes": 15, "title": "Контрольная точка", "detail": "Пройдите чек-лист ступени и спланируйте следующую неделю.", "kind": "checkpoint"}
+      ]
+    }
+  ],
+  "providers": [
+    {
+      "id": "usalearns",
+      "name": "USA Learns",
+      "kind": "course",
+      "url": "https://www.usalearns.org/",
+      "tagline": "Бесплатная система с нуля",
+      "description": "Видео-курсы английского для взрослых от Sacramento County Office of Education. Уроки-истории, лексика, грамматика, речь и письмо в одном курсе; есть регистрация и проверяемые задания.",
+      "levels": ["A1", "A2", "B1"],
+      "accent": "Американский английский",
+      "price": "Бесплатно · регистрация",
+      "best_for": "Системная база и регулярные уроки",
+      "note": "Прогресс хранится в USA Learns; в приложении — ваш план и ссылки.",
+      "modules": [
+        {"id": "usalearns-1st", "title": "1st English Course", "level": "A1–A2", "url": "https://www.usalearns.org/1st-free-online-english-course", "format": "20 тем · видео-класс + практика", "summary": "Мисс Маркес ведёт видео-уроки: базовая лексика, произношение, грамматика и бытовые ситуации.", "core": true},
+        {"id": "usalearns-2nd", "title": "2nd English Course", "level": "A2–B1", "url": "https://www.usalearns.org/2nd-free-online-english-course", "format": "20 тем · 5 историй", "summary": "Истории о работе, жилье и семье; внутри видео — грамматические объяснения и задания.", "core": true},
+        {"id": "usalearns-reading", "title": "Practice English & Reading", "level": "B1", "url": "https://www.usalearns.org/practice-reading-and-english", "format": "Видео и упражнения на чтение и аудирование", "summary": "Отдельный тренажёр чтения, понимания и лексики для среднего уровня.", "core": false}
+      ]
+    },
+    {
+      "id": "bbc",
+      "name": "BBC Learning English",
+      "kind": "course",
+      "url": "https://www.bbc.co.uk/learningenglish/",
+      "tagline": "Произношение, аудирование и живой английский",
+      "description": "Бесплатные серии BBC Learning English: от коротких советов по произношению до 6-минутных аудио и новостных разборов. Есть разделы Pronunciation, Vocabulary, Grammar, Courses и Skills, уровни Easy / Medium / Hard.",
+      "levels": ["A1", "A2", "B1", "B2"],
+      "accent": "Британский английский",
+      "price": "Бесплатно",
+      "best_for": "Произношение и регулярное аудирование",
+      "note": "Видео открываются в плеере приложения. Сайт может зависеть от региона — тогда останьтесь в плеере.",
+      "modules": [
+        {"id": "bbc-pronunciation", "title": "Pronunciation · Tim's Pronunciation Workshop", "level": "A1–B2", "url": "https://www.bbc.co.uk/learningenglish/english/learn_pronunciation", "format": "Короткие видео 2–4 мин", "summary": "Связки, schwa, элизия и ассимиляция — что происходит со звуками в беглой речи.", "core": true},
+        {"id": "bbc-6min", "title": "6 Minute English", "level": "B1–B2", "url": "https://www.bbc.co.uk/learningenglish/english/features/6-minute-english", "format": "6 минут · диалог + лексика", "summary": "Два ведущих обсуждают темы от науки до привычек; в конце разбирают слова.", "core": true},
+        {"id": "bbc-english-we-speak", "title": "The English We Speak", "level": "B1–B2", "url": "https://www.bbc.co.uk/learningenglish/english/features/the-english-we-speak", "format": "≈3 минуты · выражение за выпуск", "summary": "Короткие разговорные выражения и идиомы в живом диалоге.", "core": true},
+        {"id": "bbc-news", "title": "Learning English from the News", "level": "B2", "url": "https://www.bbc.co.uk/learningenglish/english/news_english", "format": "7–9 минут · новость + лексика", "summary": "Разбор актуальных новостей: слова и выражения из заголовков.", "core": true},
+        {"id": "bbc-grammar", "title": "Learning English Grammar", "level": "A2–B2", "url": "https://www.bbc.co.uk/learningenglish/english/features/learning-english-grammar", "format": "≈6 минут · одна конструкция", "summary": "Грамматика в контексте с проверкой понимания.", "core": false},
+        {"id": "bbc-work", "title": "English at Work / Office English", "level": "B1–B2", "url": "https://www.bbc.co.uk/learningenglish/english/features/english-at-work", "format": "4–13 минут · рабочие ситуации", "summary": "Интервью, письма, встречи и переговоры — язык офиса.", "core": false},
+        {"id": "bbc-real-easy", "title": "Real Easy English", "level": "A1–B1", "url": "https://www.bbc.co.uk/learningenglish/english/features/real-easy-english", "format": "5–6 минут · простой диалог", "summary": "Понятные разговоры о еде, рутине, путешествиях и социальных ситуациях.", "core": true}
+      ]
+    },
+    {
+      "id": "britishcouncil",
+      "name": "British Council · LearnEnglish",
+      "kind": "course",
+      "url": "https://learnenglish.britishcouncil.org/",
+      "tagline": "Уровневые навыки и подкасты",
+      "description": "Бесплатный LearnEnglish British Council: задания по Listening, Reading, Writing, Grammar и Vocabulary с уровнями от начинающего до продвинутого. Дополняется длинными English podcasts для привычки к естественной речи.",
+      "levels": ["A1", "A2", "B1", "B2"],
+      "accent": "Британский английский",
+      "price": "Бесплатно",
+      "best_for": "Системная практика навыков по уровням",
+      "note": "Сайт может открываться медленно; подкасты смотрите во вкладке «Видео».",
+      "modules": [
+        {"id": "bc-learnenglish", "title": "LearnEnglish: Listening, Grammar, Vocabulary", "level": "A1–C1", "url": "https://learnenglish.britishcouncil.org/", "format": "Упражнения по уровням и навыкам", "summary": "Выберите свой уровень и один навык на неделю: listening, grammar или writing.", "core": true}
+      ]
+    },
+    {
+      "id": "voa",
+      "name": "VOA Learning English",
+      "kind": "course",
+      "url": "https://learningenglish.voanews.com/",
+      "tagline": "Простые истории с медленной речью",
+      "description": "Бесплатные материалы VOA Learning English: курс Let's Learn English с уровнями 1 и 2, короткие видео-истории, грамматика и новости в медленном темпе. Американский английский и понятные сюжеты.",
+      "levels": ["A1", "A2", "B1"],
+      "accent": "Американский английский",
+      "price": "Бесплатно",
+      "best_for": "Лёгкое аудирование и повторение базы",
+      "note": "Используйте как дополнительный материал, а не второй основной курс.",
+      "modules": [
+        {"id": "voa-ll1", "title": "Let's Learn English · Level 1", "level": "A1–A2", "url": "https://learningenglish.voanews.com/a/lets-learn-english-lesson-one/3111026.html", "format": "≈4 минуты · видео + текст", "summary": "Первый урок курса: знакомство и приветствия. Дальше — уроки по порядку.", "core": true},
+        {"id": "voa-ll2", "title": "Let's Learn English · Level 2", "level": "A2–B1", "url": "https://learningenglish.voanews.com/a/lets-learn-english-level-2-lesson1/3960391.html", "format": "5 минут · история + задания", "summary": "Анна и её друзья: короткие истории с вопросами и грамматикой.", "core": true}
+      ]
+    },
+    {
+      "id": "elllo",
+      "name": "ELLLO",
+      "kind": "library",
+      "url": "https://www.elllo.org/",
+      "tagline": "Тысячи коротких интервью с разными акцентами",
+      "description": "English Listening Lesson Library Online: бесплатная библиотека коротких интервью на разные темы и уровня, с текстом и заданиями. Хорошее дополнение для обширного слушания и привычки к разным акцентам.",
+      "levels": ["A2", "B1", "B2"],
+      "accent": "Разные акценты",
+      "price": "Бесплатно",
+      "best_for": "Дополнительное слушание без перегрузки",
+      "note": "Выбирайте материал, где понятно примерно 95% без словаря.",
+      "modules": [
+        {"id": "elllo-library", "title": "Listening Lesson Library Online", "level": "A2–C1", "url": "https://www.elllo.org/", "format": "Короткие интервью · текст · задания", "summary": "Выберите тему и уровень; слушайте сначала без текста, потом проверьте себя.", "core": true}
+      ]
+    },
+    {
+      "id": "cambridge",
+      "name": "Cambridge English",
+      "kind": "tool",
+      "url": "https://www.cambridgeenglish.org/",
+      "tagline": "Обратная связь по письму и проверка уровня",
+      "description": "Бесплатные инструменты Cambridge English: Write & Improve даёт автоматическую обратную связь по письменным работам, а Test Your English помогает сверить уровень. Это не курс, а измеримые контрольные точки к письму и прогрессу.",
+      "levels": ["A2", "B1", "B2"],
+      "accent": "Британский английский",
+      "price": "Бесплатно",
+      "best_for": "Письмо и контроль прогресса",
+      "note": "Write & Improve может быть недоступен в вашем регионе; тогда используйте письмо в Блокноте и проверку в «Разговоре».",
+      "modules": [
+        {"id": "cambridge-write-improve", "title": "Write & Improve", "level": "A2–C1", "url": "https://writeandimprove.com/", "format": "Письмо + автоматическая обратная связь", "summary": "Пишите 100–150 слов на задание своего уровня и исправляйте ошибки по подсказкам.", "core": true},
+        {"id": "cambridge-test", "title": "Test Your English", "level": "A1–C1", "url": "https://www.cambridgeenglish.org/test-your-english/", "format": "Короткий тест уровня", "summary": "Быстро сверьте текущий уровень и повторите через 8–12 недель.", "core": false}
+      ]
+    },
+    {
+      "id": "ted",
+      "name": "TED Talks",
+      "kind": "library",
+      "url": "https://www.ted.com/talks",
+      "tagline": "Идеи и аргументы для уровня B2",
+      "description": "Библиотека выступлений с субтитрами и разными темами. Для B2 полезны короткие выступления 5–12 минут: в них есть структура аргумента, риторические приёмы и живые выражения.",
+      "levels": ["B1", "B2"],
+      "accent": "Разные акценты",
+      "price": "Бесплатно",
+      "best_for": "Аргументация и образцовая публичная речь",
+      "note": "Не включайте субтитры на первом прослушивании; после — разберите 3 выражения.",
+      "modules": [
+        {"id": "ted-talks", "title": "TED Talks", "level": "B1–C1", "url": "https://www.ted.com/talks", "format": "Выступления 5–20 минут · субтитры", "summary": "Выбирайте выступление по теме своей истории и пересказывайте его структуру.", "core": true}
+      ]
+    }
+  ],
+  "videos": [
+    {
+      "id": "bbc-pron-top-tips", "youtube_id": "KJFC6ZgoPKo", "title": "Top tips for better pronunciation: Tim's Pronunciation Workshop",
+      "channel": "BBC Learning English", "provider_id": "bbc", "levels": ["A2", "B1", "B2"], "focus": "pronunciation", "duration": "4:15", "accent": "Британский английский",
+      "description": "Тим даёт практические советы, как тренировать произношение и слышать связную речь.",
+      "task": "Посмотрите без субтитров, затем включите их и повторите вслух 2–3 совета автора.",
+      "unit_slugs": ["a2-spoken-reductions"]
+    },
+    {
+      "id": "bbc-pron-linking", "youtube_id": "mV_CEIroJs8", "title": "Tim's Pronunciation Workshop: Consonant–vowel linking",
+      "channel": "BBC Learning English", "provider_id": "bbc", "levels": ["A2", "B1"], "focus": "pronunciation", "duration": "2:42", "accent": "Британский английский",
+      "description": "Почему согласный в конце слова «слипается» с гласным в начале следующего.",
+      "task": "После просмотра произнесите три примера из видео слитно, как один поток.",
+      "unit_slugs": ["a2-spoken-reductions"]
+    },
+    {
+      "id": "bbc-pron-schwa", "youtube_id": "KwDJnXt3ZVQ", "title": "Tim's Pronunciation Workshop: The Schwa",
+      "channel": "BBC Learning English", "provider_id": "bbc", "levels": ["A2", "B1"], "focus": "pronunciation", "duration": "3:03", "accent": "Британский английский",
+      "description": "Самый частый звук английского — /ə/ — и где он прячется в слабых слогах.",
+      "task": "Найдите schwa в трёх фразах видео и повторите их подряд 5 раз.",
+      "unit_slugs": ["a2-spoken-reductions", "b1-contrast-pairs"]
+    },
+    {
+      "id": "bbc-pron-was-were", "youtube_id": "psI7E_J1zPo", "title": "Tim's Pronunciation Workshop: 'was' and 'were'",
+      "channel": "BBC Learning English", "provider_id": "bbc", "levels": ["A2", "B1"], "focus": "pronunciation", "duration": "3:19", "accent": "Британский английский",
+      "description": "Слабые формы was и were в беглой речи: когда звук меняется.",
+      "task": "Повторите мини-диалоги с was/were, затем запишите себя в «Произношении».",
+      "unit_slugs": ["a2-spoken-reductions"]
+    },
+    {
+      "id": "bbc-pron-elision-d", "youtube_id": "M_tKuYaE620", "title": "Why does the /d/ sound sometimes disappear? Tim's Pronunciation Workshop",
+      "channel": "BBC Learning English", "provider_id": "bbc", "levels": ["B1", "B2"], "focus": "pronunciation", "duration": "3:22", "accent": "Британский английский",
+      "description": "Элизия /d/ на стыке слов: почему фраза звучит короче, чем пишется.",
+      "task": "Послушайте примеры, затем найдите такие стыки в своей сцене дня.",
+      "unit_slugs": ["a2-spoken-reductions", "b1-contrast-pairs"]
+    },
+    {
+      "id": "bbc-pron-assimilation", "youtube_id": "i_ohrkQmzdQ", "title": "Tim's Pronunciation Workshop: Assimilation of /t/ and /p/",
+      "channel": "BBC Learning English", "provider_id": "bbc", "levels": ["B2"], "focus": "pronunciation", "duration": "3:19", "accent": "Британский английский",
+      "description": "Как /t/ превращается в /p/ перед губными звуками в беглой речи.",
+      "task": "Повторите за Тимом по одной фразе, затем скажите её в два раза быстрее.",
+      "unit_slugs": ["b2-evaluative-nuance", "a2-spoken-reductions"]
+    },
+    {
+      "id": "bbc-pron-th", "youtube_id": "7CeNTtbhYLs", "title": "Pronunciation of 'th' — English In A Minute",
+      "channel": "BBC Learning English", "provider_id": "bbc", "levels": ["A1", "A2"], "focus": "pronunciation", "duration": "1:02", "accent": "Британский английский",
+      "description": "Короткое объяснение двух звуков th и положения языка.",
+      "task": "Повторите за ведущей 5 раз и сверьтесь с IPA в словаре Bringl.",
+      "unit_slugs": ["a1-unit-01-morning-coffee", "a2-spoken-reductions"]
+    },
+    {
+      "id": "bbc-6me-speaking", "youtube_id": "YAsDeXcYyTg", "title": "Scared to speak English? — 6 Minute English",
+      "channel": "BBC Learning English", "provider_id": "bbc", "levels": ["B1", "B2"], "focus": "listening", "duration": "6:48", "accent": "Британский английский",
+      "description": "Почему мы боимся говорить и что помогает преодолеть языковой барьер.",
+      "task": "Сначала послушайте без субтитров: какова главная идея? Затем выпишите 3 выражения и повторите их в «Произношении».",
+      "unit_slugs": ["b2-evaluative-nuance", "b1-cause-effect"]
+    },
+    {
+      "id": "bbc-6me-nothing", "youtube_id": "Y681hXWwhQY", "title": "The benefits of doing nothing — 6 Minute English",
+      "channel": "BBC Learning English", "provider_id": "bbc", "levels": ["B1", "B2"], "focus": "listening", "duration": "6:20", "accent": "Британский английский",
+      "description": "Почему скука и паузы полезны для мозга и креативности.",
+      "task": "Слушайте без субтитров один раз; затем перескажите 3 факта из эпизода.",
+      "unit_slugs": ["b1-cause-effect"]
+    },
+    {
+      "id": "bbc-6me-doomscrolling", "youtube_id": "WsKg6HsoDaw", "title": "Doomscrolling: Why do we do it? — 6 Minute English",
+      "channel": "BBC Learning English", "provider_id": "bbc", "levels": ["B1", "B2"], "focus": "listening", "duration": "6:21", "accent": "Британский английский",
+      "description": "Психология бесконечной прокрутки новостей и как она влияет на настроение.",
+      "task": "После просмотра устно объясните: why do people doomscroll? Используйте 2 слова из эпизода.",
+      "unit_slugs": ["b2-evaluative-nuance", "b1-cause-effect"]
+    },
+    {
+      "id": "bbc-6me-stressed", "youtube_id": "QdE63sYqwd8", "title": "Why are we all so stressed? — 6 Minute English",
+      "channel": "BBC Learning English", "provider_id": "bbc", "levels": ["B1", "B2"], "focus": "listening", "duration": "6:15", "accent": "Британский английский",
+      "description": "Причины стресса и небольшие изменения, которые помогают его снизить.",
+      "task": "Послушайте и назовите 3 причины; одну из них обсудите в «Живом диалоге».",
+      "unit_slugs": ["b2-evaluative-nuance", "b1-cause-effect"]
+    },
+    {
+      "id": "bbc-ews-small-talk", "youtube_id": "HRjIzEmaKVs", "title": "What does 'small talk' mean? — The English We Speak",
+      "channel": "BBC Learning English", "provider_id": "bbc", "levels": ["A2", "B1"], "focus": "vocabulary", "duration": "2:39", "accent": "Британский английский",
+      "description": "Что такое small talk и как его поддержать.",
+      "task": "Запомните 2 фразы для начала разговора и разыграйте их в «Разговоре».",
+      "unit_slugs": ["a2-conversation-chunks", "a2-subtlex-everyday"]
+    },
+    {
+      "id": "bbc-ews-walk-park", "youtube_id": "XRZMlJRqhvw", "title": "A walk in the park — The English We Speak",
+      "channel": "BBC Learning English", "provider_id": "bbc", "levels": ["B1", "B2"], "focus": "vocabulary", "duration": "2:37", "accent": "Британский английский",
+      "description": "Идиома «a walk in the park» — легко и без усилий.",
+      "task": "Скажите о деле, которое для вас — a walk in the park, и о том, что не даётся.",
+      "unit_slugs": ["b1-phrasal-verbs-core", "b1-collocations-action"]
+    },
+    {
+      "id": "bbc-ews-best-both", "youtube_id": "tzaYt9N6J2I", "title": "The best of both worlds — The English We Speak",
+      "channel": "BBC Learning English", "provider_id": "bbc", "levels": ["B1", "B2"], "focus": "vocabulary", "duration": "2:41", "accent": "Британский английский",
+      "description": "Как сказать «лучшее из двух вариантов» одним выражением.",
+      "task": "Придумайте пример о работе и учёбе и запишите его в заметки.",
+      "unit_slugs": ["b2-evaluative-nuance", "b1-contrast-pairs"]
+    },
+    {
+      "id": "bbc-ews-catch22", "youtube_id": "KA0FWnFw4Hk", "title": "Catch-22 — The English We Speak",
+      "channel": "BBC Learning English", "provider_id": "bbc", "levels": ["B2"], "focus": "vocabulary", "duration": "2:46", "accent": "Британский английский",
+      "description": "Ситуация без выхода: любое решение ухудшает положение.",
+      "task": "Объясните Catch-22 своими словами и приведите бытовой пример.",
+      "unit_slugs": ["b2-evaluative-nuance"]
+    },
+    {
+      "id": "bbc-gram-phrasal-types", "youtube_id": "FBmjH6nh5-k", "title": "How to use phrasal verbs type 1, 2, 3 & 4 — 6 Minute Grammar",
+      "channel": "BBC Learning English", "provider_id": "bbc", "levels": ["B1"], "focus": "grammar", "duration": "6:14", "accent": "Британский английский",
+      "description": "Четыре типа фразовых глаголов: переходность и порядок слов.",
+      "task": "После видео определите тип трёх глаголов из своей темы: turn out, put off, look up.",
+      "unit_slugs": ["b1-phrasal-verbs-core"]
+    },
+    {
+      "id": "bbc-gram-linking-words", "youtube_id": "j2YsroEPH5M", "title": "How to use English linking words — 6 Minute Vocabulary",
+      "channel": "BBC Learning English", "provider_id": "bbc", "levels": ["B1", "B2"], "focus": "grammar", "duration": "6:07", "accent": "Британский английский",
+      "description": "Слова-связки для причины, следствия и контраста.",
+      "task": "Возьмите 3 связки и перескажите с ними сцену дня.",
+      "unit_slugs": ["b1-cause-effect"]
+    },
+    {
+      "id": "bbc-gram-linking-masterclass", "youtube_id": "BECe_ok1RI8", "title": "How to use linking words in English — BBC English Masterclass",
+      "channel": "BBC Learning English", "provider_id": "bbc", "levels": ["B1", "B2"], "focus": "grammar", "duration": "4:23", "accent": "Британский английский",
+      "description": "Как связки выстраивают логику текста и речи.",
+      "task": "Запишите 4 связки из видео и составьте с каждой одно предложение о себе.",
+      "unit_slugs": ["b1-cause-effect", "b2-academic-collocations"]
+    },
+    {
+      "id": "bbc-gram-second-conditional", "youtube_id": "3OuqzHxlrHc", "title": "The second conditional — 6 Minute Grammar",
+      "channel": "BBC Learning English", "provider_id": "bbc", "levels": ["B1", "B2"], "focus": "grammar", "duration": "6:07", "accent": "Британский английский",
+      "description": "Как говорить о воображаемых ситуациях и советах.",
+      "task": "Придумайте 3 предложения с If I were… и озвучьте одно в «Произношении».",
+      "unit_slugs": ["b1-contrast-pairs", "b2-evaluative-nuance"]
+    },
+    {
+      "id": "bbc-gram-present-perfect", "youtube_id": "jwmKjgwlMk8", "title": "Present perfect and past simple — 6 Minute Grammar",
+      "channel": "BBC Learning English", "provider_id": "bbc", "levels": ["A2", "B1"], "focus": "grammar", "duration": "6:01", "accent": "Британский английский",
+      "description": "Разница между I've done и I did в живой речи.",
+      "task": "Проверьте себя: расскажите о событии недели, используя оба времени.",
+      "unit_slugs": ["a2-conversation-chunks", "a2-subtlex-everyday"]
+    },
+    {
+      "id": "bbc-vocab-journey-trip", "youtube_id": "B-zN3MbwFTg", "title": "Journey and Trip — English In A Minute",
+      "channel": "BBC Learning English", "provider_id": "bbc", "levels": ["B1"], "focus": "vocabulary", "duration": "1:06", "accent": "Британский английский",
+      "description": "Чем journey отличается от trip и когда какой вариант нужен.",
+      "task": "Составьте по одному предложению с journey и trip.",
+      "unit_slugs": ["b1-false-friends"]
+    },
+    {
+      "id": "bbc-vocab-5-get", "youtube_id": "uLoZ0OfxXfc", "title": "5 uses of 'get' — English In A Minute",
+      "channel": "BBC Learning English", "provider_id": "bbc", "levels": ["A2", "B1"], "focus": "vocabulary", "duration": "0:54", "accent": "Британский английский",
+      "description": "Пять самых частых значений get в разговорной речи.",
+      "task": "Найдите в сцене дня глагол get и определите его значение.",
+      "unit_slugs": ["a2-subtlex-everyday", "b1-false-friends"]
+    },
+    {
+      "id": "bbc-vocab-like-as", "youtube_id": "uKQknI9EdrM", "title": "'like' or 'as'? — English In A Minute",
+      "channel": "BBC Learning English", "provider_id": "bbc", "levels": ["B1"], "focus": "vocabulary", "duration": "1:01", "accent": "Британский английский",
+      "description": "Разница между like и as в сравнениях и ролях.",
+      "task": "Придумайте два предложения: одно с like, второе с as.",
+      "unit_slugs": ["b1-contrast-pairs", "b1-false-friends"]
+    },
+    {
+      "id": "bbc-speak-intro", "youtube_id": "I_tRSrPru94", "title": "How to introduce yourself — Easy English Conversations, Episode 1",
+      "channel": "BBC Learning English", "provider_id": "bbc", "levels": ["A1", "A2"], "focus": "speaking", "duration": "2:38", "accent": "Британский английский",
+      "description": "Простое представление себя: имя, откуда вы, чем занимаетесь.",
+      "task": "Посмотрите и повторите за героями; затем запишите своё представление в «Произношении».",
+      "unit_slugs": ["a1-unit-01-morning-coffee", "a1-unit-02-daily-routine"]
+    },
+    {
+      "id": "bbc-speak-routine", "youtube_id": "bq6GBbh3uhU", "title": "How to talk about your daily routine — Easy English Conversations, Episode 4",
+      "channel": "BBC Learning English", "provider_id": "bbc", "levels": ["A1", "A2"], "focus": "speaking", "duration": "4:57", "accent": "Британский английский",
+      "description": "Распорядок дня простыми фразами с маркерами времени.",
+      "task": "Расскажите свой день по образцу из видео — 5–6 фраз без подглядывания.",
+      "unit_slugs": ["a1-unit-02-daily-routine"]
+    },
+    {
+      "id": "bbc-speak-directions", "youtube_id": "SHXPpsIJTb0", "title": "Asking for and giving directions — Easy English Conversations, Episode 5",
+      "channel": "BBC Learning English", "provider_id": "bbc", "levels": ["A1", "A2"], "focus": "speaking", "duration": "3:58", "accent": "Британский английский",
+      "description": "Как спросить дорогу и понять ответ.",
+      "task": "Разыграйте диалог: спросите дорогу до ближайшего кафе и объясните путь.",
+      "unit_slugs": ["a1-unit-03-city-directions"]
+    },
+    {
+      "id": "bbc-speak-likes", "youtube_id": "wUF33157hYI", "title": "How to talk about likes and dislikes — Easy English Conversations, Episode 7",
+      "channel": "BBC Learning English", "provider_id": "bbc", "levels": ["A1", "A2"], "focus": "speaking", "duration": "4:12", "accent": "Британский английский",
+      "description": "Выражения для симпатий и антипатий без односложного yes/no.",
+      "task": "Постройте 3 фразы о себе и задайте тот же вопрос собеседнику.",
+      "unit_slugs": ["a2-conversation-chunks", "a1-unit-01-morning-coffee"]
+    },
+    {
+      "id": "bbc-speak-new-colleague", "youtube_id": "i5KWMkGsPOk", "title": "Working with someone new? — English at Work, Episode 36",
+      "channel": "BBC Learning English", "provider_id": "bbc", "levels": ["B1", "B2"], "focus": "speaking", "duration": "6:59", "accent": "Британский английский",
+      "description": "Фразы, чтобы начать рабочий контакт и завести small talk.",
+      "task": "Выберите 2 фразы из эпизода и используйте их в «Разговоре».",
+      "unit_slugs": ["b1-collocations-action"]
+    },
+    {
+      "id": "ted-speak-listen", "youtube_id": "eIho2S0ZahI", "title": "How to Speak So That People Want to Listen — Julian Treasure",
+      "channel": "TED", "provider_id": "ted", "levels": ["B2"], "focus": "speaking", "duration": "9:59", "accent": "Британский английский",
+      "description": "Четыре привычки плохой речи и шесть способов говорить убедительнее.",
+      "task": "Сделайте конспект HAIL и примените один приём в 2-минутном пересказе.",
+      "unit_slugs": ["b2-evaluative-nuance"]
+    },
+    {
+      "id": "bbc-write-work-emails", "youtube_id": "k188_aGDklQ", "title": "Work emails — Office English, Episode 1",
+      "channel": "BBC Learning English", "provider_id": "bbc", "levels": ["B1", "B2"], "focus": "writing", "duration": "12:59", "accent": "Британский английский",
+      "description": "Тон, структура и полезные фразы для рабочих писем.",
+      "task": "Напишите короткое письмо по шаблону и отправьте в Write & Improve.",
+      "unit_slugs": ["b1-collocations-action", "b2-academic-collocations"]
+    },
+    {
+      "id": "cambridge-write-formal-emails", "youtube_id": "QKNgsOqii3Y", "title": "How to write formal emails — Learn English with Cambridge",
+      "channel": "Learn English with Cambridge", "provider_id": "cambridge", "levels": ["B1", "B2"], "focus": "writing", "duration": "6:02", "accent": "Британский английский",
+      "description": "Структура формального письма и вежливые формулы.",
+      "task": "Возьмите заготовку из видео и напишите письмо 80–100 слов.",
+      "unit_slugs": ["b2-academic-collocations", "b1-collocations-action"]
+    },
+    {
+      "id": "cambridge-write-improve", "youtube_id": "5EwJnFRfK9I", "title": "Cambridge English Write & Improve",
+      "channel": "English with Cambridge", "provider_id": "cambridge", "levels": ["B1", "B2"], "focus": "writing", "duration": "5:00", "accent": "Британский английский",
+      "description": "Как получать автоматическую обратную связь по письму на Write & Improve.",
+      "task": "Зарегистрируйтесь и отправьте один текст своего уровня — затем исправьте ошибки.",
+      "unit_slugs": ["b2-academic-collocations"]
+    },
+    {
+      "id": "bc-write-formal-informal", "youtube_id": "3-QoPcJHQws", "title": "English for Emails: Formal and informal language — British Council",
+      "channel": "British Council | English", "provider_id": "britishcouncil", "levels": ["B1", "B2"], "focus": "writing", "duration": "2:55", "accent": "Британский английский",
+      "description": "Как выбрать регистр для письма коллеге и руководителю.",
+      "task": "Перепишите одно своё сообщение в формальном стиле.",
+      "unit_slugs": ["b1-false-friends", "b2-academic-collocations"]
+    },
+    {
+      "id": "bbc-easy-routines", "youtube_id": "sJ7sRSK2in4", "title": "Talking about routines — Real Easy English",
+      "channel": "BBC Learning English", "provider_id": "bbc", "levels": ["A1", "A2"], "focus": "listening", "duration": "5:42", "accent": "Британский английский",
+      "description": "Простой диалог о распорядке дня.",
+      "task": "Послушайте и отметьте 5 глаголов действия; затем повторите их вслух.",
+      "unit_slugs": ["a1-unit-02-daily-routine"]
+    },
+    {
+      "id": "bbc-easy-food", "youtube_id": "4C4wlOAscvY", "title": "Talking about food — Real Easy English",
+      "channel": "BBC Learning English", "provider_id": "bbc", "levels": ["A1", "A2"], "focus": "listening", "duration": "5:44", "accent": "Британский английский",
+      "description": "Любимая еда и заказ в кафе — простыми фразами.",
+      "task": "Составьте свой заказ в кафе из 2–3 фраз и произнесите его вслух.",
+      "unit_slugs": ["a1-unit-01-morning-coffee"]
+    },
+    {
+      "id": "bbc-easy-travel", "youtube_id": "JgB6-RWnV9M", "title": "Talking about travel — Real Easy English",
+      "channel": "BBC Learning English", "provider_id": "bbc", "levels": ["A2", "B1"], "focus": "listening", "duration": "5:02", "accent": "Британский английский",
+      "description": "Транспорт, поездки и планы на отпуск.",
+      "task": "Расскажите о последней поездке в 4–5 предложениях.",
+      "unit_slugs": ["a2-conversation-chunks", "a2-subtlex-everyday"]
+    },
+    {
+      "id": "voa-ll1-welcome", "youtube_id": "WR9_nsLyaEY", "title": "Let's Learn English, Lesson 1 — Welcome!",
+      "channel": "VOA Learning English", "provider_id": "voa", "levels": ["A1"], "focus": "listening", "duration": "3:51", "accent": "Американский английский",
+      "description": "Первый урок курса VOA: знакомство и приветствия.",
+      "task": "Повторите за диктором; затем пройдите этот же сюжет в «Слушать и читать».",
+      "unit_slugs": ["a1-unit-01-morning-coffee"]
+    },
+    {
+      "id": "voa-ll2-budget", "youtube_id": "4XaAE5NRHVM", "title": "Let's Learn English, Level 2, Lesson 1 — Budget Cuts",
+      "channel": "VOA Learning English", "provider_id": "voa", "levels": ["A2", "B1"], "focus": "listening", "duration": "5:01", "accent": "Американский английский",
+      "description": "История о бюджете и рабочих планах: день из жизни Анны.",
+      "task": "Послушайте дважды и ответьте: why is Anna worried?",
+      "unit_slugs": ["a2-conversation-chunks", "b1-collocations-action"]
+    },
+    {
+      "id": "voa-ll2-interview", "youtube_id": "xokbf-np33Q", "title": "Let's Learn English, Level 2, Lesson 2 — The Interview",
+      "channel": "VOA Learning English", "provider_id": "voa", "levels": ["A2", "B1"], "focus": "listening", "duration": "5:01", "accent": "Американский английский",
+      "description": "Анна идёт на собеседование: вопросы и ответы о работе.",
+      "task": "Выпишите 3 вопроса для интервью и ответьте на них о себе.",
+      "unit_slugs": ["b1-collocations-action", "a2-conversation-chunks"]
+    },
+    {
+      "id": "bbc-news-coffee", "youtube_id": "gUuDZ5U8P0k", "title": "What are the benefits of drinking coffee and caffeinated drinks? — Learning English from the News",
+      "channel": "BBC Learning English", "provider_id": "bbc", "levels": ["B2"], "focus": "listening", "duration": "7:44", "accent": "Британский английский",
+      "description": "Новость о кофеине и ключевая лексика из заголовков.",
+      "task": "Сформулируйте главную мысль и одно возражение к ней на английском.",
+      "unit_slugs": ["b2-evaluative-nuance", "b2-academic-collocations"]
+    },
+    {
+      "id": "bbc-news-late-nights", "youtube_id": "LXrh2AJa8nU", "title": "Late nights: Bad for health? — BBC News Review",
+      "channel": "BBC Learning English", "provider_id": "bbc", "levels": ["B2"], "focus": "vocabulary", "duration": "7:03", "accent": "Британский английский",
+      "description": "Разбор новости о позднем сне и слов из заголовков.",
+      "task": "Запишите 4 новых слова в Словарь и составьте с ними свои примеры.",
+      "unit_slugs": ["b2-evaluative-nuance", "b2-academic-collocations"]
+    },
+    {
+      "id": "bc-podcast-social", "youtube_id": "--NqGw9rfNA", "title": "Social media and language learning — a British Council English podcast",
+      "channel": "British Council | English", "provider_id": "britishcouncil", "levels": ["B2"], "focus": "listening", "duration": "24:31", "accent": "Британский английский",
+      "description": "Подкаст о том, как соцсети влияют на изучение языка.",
+      "task": "Слушайте по 10 минут; выпишите 3 полезных выражения.",
+      "unit_slugs": ["b2-evaluative-nuance"]
+    },
+    {
+      "id": "bc-podcast-reading", "youtube_id": "6wtpTmGScZ8", "title": "Read your way to better English — a British Council English podcast",
+      "channel": "British Council | English", "provider_id": "britishcouncil", "levels": ["B2"], "focus": "listening", "duration": "29:33", "accent": "Британский английский",
+      "description": "Как чтение развивает язык и с чего начать.",
+      "task": "Выберите одну идею из эпизода и примените её к своей истории в «Слушать и читать».",
+      "unit_slugs": ["b2-academic-collocations"]
+    }
+  ],
+  "sources": [
+    {"title": "CEFR · Level descriptions", "url": "https://www.coe.int/en/web/common-european-framework-reference-languages/level-descriptions", "note": "Глобальная шкала CEFR и дескрипторы B2."},
+    {"title": "USA Learns · Free English courses", "url": "https://www.usalearns.org/", "note": "Описания 1st English Course и 2nd English Course сверены с сайтом."},
+    {"title": "BBC Learning English", "url": "https://www.bbc.co.uk/learningenglish/", "note": "Pronunciation, 6 Minute English, The English We Speak, News, Grammar."},
+    {"title": "British Council LearnEnglish", "url": "https://learnenglish.britishcouncil.org/", "note": "Бесплатные уровневые материалы и English podcasts."},
+    {"title": "ELLLO", "url": "https://www.elllo.org/", "note": "Аудио-библиотека коротких интервью с транскриптами."},
+    {"title": "VOA Learning English", "url": "https://learningenglish.voanews.com/", "note": "Let's Learn English Levels 1–2 и учебные материалы."},
+    {"title": "Cambridge English · Write & Improve", "url": "https://writeandimprove.com/", "note": "Бесплатная обратная связь по письменным работам."},
+    {"title": "TED Talks", "url": "https://www.ted.com/talks", "note": "Выступления с субтитрами для аргументации и аудирования."}
+  ]
+}

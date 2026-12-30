@@ -1,0 +1,187 @@
+{
+  "order_idx": 2,
+  "cefr_level": "A1",
+  "slug": "a1-unit-02-daily-routine",
+  "title": "Daily Routine & Gym",
+  "grammar_topic": "Present Simple (he/she + -s) & Time Prepositions (at/in)",
+  "grammar_micro_note": "Для регулярных действий используй Present Simple. С he/she/it всегда добавляй -s (he goes, she trains). Время на часах — строго с 'at' (at 7:00), части дня — с 'in' (in the morning).",
+  "story_text": "Mark wakes up at seven every weekday. First, he drinks a glass of water and makes a quick breakfast. At eight thirty, he takes the bus to college. In the evening, Mark goes to the gym three times a week. He lifts weights and listens to music. After training, he comes home, eats dinner, and goes to bed early.",
+  "story_translation": "Марк просыпается в семь каждый будний день. Сначала он выпивает стакан воды и делает быстрый завтрак. В восемь тридцать он едет на автобусе в колледж. Вечером Марк ходит в зал три раза в неделю. Он тягает железо и слушает музыку. После тренировки он приходит домой, ужинает и рано ложится спать.",
+  "sparring_prompt_seed": {
+    "scenario_title": "Talk About Your Day",
+    "ai_role": "New gym buddy asking about your daily schedule",
+    "user_goal_ru": "Расскажи, во сколько ты встаёшь, как добираешься на учёбу и как часто тренируешься.",
+    "opening_line_en": "Hey! What time do you usually wake up?",
+    "opening_line_ru": "Привет! Во сколько ты обычно просыпаешься?",
+    "forbidden_grammar": [
+      "Present Perfect",
+      "Past Continuous",
+      "Conditionals"
+    ],
+    "max_words_per_sentence": 8
+  },
+  "lexicon_items": [
+    {
+      "headword": "wake",
+      "pos": "verb",
+      "cefr_level": "A1",
+      "ipa": "/weɪk ʌp/",
+      "chunk_en": "wake up early",
+      "chunk_ru": "просыпаться рано",
+      "cloze_sentence_en": "I usually ___ at seven o'clock.",
+      "cloze_target": "wake up",
+      "sentence_ru": "Я обычно просыпаюсь в семь часов.",
+      "usage_tip_ru": "'Wake up' — открыть глаза, 'get up' — уже встать с кровати.",
+      "source": "ngsl",
+      "register": "neutral",
+      "slot_pattern": "wake up + time",
+      "situation_tags": [
+        "рутина",
+        "сон"
+      ],
+      "contrasts": [
+        "get up — встать с кровати",
+        "go to sleep — заснуть"
+      ],
+      "source_layers": [
+        "ngsl",
+        "subtlex"
+      ]
+    },
+    {
+      "headword": "bus",
+      "pos": "noun",
+      "cefr_level": "A1",
+      "ipa": "/teɪk ðə bʌs/",
+      "chunk_en": "take the bus",
+      "chunk_ru": "ехать на автобусе",
+      "cloze_sentence_en": "Every morning I ___ to college.",
+      "cloze_target": "take the bus",
+      "sentence_ru": "Каждое утро я еду в колледж на автобусе.",
+      "usage_tip_ru": "В английском на транспорте «берут» поездку: take the bus/train.",
+      "source": "ngsl",
+      "register": "neutral",
+      "slot_pattern": "take the bus",
+      "situation_tags": [
+        "транспорт",
+        "рутина"
+      ],
+      "contrasts": [
+        "by bus — способ передвижения",
+        "on the bus — внутри автобуса"
+      ],
+      "source_layers": [
+        "ngsl",
+        "subtlex"
+      ]
+    },
+    {
+      "headword": "gym",
+      "pos": "noun",
+      "cefr_level": "A1",
+      "ipa": "/ɡoʊ tuː ðə dʒɪm/",
+      "chunk_en": "go to the gym",
+      "chunk_ru": "ходить в тренажёрный зал",
+      "cloze_sentence_en": "I ___ three times a week.",
+      "cloze_target": "go to the gym",
+      "sentence_ru": "Я хожу в зал три раза в неделю.",
+      "usage_tip_ru": "Слово 'gym' в этом выражении почти всегда идёт с артиклем 'the'.",
+      "source": "ngsl",
+      "register": "neutral",
+      "slot_pattern": "go to the gym",
+      "situation_tags": [
+        "спорт",
+        "рутина"
+      ],
+      "contrasts": [
+        "do sport — BrE, exercise — тренировка",
+        "gym — помещение, не «зал» как комната"
+      ],
+      "source_layers": [
+        "ngsl",
+        "subtlex"
+      ]
+    },
+    {
+      "headword": "time",
+      "pos": "noun",
+      "cefr_level": "A1",
+      "ipa": "/θriː taɪmz ə wiːk/",
+      "chunk_en": "three times a week",
+      "chunk_ru": "три раза в неделю",
+      "cloze_sentence_en": "He trains ___ after classes.",
+      "cloze_target": "three times a week",
+      "sentence_ru": "Он тренируется три раза в неделю после пар.",
+      "usage_tip_ru": "1 раз = once, 2 раза = twice, от 3 и выше = three/four times.",
+      "source": "ngsl",
+      "register": "neutral",
+      "slot_pattern": "n times a week",
+      "situation_tags": [
+        "частота",
+        "рутина"
+      ],
+      "contrasts": [
+        "once — один раз",
+        "twice — два раза"
+      ],
+      "source_layers": [
+        "ngsl",
+        "subtlex"
+      ]
+    },
+    {
+      "headword": "listen",
+      "pos": "verb",
+      "cefr_level": "A1",
+      "ipa": "/ˈlɪsn tuː/",
+      "chunk_en": "listen to music",
+      "chunk_ru": "слушать музыку",
+      "cloze_sentence_en": "I always ___ on the bus.",
+      "cloze_target": "listen to music",
+      "sentence_ru": "Я всегда слушаю музыку в автобусе.",
+      "usage_tip_ru": "После 'listen' перед объектом всегда нужен предлог 'to'!",
+      "source": "ngsl",
+      "register": "neutral",
+      "slot_pattern": "listen to + object",
+      "situation_tags": [
+        "музыка",
+        "рутина"
+      ],
+      "contrasts": [
+        "hear — слышать результат",
+        "listen — слушать намеренно"
+      ],
+      "source_layers": [
+        "ngsl",
+        "subtlex"
+      ]
+    },
+    {
+      "headword": "bed",
+      "pos": "noun",
+      "cefr_level": "A1",
+      "ipa": "/ɡoʊ tuː bed/",
+      "chunk_en": "go to bed",
+      "chunk_ru": "ложиться спать",
+      "cloze_sentence_en": "I try to ___ before eleven.",
+      "cloze_target": "go to bed",
+      "sentence_ru": "Я стараюсь ложиться спать до одиннадцати.",
+      "usage_tip_ru": "Без артикля 'the': go to bed, go to work, go home.",
+      "source": "ngsl",
+      "register": "neutral",
+      "slot_pattern": "go to bed (no article)",
+      "situation_tags": [
+        "сон",
+        "рутина"
+      ],
+      "contrasts": [
+        "go to the bed — к конкретной кровати",
+        "go to sleep — заснуть"
+      ],
+      "source_layers": [
+        "ngsl",
+        "subtlex"
+      ]
+    }
+  ]
+}

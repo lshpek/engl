@@ -1,0 +1,187 @@
+{
+  "order_idx": 3,
+  "cefr_level": "A1",
+  "slug": "a1-unit-03-city-directions",
+  "title": "Getting Around the City",
+  "grammar_topic": "There is / There are & Imperatives for Directions",
+  "grammar_micro_note": "Чтобы сказать, что где-то что-то находится, начинай с 'There is' (ед. ч.) или 'There are' (мн. ч.). Для маршрута используй короткие команды: Go straight, Turn left, Turn right.",
+  "story_text": "Anna is in a new city and looks for the train station. She stops a man on the street. 'Excuse me, is there a train station near here?' she asks. 'Yes, it is not far,' he says. 'Go straight for two minutes, then turn left at the big park. The station is next to the supermarket.' 'Thank you so much!' Anna says and walks down the street.",
+  "story_translation": "Анна в новом городе и ищет вокзал. Она останавливает мужчину на улице. «Извините, здесь рядом есть вокзал?» — спрашивает она. «Да, это недалеко», — говорит он. «Идите прямо две минуты, потом поверните налево у большого парка. Вокзал находится рядом с супермаркетом». «Большое спасибо!» — говорит Анна и идёт вниз по улице.",
+  "sparring_prompt_seed": {
+    "scenario_title": "Find the Train Station",
+    "ai_role": "Helpful local resident on a city street",
+    "user_goal_ru": "Вежливо останови прохожего, спроси где вокзал и уточни, далеко ли идти пешком.",
+    "opening_line_en": "Hi there! Do you need any help?",
+    "opening_line_ru": "Привет! Вам нужна помощь?",
+    "forbidden_grammar": [
+      "Present Perfect",
+      "Passive Voice",
+      "Conditionals"
+    ],
+    "max_words_per_sentence": 8
+  },
+  "lexicon_items": [
+    {
+      "headword": "excuse",
+      "pos": "verb",
+      "cefr_level": "A1",
+      "ipa": "/ɪkˈskjuːz miː/",
+      "chunk_en": "Excuse me",
+      "chunk_ru": "Извините (при обращении)",
+      "cloze_sentence_en": "___, where is the bus stop?",
+      "cloze_target": "Excuse me",
+      "sentence_ru": "Извините, где автобусная остановка?",
+      "usage_tip_ru": "'Excuse me' — чтобы привлечь внимание; 'Sorry' — когда уже виноват.",
+      "source": "ngsl_s",
+      "register": "spoken",
+      "slot_pattern": "Excuse me (+ question)",
+      "situation_tags": [
+        "вежливость",
+        "город"
+      ],
+      "contrasts": [
+        "Sorry — извинение за ошибку",
+        "Pardon me — AmE/формально"
+      ],
+      "source_layers": [
+        "ngsl_s",
+        "subtlex"
+      ]
+    },
+    {
+      "headword": "near",
+      "pos": "preposition",
+      "cefr_level": "A1",
+      "ipa": "/nɪər hɪər/",
+      "chunk_en": "near here",
+      "chunk_ru": "рядом отсюда / поблизости",
+      "cloze_sentence_en": "Is there a good cafe ___?",
+      "cloze_target": "near here",
+      "sentence_ru": "Здесь поблизости есть хорошее кафе?",
+      "usage_tip_ru": "Не добавляй лишний предлог 'to': просто 'near here'.",
+      "source": "ngsl",
+      "register": "neutral",
+      "slot_pattern": "near (here) — no to",
+      "situation_tags": [
+        "город",
+        "локация"
+      ],
+      "contrasts": [
+        "nearby — наречие",
+        "close to — нужен to"
+      ],
+      "source_layers": [
+        "ngsl",
+        "subtlex"
+      ]
+    },
+    {
+      "headword": "straight",
+      "pos": "adverb",
+      "cefr_level": "A1",
+      "ipa": "/ɡoʊ streɪt/",
+      "chunk_en": "go straight",
+      "chunk_ru": "идти прямо",
+      "cloze_sentence_en": "___ for five minutes and stop.",
+      "cloze_target": "Go straight",
+      "sentence_ru": "Идите прямо пять минут и остановитесь.",
+      "usage_tip_ru": "Буквы 'gh' не читаются: произносится /streɪt/.",
+      "source": "ngsl",
+      "register": "neutral",
+      "slot_pattern": "go straight",
+      "situation_tags": [
+        "город",
+        "направление"
+      ],
+      "contrasts": [
+        "straight — прямо",
+        "straight ahead — прямо вперёд"
+      ],
+      "source_layers": [
+        "ngsl",
+        "subtlex"
+      ]
+    },
+    {
+      "headword": "turn",
+      "pos": "verb",
+      "cefr_level": "A1",
+      "ipa": "/tɜːrn left/",
+      "chunk_en": "turn left",
+      "chunk_ru": "повернуть налево",
+      "cloze_sentence_en": "___ at the traffic light.",
+      "cloze_target": "Turn left",
+      "sentence_ru": "Поверните налево на светофоре.",
+      "usage_tip_ru": "Без предлога 'to': просто 'turn left' / 'turn right'.",
+      "source": "ngsl",
+      "register": "neutral",
+      "slot_pattern": "turn left/right (no to)",
+      "situation_tags": [
+        "город",
+        "направление"
+      ],
+      "contrasts": [
+        "turn around — развернуться",
+        "turn on/off — включить/выключить"
+      ],
+      "source_layers": [
+        "ngsl",
+        "subtlex"
+      ]
+    },
+    {
+      "headword": "next",
+      "pos": "preposition",
+      "cefr_level": "A1",
+      "ipa": "/nekst tuː/",
+      "chunk_en": "next to",
+      "chunk_ru": "рядом с / вплотную к",
+      "cloze_sentence_en": "The bank is ___ the pharmacy.",
+      "cloze_target": "next to",
+      "sentence_ru": "Банк находится рядом с аптекой.",
+      "usage_tip_ru": "'Next to' всегда идёт в паре с предлогом 'to'.",
+      "source": "ngsl",
+      "register": "neutral",
+      "slot_pattern": "next to + noun",
+      "situation_tags": [
+        "город",
+        "локация"
+      ],
+      "contrasts": [
+        "next — следующий",
+        "near — рядом без to"
+      ],
+      "source_layers": [
+        "ngsl",
+        "subtlex"
+      ]
+    },
+    {
+      "headword": "far",
+      "pos": "adverb",
+      "cefr_level": "A1",
+      "ipa": "/nɒt fɑːr/",
+      "chunk_en": "not far from here",
+      "chunk_ru": "недалеко отсюда",
+      "cloze_sentence_en": "The station is ___.",
+      "cloze_target": "not far from here",
+      "sentence_ru": "Вокзал недалеко отсюда.",
+      "usage_tip_ru": "В утверждениях вместо 'far' носители чаще говорят 'a long way'.",
+      "source": "ngsl_s",
+      "register": "neutral",
+      "slot_pattern": "not far from here",
+      "situation_tags": [
+        "город",
+        "расстояние"
+      ],
+      "contrasts": [
+        "far from — далеко от",
+        "a long way — утвердительная форма в речи"
+      ],
+      "source_layers": [
+        "ngsl_s",
+        "subtlex"
+      ]
+    }
+  ]
+}

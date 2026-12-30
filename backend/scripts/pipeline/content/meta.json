@@ -1,0 +1,44 @@
+{
+  "name": "Bringl Core English Pack",
+  "content_pack_version": "2026.12.27.1",
+  "format": "bringl.content_pack/1",
+  "language": "en",
+  "translation_language": "ru",
+  "description": "Curated A2-C1 English micro-lessons for Russian speakers: spoken reductions, dialogue chunks, phrasal verbs, collocations, lexis, false friends, contrast pairs and academic phrases.",
+  "selection_note": "The five open frequency/source layers were used for selection and ranking. Every cloze, translation and usage tip in this pack was written specifically for Bringl; raw upstream lists are not redistributed.",
+  "sources": [
+    {
+      "id": "ngsl",
+      "title": "New General Service List (NGSL 1.2)",
+      "url": "https://www.newgeneralservicelist.com/new-general-service-list",
+      "note": "2,809 core words; about 92% coverage of everyday English according to the project."
+    },
+    {
+      "id": "ngsl_s",
+      "title": "NGSL-Spoken (NGSL-S 1.2)",
+      "url": "https://www.newgeneralservicelist.com/ngsl-spoken",
+      "note": "721 words; about 90% coverage of general spoken English according to the project."
+    },
+    {
+      "id": "subtlex",
+      "title": "SUBTLEX-US",
+      "url": "https://www.ugent.be/pp/experimentele-psychologie/en/research/documents/subtlexus",
+      "note": "American subtitle frequency norms; Brysbaert & New; 51 million words. Used first for frequency ordering, including informal and spoken items."
+    },
+    {
+      "id": "phrasal",
+      "title": "PHaVE List",
+      "url": "https://www.victoria.ac.nz/lals/resources/phaveresearch",
+      "note": "Garnier & Schmitt's research-based list of high-frequency phrasal verbs and their most frequent meaning senses."
+    },
+    {
+      "id": "collocation",
+      "title": "Academic Collocation List (ACL) and corpus collocations",
+      "url": "https://www.eapfoundation.com/vocab/academic/acl/",
+      "note": "Ackermann & Chen's ACL contains 2,469 academic collocations; used for the academic layer. Everyday action collocations were selected from general learner-corpus practice."
+    }
+  ],
+  "source_priority": ["ngsl", "ngsl_s", "subtlex", "phrasal", "collocation"],
+  "frequency_priority": ["subtlex", "ngsl_s", "ngsl"],
+  "frequency_note": "freq_rank is filled by build_and_embed_content.py from a vendored frequency snapshot: SUBTLEX-US first, then NGSL-S and NGSL. If an exact multiword form is absent, the rank of its main content word is used as a transparent band proxy."
+}

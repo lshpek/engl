@@ -1,0 +1,15 @@
+# MCP bridge to Google Colab through the official googlecolab/colab-mcp server.
+# Before first use the executable is installed with:
+#   uv tool install git+https://github.com/googlecolab/colab-mcp
+- insert:
+    - id: colab-gpu-mcp
+      name: '@deepseek-ai/dsh-mcp-client'
+      config:
+        serverName: colab
+        transport: stdio
+        command: 'C:\Users\1\.local\bin\colab-mcp.exe'
+        args: []
+        cwd: 'C:\Users\1\Desktop\grengl\mcp\colab-gpu'
+        startupTimeoutMs: 60000
+        toolCallTimeoutMs: 1800000
+        failOnStartupError: false

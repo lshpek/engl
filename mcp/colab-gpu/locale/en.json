@@ -1,0 +1,6 @@
+{
+  "meta": {
+    "title": "Colab GPU (colab-mcp)",
+    "description": "Connects Google Colab to the agent through the official googlecolab/colab-mcp server: exposes mcp__colab__open_colab_browser_connection and the proxied notebook tools (add_code_cell, run_code_cell, get_cells, ...) for running code on Colab GPUs (T4/L4/A100) — model training, Blender renders and other heavy jobs. Uses a Colab browser session on this same computer: call open_colab_browser_connection, then confirm the connection in the Colab tab. Consumes your Google AI Pro compute units and needs a Google sign-in in the browser. Disable the plugin in Plugins to switch it off."
+  }
+}

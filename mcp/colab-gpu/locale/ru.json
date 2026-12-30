@@ -1,0 +1,6 @@
+{
+  "meta": {
+    "title": "Colab GPU (colab-mcp)",
+    "description": "Подключает Google Colab к агенту через официальный googlecolab/colab-mcp: даёт инструменты mcp__colab__open_colab_browser_connection и проксируемые инструменты ноутбука (add_code_cell, run_code_cell, get_cells и др.) для запуска кода на GPU Colab (T4/L4/A100) — обучение моделей, рендер Blender и другие тяжёлые задачи. Работает с браузерной сессией Colab, открытой на этом же компьютере: вызовите open_colab_browser_connection, затем подтвердите подключение во вкладке Colab. Расходует compute units вашей подписки Google AI Pro и требует входа в Google в браузере. Чтобы отключить, отключите этот плагин в Plugins."
+  }
+}

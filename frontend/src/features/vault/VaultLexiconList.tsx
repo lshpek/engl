@@ -93,6 +93,14 @@ export function VaultLexiconList({
       <div className="surface-l1 divide-y divide-white/[0.06] overflow-hidden rounded-[22px]">
         {rows.map((item) => {
           const status = STATUS_META[item.status];
+          const phraseLike =
+            item.pos.toLowerCase() === "slang" ||
+            ["phrase", "phrasal_verb", "collocation", "idiom"].includes(item.pos.toLowerCase()) ||
+            item.headword.includes(" ");
+          const title = item.headword || item.chunk_en;
+          const subtitle = phraseLike
+            ? item.chunk_ru
+            : `${item.chunk_en} · ${item.chunk_ru}`;
           return (
             <div key={item.lexicon_item_id} className="flex items-center gap-2 px-3 py-2.5">
               <button
@@ -106,10 +114,10 @@ export function VaultLexiconList({
                 </span>
                 <span className="min-w-0">
                   <span className="block truncate text-sm font-medium text-ink-primary">
-                    {item.chunk_en}
+                    {title}
                   </span>
                   <span className="block truncate text-xs text-ink-secondary">
-                    {item.chunk_ru} · <span className="text-ink-tertiary">{item.cefr_level}</span>
+                    {subtitle} · <span className="text-ink-tertiary">{item.cefr_level}</span>
                   </span>
                 </span>
               </button>

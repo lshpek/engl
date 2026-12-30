@@ -26,14 +26,19 @@ def test_catalog_has_a1_b2_sections_words_phrases_and_slang() -> None:
     items = [item for unit in pack.units for item in unit.lexicon_items]
     levels = Counter(item.cefr_level for item in items)
 
-    assert pack.meta.content_pack_version == "2026.12.30.11"
-    assert pack.meta.counts == {"units": 62, "items": 5325}
-    assert dict(levels) == {"A1": 1081, "A2": 1367, "B1": 2253, "B2": 624}
+    assert pack.meta.content_pack_version == "2026.12.30.12"
+    assert pack.meta.counts == {"units": 62, "items": 5250}
+    assert dict(levels) == {"A1": 1050, "A2": 1346, "B1": 2242, "B2": 612}
     assert sum(1 for item in items if item.pos == "slang") == 119
     assert sum(1 for item in items if _is_phrase(item)) == 597
     assert sum(1 for item in items if item.pos == "slang" or _is_phrase(item)) == 716
     non_slang = {item.headword.strip().lower() for item in items if item.pos != "slang"}
     assert not [item for item in items if item.pos == "slang" and item.headword.strip().lower() in non_slang]
+    junk = {"s", "t", "m", "d", "re", "ve", "ll", "don", "didn", "doesn", "isn", "wasn", "aren",
+            "couldn", "wouldn", "shouldn", "hasn", "hadn"}
+    word_items = [item for item in items if item.pos != "slang" and not _is_phrase(item)]
+    assert all(len(item.headword) > 1 or item.headword in {"a", "i"} for item in word_items)
+    assert not [item for item in word_items if item.headword.lower() in junk]
     assert all(item.cloze_sentence_en.count("___") == 1 for item in items)
 
 
@@ -67,7 +72,7 @@ async def test_vault_sections_filter_server_side_and_sort_by_popularity(tmp_path
             assert all(item["pos"] != "slang" for item in phrases["items"])
 
             words = (await client.get("/api/v1/vault/lexicon?unit_type=word&limit=200")).json()
-            assert words["total"] == 5325 - 119 - 597
+            assert words["total"] == 5250 - 119 - 597
             assert all(" " not in item["headword"] for item in words["items"])
             assert all(item["pos"] not in {"slang", *PHRASE_POS} for item in words["items"])
 
@@ -75,7 +80,7 @@ async def test_vault_sections_filter_server_side_and_sort_by_popularity(tmp_path
             new_items = (
                 await client.get("/api/v1/vault/lexicon?status=new&limit=200")
             ).json()
-            assert new_items["total"] == 5325 - 6
+            assert new_items["total"] == 5250 - 6
             assert all(item["status"] == "new" for item in new_items["items"])
 
             conn = sqlite3.connect(db_path)

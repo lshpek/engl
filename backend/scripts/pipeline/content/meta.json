@@ -1,6 +1,6 @@
 {
   "name": "Bringl Core English Pack",
-  "content_pack_version": "2026.12.30.11",
+  "content_pack_version": "2026.12.30.12",
   "format": "bringl.content_pack/1",
   "language": "en",
   "translation_language": "ru",
@@ -53,6 +53,6 @@
   "frequency_note": "Global cross-source popularity order (1 = most frequent): SUBTLEX-US rank for single words; rarest SUBTLEX content-word rank for phrases; NGSL/NGSL-S order as fallback. The vault sorts by cefr_level, then freq_rank ascending.",
   "counts": {
     "units": 62,
-    "items": 5325
+    "items": 5250
   }
 }

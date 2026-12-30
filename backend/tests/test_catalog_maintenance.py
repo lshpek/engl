@@ -33,12 +33,12 @@ def test_reseed_prunes_stale_unreferenced_lexicon_rows(tmp_path: Path) -> None:
         )
         conn.execute("UPDATE content_pack_state SET digest = 'forced-reapply' WHERE id = 1")
         conn.commit()
-        assert conn.execute("SELECT COUNT(*) FROM lexicon_items").fetchone()[0] == 5326
+        assert conn.execute("SELECT COUNT(*) FROM lexicon_items").fetchone()[0] == 5251
 
     report = auto_seed_content(db_path)
     assert report.status == "applied"
     with sqlite3.connect(db_path) as conn:
-        assert conn.execute("SELECT COUNT(*) FROM lexicon_items").fetchone()[0] == 5325
+        assert conn.execute("SELECT COUNT(*) FROM lexicon_items").fetchone()[0] == 5250
         assert conn.execute(
             "SELECT COUNT(*) FROM lexicon_items WHERE content_key = 'retired-test-key'"
         ).fetchone()[0] == 0

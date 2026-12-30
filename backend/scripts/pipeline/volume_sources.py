@@ -16,6 +16,30 @@ RAW_DIR = ROOT_BACKEND / "data" / "pipeline" / "raw"
 SEED_DIR = PIPE_DIR / "seed_sources"
 PACK_PATH = ROOT_BACKEND / "app" / "data" / "content_pack.jsonl"
 ALLOWED_CEFR = {"A0", "A1", "A2", "B1", "B2", "C1", "C2"}
+_CONTRACTION_FRAGMENTS = {
+    "s", "t", "m", "d", "re", "ve", "ll", "don", "didn", "isn", "wasn", "aren",
+    "couldn", "wouldn", "shouldn", "hasn", "hadn", "doesn", "ain",
+}
+_VALID_SHORT = {
+    "am", "an", "as", "at", "be", "by", "do", "go", "he", "hi", "if", "in", "is",
+    "it", "me", "my", "no", "of", "oh", "ok", "on", "or", "so", "to", "up", "us",
+    "we", "ya", "yo", "ha", "tv",
+}
+
+
+def is_valid_subtlex_word(word: str) -> bool:
+    """Reject subtitle-corpus noise: contraction fragments, letters, typos."""
+    if not re.fullmatch(r"[a-z][a-z'\-]*", word):
+        return False
+    if word in _CONTRACTION_FRAGMENTS:
+        return False
+    if len(word) == 1:
+        return word in {"a", "i"}
+    if len(word) == 2:
+        return word in _VALID_SHORT
+    if not re.search(r"[aeiouy]", word):
+        return word in {"hmm", "mmm", "shh"}
+    return True
 
 
 def source_file(name: str) -> Path:
@@ -63,6 +87,8 @@ def load_candidates(subtlex_new: int = 1800) -> list[dict[str, Any]]:
         for row in rows:
             word = norm_word(row.get("word") or row.get("lemma"))
             if not word or word in seen:
+                continue
+            if is_subtlex and not is_valid_subtlex_word(word):
                 continue
             if is_subtlex and subtlex_added >= subtlex_new:
                 continue

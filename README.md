@@ -15,8 +15,8 @@
 - Каталог курсов и видео: `backend/app/data/course_catalog.json` · API: `/api/v1/courses/overview`, `/api/v1/courses/videos/{video_id}/watched`.
 
 ## Контент и масштабирование
-- Встроенный каталог (`backend/app/data/content_pack.jsonl`): **62 юнита, 5325 записей**, автосид при старте через `lifespan` с сохранением `fsrs_cards` и `fsrs_review_logs`.
-- Уровни: A1 — 1081, A2 — 1367, B1 — 2253, B2 — 624. Источники: NGSL 1.2, NGSL-S 1.2, SUBTLEX-US (частоты), открытые CC BY 4.0 EnglishCue phrasal verbs и collocations, отдельный слой американского сленга (119 уникальных единиц; повторы с обычными словами и фразами не дублируются).
+- Встроенный каталог (`backend/app/data/content_pack.jsonl`): **62 юнита, 5250 записей**, автосид при старте через `lifespan` с сохранением `fsrs_cards` и `fsrs_review_logs`.
+- Уровни: A1 — 1050, A2 — 1346, B1 — 2242, B2 — 612. Источники: NGSL 1.2, NGSL-S 1.2, SUBTLEX-US (частоты), открытые CC BY 4.0 EnglishCue phrasal verbs и collocations, отдельный слой американского сленга (119 уникальных единиц; повторы с обычными словами и фразами не дублируются).
 - Разделы словаря: сверху переключатели **Всё / Слова / Фразы / Сленг**, внутри — уровни **A1 / A2 / B1 / B2**. Фильтрация идёт на сервере (`unit_type` в `/api/v1/vault/lexicon`), внутри уровня порядок по общему `freq_rank` (сначала самые частые).
 - Обновление/дозагрузка: `.\scripts\run_volume_4500.ps1` (бэкап → NGSL/NGSL-S/SUBTLEX-US → LLM-обогащение с чекпоинтами по источникам → глобальный рейтинг → пак + SQLite). Скрипт поддерживает `-DryRun` и `-Scope words|phrases|slang|all`.
 - Проверка покрытия: `.\.venv\Scripts\python.exe scripts\pipeline\content_report.py --strict` (и `--require-volume` для порога 4 500).

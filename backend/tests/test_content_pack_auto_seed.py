@@ -61,7 +61,7 @@ def test_pack_contains_required_sources_categories_and_fields() -> None:
     assert set(item.id for item in pack.meta.sources) == {
         "ngsl", "ngsl_s", "subtlex", "phrasal", "collocation",
     }
-    assert pack.meta.counts == {"units": 62, "items": 5325}
+    assert pack.meta.counts == {"units": 62, "items": 5250}
     assert {item.source for item in items} == {
         "ngsl", "ngsl_s", "subtlex", "phrasal", "collocation",
     }
@@ -100,7 +100,7 @@ def test_auto_seed_is_idempotent_and_activates_only_first_batch(tmp_path: Path) 
 
     assert first.status == "applied"
     assert first.units_upserted == 62
-    assert first.items_upserted == 5325
+    assert first.items_upserted == 5250
     assert first.initial_cards == 6
     assert second.status == "up_to_date"
     assert second.units_upserted == 0
@@ -109,11 +109,11 @@ def test_auto_seed_is_idempotent_and_activates_only_first_batch(tmp_path: Path) 
 
     with connect(db_path) as conn:
         assert conn.execute("SELECT COUNT(*) FROM units").fetchone()[0] == 62
-        assert conn.execute("SELECT COUNT(*) FROM lexicon_items").fetchone()[0] == 5325
+        assert conn.execute("SELECT COUNT(*) FROM lexicon_items").fetchone()[0] == 5250
         assert conn.execute("SELECT COUNT(*) FROM fsrs_cards").fetchone()[0] == 6
         assert conn.execute("SELECT COUNT(*) FROM content_pack_state").fetchone()[0] == 1
         state = conn.execute("SELECT version, units_count, items_count FROM content_pack_state").fetchone()
-        assert tuple(state) == ("2026.12.30.11", 62, 5325)
+        assert tuple(state) == ("2026.12.30.12", 62, 5250)
 
 
 def test_auto_seed_version_update_preserves_fsrs_cards_and_review_logs(tmp_path: Path) -> None:
@@ -231,10 +231,10 @@ async def test_auto_seed_adopts_starter_rows_and_keeps_existing_cards(tmp_path: 
 
     report = auto_seed_content(db_path)
     assert report.status == "applied"
-    assert report.items_inserted == 5307
+    assert report.items_inserted == 5232
     with connect(db_path) as conn:
         assert conn.execute("SELECT COUNT(*) FROM units").fetchone()[0] == 62
-        assert conn.execute("SELECT COUNT(*) FROM lexicon_items").fetchone()[0] == 5325
+        assert conn.execute("SELECT COUNT(*) FROM lexicon_items").fetchone()[0] == 5250
         assert conn.execute("SELECT COUNT(*) FROM fsrs_cards").fetchone()[0] == 6
         row = conn.execute(
             "SELECT state, stability, active_uses_count FROM fsrs_cards WHERE id = ?",

@@ -12,11 +12,11 @@ from scripts.pipeline.content_report import build_coverage_report
 
 def test_coverage_report_has_no_missing_required_groups() -> None:
     report = build_coverage_report()
-    assert report["version"] == "2026.12.30.11"
+    assert report["version"] == "2026.12.30.12"
     assert report["missing_required_groups"] == {}
-    assert report["by_cefr"] == {"A1": 1081, "A2": 1367, "B1": 2253, "B2": 624}
+    assert report["by_cefr"] == {"A1": 1050, "A2": 1346, "B1": 2242, "B2": 612}
     assert report["units_by_cefr"] == {"A1": 17, "A2": 14, "B1": 20, "B2": 11}
-    assert report["items_total"] == 5325
+    assert report["items_total"] == 5250
 
 
 @pytest.mark.asyncio

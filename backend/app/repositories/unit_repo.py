@@ -19,6 +19,16 @@ async def get_first_unit(db: AsyncSession) -> Unit | None:
     return (await db.execute(stmt)).scalar_one_or_none()
 
 
+async def get_first_unit_for_level(db: AsyncSession, level: str) -> Unit | None:
+    stmt = (
+        select(Unit)
+        .where(Unit.cefr_level == level)
+        .order_by(Unit.order_idx.asc())
+        .limit(1)
+    )
+    return (await db.execute(stmt)).scalar_one_or_none()
+
+
 async def list_all_units(db: AsyncSession) -> list[Unit]:
     stmt = select(Unit).order_by(Unit.order_idx.asc())
     return list((await db.execute(stmt)).scalars().all())

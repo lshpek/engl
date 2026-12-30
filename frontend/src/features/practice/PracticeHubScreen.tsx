@@ -1,5 +1,5 @@
 import { useState } from "react";
-import { ArrowRight, ChevronRight, Sparkles, Zap } from "lucide-react";
+import { ArrowRight, ChevronRight, SlidersHorizontal, Sparkles, Zap } from "lucide-react";
 import type { SessionView } from "../../App";
 import { apiPost } from "../../shared/api/client";
 import type { QuestTodayResponse } from "../../shared/types/mvp";
@@ -18,6 +18,7 @@ interface PracticeHubScreenProps {
   onOpenSession: (session: Exclude<SessionView, "none">) => void;
   onProgressChanged: () => void;
   onUnlockAudio: () => void;
+  onOpenSettings?: () => void;
 }
 
 function pluralWords(n: number): string {
@@ -34,6 +35,7 @@ export function PracticeHubScreen({
   onOpenSession,
   onProgressChanged,
   onUnlockAudio,
+  onOpenSettings,
 }: PracticeHubScreenProps) {
   const [miniLoading, setMiniLoading] = useState(false);
   const fsrsDone = quest.fsrs_done || quest.due_cards_count === 0;
@@ -117,9 +119,21 @@ export function PracticeHubScreen({
             Практика
           </h1>
         </div>
-        <span className="mt-1 rounded-full border border-white/10 bg-surface-l1 px-3 py-2 font-mono text-[10px] text-ink-secondary">
-          уровень <span className="text-brand-soft">{quest.cefr_level}</span>
-        </span>
+        <div className="mt-1 flex items-center gap-1.5">
+          <span className="rounded-full border border-white/10 bg-surface-l1 px-3 py-2 font-mono text-[10px] text-ink-secondary">
+            уровень <span className="text-brand-soft">{quest.cefr_level}</span>
+          </span>
+          {onOpenSettings && (
+            <button
+              type="button"
+              onClick={onOpenSettings}
+              aria-label="Настройки обучения"
+              className="tap-press surface-l1 inline-flex h-9 w-9 items-center justify-center rounded-full text-ink-secondary hover:text-ink-primary"
+            >
+              <SlidersHorizontal className="h-4 w-4" strokeWidth={1.75} />
+            </button>
+          )}
+        </div>
       </header>
 
       <p className="-mt-2 text-[11px] leading-relaxed text-ink-secondary">

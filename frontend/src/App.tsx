@@ -6,6 +6,7 @@ import { UnitInputScreen } from "./features/input/UnitInputScreen";
 import { NotebookScreen } from "./features/notebook/NotebookScreen";
 import { PracticeHubScreen } from "./features/practice/PracticeHubScreen";
 import { QuizScreen } from "./features/quiz/QuizScreen";
+import { LearningSettingsSheet } from "./features/settings/LearningSettingsSheet";
 import { QuestHubScreen } from "./features/quest/QuestHubScreen";
 import { ShadowingLabScreen } from "./features/shadowing/ShadowingLabScreen";
 import { SparringQuestScreen } from "./features/sparring/SparringQuestScreen";
@@ -33,6 +34,7 @@ export function App() {
     const saved = window.localStorage.getItem(PHONE_FRAME_KEY);
     return saved === null ? true : saved === "true";
   });
+  const [learningSettingsOpen, setLearningSettingsOpen] = useState(false);
 
   const { isPlaying, currentTime, voice, setVoice, play, stop, unlockAudio } = useAudioPlayer();
 
@@ -158,6 +160,7 @@ export function App() {
                   onOpenSession={openSession}
                   onProgressChanged={() => void refreshQuest()}
                   onUnlockAudio={unlockAudio}
+                  onOpenSettings={() => setLearningSettingsOpen(true)}
                 />
               )}
               {quest && session === "none" && rootTab === "practice" && (
@@ -166,6 +169,7 @@ export function App() {
                   onOpenSession={openSession}
                   onProgressChanged={() => void refreshQuest()}
                   onUnlockAudio={unlockAudio}
+                  onOpenSettings={() => setLearningSettingsOpen(true)}
                 />
               )}
               {quest && session === "none" && rootTab === "courses" && (
@@ -198,7 +202,6 @@ export function App() {
                   onProgressChanged={() => void refreshQuest()}
                   onGoToInput={() => openSession("input")}
                   onBack={exitSession}
-                  limit={quest.is_mini_mode ? 5 : 20}
                 />
               )}
               {quest && session === "input" && (
@@ -250,6 +253,12 @@ export function App() {
 
         {session === "none" && (
           <BottomNav activeTab={rootTab} dueCount={quest?.due_cards_count ?? 0} onSelect={openRootTab} />
+        )}
+        {learningSettingsOpen && (
+          <LearningSettingsSheet
+            onClose={() => setLearningSettingsOpen(false)}
+            onSettingsChanged={() => void refreshQuest()}
+          />
         )}
       </div>
     </PhoneFrameShell>

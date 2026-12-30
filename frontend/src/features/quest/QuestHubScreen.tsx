@@ -17,6 +17,7 @@ interface QuestHubScreenProps {
   onOpenSession: (session: Exclude<SessionView, "none">) => void;
   onProgressChanged: () => void;
   onUnlockAudio: () => void;
+  onOpenSettings?: () => void;
 }
 
 export function QuestHubScreen({
@@ -24,6 +25,7 @@ export function QuestHubScreen({
   onOpenSession,
   onProgressChanged,
   onUnlockAudio,
+  onOpenSettings,
 }: QuestHubScreenProps) {
   const [miniLoading, setMiniLoading] = useState(false);
   const [unitModalOpen, setUnitModalOpen] = useState(false);
@@ -89,7 +91,7 @@ export function QuestHubScreen({
 
   return (
     <div className="panel-in space-y-6 pb-2">
-      <QuestHeader quest={quest} />
+      <QuestHeader quest={quest} onOpenSettings={onOpenSettings} />
       <TodayHero
         quest={quest}
         completedSteps={completedSteps}

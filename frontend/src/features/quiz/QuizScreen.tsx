@@ -12,7 +12,6 @@ interface QuizScreenProps {
   onProgressChanged: () => void;
   onGoToInput: () => void;
   onBack: () => void;
-  limit?: number;
 }
 
 interface QuizStats {
@@ -21,7 +20,12 @@ interface QuizStats {
   mistakes: number;
 }
 
-export function QuizScreen({ onPlayAudio, onProgressChanged, onGoToInput, onBack, limit = 20 }: QuizScreenProps) {
+export function QuizScreen({ onPlayAudio, onProgressChanged, onGoToInput, onBack }: QuizScreenProps) {
+  const [limit] = useState(() => {
+    if (typeof window === "undefined") return 20;
+    const stored = Number(window.localStorage.getItem("bringl_quiz_limit"));
+    return [10, 15, 20, 25, 30].includes(stored) ? stored : 20;
+  });
   const [queue, setQueue] = useState<QuizQuestion[]>([]);
   const [initialTotal, setInitialTotal] = useState(0);
   const [totalWork, setTotalWork] = useState(0);

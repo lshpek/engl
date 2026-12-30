@@ -1,11 +1,12 @@
-import { Flame } from "lucide-react";
+import { Flame, SlidersHorizontal } from "lucide-react";
 import type { QuestTodayResponse } from "../../shared/types/mvp";
 
 interface QuestHeaderProps {
   quest: QuestTodayResponse;
+  onOpenSettings?: () => void;
 }
 
-export function QuestHeader({ quest }: QuestHeaderProps) {
+export function QuestHeader({ quest, onOpenSettings }: QuestHeaderProps) {
   const allDone =
     (quest.fsrs_done || quest.due_cards_count === 0) &&
     quest.input_done &&
@@ -46,6 +47,16 @@ export function QuestHeader({ quest }: QuestHeaderProps) {
               {quest.streak_days}
             </span>
           </span>
+          {onOpenSettings && (
+            <button
+              type="button"
+              onClick={onOpenSettings}
+              aria-label="Настройки обучения"
+              className="tap-press surface-l1 inline-flex h-9 w-9 items-center justify-center rounded-full text-ink-secondary hover:text-ink-primary"
+            >
+              <SlidersHorizontal className="h-4 w-4" strokeWidth={1.75} />
+            </button>
+          )}
         </div>
       </header>
 

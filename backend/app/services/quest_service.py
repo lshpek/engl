@@ -19,15 +19,17 @@ from app.schemas.unit import (
 
 
 async def _pick_unit_for_new_day(db: AsyncSession, user_id: int, today) -> object | None:
+    user = await fsrs_repo.get_user_or_default(db, user_id)
     prev_quest = await quest_repo.get_latest_daily_quest(db, user_id, before_date=today)
     if prev_quest is not None and prev_quest.unit_id is not None:
         prev_unit = await unit_repo.get_unit_with_lexicon(db, prev_quest.unit_id)
-        if prev_unit is not None:
+        if prev_unit is not None and prev_unit.cefr_level == user.cefr_level:
             if prev_quest.input_done and prev_quest.sparring_done:
                 next_unit = await unit_repo.get_next_unit(db, prev_unit.order_idx)
                 return next_unit or prev_unit
             return prev_unit
-    return await unit_repo.get_first_unit(db)
+    level_unit = await unit_repo.get_first_unit_for_level(db, user.cefr_level)
+    return level_unit or await unit_repo.get_first_unit(db)
 
 
 async def get_today_quest(db: AsyncSession, user_id: int = 1) -> QuestTodayResponse:

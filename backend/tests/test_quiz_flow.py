@@ -2,6 +2,7 @@ from __future__ import annotations
 
 import importlib
 from pathlib import Path
+from types import SimpleNamespace
 
 import pytest
 from httpx import ASGITransport, AsyncClient
@@ -10,8 +11,8 @@ from sqlalchemy.ext.asyncio import AsyncSession, async_sessionmaker, create_asyn
 
 from app.core.database import Base, apply_sqlite_pragmas, get_db
 from app.main import app
-from app.models import FSRSCard, FSRSReviewLog
-from app.services.quiz_service import normalize_answer
+from app.models import FSRSCard, FSRSReviewLog, LexiconItem
+from app.services.quiz_service import _choose_kind, normalize_answer
 
 seed_mod = importlib.import_module("scripts.pipeline.05_seed_db")
 seed_bundle_into_db = seed_mod.seed_bundle_into_db
@@ -38,8 +39,31 @@ async def _make_client() -> tuple[AsyncClient, async_sessionmaker[AsyncSession],
 def test_answer_normalization_is_forgiving_but_not_empty() -> None:
     assert normalize_answer("  It   is COLD! ") == "it is cold"
     assert normalize_answer("don’t") == "don't"
+    assert normalize_answer("  Мне, пожалуйста! ") == "мне пожалуйста"
     assert normalize_answer("") == ""
     assert normalize_answer("___") == ""
+
+
+def test_quiz_kind_ladder_respects_cefr_and_maturity() -> None:
+    def card(level: str, state: int, stability: float | None) -> SimpleNamespace:
+        return SimpleNamespace(cefr_level=level, state=state, stability=stability)
+
+    a1 = {_choose_kind(card("A1", 2, 30.0), i) for i in range(6)}
+    assert a1 <= {"choice_meaning", "choice_translation"}
+
+    a2_new = {_choose_kind(card("A2", 1, None), i) for i in range(6)}
+    assert a2_new <= {"choice_meaning", "choice_translation"}
+
+    a2_ready = {_choose_kind(card("A2", 2, 10.0), i) for i in range(6)}
+    assert "choice_context" in a2_ready
+    assert "typing_context" in a2_ready
+
+    b1 = {_choose_kind(card("B1", 1, 2.0), i) for i in range(6)}
+    assert "choice_context" in b1
+    assert "typing_context" in b1
+
+    b2 = {_choose_kind(card("B2", 2, 30.0), i) for i in range(6)}
+    assert "typing_context" in b2
 
 
 @pytest.mark.asyncio
@@ -57,7 +81,7 @@ async def test_quiz_requires_recall_and_requeues_a_missed_card() -> None:
         for question in quiz["questions"]:
             assert question["card_id"] > 0
             assert question["prompt"]
-            assert question["kind"] in {"choice_context", "choice_translation", "typing_context"}
+            assert question["kind"] in {"choice_meaning", "choice_translation"}
             if question["kind"] == "typing_context":
                 assert question["options"] == []
             else:
@@ -66,7 +90,7 @@ async def test_quiz_requires_recall_and_requeues_a_missed_card() -> None:
             assert question["audio_path"] is None
             assert question["audio_text"] == ""
 
-        first = next(question for question in quiz["questions"] if question["kind"] == "choice_context")
+        first = next(question for question in quiz["questions"] if question["kind"] == "choice_meaning")
         wrong = (await client.post(
             "/api/v1/fsrs/quiz/answer",
             json={
@@ -82,7 +106,7 @@ async def test_quiz_requires_recall_and_requeues_a_missed_card() -> None:
         assert wrong["retry_question"] is not None
         retry = wrong["retry_question"]
         assert retry["is_retry"] is True
-        assert retry["kind"] == "choice_context"
+        assert retry["kind"] == "choice_meaning"
         assert retry["card_id"] == first["card_id"]
         assert wrong["review"]["remaining_due"] <= 5
 
@@ -138,7 +162,7 @@ async def test_translation_miss_returns_context_retry_and_mini_mode_caps_five() 
         )).json()
         assert wrong["correct"] is False
         assert wrong["correct_answer"]
-        assert wrong["retry_question"]["kind"] == "choice_context"
+        assert wrong["retry_question"]["kind"] == "choice_meaning"
         assert wrong["retry_question"]["is_retry"] is True
     finally:
         app.dependency_overrides.clear()
@@ -150,6 +174,7 @@ async def test_translation_miss_returns_context_retry_and_mini_mode_caps_five() 
 async def test_mature_card_gets_typed_context_question() -> None:
     client, factory, engine = await _make_client()
     try:
+        await client.get("/api/v1/quest/today")
         async with factory() as session:
             card = (await session.execute(
                 select(FSRSCard).order_by(FSRSCard.id)
@@ -158,6 +183,9 @@ async def test_mature_card_gets_typed_context_question() -> None:
             card.state = 2
             card.stability = 30.0
             card.difficulty = 5.0
+            lex = await session.get(LexiconItem, card.lexicon_item_id)
+            assert lex is not None
+            lex.cefr_level = "B2"
             await session.commit()
             target_id = card.id
 

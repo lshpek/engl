@@ -6,7 +6,7 @@ from pydantic import BaseModel, Field
 
 from app.schemas.fsrs import FSRSReviewResponse
 
-QuizKind = Literal["choice_context", "choice_translation", "typing_context"]
+QuizKind = Literal["choice_meaning", "choice_context", "choice_translation", "typing_context"]
 
 
 class QuizQuestion(BaseModel):

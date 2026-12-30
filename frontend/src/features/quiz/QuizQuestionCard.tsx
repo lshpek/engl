@@ -19,6 +19,7 @@ interface QuizQuestionCardProps {
 }
 
 const KIND_LABELS: Record<QuizQuestion["kind"], string> = {
+  choice_meaning: "Значение · выбор",
   choice_context: "Контекст · выбор",
   choice_translation: "Перевод · выбор",
   typing_context: "Контекст · ввод",

@@ -76,6 +76,19 @@ async def test_vault_sections_filter_server_side_and_sort_by_popularity(tmp_path
             assert all(" " not in item["headword"] for item in words["items"])
             assert all(item["pos"] not in {"slang", *PHRASE_POS} for item in words["items"])
 
+            expected_matrix = {
+                "A1": {"word": 1027, "phrase": 23, "slang": 0},
+                "A2": {"word": 1107, "phrase": 214, "slang": 25},
+                "B1": {"word": 1904, "phrase": 294, "slang": 44},
+                "B2": {"word": 496, "phrase": 66, "slang": 50},
+            }
+            for level, sections in expected_matrix.items():
+                for section, expected_total in sections.items():
+                    page = (await client.get(
+                        f"/api/v1/vault/lexicon?cefr={level}&unit_type={section}&limit=1"
+                    )).json()
+                    assert page["total"] == expected_total
+
             # Status filters run in SQL: more than 5,000 rows must remain reachable.
             new_items = (
                 await client.get("/api/v1/vault/lexicon?status=new&limit=200")

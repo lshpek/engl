@@ -27,17 +27,26 @@ _ANSWER_CLEAN = re.compile(r"\s+")
 def normalize_answer(value: str) -> str:
     text = unicodedata.normalize("NFKC", str(value or "")).lower().strip()
     text = text.replace("’", "'").replace("`", "'")
-    text = re.sub(r"[^a-z0-9' ]+", " ", text)
+    text = text.replace("_", " ")
+    text = re.sub(r"[^\w' ]+", " ", text)
     return _ANSWER_CLEAN.sub(" ", text).strip(" '")
 
 
 def _choose_kind(card: FSRSQueueCard, index: int) -> QuizKind:
-    """Adaptive ladder: recognition first, then production for stronger cards."""
-    if card.state == 0 or (card.state == 1 and (card.stability or 0.0) < 1.0):
-        return "choice_context" if index % 2 == 0 else "choice_translation"
+    """CEFR-aware ladder: A1 recognition only; higher levels add context and typing."""
+    level = (card.cefr_level or "").upper()
+    stability = card.stability or 0.0
+    if level == "A1":
+        return "choice_meaning" if index % 2 == 0 else "choice_translation"
+    if card.state == 0 or (card.state == 1 and stability < 1.0):
+        return "choice_meaning" if index % 2 == 0 else "choice_translation"
+    if level == "A2":
+        if stability < 7.0:
+            return "choice_context" if index % 2 == 0 else "choice_meaning"
+        return "choice_context" if index % 2 == 0 else "typing_context"
     if card.state == 1:
         return "typing_context" if index % 3 == 0 else "choice_context"
-    if (card.stability or 0.0) >= 7.0:
+    if stability >= 7.0:
         return "typing_context" if index % 2 == 0 else "choice_translation"
     return "typing_context" if index % 2 == 0 else "choice_context"
 
@@ -48,7 +57,12 @@ async def _distractor_values(
     field: str,
     count: int = 3,
 ) -> list[str]:
-    attr = LexiconItem.cloze_target if field == "cloze_target" else LexiconItem.chunk_en
+    if field == "cloze_target":
+        attr = LexiconItem.cloze_target
+    elif field == "chunk_ru":
+        attr = LexiconItem.chunk_ru
+    else:
+        attr = LexiconItem.chunk_en
     target_norm = normalize_answer(str(getattr(lex, field) or ""))
 
     async def load(level_only: bool) -> list[str]:
@@ -108,6 +122,23 @@ async def _make_question(
             prompt=lex.chunk_ru,
             options=options,
             hint="Выбери английский вариант",
+            cefr_level=lex.cefr_level,
+            pos=lex.pos,
+            is_retry=is_retry,
+        )
+    if kind == "choice_meaning":
+        correct = lex.chunk_ru
+        distractors = await _distractor_values(db, lex, "chunk_ru")
+        options = [correct, *distractors]
+        rng = random.Random(f"{lex.id}:{kind}")
+        rng.shuffle(options)
+        return QuizQuestion(
+            card_id=card_id,
+            lexicon_item_id=lex.id,
+            kind=kind,
+            prompt=lex.chunk_en,
+            options=options,
+            hint="Выбери перевод",
             cefr_level=lex.cefr_level,
             pos=lex.pos,
             is_retry=is_retry,
@@ -177,7 +208,12 @@ async def submit_quiz_answer(
     if lex is None:
         raise HTTPException(status_code=404, detail="Lexicon item not found")
 
-    expected = lex.chunk_en if payload.kind == "choice_translation" else lex.cloze_target
+    if payload.kind == "choice_translation":
+        expected = lex.chunk_en
+    elif payload.kind == "choice_meaning":
+        expected = lex.chunk_ru
+    else:
+        expected = lex.cloze_target
     normalized = normalize_answer(payload.answer)
     correct = bool(normalized) and normalized == normalize_answer(expected)
 
@@ -193,7 +229,8 @@ async def submit_quiz_answer(
     }
     retry = None
     if not correct and not payload.is_retry:
-        retry = await _make_question(db, card.id, lex, "choice_context", True)
+        retry_kind: QuizKind = "choice_meaning" if lex.cefr_level == "A1" else "choice_context"
+        retry = await _make_question(db, card.id, lex, retry_kind, True)
 
     review = await fsrs_service.submit_review(
         db,

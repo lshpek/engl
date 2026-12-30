@@ -1,6 +1,6 @@
 import type { FSRSReviewResponse } from "./mvp";
 
-export type QuizKind = "choice_context" | "choice_translation" | "typing_context";
+export type QuizKind = "choice_meaning" | "choice_context" | "choice_translation" | "typing_context";
 
 export interface QuizQuestion {
   card_id: number;

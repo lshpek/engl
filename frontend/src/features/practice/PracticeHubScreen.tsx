@@ -54,7 +54,7 @@ export function PracticeHubScreen({
   if (allDone) {
     heroDescription =
       "Четыре шага на сегодня сделаны. Можно закрепить результат: расскажи историю за 30, 20 и 15 секунд.";
-  } else if (heroMode.id === "fsrs") {
+  } else if (heroMode.id === "quiz" || heroMode.id === "fsrs") {
     heroDescription = `Пора повторить: ${quest.due_cards_count} ${pluralWords(quest.due_cards_count)}. Это займёт пару минут.`;
   } else if (heroMode.id === "input" && quest.unit_title) {
     heroDescription = `Тема «${quest.unit_title}»: послушай историю, прочитай её и разбери новые фразы.`;
@@ -63,6 +63,7 @@ export function PracticeHubScreen({
   }
 
   const doneByMode: Record<PracticeModeId, boolean> = {
+    quiz: fsrsDone,
     fsrs: fsrsDone,
     input: quest.input_done,
     shadowing: quest.shadowing_done,
@@ -71,6 +72,10 @@ export function PracticeHubScreen({
   };
 
   const metaByMode: Record<PracticeModeId, string | undefined> = {
+    quiz:
+      !fsrsDone && quest.due_cards_count > 0
+        ? `${quest.due_cards_count} ${pluralWords(quest.due_cards_count)}`
+        : undefined,
     fsrs:
       !fsrsDone && quest.due_cards_count > 0
         ? `${quest.due_cards_count} ${pluralWords(quest.due_cards_count)}`
@@ -95,7 +100,7 @@ export function PracticeHubScreen({
       onUnlockAudio();
       await apiPost<undefined, MiniModeResponse>("/api/v1/quest/mini-mode");
       onProgressChanged();
-      onOpenSession("fsrs");
+      onOpenSession("quiz");
     } finally {
       setMiniLoading(false);
     }

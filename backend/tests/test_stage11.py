@@ -12,7 +12,12 @@ from scripts.backup_db import backup_sqlite_db
 
 
 @pytest.mark.asyncio
-async def test_push_subscribe_mini_mode_and_fluency() -> None:
+async def test_push_subscribe_mini_mode_and_fluency(
+    tmp_path: Path, monkeypatch: pytest.MonkeyPatch
+) -> None:
+    from app.api import push as push_api
+
+    monkeypatch.setattr(push_api, "resolve_sqlite_path", lambda _url: tmp_path / "push.db")
     engine = create_async_engine("sqlite+aiosqlite:///:memory:", future=True)
     event.listen(engine.sync_engine, "connect", apply_sqlite_pragmas)
     async with engine.begin() as conn:

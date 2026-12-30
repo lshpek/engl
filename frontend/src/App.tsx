@@ -5,6 +5,7 @@ import { FSRSReviewScreen } from "./features/fsrs/FSRSReviewScreen";
 import { UnitInputScreen } from "./features/input/UnitInputScreen";
 import { NotebookScreen } from "./features/notebook/NotebookScreen";
 import { PracticeHubScreen } from "./features/practice/PracticeHubScreen";
+import { QuizScreen } from "./features/quiz/QuizScreen";
 import { QuestHubScreen } from "./features/quest/QuestHubScreen";
 import { ShadowingLabScreen } from "./features/shadowing/ShadowingLabScreen";
 import { SparringQuestScreen } from "./features/sparring/SparringQuestScreen";
@@ -17,7 +18,7 @@ import { ErrorBoundary } from "./shared/ui/ErrorBoundary";
 import { PhoneFrameShell } from "./shared/ui/PhoneFrameShell";
 import { HubSkeleton } from "./shared/ui/SkeletonCard";
 
-export type SessionView = "none" | "fsrs" | "input" | "shadowing" | "sparring" | "fluency";
+export type SessionView = "none" | "quiz" | "fsrs" | "input" | "shadowing" | "sparring" | "fluency";
 const PHONE_FRAME_KEY = "bringl_phone_frame_mode";
 
 export function App() {
@@ -189,6 +190,15 @@ export function App() {
                   onProgressChanged={() => void refreshQuest()}
                   onGoToInput={() => openSession("input")}
                   onBack={exitSession}
+                />
+              )}
+              {quest && session === "quiz" && (
+                <QuizScreen
+                  onPlayAudio={handleSimplePlay}
+                  onProgressChanged={() => void refreshQuest()}
+                  onGoToInput={() => openSession("input")}
+                  onBack={exitSession}
+                  limit={quest.is_mini_mode ? 5 : 20}
                 />
               )}
               {quest && session === "input" && (

@@ -3,6 +3,7 @@ import {
   BookOpenText,
   Layers,
   MessageCircle,
+  Sparkles,
   Timer,
   type LucideIcon,
 } from "lucide-react";
@@ -19,6 +20,7 @@ export interface TodayAct {
 }
 
 export const ACT_META: Record<PracticeTarget, { icon: LucideIcon; tile: string }> = {
+  quiz: { icon: Sparkles, tile: "from-[#1E4A3B] to-[#0B1F19] text-brand-soft" },
   fsrs: { icon: Layers, tile: "from-[#3A2F1A] to-[#1A1409] text-[#F2C879]" },
   input: { icon: BookOpenText, tile: "from-[#16364A] to-[#0C1A22] text-[#9ED7FF]" },
   shadowing: { icon: AudioLines, tile: "from-[#2E2A50] to-[#15132A] text-[#C6BEFF]" },

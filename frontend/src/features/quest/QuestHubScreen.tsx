@@ -32,13 +32,13 @@ export function QuestHubScreen({
   const acts: TodayAct[] = [
     {
       num: 1,
-      title: "Слова",
+      title: "Умная тренировка",
       subtitle:
         quest.due_cards_count > 0
           ? `${quest.due_cards_count} ${dueWord} на сегодня`
           : "На сегодня всё",
       done: quest.fsrs_done || quest.due_cards_count === 0,
-      target: "fsrs",
+      target: "quiz",
     },
     {
       num: 2,
@@ -81,7 +81,7 @@ export function QuestHubScreen({
       onUnlockAudio();
       await apiPost<undefined, MiniModeResponse>("/api/v1/quest/mini-mode");
       onProgressChanged();
-      onOpenSession("fsrs");
+      onOpenSession("quiz");
     } finally {
       setMiniLoading(false);
     }

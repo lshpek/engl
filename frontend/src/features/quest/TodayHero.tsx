@@ -28,7 +28,7 @@ export function TodayHero({
   if (allDone) {
     nextDescription =
       "Четыре шага на сегодня сделаны. Можно закрепить результат: расскажи историю за 30, 20 и 15 секунд.";
-  } else if (nextAct.target === "fsrs") {
+} else if (nextAct.target === "quiz" || nextAct.target === "fsrs") {
     nextDescription = `Повтори ${quest.due_cards_count} ${dueWord}. Это займёт пару минут.`;
   } else if (nextAct.target === "input") {
     nextDescription = quest.unit_title
@@ -43,7 +43,7 @@ export function TodayHero({
   let ctaLabel = `Начать · ${nextAct.title}`;
   if (allDone) {
     ctaLabel = "Потренировать скорость речи";
-  } else if (nextAct.target === "fsrs" && quest.due_cards_count > 0) {
+    } else if ((nextAct.target === "quiz" || nextAct.target === "fsrs") && quest.due_cards_count > 0) {
     ctaLabel = `Начать повторение · ${quest.due_cards_count} ${dueWord}`;
   } else if (completedSteps > 0) {
     ctaLabel = `Продолжить · ${nextAct.title}`;

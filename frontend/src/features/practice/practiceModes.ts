@@ -3,11 +3,12 @@ import {
   BookOpenText,
   Layers,
   MessageCircle,
+  Sparkles,
   Timer,
   type LucideIcon,
 } from "lucide-react";
 
-export type PracticeModeId = "fsrs" | "input" | "shadowing" | "sparring" | "fluency";
+export type PracticeModeId = "quiz" | "fsrs" | "input" | "shadowing" | "sparring" | "fluency";
 
 export interface PracticeModeMeta {
   id: PracticeModeId;
@@ -21,10 +22,19 @@ export interface PracticeModeMeta {
 
 export const PRACTICE_MODES: PracticeModeMeta[] = [
   {
+    id: "quiz",
+    title: "Умная тренировка",
+    action: "Начать умную тренировку",
+    description: "Контекст, выбор перевода и ввод. Ошибки возвращаются в конце, а FSRS сам решает, когда повторить слово.",
+    minutes: "5–7 мин",
+    icon: Sparkles,
+    tile: "from-[#1E4A3B] to-[#0B1F19] text-brand-soft",
+  },
+  {
     id: "fsrs",
-    title: "Слова",
-    action: "Повторить слова",
-    description: "Вспомни слово из фразы. Карточки сами решают, когда показать его снова.",
+    title: "Карточки",
+    action: "Повторить карточки",
+    description: "Классическое вспоминание с самооценкой. Полезно, когда хочешь сам оценить, насколько хорошо помнишь.",
     minutes: "3–5 мин",
     icon: Layers,
     tile: "from-[#3A2F1A] to-[#1A1409] text-[#F2C879]",
@@ -78,7 +88,7 @@ export function nextPracticeModeId(quest: {
   sparring_done: boolean;
   due_cards_count: number;
 }): PracticeModeId {
-  if (!quest.fsrs_done && quest.due_cards_count > 0) return "fsrs";
+  if (!quest.fsrs_done && quest.due_cards_count > 0) return "quiz";
   if (!quest.input_done) return "input";
   if (!quest.shadowing_done) return "shadowing";
   if (!quest.sparring_done) return "sparring";

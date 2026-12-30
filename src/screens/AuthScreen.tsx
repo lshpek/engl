@@ -6,11 +6,12 @@ import {
   TouchableOpacity,
   StyleSheet,
   ScrollView,
+  Image,
 } from 'react-native';
-import { COLORS, FONTS } from '../constants/theme';
+import { COLORS, FONTS , useThemeStyles } from '../constants/theme';
 import { GoogleAccountSession } from '../types';
 import { playUiFeedbackSound } from '../utils/calculations';
-import { ShieldCheck, Dumbbell, UserCheck, Mail, Lock } from 'lucide-react-native';
+import { ShieldCheck, UserCheck, Mail, Lock } from 'lucide-react-native';
 
 interface Props {
   onSignInGoogle: (account: GoogleAccountSession) => void;
@@ -20,6 +21,7 @@ interface Props {
  * Полноценная форма самостоятельной регистрации (Личный аккаунт или Google OAuth профиль)
  */
 export const AuthScreen: React.FC<Props> = ({ onSignInGoogle }) => {
+  const styles = useThemeStyles(createStyles);
   const [authMode, setAuthMode] = useState<'register' | 'google'>('register');
   const [displayName, setDisplayName] = useState('LSHPEK');
   const [email, setEmail] = useState('lshpek.athlete@gmail.com');
@@ -42,17 +44,15 @@ export const AuthScreen: React.FC<Props> = ({ onSignInGoogle }) => {
   };
 
   return (
-    <ScrollView contentContainerStyle={styles.container}>
+    <ScrollView keyboardShouldPersistTaps="handled" contentContainerStyle={styles.container}>
       <View style={styles.heroCard}>
         <View style={styles.logoRow}>
           <View style={styles.iconBadge}>
-            <Dumbbell size={24} color={COLORS.neon} />
+            <Image source={require('../../assets/icon.png')} style={styles.iconImg} resizeMode="cover" />
           </View>
-          <View>
-            <Text style={styles.title}>
-              МОЙЯ
-            </Text>
-            <Text style={styles.versionTag}>ТРЕНИРОВКИ И ПИТАНИЕ • OFFLINE</Text>
+          <View style={{ flex: 1 }}>
+            <Text style={styles.title}>KALOS</Text>
+            <Text style={styles.versionTag}>γυνή, φιλῶ Σόνιαν · Offline</Text>
           </View>
         </View>
 
@@ -71,10 +71,10 @@ export const AuthScreen: React.FC<Props> = ({ onSignInGoogle }) => {
             <Text
               style={[
                 styles.modeTabText,
-                authMode === 'register' && { color: '#050A14' },
+                authMode === 'register' && { color: COLORS.onAccent },
               ]}
-            >
-              Личная регистрация
+             numberOfLines={1} adjustsFontSizeToFit minimumFontScale={0.84}>
+              Регистрация
             </Text>
           </TouchableOpacity>
           <TouchableOpacity
@@ -90,16 +90,16 @@ export const AuthScreen: React.FC<Props> = ({ onSignInGoogle }) => {
             <Text
               style={[
                 styles.modeTabText,
-                authMode === 'google' && { color: '#050A14' },
+                authMode === 'google' && { color: COLORS.onAccent },
               ]}
-            >
+             numberOfLines={1} adjustsFontSizeToFit minimumFontScale={0.84}>
               Через Google
             </Text>
           </TouchableOpacity>
         </View>
 
         <View style={styles.formBox}>
-          <Text style={styles.inputLabel}>НИКНЕЙМ / ИМЯ АТЛЕТА</Text>
+          <Text style={styles.inputLabel}>Имя или никнейм</Text>
           <View style={styles.inputRow}>
             <UserCheck size={15} color={COLORS.neon} />
             <TextInput
@@ -114,7 +114,7 @@ export const AuthScreen: React.FC<Props> = ({ onSignInGoogle }) => {
             />
           </View>
 
-          <Text style={styles.inputLabel}>EMAIL (ДЛЯ ПРИВЯЗКИ ПРОФИЛЕЙ)</Text>
+          <Text style={styles.inputLabel}>Email (для привязки профилей)</Text>
           <View style={styles.inputRow}>
             <Mail size={15} color={COLORS.cyan} />
             <TextInput
@@ -130,7 +130,7 @@ export const AuthScreen: React.FC<Props> = ({ onSignInGoogle }) => {
 
           {authMode === 'register' && (
             <>
-              <Text style={styles.inputLabel}>ЛОКАЛЬНЫЙ ПИН / ПАРОЛЬ (ОПЦИОНАЛЬНО)</Text>
+              <Text style={styles.inputLabel}>Локальный ПИН или пароль (необязательно)</Text>
               <View style={styles.inputRow}>
                 <Lock size={15} color={COLORS.textSecondary} />
                 <TextInput
@@ -153,8 +153,8 @@ export const AuthScreen: React.FC<Props> = ({ onSignInGoogle }) => {
               activeOpacity={0.85}
               onPress={() => handleCompleteAuth('local')}
             >
-              <Text style={styles.primaryBtnText}>
-                СОЗДАТЬ ЛИЧНЫЙ АККАУНТ И ПРОДОЛЖИТЬ
+              <Text style={styles.primaryBtnText} numberOfLines={1} adjustsFontSizeToFit minimumFontScale={0.84}>
+                Создать аккаунт и начать
               </Text>
             </TouchableOpacity>
           ) : (
@@ -184,7 +184,7 @@ export const AuthScreen: React.FC<Props> = ({ onSignInGoogle }) => {
   );
 };
 
-const styles = StyleSheet.create({
+const createStyles = () => StyleSheet.create({
   container: {
     flexGrow: 1,
     backgroundColor: COLORS.bgDeep,
@@ -193,9 +193,9 @@ const styles = StyleSheet.create({
   },
   heroCard: {
     backgroundColor: COLORS.bgCard,
-    borderRadius: 20,
+    borderRadius: 22,
     borderWidth: 1,
-    borderColor: COLORS.border,
+    borderColor: COLORS.borderSubtle,
     padding: 20,
   },
   logoRow: {
@@ -205,40 +205,45 @@ const styles = StyleSheet.create({
     marginBottom: 18,
   },
   iconBadge: {
-    width: 46,
-    height: 46,
-    borderRadius: 12,
-    backgroundColor: COLORS.neonDim,
+    width: 48,
+    height: 48,
+    borderRadius: 14,
+    backgroundColor: COLORS.bgCard,
     borderWidth: 1,
-    borderColor: COLORS.neon,
+    borderColor: 'rgba(229, 192, 123, 0.42)',
+    overflow: 'hidden',
     alignItems: 'center',
     justifyContent: 'center',
   },
+  iconImg: {
+    width: '100%',
+    height: '100%',
+  },
   title: {
     color: COLORS.textPrimary,
-    fontSize: 24,
-    fontWeight: '900',
-    letterSpacing: 1.2,
+    fontSize: 22,
+    fontWeight: '700',
+    letterSpacing: 0.2,
     fontFamily: FONTS.display,
   },
   versionTag: {
     color: COLORS.textSecondary,
-    fontSize: 9,
-    fontWeight: '800',
+    fontSize: 11,
+    fontWeight: '600',
     letterSpacing: 0.8,
     marginTop: 2,
   },
   modeTabs: {
     flexDirection: 'row',
     backgroundColor: COLORS.bgElevated,
-    borderRadius: 10,
+    borderRadius: 12,
     padding: 4,
     marginBottom: 16,
     gap: 4,
   },
   modeTab: {
     flex: 1,
-    height: 36,
+    height: 42,
     borderRadius: 8,
     alignItems: 'center',
     justifyContent: 'center',
@@ -248,25 +253,23 @@ const styles = StyleSheet.create({
   },
   modeTabText: {
     color: COLORS.textSecondary,
-    fontSize: 12,
-    fontWeight: '900',
+    fontSize: 13,
+    fontWeight: '700',
   },
   formBox: {
     gap: 10,
   },
   inputLabel: {
     color: COLORS.textSecondary,
-    fontSize: 10,
-    fontWeight: '800',
+    fontSize: 11,
+    fontWeight: '600',
     letterSpacing: 0.5,
   },
   inputRow: {
     flexDirection: 'row',
     alignItems: 'center',
     backgroundColor: COLORS.bgInput,
-    borderWidth: 1,
-    borderColor: COLORS.border,
-    borderRadius: 10,
+borderRadius: 12,
     paddingHorizontal: 12,
     height: 44,
     gap: 9,
@@ -280,20 +283,21 @@ const styles = StyleSheet.create({
   errorText: {
     color: COLORS.danger,
     fontSize: 11,
-    fontWeight: '700',
+    fontWeight: '600',
   },
   primaryBtn: {
     backgroundColor: COLORS.neon,
     height: 48,
-    borderRadius: 11,
+    borderRadius: 12,
     alignItems: 'center',
     justifyContent: 'center',
     marginTop: 6,
   },
   primaryBtnText: {
-    color: '#050A14',
-    fontSize: 12,
-    fontWeight: '900',
+    textAlign: 'center',
+    color: COLORS.onAccent,
+    fontSize: 13,
+    fontWeight: '700',
     letterSpacing: 0.5,
   },
   googleButton: {
@@ -302,27 +306,27 @@ const styles = StyleSheet.create({
     justifyContent: 'center',
     backgroundColor: '#F8FAFC',
     height: 48,
-    borderRadius: 11,
+    borderRadius: 12,
     gap: 10,
     marginTop: 6,
   },
   gIconCircle: {
-    width: 24,
-    height: 24,
-    borderRadius: 12,
-    backgroundColor: '#050A14',
+    width: 34,
+    height: 34,
+    borderRadius: 999,
+    backgroundColor: COLORS.onAccent,
     alignItems: 'center',
     justifyContent: 'center',
   },
   gIconText: {
     color: COLORS.neon,
     fontSize: 13,
-    fontWeight: '900',
+    fontWeight: '700',
   },
   googleButtonText: {
-    color: '#050A14',
+    color: COLORS.onAccent,
     fontSize: 13,
-    fontWeight: '900',
+    fontWeight: '700',
   },
   footerNote: {
     flexDirection: 'row',
@@ -335,7 +339,7 @@ const styles = StyleSheet.create({
   },
   footerNoteText: {
     color: COLORS.textSecondary,
-    fontSize: 10,
+    fontSize: 11,
     flex: 1,
   },
 });

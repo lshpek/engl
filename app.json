@@ -1,28 +1,60 @@
 {
-    "expo":  {
-                 "name":  "РњРћР™РЇ",
-                 "slug":  "iron-forge-app",
-                 "version":  "1.1.1",
-                 "orientation":  "portrait",
-                 "userInterfaceStyle":  "dark",
-                 "backgroundColor":  "#050A14",
-                 "primaryColor":  "#38BDF8",
-                 "icon":  "./assets/icon.png",
-                 "plugins":  [
-                                 "expo-notifications"
-                             ],
-                 "web":  {
-                             "bundler":  "metro",
-                             "backgroundColor":  "#050A14",
-                             "favicon":  "./assets/icon.png"
-                         },
-                 "android":  {
-                                 "package":  "com.ironforge.pro",
-                                 "adaptiveIcon":  {
-                                                      "foregroundImage":  "./assets/adaptive-icon.png",
-                                                      "backgroundColor":  "#050A14"
-                                                  },
-                                 "versionCode":  3
-                             }
-             }
+  "expo": {
+    "name": "KALOS",
+    "slug": "iron-forge-app",
+    "version": "2.5.0",
+    "orientation": "portrait",
+    "userInterfaceStyle": "dark",
+    "backgroundColor": "#06090F",
+    "primaryColor": "#0A84FF",
+    "icon": "./assets/icon.png",
+    "plugins": [
+      "expo-notifications",
+      [
+        "expo-image-picker",
+        {
+          "photosPermission": "Приложению нужен доступ к галерее для анализа фото еды и выбора обоев.",
+          "cameraPermission": "Приложению нужен доступ к камере для съёмки еды и расчёта КБЖУ."
+        }
+      ],
+      [
+        "expo-camera",
+        {
+          "cameraPermission": "Приложению нужен доступ к камере для съёмки еды, штрихкодов и отчётов формы."
+        }
+      ],
+      "expo-secure-store",
+      [
+        "expo-speech-recognition",
+        {
+          "microphonePermission": "Приложению нужен микрофон, чтобы Хирон мог слушать твои голосовые команды.",
+          "speechRecognitionPermission": "Приложению нужно распознавание речи, чтобы понимать голосовые команды тренеру Хирону."
+        }
+      ]
+    ],
+    "web": {
+      "bundler": "metro",
+      "backgroundColor": "#06090F",
+      "favicon": "./assets/icon.png"
+    },
+    "android": {
+      "package": "com.ironforge.pro",
+      "adaptiveIcon": {
+        "foregroundImage": "./assets/adaptive-icon.png",
+        "backgroundColor": "#06090F"
+      },
+      "versionCode": 45,
+      "softwareKeyboardLayoutMode": "pan",
+      "permissions": [
+        "VIBRATE",
+        "POST_NOTIFICATIONS",
+        "CAMERA"
+      ]
+    },
+    "extra": {
+      "eas": {
+        "projectId": "b6a1cfbd-eb0b-4965-ad3e-481342f1aff5"
+      }
+    }
+  }
 }

@@ -1,18 +1,25 @@
 import React, { useEffect } from 'react';
 import { View, StyleSheet, Platform, useWindowDimensions } from 'react-native';
-import { COLORS } from '../constants/theme';
+import { COLORS , useThemeStyles } from '../constants/theme';
 
 interface Props {
   children: React.ReactNode;
 }
 
 export const MobileViewportShell: React.FC<Props> = ({ children }) => {
+  const styles = useThemeStyles(createStyles);
   const { width, height } = useWindowDimensions();
   const isDesktopWeb = Platform.OS === 'web' && width > 500;
 
   useEffect(() => {
     if (Platform.OS === 'web' && typeof document !== 'undefined') {
       const existing = document.getElementById('iron-forge-fonts');
+      if (!document.getElementById('olymp-hide-scrollbars')) {
+        const style = document.createElement('style');
+        style.id = 'olymp-hide-scrollbars';
+        style.textContent = '* { scrollbar-width: none !important; -ms-overflow-style: none !important; -webkit-tap-highlight-color: transparent; } *::-webkit-scrollbar { display: none !important; width: 0 !important; height: 0 !important; } *:focus, *:focus-visible { outline: none !important; }';
+        document.head.appendChild(style);
+      }
       if (!existing) {
         const link = document.createElement('link');
         link.id = 'iron-forge-fonts';
@@ -51,7 +58,7 @@ export const MobileViewportShell: React.FC<Props> = ({ children }) => {
   );
 };
 
-const styles = StyleSheet.create({
+const createStyles = () => StyleSheet.create({
   nativeFull: {
     flex: 1,
     backgroundColor: COLORS.bgDeep,
@@ -65,9 +72,9 @@ const styles = StyleSheet.create({
   },
   phoneBezel: {
     backgroundColor: COLORS.bgDeep,
-    borderRadius: 40,
+    borderRadius: 34,
     borderWidth: 6,
-    borderColor: '#121E36',
+    borderColor: COLORS.border,
     overflow: 'hidden',
     shadowColor: '#000',
     shadowOffset: { width: 0, height: 22 },
@@ -77,16 +84,16 @@ const styles = StyleSheet.create({
   },
   speakerNotch: {
     height: 22,
-    backgroundColor: '#030710',
+    backgroundColor: COLORS.bgSheet,
     alignItems: 'center',
     justifyContent: 'center',
     borderBottomWidth: 1,
-    borderBottomColor: '#0E192D',
+    borderBottomColor: COLORS.borderSubtle,
   },
   speakerPill: {
     width: 52,
     height: 4,
-    borderRadius: 2,
+    borderRadius: 8,
     backgroundColor: '#1C2E4F',
   },
   screenViewport: {

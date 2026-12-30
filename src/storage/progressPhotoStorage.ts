@@ -132,7 +132,7 @@ export async function createPortableDatabase(database: AppDatabase): Promise<App
         throw new Error(`Фото «${photo.note}» ещё не сохранено в переносимом формате. Повтори добавление фото.`);
       }
       if (!isSafeManagedPhotoUri(photo.dataUri)) {
-        throw new Error(`Фото «${photo.note}» находится вне безопасного хранилища приложения МОЙЯ.`);
+        throw new Error(`Фото «${photo.note}» находится вне безопасного хранилища МОЙЯ.`);
       }
       const info = await FileSystem.getInfoAsync(photo.dataUri);
       if (!info.exists) throw new Error(`Файл фото «${photo.note}» отсутствует в памяти приложения.`);

@@ -1,11 +1,15 @@
+import { InteractionManager } from 'react-native';
 import AsyncStorage from '@react-native-async-storage/async-storage';
-import { AppDatabase, ProgramTemplate, UserProfile, GoalType, GenderType, BodyMeasurementsEntry, BodyWeightEntry } from '../types';
+import { ActiveWorkoutDraft, AppDatabase, ProgramTemplate, UserProfile, WorkoutSessionLog, GoalType, GenderType, BodyMeasurementsEntry, BodyWeightEntry } from '../types';
+import { migrateProfilePhotosToDisk, persistProgressPhotoToDisk } from './photoStorage';
 import { DEFAULT_PROGRAMS } from '../constants/defaultPrograms';
+
+const cloneDefaultPrograms = (): ProgramTemplate[] => JSON.parse(JSON.stringify(DEFAULT_PROGRAMS));
 
 const DB_KEY = '@iron_forge_offline_v2';
 const LEGACY_DB_KEY = '@iron_forge_offline_v1';
 const RECOVERY_KEY = '@iron_forge_recovery_snapshot_v1';
-const PERSONALIZATION_VERSION = 5;
+const PERSONALIZATION_VERSION = 6;
 
 const cloneDefaults = (): ProgramTemplate[] =>
   JSON.parse(JSON.stringify(DEFAULT_PROGRAMS)) as ProgramTemplate[];
@@ -29,7 +33,7 @@ const isFiniteInRange = (value: unknown, min: number, max: number): value is num
 };
 
 const isGoal = (value: unknown): value is GoalType =>
-  value === 'mass' || value === 'strength' || value === 'recomp' || value === 'cut';
+  value === 'mass' || value === 'strength' || value === 'recomp' || value === 'maintenance' || value === 'cut';
 
 const isGender = (value: unknown): value is GenderType =>
   value === 'male' || value === 'female';
@@ -115,35 +119,14 @@ function normalizeProfile(profile: UserProfile): UserProfile {
     : (latestHistoryWeight ?? 72);
 
   const progressPhotos = Array.isArray(raw.progressPhotos)
-    ? raw.progressPhotos.filter((photo) => isRecord(photo) && typeof photo.id === 'string' && typeof photo.dataUri === 'string')
+    ? raw.progressPhotos.filter((photo) => isRecord(photo) && typeof photo.id === 'string' && (typeof photo.dataUri === 'string' || typeof photo.fileUri === 'string'))
     : [];
   const foodLogs = Array.isArray(raw.foodLogs)
     ? raw.foodLogs.filter((food) => isRecord(food) && typeof food.id === 'string' &&
         isValidIsoDate(food.date) && typeof food.name === 'string' &&
-        isFiniteInRange(food.grams, 0, 100000) && isFiniteInRange(food.kcal, 0, 1000000) &&
-        isFiniteInRange(food.protein ?? 0, 0, 100000) && isFiniteInRange(food.fats ?? 0, 0, 100000) &&
-        isFiniteInRange(food.carbs ?? 0, 0, 100000))
-        .map((food) => ({
-          ...food,
-          grams: Number(food.grams),
-          kcal: Number(food.kcal),
-          protein: Number(food.protein) || 0,
-          fats: Number(food.fats) || 0,
-          carbs: Number(food.carbs) || 0,
-          ...( ['breakfast', 'lunch', 'dinner', 'snack'].includes(String(food.meal)) ? { meal: food.meal } : {}),
-        }))
-    : [];
-
-  const validFoodCategories = ['protein', 'carbs', 'fats', 'dairy', 'shake', 'vegetables', 'fruit', 'other'];
-  const customFoods = Array.isArray(raw.customFoods)
-    ? raw.customFoods.filter((food) => isRecord(food) && typeof food.id === 'string' && food.id.trim() &&
-        typeof food.name === 'string' && food.name.trim() && validFoodCategories.includes(String(food.category)) &&
-        isFiniteInRange(food.kcalPer100g, 0, 1000) && isFiniteInRange(food.proteinPer100g, 0, 100) &&
-        isFiniteInRange(food.fatsPer100g, 0, 100) && isFiniteInRange(food.carbsPer100g, 0, 100))
-        .map((food) => ({ ...food,
-          kcalPer100g: Number(food.kcalPer100g), proteinPer100g: Number(food.proteinPer100g),
-          fatsPer100g: Number(food.fatsPer100g), carbsPer100g: Number(food.carbsPer100g),
-        }))
+        isFiniteInRange(food.grams, 0, 100000) && isFiniteInRange(food.kcal, 0, 1000000))
+        .map((food) => ({ ...food, grams: Number(food.grams), kcal: Number(food.kcal),
+          protein: Number(food.protein) || 0, fats: Number(food.fats) || 0, carbs: Number(food.carbs) || 0 }))
     : [];
 
   return {
@@ -163,10 +146,11 @@ function normalizeProfile(profile: UserProfile): UserProfile {
     measurementsHistory: normalizeMeasurementsHistory(raw.measurementsHistory),
     progressPhotos,
     foodLogs,
-    customFoods,
     pinnedExerciseNotes: isRecord(raw.pinnedExerciseNotes) ? raw.pinnedExerciseNotes as Record<string, string> : {},
     preferences: isRecord(raw.preferences) ? raw.preferences as UserProfile['preferences'] : undefined,
     cardioEnabled: typeof raw.cardioEnabled === 'boolean' ? raw.cardioEnabled : true,
+    calorieOffset: Number.isFinite(Number(raw.calorieOffset)) ? Math.round(Number(raw.calorieOffset)) : 0,
+    jointFlags: Array.isArray(raw.jointFlags) ? raw.jointFlags.filter((j): j is any => typeof j === 'string') : [],
     createdAt: typeof raw.createdAt === 'string' ? raw.createdAt : new Date().toISOString(),
   };
 }
@@ -188,6 +172,39 @@ async function preserveRecoverySnapshot(raw: string, reason: string): Promise<vo
   }
 }
 
+function normalizeSessions(value: unknown): WorkoutSessionLog[] {
+  if (!Array.isArray(value)) return [];
+  const seenIds = new Set<string>();
+  const out: WorkoutSessionLog[] = [];
+  for (const item of value) {
+    if (
+      !isRecord(item) ||
+      typeof item.id !== 'string' ||
+      !item.id.trim() ||
+      seenIds.has(item.id) ||
+      typeof item.profileId !== 'string' ||
+      !Array.isArray(item.exercises)
+    ) {
+      continue;
+    }
+    seenIds.add(item.id);
+    out.push({
+      ...item,
+      id: item.id,
+      profileId: item.profileId,
+      programId: typeof item.programId === 'string' ? item.programId : '',
+      dayId: typeof item.dayId === 'string' ? item.dayId : '',
+      dayTitle: typeof item.dayTitle === 'string' ? item.dayTitle : 'Тренировка',
+      startedAt: typeof item.startedAt === 'string' ? item.startedAt : new Date().toISOString(),
+      finishedAt: typeof item.finishedAt === 'string' ? item.finishedAt : new Date().toISOString(),
+      durationSeconds: Number.isFinite(Number(item.durationSeconds)) ? Math.max(0, Number(item.durationSeconds)) : 0,
+      totalVolume: Number.isFinite(Number(item.totalVolume)) ? Math.max(0, Number(item.totalVolume)) : 0,
+      exercises: item.exercises,
+    } as WorkoutSessionLog);
+  }
+  return out;
+}
+
 function normalizeDatabase(input: Partial<AppDatabase>): AppDatabase {
   const rawProfiles = Array.isArray(input.profiles) ? input.profiles : [];
   const profiles = rawProfiles
@@ -204,7 +221,7 @@ function normalizeDatabase(input: Partial<AppDatabase>): AppDatabase {
     activeProfileId,
     profiles,
     programs: normalizePrograms(input.programs),
-    sessions: Array.isArray(input.sessions) ? input.sessions : [],
+    sessions: normalizeSessions(input.sessions),
     activeDraft: input.activeDraft ?? null,
     personalizationVersion: PERSONALIZATION_VERSION,
   } as AppDatabase;
@@ -240,7 +257,7 @@ export async function loadDatabase(): Promise<AppDatabase> {
 
     if (currentRaw && !parsed) {
       await preserveRecoverySnapshot(currentRaw, 'The current database is malformed or failed structural validation.');
-      console.error('IRON FORGE current database failed validation; attempting legacy recovery.');
+      console.error('MOYA current database failed validation; attempting legacy recovery.');
     }
 
     if (!parsed && legacyRaw) {
@@ -266,6 +283,15 @@ export async function loadDatabase(): Promise<AppDatabase> {
 
     const previousVersion = Number(parsed.personalizationVersion) || 0;
     const normalized = normalizeDatabase(parsed);
+    if (previousVersion < 6) {
+      const freshSplit = cloneDefaultPrograms()[0];
+      const existingIdx = normalized.programs.findIndex((p) => p.id === freshSplit.id);
+      if (existingIdx >= 0) {
+        normalized.programs[existingIdx] = freshSplit;
+      } else {
+        normalized.programs.unshift(freshSplit);
+      }
+    }
     if (previousVersion < PERSONALIZATION_VERSION || usedLegacy) {
       // If the current key was corrupt and a valid legacy copy was recovered, keep
       // the corrupt-current snapshot instead of replacing it with the older valid copy.
@@ -278,6 +304,43 @@ export async function loadDatabase(): Promise<AppDatabase> {
       }
     }
 
+    try {
+      const synced = await AsyncStorage.getItem('moya_strength_sync_v660');
+      if (!synced) {
+        const defaultMap = new Map<string, any>();
+        cloneDefaultPrograms().forEach((pr) =>
+          pr.days.forEach((d) => d.exercises.forEach((e) => defaultMap.set(e.id, e)))
+        );
+        normalized.programs = normalized.programs.map((pr) => ({
+          ...pr,
+          days: pr.days.map((d) => ({
+            ...d,
+            exercises: d.exercises.map((e) => {
+              const fresh = defaultMap.get(e.id);
+              if (!fresh || !String(e.id).startsWith('p1_d')) return e;
+              return {
+                ...e,
+                targetReps: fresh.targetReps,
+                defaultWeight: fresh.defaultWeight,
+                defaultReps: fresh.defaultReps,
+                notes: fresh.notes,
+              };
+            }),
+          })),
+        }));
+        await AsyncStorage.setItem('moya_strength_sync_v660', '1');
+        await persistSerializedDatabase(JSON.stringify(normalized));
+      }
+    } catch {}
+
+    try {
+      const migrated = await migrateProfilePhotosToDisk(normalized.profiles);
+      if (migrated.migratedCount > 0) {
+        normalized.profiles = migrated.profiles;
+        await persistSerializedDatabase(JSON.stringify({ ...normalized, activeDraft: null }));
+      }
+    } catch {}
+
     return normalized;
   } catch (error) {
     console.warn('Offline storage read error. Existing storage was not cleared:', error);
@@ -287,8 +350,11 @@ export async function loadDatabase(): Promise<AppDatabase> {
 
 export async function saveDatabase(db: AppDatabase): Promise<boolean> {
   try {
+    const migrated = await migrateProfilePhotosToDisk(db.profiles || []);
     const normalized = {
       ...db,
+      profiles: migrated.profiles,
+      activeDraft: null,
       personalizationVersion: PERSONALIZATION_VERSION,
     };
     const serialized = JSON.stringify(normalized);
@@ -310,5 +376,81 @@ export async function getRecoverySnapshot(): Promise<string | null> {
     return typeof parsed.rawDatabase === 'string' ? parsed.rawDatabase : null;
   } catch {
     return null;
+  }
+}
+
+
+const ACTIVE_DRAFT_KEY = 'moya_active_draft_v1';
+
+export async function saveActiveDraft(draft: ActiveWorkoutDraft | null): Promise<void> {
+  try {
+    if (!draft) {
+      await AsyncStorage.removeItem(ACTIVE_DRAFT_KEY);
+      return;
+    }
+    const stamped: ActiveWorkoutDraft = {
+      ...draft,
+      updatedAt: new Date().toISOString(),
+    };
+    await AsyncStorage.setItem(ACTIVE_DRAFT_KEY, JSON.stringify(stamped));
+  } catch (e) {
+    console.warn('Active draft save error:', e);
+  }
+}
+
+export function resolveLatestActiveDraft(
+  legacyDbDraft?: ActiveWorkoutDraft | null,
+  separateDraft?: ActiveWorkoutDraft | null
+): ActiveWorkoutDraft | null {
+  if (!legacyDbDraft) return separateDraft || null;
+  if (!separateDraft) return legacyDbDraft;
+  const legacyTs = Date.parse(legacyDbDraft.updatedAt || legacyDbDraft.startedAt || '') || 0;
+  const sepTs = Date.parse(separateDraft.updatedAt || separateDraft.startedAt || '') || 0;
+  return sepTs >= legacyTs ? separateDraft : legacyDbDraft;
+}
+
+export { persistProgressPhotoToDisk };
+
+export async function loadActiveDraft(): Promise<ActiveWorkoutDraft | null> {
+  try {
+    const raw = await AsyncStorage.getItem(ACTIVE_DRAFT_KEY);
+    if (!raw) return null;
+    const parsed = JSON.parse(raw);
+    return parsed && typeof parsed === 'object' ? (parsed as ActiveWorkoutDraft) : null;
+  } catch {
+    return null;
+  }
+}
+
+let pendingDbToSave: AppDatabase | null = null;
+let saveDebounceTimer: ReturnType<typeof setTimeout> | null = null;
+
+/** Debounced, interaction-friendly DB writer for 90Hz UI smoothness on Android */
+export function scheduleSaveDatabase(db: AppDatabase, delayMs = 650): void {
+  pendingDbToSave = db;
+  if (saveDebounceTimer) {
+    clearTimeout(saveDebounceTimer);
+  }
+  saveDebounceTimer = setTimeout(() => {
+    saveDebounceTimer = null;
+    const snapshot = pendingDbToSave;
+    pendingDbToSave = null;
+    if (!snapshot) return;
+    InteractionManager.runAfterInteractions(() => {
+      void saveDatabase(snapshot);
+    });
+  }, delayMs);
+}
+
+/** Flush any pending debounced DB write immediately (e.g. when app goes to background) */
+export function flushPendingDatabaseSave(): void {
+  if (saveDebounceTimer) {
+    clearTimeout(saveDebounceTimer);
+    saveDebounceTimer = null;
+  }
+  const snapshot = pendingDbToSave;
+  pendingDbToSave = null;
+  if (snapshot) {
+    void saveDatabase(snapshot);
   }
 }

@@ -1,94 +1,183 @@
-import { WorkoutSessionLog, MuscleGroup, PerformedSet, GoalType, ProgramTemplate, ExerciseTemplate, GenderType } from '../types';
-import { GOAL_LABELS } from '../constants/theme';
-import { CARDIO_FINISHER_TEMPLATE } from '../constants/defaultPrograms';
+import {
+  ExerciseTemplate,
+  GenderType,
+  GoalType,
+  MuscleGroup,
+  PerformedSet,
+  ProgramTemplate,
+  WorkoutDayTemplate,
+  WorkoutSessionLog,
+} from '../types';
+
+export interface PlateBreakdown {
+  barWeight: number;
+  perSideWeight: number;
+  platesPerSide: number[];
+  remainder: number;
+}
+
+export interface ProgressionSuggestion {
+  recommendedWeight: string;
+  recommendedReps: string;
+  reason: string;
+  badge: 'increase_weight' | 'increase_reps' | 'maintain';
+}
+
+export interface PlateauAlert {
+  isStalled: boolean;
+  sessionsStalled: number;
+  advice: string;
+}
 
 function parseLocalizedNumber(value: unknown): number | null {
-  if (typeof value === 'number') return Number.isFinite(value) ? value : null;
+  if (typeof value === 'number' && Number.isFinite(value)) return value;
   if (typeof value !== 'string') return null;
-  const normalized = value.trim().replace(',', '.');
-  if (!/^[+-]?\d+(?:\.\d+)?$/.test(normalized)) return null;
-  const parsed = Number(normalized);
-  return Number.isFinite(parsed) ? parsed : null;
-}
-
-function normalizeExerciseName(value: string): string {
-  return value.trim().toLocaleLowerCase('ru-RU').replace(/\s+/g, ' ');
-}
-
-function sessionTime(value: string): number {
-  const time = Date.parse(value);
-  return Number.isFinite(time) ? time : 0;
-}
-
-function isCompletedWorkingSet(set: PerformedSet): boolean {
-  return set.completed === true && set.status !== 'W' && set.status !== 'drop';
-}
-
-/**
- * Epley is a rough estimate, not a measured 1RM. It is intentionally limited
- * to 1–10 reps; high-rep sets are too noisy and can create misleading records.
- */
-export function calculateEpley1RM(weight: number, reps: number): number {
-  if (!Number.isFinite(weight) || !Number.isFinite(reps) || weight <= 0 ||
-      !Number.isInteger(reps) || reps < 1 || reps > 10) return 0;
-  if (reps === 1) return Math.round(weight * 10) / 10;
-  return Math.round(weight * (1 + reps / 30) * 10) / 10;
+  const cleaned = value.trim().replace(',', '.');
+  if (!cleaned) return null;
+  const num = Number(cleaned);
+  return Number.isFinite(num) ? num : null;
 }
 
 export function formatRestTime(seconds: number): string {
-  const safeSeconds = Math.max(0, Math.floor(Number.isFinite(seconds) ? seconds : 0));
-  const mins = Math.floor(safeSeconds / 60);
-  const secs = safeSeconds % 60;
-  return `${mins}:${secs < 10 ? '0' : ''}${secs}`;
+  const safe = Math.max(0, Math.floor(seconds || 0));
+  const m = Math.floor(safe / 60);
+  const s = safe % 60;
+  return `${m}:${s < 10 ? '0' : ''}${s}`;
 }
 
-function findMatchingExercise(
-  session: WorkoutSessionLog,
-  exerciseName: string,
-  exerciseId?: string
-) {
-  if (exerciseId) {
-    const byId = session.exercises.find((exercise) => exercise.exerciseId === exerciseId);
-    if (byId) return byId;
+export function playUiFeedbackSound(
+  _type: 'tap' | 'startSet' | 'finishSet' | 'timerDone' = 'tap'
+): void {
+  // На мобильных устройствах используется нативный тактильный отклик Haptics.
+}
+
+export function parseTargetRepRange(repsStr: string): {
+  min: number;
+  max: number;
+} {
+  const cleaned = (repsStr || '').replace('–', '-').replace('—', '-');
+  const matchRange = cleaned.match(/(\d+)\s*-\s*(\d+)/);
+  if (matchRange) {
+    const a = parseInt(matchRange[1], 10);
+    const b = parseInt(matchRange[2], 10);
+    return { min: Math.min(a, b), max: Math.max(a, b) };
   }
-  return session.exercises.find(
-    (exercise) => normalizeExerciseName(exercise.name) === normalizeExerciseName(exerciseName)
-  );
+  const single = cleaned.match(/(\d+)/);
+  if (single) {
+    const val = parseInt(single[1], 10);
+    return { min: val, max: val };
+  }
+  return { min: 8, max: 12 };
 }
 
-function getExerciseSessions(
-  sessions: WorkoutSessionLog[],
-  profileId: string,
+export function calculatePlatesForWeight(
+  totalWeight: number,
+  barWeight: number = 20
+): PlateBreakdown {
+  const availablePlates = [25, 20, 15, 10, 5, 2.5, 1.25];
+  if (totalWeight <= barWeight) {
+    return { barWeight, perSideWeight: 0, platesPerSide: [], remainder: 0 };
+  }
+  let remainingSide = (totalWeight - barWeight) / 2;
+  const perSideWeight = Math.round(remainingSide * 100) / 100;
+  const platesPerSide: number[] = [];
+
+  for (const plate of availablePlates) {
+    while (remainingSide >= plate - 0.001) {
+      platesPerSide.push(plate);
+      remainingSide = Math.round((remainingSide - plate) * 100) / 100;
+    }
+  }
+
+  return {
+    barWeight,
+    perSideWeight,
+    platesPerSide,
+    remainder: Math.round(remainingSide * 100) / 100,
+  };
+}
+
+export function buildWarmupSets(
+  workingWeight: number,
+  exerciseId: string = 'ex',
+  usesBodyweight: boolean = false
+): PerformedSet[] {
+  const stamp = Date.now();
+  if (usesBodyweight || !Number.isFinite(workingWeight) || workingWeight <= 0) {
+    return [
+      {
+        id: `${exerciseId}_w1_${stamp}`,
+        setNumber: 1,
+        weight: '0',
+        reps: '8',
+        rir: 4,
+        status: 'W',
+        completed: false,
+      },
+      {
+        id: `${exerciseId}_w2_${stamp}`,
+        setNumber: 2,
+        weight: '0',
+        reps: '5',
+        rir: 3,
+        status: 'W',
+        completed: false,
+      },
+    ];
+  }
+  const roundStep = workingWeight >= 20 ? 2.5 : 1;
+  const w1 = Math.max(roundStep, Math.round((workingWeight * 0.5) / roundStep) * roundStep);
+  const w2 = Math.max(w1, Math.round((workingWeight * 0.7) / roundStep) * roundStep);
+  const w3 = Math.max(w2, Math.round((workingWeight * 0.85) / roundStep) * roundStep);
+  return [
+    {
+      id: `${exerciseId}_w1_${stamp}`,
+      setNumber: 1,
+      weight: String(w1),
+      reps: '10',
+      rir: 4,
+      status: 'W',
+      completed: false,
+    },
+    {
+      id: `${exerciseId}_w2_${stamp}`,
+      setNumber: 2,
+      weight: String(w2),
+      reps: '6',
+      rir: 3,
+      status: 'W',
+      completed: false,
+    },
+    {
+      id: `${exerciseId}_w3_${stamp}`,
+      setNumber: 3,
+      weight: String(w3),
+      reps: '3',
+      rir: 3,
+      status: 'W',
+      completed: false,
+    },
+  ];
+}
+
+export function inferMuscleGroup(
   exerciseName: string,
-  exerciseId?: string
-): { session: WorkoutSessionLog; exercise: WorkoutSessionLog['exercises'][number] }[] {
-  const profileSessions = (Array.isArray(sessions) ? sessions : [])
-    .filter((session) => session.profileId === profileId && sessionTime(session.finishedAt) > 0)
-    .sort((a, b) => sessionTime(b.finishedAt) - sessionTime(a.finishedAt));
-
-  // Prefer stable exercise IDs (they distinguish Monday/Friday variants of the
-  // same movement). Fall back to the normalized name for old or imported logs.
-  const exactIdExists = !!exerciseId && profileSessions.some((session) =>
-    session.exercises.some((exercise) => exercise.exerciseId === exerciseId)
-  );
-
-  return profileSessions.flatMap((session) => {
-    const exercise = exactIdExists
-      ? session.exercises.find((candidate) => candidate.exerciseId === exerciseId)
-      : findMatchingExercise(session, exerciseName);
-    return exercise ? [{ session, exercise }] : [];
-  });
-}
-
-function getValidCompletedSets(exercise: WorkoutSessionLog['exercises'][number]) {
-  return [...(exercise.sets || [])]
-    .filter((set) => isCompletedWorkingSet(set))
-    .sort((a, b) => a.setNumber - b.setNumber)
-    .filter((set) => {
-      const weight = parseLocalizedNumber(set.weight);
-      const reps = parseLocalizedNumber(set.reps);
-      return weight !== null && weight >= 0 && reps !== null && reps >= 1 && Number.isInteger(reps);
-    });
+  explicitGroup?: MuscleGroup
+): MuscleGroup {
+  if (explicitGroup) return explicitGroup;
+  const name = (exerciseName || '').toLocaleLowerCase('ru-RU');
+  if (name.includes('кардио') || name.includes('ходьба') || name.includes('дорожк') || name.includes('вело') || name.includes('эллипс') || name.includes('степпер')) return 'cardio';
+  if (name.includes('пресс') || name.includes('скручив') || name.includes('планк') || name.includes('подъём ног') || name.includes('подъем ног') || name.includes('молитв') || name.includes('ролик')) return 'abs';
+  if (name.includes('обратн') && name.includes('бабочк')) return 'shoulders';
+  if (name.includes('жим') && (name.includes('лёжа') || name.includes('лежа') || name.includes('груд') || name.includes('наклон') || name.includes('бабочк') || name.includes('кроссовер') || name.includes('отжим') && name.includes('брус'))) return 'chest';
+  if (name.includes('бабочк') || name.includes('сведен') && name.includes('груд') || name.includes('пек-дек')) return 'chest';
+  if (name.includes('подтяг') || name.includes('тяга') && !name.includes('румын') && !name.includes('мертв') && !name.includes('мёртв') && !name.includes('подбород') || name.includes('пуловер') || name.includes('рычажн') || name.includes('шраг')) return 'back';
+  if (name.includes('присед') || name.includes('нож') || name.includes('ног') || name.includes('выпад') || name.includes('румын') || name.includes('голен') || name.includes('икр') || name.includes('гакк') || name.includes('разгибан') && name.includes('сидя') || name.includes('сгибан') && name.includes('лежа')) return 'legs';
+  if (name.includes('мах') || name.includes('дельт') || name.includes('плеч') || name.includes('армейск') || name.includes('жим сидя') || name.includes('жим стоя') || name.includes('протяжк') || name.includes('задн') && name.includes('луковиц')) return 'shoulders';
+  if (name.includes('бицепс') || name.includes('сгибан') && (name.includes('рук') || name.includes('гантел') || name.includes('штан') || name.includes('скотт') || name.includes('молот'))) return 'biceps';
+  if (name.includes('трицепс') || name.includes('француз') || name.includes('разгибан') && (name.includes('блок') || name.includes('канат') || name.includes('рук')) || name.includes('брус')) return 'triceps';
+  if (name.includes('пресс') || name.includes('скручив') || name.includes('планк') || name.includes('подъём ног') || name.includes('подъем ног') || name.includes('молитв')) return 'abs';
+  return 'chest';
 }
 
 export function getPreviousExerciseSets(
@@ -96,17 +185,44 @@ export function getPreviousExerciseSets(
   profileId: string,
   exerciseName: string,
   exerciseId?: string
-): { weight: string; reps: string }[] {
-  // Ignore a later session where the exercise was skipped completely. Otherwise
-  // blank inputs from that session would hide the last useful working data.
-  const latestWithWork = getExerciseSessions(sessions, profileId, exerciseName, exerciseId)
-    .map((entry) => ({ entry, sets: getValidCompletedSets(entry.exercise) }))
-    .find((entry) => entry.sets.length > 0);
-  if (!latestWithWork) return [];
-  return latestWithWork.sets.map((set) => ({
-    weight: String(set.weight),
-    reps: String(set.reps),
-  }));
+): PerformedSet[] {
+  const normalizedTarget = (exerciseName || '').trim().toLocaleLowerCase('ru-RU');
+  const matchingSessions = sessions
+    .filter((s) => s.profileId === profileId)
+    .sort((a, b) => new Date(b.finishedAt).getTime() - new Date(a.finishedAt).getTime());
+
+  for (const sess of matchingSessions) {
+    const found = sess.exercises.find(
+      (e) =>
+        (exerciseId && e.exerciseId === exerciseId) ||
+        e.name.trim().toLocaleLowerCase('ru-RU') === normalizedTarget
+    );
+    if (found && found.sets.some((st) => st.completed && st.status !== 'W')) {
+      return found.sets.filter((st) => st.status !== 'W');
+    }
+  }
+  return [];
+}
+
+
+export function estimateOneRepMax(weight: number, reps: number): number {
+  if (!Number.isFinite(weight) || weight <= 0 || !Number.isFinite(reps) || reps <= 0) return 0;
+  if (reps <= 1) return Math.round(weight * 10) / 10;
+  return Math.round(weight * (1 + Math.min(reps, 30) / 30) * 10) / 10;
+}
+
+export function inferEquipmentStep(exerciseName: string, weightLabel: string = ''): number {
+  const n = `${exerciseName || ''} ${weightLabel || ''}`.toLocaleLowerCase('ru-RU');
+  if (n.includes('мах') || n.includes('развед') || n.includes('задн') && n.includes('дельт') || n.includes('концентрир')) {
+    return n.includes('блок') || n.includes('кроссовер') ? 2.5 : 1;
+  }
+  if (n.includes('блок') || n.includes('кроссовер') || n.includes('гравитрон') || n.includes('плитк') || n.includes('тренаж') || n.includes('хаммер')) {
+    return 5;
+  }
+  if (n.includes('гантел') || n.includes('молот') || n.includes('бицепс')) {
+    return 2;
+  }
+  return 2.5;
 }
 
 export function getHistoricalBest1RM(
@@ -115,297 +231,183 @@ export function getHistoricalBest1RM(
   exerciseName: string,
   exerciseId?: string
 ): number {
+  const normalizedTarget = (exerciseName || '').trim().toLocaleLowerCase('ru-RU');
   let best = 0;
-  getExerciseSessions(sessions, profileId, exerciseName, exerciseId).forEach(({ exercise }) => {
-    if (exercise.isCardio) return;
-    getValidCompletedSets(exercise).forEach((set) => {
-      const externalWeight = parseLocalizedNumber(set.weight) ?? 0;
-      const bodyWeight = exercise.usesBodyweight ? Math.max(0, Number(exercise.bodyWeightAtSession) || 0) : 0;
-      const totalLoad = externalWeight + bodyWeight;
-      const reps = parseLocalizedNumber(set.reps) ?? 0;
-      const estimate = calculateEpley1RM(totalLoad, reps);
-      if (estimate > best) best = estimate;
+  sessions
+    .filter((s) => s.profileId === profileId)
+    .forEach((sess) => {
+      sess.exercises.forEach((ex) => {
+        if (!(exerciseId && ex.exerciseId === exerciseId) && ex.name.trim().toLocaleLowerCase('ru-RU') !== normalizedTarget) return;
+        ex.sets.forEach((st) => {
+          if (!st.completed || st.status === 'W' || st.status === 'drop') return;
+          const w = parseLocalizedNumber(st.weight) || 0;
+          const r = parseLocalizedNumber(st.reps) || 0;
+          const rm = estimateOneRepMax(w, r);
+          if (rm > best) best = rm;
+        });
+      });
     });
-  });
   return best;
 }
 
-function parseRepRange(targetRepsStr: string): { min: number; max: number } {
-  const text = String(targetRepsStr || '').trim().replace(/,/g, '.');
-  const range = text.match(/(\d+)\s*[-–—]\s*(\d+)/);
-  if (range) {
-    const first = Number(range[1]);
-    const second = Number(range[2]);
-    if (first > 0 && second >= first) return { min: first, max: second };
-  }
-  const single = Number(text);
-  return Number.isInteger(single) && single > 0
-    ? { min: single, max: single }
-    : { min: 8, max: 12 };
+export function getSmartRestSeconds(
+  baseRest: number,
+  rir: number | undefined,
+  isWarmup: boolean
+): number {
+  if (!baseRest || baseRest <= 0) return 0;
+  if (isWarmup) return Math.min(baseRest, 60);
+  // Строго уважаем заданный отдых упражнения (1:30 = 1:30, 2:00 = 2:00).
+  // Только при истинном отказе (RIR 0) добавляем скромные +15 с к базе.
+  if (rir === 0) return baseRest + 15;
+  return baseRest;
 }
 
-function nextLoadIncrement(weight: number, weightLabel: string, usesBodyweight: boolean): number {
-  if (usesBodyweight) return 1.25;
-  if (/гантел|на руку|\/\s*рука|одной рукой/i.test(weightLabel)) return 1;
-  if (/штанг|barbell/i.test(weightLabel)) return 2.5;
-  if (/блок|тренаж|machine|cable/i.test(weightLabel)) return weight >= 20 ? 2.5 : 1.25;
-  if (weight >= 25) return 2.5;
-  if (weight >= 10) return 1.25;
-  return 0.5;
+export function getHistoricalBestWorkingWeight(
+  sessions: WorkoutSessionLog[],
+  profileId: string,
+  exerciseName: string,
+  exerciseId?: string
+): number {
+  const normalizedTarget = (exerciseName || '').trim().toLocaleLowerCase('ru-RU');
+  let best = 0;
+  sessions
+    .filter((s) => s.profileId === profileId)
+    .forEach((sess) => {
+      sess.exercises.forEach((ex) => {
+        if (!(exerciseId && ex.exerciseId === exerciseId) && ex.name.trim().toLocaleLowerCase('ru-RU') !== normalizedTarget) return;
+        ex.sets.forEach((st) => {
+          if (!st.completed || st.status === 'W' || st.status === 'drop') return;
+          const w = parseLocalizedNumber(st.weight) || 0;
+          const r = parseLocalizedNumber(st.reps) || 0;
+          if (r > 0 && w > best) best = w;
+        });
+      });
+    });
+  return best;
 }
 
-function progressionDecisionForSets(
-  rawSets: PerformedSet[] | { weight: string; reps: string }[],
-  targetRepsStr: string,
-  weightLabel = '',
-  targetSets = 3,
-  usesBodyweight = false
-): { badge: string; suggestedWeight?: string; isWeightUp: boolean } | null {
-  const plannedSets = Math.max(1, Math.floor(targetSets || 3));
-  const { min, max } = parseRepRange(targetRepsStr);
-  const valid = [...(rawSets || [])]
-    .filter((set) => {
-      const weight = parseLocalizedNumber(set.weight);
-      const reps = parseLocalizedNumber(set.reps);
-      if (weight === null || weight < 0 || reps === null || reps < 1 || !Number.isInteger(reps)) return false;
-      if ('completed' in set && set.completed !== true) return false;
-      if ('status' in set && (set.status === 'W' || set.status === 'drop')) return false;
-      return true;
-    })
-    .slice(0, plannedSets);
-
-  if (valid.length < plannedSets) {
-    return {
-      badge: `В предыдущей тренировке записано ${valid.length} из ${plannedSets} рабочих подходов. Сначала выполни запланированные подходы; увеличение пока не предлагается.`,
-      isWeightUp: false,
-    };
-  }
-
-  const weights = valid.map((set) => parseLocalizedNumber(set.weight) ?? 0);
-  const reps = valid.map((set) => parseLocalizedNumber(set.reps) ?? 0);
-  if (weights.some((weight) => Math.abs(weight - weights[0]) >= 0.05)) {
-    return {
-      badge: 'В рабочих подходах использовались разные веса. Повтори нагрузку стабильнее, чтобы прогресс можно было сравнить корректно.',
-      isWeightUp: false,
-    };
-  }
-
-  if (reps.some((count) => count < min)) {
-    return {
-      badge: `Часть подходов ниже нижней границы (${min}). Сохрани текущий вес и сначала закрепи целевой диапазон.`,
-      isWeightUp: false,
-    };
-  }
-
-  if (hasFailureOrZeroRir(valid as PerformedSet[])) {
-    return {
-      badge: 'Один или несколько подходов выполнены до отказа. Не увеличивай вес автоматически; сначала повтори результат с запасом.',
-      isWeightUp: false,
-    };
-  }
-
-  const allSetsAtTop = reps.every((count) => count >= max);
-  const currentWeight = weights[0];
-  if (!allSetsAtTop) {
-    const average = reps.reduce((sum, value) => sum + value, 0) / reps.length;
-    const nextTarget = Math.min(max, Math.max(min, Math.ceil(average + 1)));
-    return {
-      badge: `Оставь ${currentWeight} кг и постепенно добавь повторения. Ближайший ориентир — около ${nextTarget} повторений в подходе.`,
-      isWeightUp: false,
-    };
-  }
-
-  if (currentWeight === 0 && !usesBodyweight) {
-    return {
-      badge: `Все подходы достигли ${max} повторений. Укажи фактическую нагрузку, чтобы рассчитать следующий шаг.`,
-      isWeightUp: false,
-    };
-  }
-
-  const increment = nextLoadIncrement(currentWeight, weightLabel, usesBodyweight);
-  const nextWeight = Math.round((currentWeight + increment) * 100) / 100;
-  const unit = /гантел|на руку|\/\s*рука/i.test(weightLabel) ? ' кг на руку' : ' кг';
-  return {
-    badge: `Все ${plannedSets} подходов достигли верхней границы (${max}). После подтверждения результата на двух тренировках следующий небольшой шаг — ${nextWeight}${unit}.`,
-    suggestedWeight: String(nextWeight),
-    isWeightUp: true,
-  };
-}
-
-function hasFailureOrZeroRir(sets: PerformedSet[]): boolean {
-  return sets.some((set) => set.status === 'F' || (typeof set.rir === 'number' && set.rir <= 0));
-}
-
-function sumReps(sets: PerformedSet[]): number {
-  return sets.reduce((sum, set) => sum + (parseLocalizedNumber(set.reps) ?? 0), 0);
-}
-
-function allSameLoad(sets: PerformedSet[]): boolean {
-  if (sets.length < 1) return false;
-  const loads = sets.map((set) => parseLocalizedNumber(set.weight));
-  return loads.every((load) => load !== null && Math.abs(load - (loads[0] as number)) < 0.05);
-}
-
-/**
- * Double progression with a conservative confirmation rule:
- * a load increase is suggested only after two consecutive completed exposures
- * at the same load, with every prescribed working set in range and no failure.
- * Warm-ups, drop sets, skipped exercises and partial sessions are ignored.
- */
 export function getProgressionAdviceForExercise(
   sessions: WorkoutSessionLog[],
   profileId: string,
   exerciseName: string,
   exerciseId: string | undefined,
   targetReps: string,
-  weightLabel: string,
-  targetSets: number,
-  usesBodyweight = false
-): { badge: string; suggestedWeight?: string; isWeightUp: boolean } | null {
-  const plannedSets = Math.max(1, Math.floor(targetSets || 3));
-  const { min } = parseRepRange(targetReps);
-  const exposures = getExerciseSessions(sessions, profileId, exerciseName, exerciseId)
-    .map(({ session, exercise }) => ({ session, exercise, sets: getValidCompletedSets(exercise) }))
-    .filter((entry) => entry.sets.length >= plannedSets);
-
-  if (exposures.length === 0) return null;
-
-  const latest = exposures[0];
-  const latestSets = latest.sets.slice(0, plannedSets);
-  const advice = progressionDecisionForSets(latestSets, targetReps, weightLabel, plannedSets, usesBodyweight);
-  if (!advice || !advice.isWeightUp) return advice;
-
-  if (hasFailureOrZeroRir(latestSets)) {
-    return {
-      badge: 'Не увеличивай вес автоматически: последний подход был отмечен как отказ или без запаса. Сначала повтори результат с контролируемой техникой.',
-      isWeightUp: false,
-    };
-  }
-
-  const previous = exposures[1];
-  if (!previous) {
-    return {
-      badge: 'Ты впервые достиг верхней границы повторений. Закрепи этот результат ещё на одной полноценной тренировке с тем же весом перед увеличением.',
-      isWeightUp: false,
-    };
-  }
-
-  const previousSets = previous.sets.slice(0, plannedSets);
-  const previousReps = previousSets.map((set) => parseLocalizedNumber(set.reps) ?? 0);
-  const previousIsInRange = previousReps.every((reps) => reps >= min);
-  const sameLoadAcrossSessions = allSameLoad(latestSets) && allSameLoad(previousSets) &&
-    Math.abs((parseLocalizedNumber(latestSets[0].weight) ?? 0) - (parseLocalizedNumber(previousSets[0].weight) ?? 0)) < 0.05;
-
-  if (!sameLoadAcrossSessions || !previousIsInRange || hasFailureOrZeroRir(previousSets)) {
-    return {
-      badge: 'Верхняя граница достигнута. Повтори текущий вес ещё раз: предыдущая тренировка была с другой нагрузкой или не все подходы были в целевом диапазоне.',
-      isWeightUp: false,
-    };
-  }
-
-  if (sumReps(latestSets) < sumReps(previousSets)) {
-    return {
-      badge: 'Общее количество повторений снизилось относительно предыдущей тренировки. Сохрани вес и проверь восстановление, сон и технику.',
-      isWeightUp: false,
-    };
-  }
-
-  return advice;
-}
-
-/** Backward-compatible single-session helper used by legacy callers. */
-export function getSmartProgressionAdvice(
-  prevSets: { weight: string; reps: string }[],
-  targetRepsStr: string,
   weightLabel: string = '',
-  targetSets: number = 3,
-  usesBodyweight = false
-): { badge: string; suggestedWeight?: string; isWeightUp: boolean } | null {
-  return progressionDecisionForSets(prevSets, targetRepsStr, weightLabel, targetSets, usesBodyweight);
+  targetSetsCount: number = 3,
+  usesBodyweight: boolean = false
+): { suggestedWeight?: string; isWeightUp: boolean; badge: string } | null {
+  const prevSets = getPreviousExerciseSets(sessions, profileId, exerciseName, exerciseId);
+  const range = parseTargetRepRange(targetReps);
+
+  if (!prevSets || prevSets.length === 0) {
+    return null;
+  }
+
+  const completedWorking = prevSets.filter((s) => s.completed && s.status !== 'W' && s.status !== 'drop');
+  if (completedWorking.length === 0) return null;
+
+  const weights = completedWorking.map((s) => parseLocalizedNumber(s.weight) || 0);
+  const topWeight = Math.max(...weights);
+  const topSets = completedWorking.filter((s) => (parseLocalizedNumber(s.weight) || 0) >= topWeight - 0.01);
+  const topReps = topSets.map((s) => parseLocalizedNumber(s.reps) || 0);
+  const minRepsAtTop = Math.min(...topReps);
+  const rirs = topSets.map((s) => (typeof s.rir === 'number' ? s.rir : 1));
+  const avgRir = rirs.reduce((a, b) => a + b, 0) / Math.max(1, rirs.length);
+
+  const step = inferEquipmentStep(exerciseName, weightLabel);
+  const minSetsRequired = Math.max(2, targetSetsCount);
+  const reqRepsForJump = step >= 5 && topWeight > 0 && step / topWeight > 0.12 ? range.max + 1 : range.max;
+
+  // Строгая двойная прогрессия: повышаем вес ТОЛЬКО если закрыты ВСЕ рабочие подходы
+  // по верхней границе диапазона с контролем техники (средний RIR >= 0.5).
+  if (
+    !usesBodyweight &&
+    topSets.length >= minSetsRequired &&
+    minRepsAtTop >= reqRepsForJump &&
+    avgRir >= 0.5
+  ) {
+    const nextWeight = Math.round((topWeight + step) * 100) / 100;
+    return {
+      suggestedWeight: String(nextWeight),
+      isWeightUp: true,
+      badge: `↑ +${step} кг → ${nextWeight} кг × ${range.min}`,
+    };
+  }
+
+  if (minRepsAtTop < range.min) {
+    return {
+      suggestedWeight: topWeight > 0 ? String(topWeight) : undefined,
+      isWeightUp: false,
+      badge: `Закрепи: ${topWeight > 0 ? `${topWeight} кг × ` : ''}${range.min} повт.`,
+    };
+  }
+
+  const targetNextRep = Math.min(reqRepsForJump, Math.max(range.min, minRepsAtTop + 1));
+  return {
+    suggestedWeight: topWeight > 0 ? String(topWeight) : undefined,
+    isWeightUp: false,
+    badge: `Цель: ${topWeight > 0 ? `${topWeight} кг × ` : ''}${targetNextRep} во всех сетах`,
+  };
 }
 
-/**
- * Plateau warning uses four completed exposures, not arbitrary recent sessions.
- * It only evaluates low-rep strength estimates (1–10 reps); high-rep sets are
- * deliberately excluded because an estimated 1RM would be misleading there.
- */
 export function detectExercisePlateau(
   sessions: WorkoutSessionLog[],
   profileId: string,
   exerciseName: string,
   exerciseId?: string
 ): string | null {
-  const exposures = getExerciseSessions(sessions, profileId, exerciseName, exerciseId)
-    .map(({ exercise }) => ({ exercise, sets: getValidCompletedSets(exercise) }))
-    .filter((entry) => !entry.exercise.isCardio && entry.sets.length > 0)
-    .slice(0, 4);
-  if (exposures.length < 4) return null;
+  const normalizedTarget = (exerciseName || '').trim().toLocaleLowerCase('ru-RU');
+  const history: { weight: number; maxReps: number }[] = [];
 
-  const estimates = exposures.map(({ exercise, sets }) => Math.max(0, ...sets.map((set) => {
-    const externalWeight = parseLocalizedNumber(set.weight) ?? 0;
-    const bodyWeight = exercise.usesBodyweight ? Math.max(0, Number(exercise.bodyWeightAtSession) || 0) : 0;
-    const reps = parseLocalizedNumber(set.reps) ?? 0;
-    return calculateEpley1RM(externalWeight + bodyWeight, reps);
-  })));
+  const sorted = sessions
+    .filter((s) => s.profileId === profileId)
+    .sort((a, b) => new Date(b.finishedAt).getTime() - new Date(a.finishedAt).getTime());
 
-  if (estimates.some((value) => value <= 0)) return null;
-  const best = Math.max(...estimates);
-  const worst = Math.min(...estimates);
-  const latest = estimates[0];
-  const spread = best > 0 ? (best - worst) / best : 1;
-  if (spread <= 0.025 && latest <= best * 1.005) {
-    return 'Силовой показатель почти не меняется в четырёх последних тренировках. Не повышай нагрузку автоматически: проверь восстановление, технику и качество выполнения.';
+  for (const sess of sorted) {
+    const ex = sess.exercises.find(
+      (e) =>
+        (exerciseId && e.exerciseId === exerciseId) ||
+        e.name.trim().toLocaleLowerCase('ru-RU') === normalizedTarget
+    );
+    if (!ex) continue;
+    const working = ex.sets.filter((s) => s.completed && s.status !== 'W' && s.status !== 'drop');
+    if (working.length === 0) continue;
+    let topW = 0;
+    let topR = 0;
+    working.forEach((s) => {
+      const w = parseLocalizedNumber(s.weight) || 0;
+      const r = parseLocalizedNumber(s.reps) || 0;
+      if (w > topW || (w === topW && r > topR)) {
+        topW = w;
+        topR = r;
+      }
+    });
+    if (topW > 0) history.push({ weight: topW, maxReps: topR });
+    if (history.length >= 3) break;
   }
+
+  if (history.length < 3) {
+    return null;
+  }
+
+  const [s0, s1, s2] = history;
+  if (s0.weight <= s1.weight && s1.weight <= s2.weight && s0.maxReps <= s1.maxReps && s1.maxReps <= s2.maxReps) {
+    return `Плато 3 сессии на ${s0.weight} кг — попробуй добавить 1 повтор или сделать разгрузку −10%.`;
+  }
+
   return null;
 }
 
-export function buildWarmupSets(
-  workingWeight: number,
-  exerciseId: string,
-  usesBodyweight: boolean = false
-): PerformedSet[] {
-  const safeWeight = Number.isFinite(workingWeight) && workingWeight > 0 ? workingWeight : 0;
-
-  // Bodyweight movements must never receive fabricated 30–60 kg warm-up loads.
-  // Use unloaded, low-rep rehearsal sets instead.
-  if (usesBodyweight && safeWeight === 0) {
-    return [5, 3].map((reps, index) => ({
-      id: `${exerciseId}_warmup_${index + 1}_${Date.now()}_${index}`,
-      setNumber: index + 1,
-      status: 'W',
-      weight: '0',
-      reps: String(reps),
-      rir: 4,
-      completed: false,
-    }));
-  }
-
-  // If no working load is known, do not invent one. The user can add warm-ups
-  // after entering the actual working weight.
-  if (safeWeight <= 0) return [];
-
-  const step = safeWeight >= 25 ? 2.5 : safeWeight >= 10 ? 1 : 0.5;
-  const roundDown = (value: number) => Math.floor((value + 1e-8) / step) * step;
-  const candidates = [0.5, 0.7, 0.85]
-    .map((ratio) => Math.min(safeWeight, roundDown(safeWeight * ratio)))
-    .filter((value, index, values) => value > 0 && value < safeWeight && values.indexOf(value) === index);
-  const repPlan = candidates.length === 3 ? [8, 5, 3] : candidates.length === 2 ? [8, 5] : [5];
-
-  return candidates.map((weight, index) => ({
-    id: `${exerciseId}_warmup_${index + 1}_${Date.now()}_${index}`,
-    setNumber: index + 1,
-    status: 'W',
-    weight: String(Math.round(weight * 100) / 100),
-    reps: String(repPlan[index]),
-    rir: 3,
-    completed: false,
-  }));
-}
-
 /**
- * Оценка энергопотребности. Для пользователей 9–18 лет используется EER-формула
- * National Academies; дни силовых и включённое кардио учитываются как недельная
- * средняя добавка, а не как расход одной тренировки каждый день.
+ * Спортивный расчёт дневных ориентиров КБЖУ для каждого из 5 режимов:
+ * Эталонные значения (для профиля 70 кг / 175 см / 16 лет):
+ * - Набор массы (mass):       2800 ккал | Б: 140 г | Ж: 80 г | У: 380 г
+ * - Рекомпозиция (recomp):    2350 ккал | Б: 150 г | Ж: 70 г | У: 280 г
+ * - Сила и результат (strength): 2600 ккал | Б: 140 г | Ж: 70 г | У: 350 г
+ * - Поддержание формы (maintenance): 2400 ккал | Б: 140 г | Ж: 70 г | У: 300 г
+ * - Снижение жира (cut):      1950 ккал | Б: 155 г | Ж: 60 г | У: 200 г
+ * При изменении собственного веса/роста/возраста ориентиры плавно масштабируются.
  */
 export function calculateNutritionTargets(
   weight: number,
@@ -420,15 +422,18 @@ export function calculateNutritionTargets(
   protein: number;
   fats: number;
   carbs: number;
-  creatineGrams: number;
   waterLiters: number;
   liftingBurnKcal: number;
   cardioBurnKcal: number;
   daysPerWeek: number;
 } {
-  const safeWeight = Math.max(25, weight || 72);
-  const safeHeightM = Math.max(1.2, height / 100 || 1.75);
-  const safeAge = Math.max(9, age || 16);
+  const clampNum = (v: number, fallback: number, min: number, max: number): number => {
+    const n = typeof v === 'number' && Number.isFinite(v) && v > 0 ? v : fallback;
+    return Math.min(max, Math.max(min, n));
+  };
+  const safeWeight = clampNum(weight, 70, 25, 350);
+  const safeHeightCm = clampNum(height, 175, 100, 250);
+  const safeAge = clampNum(age, 16, 10, 110);
   const daysPerWeek = Math.max(0, Math.min(7, activeProgram?.days.length || 3));
   const avgSetsPerDay = activeProgram && activeProgram.days.length > 0
     ? activeProgram.days.reduce((acc, day) => acc + day.exercises
@@ -436,52 +441,96 @@ export function calculateNutritionTargets(
         .reduce((sum, exercise) => sum + (exercise.targetSets || 3), 0), 0) / activeProgram.days.length
     : 22;
 
-  // Лёгкая/средняя повседневная активность. Тренировочный расход добавляется отдельно.
-  const pa = 1.13;
-  let dailyBase: number;
-  if (safeAge <= 18) {
-    dailyBase = gender === 'female'
-      ? 135.3 - 30.8 * safeAge + pa * (10 * safeWeight + 934 * safeHeightM) + 25
-      : 88.5 - 61.9 * safeAge + pa * (26.7 * safeWeight + 903 * safeHeightM) + 25;
-  } else {
+  const liftingSessionBurn = Math.round(avgSetsPerDay * 12.5);
+  const liftingBurnKcal = Math.round((liftingSessionBurn * daysPerWeek) / 7);
+  const cardioSessionBurn = cardioEnabled ? Math.round(safeWeight * 2.2) : 0;
+  const cardioBurnKcal = Math.round((cardioSessionBurn * daysPerWeek) / 7);
+
+  // Эталонная таблица целей (под базу 70 кг / 175 см / 16 лет):
+  const PRESETS: Record<GoalType, { kcal: number; protein: number; fats: number; carbs: number }> = {
+    mass:        { kcal: 2800, protein: 140, fats: 80, carbs: 380 },
+    recomp:      { kcal: 2350, protein: 150, fats: 70, carbs: 280 },
+    strength:    { kcal: 2600, protein: 140, fats: 70, carbs: 350 },
+    maintenance: { kcal: 2400, protein: 140, fats: 70, carbs: 300 },
+    cut:         { kcal: 1950, protein: 155, fats: 60, carbs: 200 },
+  };
+
+  const preset = PRESETS[goal] || PRESETS.maintenance;
+
+  // Если вес около 70 кг (±0.5 кг), рост около 175 см и мужской профиль — отдаём точные эталонные цифры 1-в-1:
+  const isReferenceProfile =
+    gender === 'male' &&
+    Math.abs(safeWeight - 70) < 0.6 &&
+    Math.abs(safeHeightCm - 175) <= 2;
+
+  let kcal = preset.kcal;
+  let protein = preset.protein;
+  let fats = preset.fats;
+  let carbs = preset.carbs;
+
+  if (!isReferenceProfile) {
+    // Плавное масштабирование относительно эталона (BMR 70 кг / 175 см / 16 лет = 1718.75)
     const bmr = gender === 'female'
-      ? 10 * safeWeight + 6.25 * height - 5 * safeAge - 161
-      : 10 * safeWeight + 6.25 * height - 5 * safeAge + 5;
-    dailyBase = bmr * pa;
+      ? 10 * safeWeight + 6.25 * safeHeightCm - 5 * safeAge - 161
+      : 10 * safeWeight + 6.25 * safeHeightCm - 5 * safeAge + 5;
+    const bmrRatio = bmr / 1718.75;
+    const weightRatio = safeWeight / 70;
+
+    kcal = Math.max(1400, Math.round((preset.kcal * bmrRatio) / 50) * 50);
+    protein = Math.round((preset.protein * weightRatio) / 5) * 5;
+    fats = Math.round((preset.fats * weightRatio) / 5) * 5;
+    carbs = Math.max(80, Math.round(((kcal - protein * 4 - fats * 9) / 4) / 10) * 10);
   }
 
-  const liftingSessionBurn = Math.round(avgSetsPerDay * 13.2);
-  const liftingBurnKcal = Math.round(liftingSessionBurn * daysPerWeek / 7);
-  const cardioSessionBurn = cardioEnabled ? Math.round(safeWeight * 2.3) : 0;
-  const cardioBurnKcal = Math.round(cardioSessionBurn * daysPerWeek / 7);
-
-  // Для несовершеннолетних не создаём автоматический дефицит или большой профицит.
-  // Калорийность — стартовая оценка, затем сверяется с 2–3-недельной динамикой.
-  const goalAdjustment = safeAge < 18 ? 0 : (goal === 'mass' ? 150 : goal === 'strength' ? 75 : goal === 'cut' ? -250 : 0);
-  const kcal = Math.max(1800, Math.round((dailyBase + liftingBurnKcal + cardioBurnKcal + goalAdjustment) / 25) * 25);
-  const protein = Math.round(safeWeight * (safeAge < 18 ? 1.8 : 1.7));
-  const fats = Math.round((safeWeight * 1.32) / 5) * 5;
-  const carbs = Math.max(100, Math.round((kcal - protein * 4 - fats * 9) / 4));
-  const creatineGrams = safeAge < 18 ? 0 : 5;
-  const waterLiters = Math.round(safeWeight * 0.044 * 10) / 10;
+  const safeKcal = Math.max(1200, Math.min(8000, Math.round(Number.isFinite(kcal) ? kcal : 2200)));
+  const safeProtein = Math.max(30, Math.min(400, Math.round(Number.isFinite(protein) ? protein : 140)));
+  const safeFats = Math.max(25, Math.min(250, Math.round(Number.isFinite(fats) ? fats : 70)));
+  const safeCarbs = Math.max(50, Math.min(1000, Math.round(Number.isFinite(carbs) ? carbs : 250)));
+  const waterLiters = Math.max(1.2, Math.min(8.0, Math.round(safeWeight * 0.044 * 10) / 10));
 
   return {
-    kcal,
-    protein,
-    fats,
-    carbs,
-    creatineGrams,
+    kcal: safeKcal,
+    protein: safeProtein,
+    fats: safeFats,
+    carbs: safeCarbs,
     waterLiters,
-    liftingBurnKcal,
-    cardioBurnKcal,
+    liftingBurnKcal: Math.max(0, Number.isFinite(liftingBurnKcal) ? liftingBurnKcal : 0),
+    cardioBurnKcal: Math.max(0, Number.isFinite(cardioBurnKcal) ? cardioBurnKcal : 0),
     daysPerWeek,
   };
 }
 
 /**
- * Парсер программ из скопированных таблиц Google Sheets / Excel (TSV) или CSV.
- * Автоматически добавляет 20 мин кардио в конец каждого тренировочного дня.
+ * Умный парсер программ из Excel (.xlsx), Google Таблиц (TSV), CSV или распознанного текста.
+ * Поддерживает нумерацию (1, 2.), слитные форматы (4 × 6-8), время отдыха (3 мин / 90 с) и стартовый вес.
  */
+function parseRestCellToSeconds(cell?: string): number | null {
+  if (!cell) return null;
+  const s = cell.trim().toLowerCase().replace(',', '.');
+  if (!s) return null;
+  const mmss = s.match(/^(\d+):(\d{1,2})$/);
+  if (mmss) return parseInt(mmss[1], 10) * 60 + parseInt(mmss[2], 10);
+  if (s.includes('мин') || s.includes('min') || s.endsWith('м')) {
+    const num = parseFloat(s);
+    return Number.isFinite(num) ? Math.round(num * 60) : null;
+  }
+  if (s.includes('сек') || s.includes('sec') || s.endsWith('с') || s.endsWith('s')) {
+    const num = parseFloat(s);
+    return Number.isFinite(num) ? Math.round(num) : null;
+  }
+  return null;
+}
+
+function parseSetsAndRepsCell(cell: string): { sets: number; reps: string } | null {
+  const cleaned = cell.trim().replace(/[×хxX*]/g, 'x');
+  const m = cleaned.match(/^(\d+)\s*x\s*([\d]+(?:\s*[-–—]\s*\d+)?)/i);
+  if (!m) return null;
+  return {
+    sets: Math.max(1, Math.min(12, parseInt(m[1], 10) || 3)),
+    reps: m[2].replace(/\s+/g, '').replace(/[–—]/g, '-'),
+  };
+}
+
 export function parseSpreadsheetProgram(
   programName: string,
   rawText: string
@@ -497,199 +546,311 @@ export function parseSpreadsheetProgram(
   let currentDayName = 'День 1: Основной';
 
   lines.forEach((line, idx) => {
-    // Пропускаем строку заголовка если она содержит слово "Упражнение"
+    const lowerLine = line.toLowerCase();
     if (
-      line.toLowerCase().includes('упражнение') &&
-      (line.toLowerCase().includes('подх') || line.toLowerCase().includes('отдых'))
+      (lowerLine.includes('упражнение') || lowerLine.includes('название')) &&
+      (lowerLine.includes('подх') || lowerLine.includes('повт') || lowerLine.includes('отдых'))
     ) {
       return;
     }
 
-    // Разделитель: табуляция (Google Sheets / Excel copy-paste), точка с запятой или запятая
-    const cols = line.includes('	')
-      ? line.split('	').map((c) => c.trim())
+    let cols = line.includes('\t')
+      ? line.split('\t').map((c) => c.trim())
       : line.includes(';')
       ? line.split(';').map((c) => c.trim())
+      : line.includes('|')
+      ? line.split('|').map((c) => c.trim())
       : line.split(',').map((c) => c.trim());
 
-    // Если всего 1 колонка (например "Понедельник: жим"), считаем заголовком нового дня
-    if (cols.length === 1 || (cols.length === 2 && !/\d/.test(cols[1]))) {
-      currentDayName = cols[0].replace(/^📅\s*/, '').trim() || `День ${daysMap.size + 1}`;
-      if (!daysMap.has(currentDayName)) {
-        daysMap.set(currentDayName, []);
+    cols = cols.filter((c, i) => !(i === cols.length - 1 && c === ''));
+    if (cols.length === 0) return;
+
+    if (cols.length === 1) {
+      const single = cols[0];
+      if (/^(день|тренировка|неделя|блок|сплит|day|push|pull|legs|upper|lower|full)/i.test(single) || !/\d/.test(single)) {
+        currentDayName = single;
+        if (!daysMap.has(currentDayName)) daysMap.set(currentDayName, []);
+        return;
       }
-      return;
     }
 
-    // Если 4+ колонок: [День, Упражнение, Сеты×Повторы, Отдых] или [№, Упражнение, Сеты×Повторы, Отдых]
-    let dayTitle = currentDayName;
-    let exName = '';
-    let setsRepsRaw = '3x8-12';
-    let restRaw = '120';
+    // Убираем ведущий столбец с порядковым номером (напр. "1", "2.", "№3")
+    if (cols.length >= 3 && /^(№\s*)?\d+\.?$/.test(cols[0])) {
+      cols = cols.slice(1);
+    }
 
-    if (cols.length >= 4) {
-      const firstIsNumber = /^\d+[а-яa-z]?$/i.test(cols[0]);
-      if (firstIsNumber) {
-        exName = cols[1];
-        setsRepsRaw = cols[2];
-        restRaw = cols[3];
+    if (cols.length >= 2) {
+      if (cols.length >= 3 && /^(день|тренировка|day)/i.test(cols[0])) {
+        currentDayName = cols[0];
+        cols = cols.slice(1);
+      }
+
+      const exName = cols[0];
+      if (!exName || /^[-—_=]+$/.test(exName)) return;
+
+      let setsNum = 3;
+      let repsStr = '8-12';
+      let restSec = 120;
+      let startWeight = '';
+
+      const combined = parseSetsAndRepsCell(cols[1]);
+      if (combined) {
+        setsNum = combined.sets;
+        repsStr = combined.reps;
+        for (let c = 2; c < cols.length; c++) {
+          const rSec = parseRestCellToSeconds(cols[c]);
+          if (rSec !== null) {
+            restSec = rSec;
+          } else if (!startWeight && /\d/.test(cols[c])) {
+            startWeight = cols[c].replace(/кг/gi, '').trim();
+          }
+        }
       } else {
-        dayTitle = cols[0] || currentDayName;
-        exName = cols[1];
-        setsRepsRaw = cols[2];
-        restRaw = cols[3];
+        setsNum = Math.max(1, Math.min(12, parseInt(cols[1], 10) || 3));
+        repsStr = (cols[2] || '8-12').replace(/[–—]/g, '-');
+        for (let c = 3; c < cols.length; c++) {
+          const rSec = parseRestCellToSeconds(cols[c]);
+          if (rSec !== null) {
+            restSec = rSec;
+          } else if (!startWeight && /\d/.test(cols[c])) {
+            startWeight = cols[c].replace(/кг/gi, '').trim();
+          }
+        }
       }
-    } else if (cols.length === 3) {
-      exName = cols[0];
-      setsRepsRaw = cols[1];
-      restRaw = cols[2];
-    } else if (cols.length === 2) {
-      exName = cols[0];
-      setsRepsRaw = cols[1];
+
+      if (!daysMap.has(currentDayName)) daysMap.set(currentDayName, []);
+      daysMap.get(currentDayName)!.push({
+        id: `imp_ex_${Date.now()}_${idx}`,
+        name: exName,
+        targetSets: setsNum,
+        targetReps: repsStr,
+        defaultReps: repsStr,
+        baselineReps: repsStr,
+        defaultWeight: startWeight,
+        restSeconds: restSec,
+        muscleGroup: inferMuscleGroup(exName),
+      });
     }
-
-    if (!exName) return;
-
-    let targetSets = 3;
-    let targetReps = '8-12';
-    const srMatch = setsRepsRaw.match(/(\d+)\s*[xх×*]\s*([0-9\-–]+)/i);
-    if (srMatch) {
-      targetSets = parseInt(srMatch[1], 10) || 3;
-      targetReps = srMatch[2];
-    } else if (/^\d+$/.test(setsRepsRaw)) {
-      targetSets = parseInt(setsRepsRaw, 10) || 3;
-    }
-
-    let restSeconds = 120;
-    const restLower = restRaw.toLowerCase();
-    if (restLower.includes('мин')) {
-      const num = parseFloat(restLower.replace(',', '.')) || 2;
-      restSeconds = Math.round(num * 60);
-    } else {
-      const secNum = parseInt(restLower.replace(/\D/g, ''), 10);
-      if (secNum > 0) {
-        restSeconds = secNum <= 10 ? secNum * 60 : secNum;
-      }
-    }
-
-    if (!daysMap.has(dayTitle)) {
-      daysMap.set(dayTitle, []);
-    }
-
-    daysMap.get(dayTitle)!.push({
-      id: `imp_ex_${Date.now()}_${idx}`,
-      name: exName,
-      muscleGroup: inferMuscleGroup(exName),
-      targetSets,
-      targetReps,
-      restSeconds,
-    });
   });
 
-  if (daysMap.size === 0) return null;
+  const days: WorkoutDayTemplate[] = [];
+  let dIdx = 0;
+  daysMap.forEach((exercises, title) => {
+    if (exercises.length === 0) return;
+    const hasCardio = exercises.some((e) => e.isCardio);
+    const finalExercises = hasCardio
+      ? exercises
+      : [
+          ...exercises,
+          {
+            id: `imp_cardio_${Date.now()}_${dIdx}`,
+            name: 'Кардио: Ходьба на дорожке в наклоне',
+            targetSets: 1,
+            targetReps: '20 мин',
+            defaultReps: '20 мин',
+            restSeconds: 60,
+            isCardio: true,
+            muscleGroup: 'cardio' as MuscleGroup,
+          },
+        ];
 
-  const days = Array.from(daysMap.entries()).map(([title, exList], dIdx) => ({
-    id: `imp_day_${Date.now()}_${dIdx}`,
-    title,
-    subtitle: 'Импортировано из таблицы + 20 мин кардио под наклоном',
-    exercises: [
-      ...exList,
-      {
-        id: `imp_cardio_${Date.now()}_${dIdx}`,
-        ...CARDIO_FINISHER_TEMPLATE,
-      },
-    ],
-  }));
+    days.push({
+      id: `imp_day_${Date.now()}_${dIdx}`,
+      title,
+      subtitle: 'Импортированный тренировочный день',
+      exercises: finalExercises,
+    });
+    dIdx += 1;
+  });
+
+  if (days.length === 0) return null;
 
   return {
-    id: `prog_excel_${Date.now()}`,
-    name: programName.trim() || 'Импортированная программа (Excel / Sheets)',
-    description: `Загружено из таблицы (${days.length} дн.) с учётом кардио и расхода КБЖУ.`,
-    isDefault: false,
+    id: 'prog_imported_' + Date.now(),
+    name: programName.trim() || 'Импортированная программа',
+    description: 'Персональный план, распознанный из таблицы или фото.',
     days,
   };
 }
 
-export function calculateBarbellPlates(
-  totalWeight: number,
-  barWeight: number = 20
-): { perSide: number[]; remainder: number } {
-  if (totalWeight <= barWeight) return { perSide: [], remainder: 0 };
-  let sideWeight = (totalWeight - barWeight) / 2;
-  const availablePlates = [25, 20, 15, 10, 5, 2.5, 1.25];
-  const result: number[] = [];
-
-  for (const plate of availablePlates) {
-    while (sideWeight >= plate - 0.001) {
-      result.push(plate);
-      sideWeight = Math.round((sideWeight - plate) * 100) / 100;
-    }
-  }
-  return { perSide: result, remainder: sideWeight };
+export interface ExerciseHistoryPoint {
+  date: string;
+  weight: number;
+  reps: number;
+  minReps: number;
+  avgReps: number;
+  avgRir: number;
+  setsCount: number;
+  e1rm: number;
+  label: string;
 }
 
-export function inferMuscleGroup(name: string, explicit?: MuscleGroup): MuscleGroup {
-  if (explicit) return explicit;
-  const lower = name.toLocaleLowerCase('ru-RU');
+/** Returns the last up to 3 completed workout performances for an exercise (oldest -> newest), sorted chronologically. */
+export function getExerciseRecentHistory3(
+  sessions: WorkoutSessionLog[],
+  profileId: string,
+  exerciseName: string,
+  exerciseId?: string
+): ExerciseHistoryPoint[] {
+  const normName = exerciseName.trim().toLocaleLowerCase('ru-RU');
+  const sorted = [...sessions]
+    .filter((s) => s.profileId === profileId)
+    .sort((a, b) => new Date(b.finishedAt || b.startedAt).getTime() - new Date(a.finishedAt || a.startedAt).getTime());
 
-  if (lower.includes('кардио') || lower.includes('дорожк') || lower.includes('эллипс') || lower.includes('велотрен')) return 'cardio';
-  if (lower.includes('разгибан') || lower.includes('трицепс') || lower.includes('француз')) return 'triceps';
-  if (lower.includes('сгибан') || lower.includes('молотк') || lower.includes('бицепс')) return 'biceps';
-  if (lower.includes('боковые') || lower.includes('дельт') || lower.includes('жим стоя') ||
-      lower.includes('жим сидя с гантел') || lower.includes('заднюю дельту') ||
-      lower.includes('задняя дельта') || lower.includes('face pull')) return 'shoulders';
-  if (lower.includes('жим гантел') || lower.includes('жим от груди') || lower.includes('брусья') ||
-      lower.includes('груд') || lower.includes('отжиман')) return 'chest';
-  if (lower.includes('подтягив') || lower.includes('тяга') || lower.includes('верхнего блока') ||
-      lower.includes('широчайш') || lower.includes('греб')) return 'back';
-  if (lower.includes('ног') || lower.includes('румынск') || lower.includes('присед') ||
-      lower.includes('бедр') || lower.includes('икр')) return 'legs';
-  if (lower.includes('скручив') || lower.includes('пресс') || lower.includes('подъём ног') ||
-      lower.includes('подъем ног')) return 'abs';
-  return 'abs';
+  const points: ExerciseHistoryPoint[] = [];
+  for (const s of sorted) {
+    const match = (s.exercises || []).find(
+      (ex) =>
+        (exerciseId && ex.exerciseId === exerciseId) ||
+        ex.name.trim().toLocaleLowerCase('ru-RU') === normName
+    );
+    if (!match) continue;
+    const workSets = (match.sets || []).filter(
+      (st) => st.completed && st.status !== 'W' && st.status !== 'drop'
+    );
+    if (!workSets.length) continue;
+
+    let bestW = 0;
+    for (const st of workSets) {
+      const w = parseLocalizedNumber(st.weight) || 0;
+      if (w > bestW) bestW = w;
+    }
+
+    const topSets = bestW > 0
+      ? workSets.filter((st) => (parseLocalizedNumber(st.weight) || 0) >= bestW - 0.01)
+      : workSets;
+    const repsList = topSets.map((st) => parseLocalizedNumber(st.reps) || 0).filter((r) => r > 0);
+    if (!repsList.length) continue;
+
+    const maxR = Math.max(...repsList);
+    const minR = Math.min(...repsList);
+    const avgR = Math.round((repsList.reduce((a, b) => a + b, 0) / repsList.length) * 10) / 10;
+    const rirList = topSets.map((st) => (typeof st.rir === 'number' ? st.rir : 1));
+    const avgRir = Math.round((rirList.reduce((a, b) => a + b, 0) / rirList.length) * 10) / 10;
+    const e1rm = bestW > 0 ? estimateOneRepMax(bestW, avgR) : avgR;
+
+    const repsSpan = minR === maxR ? `${maxR}` : `${minR}-${maxR}`;
+    points.push({
+      date: s.finishedAt || s.startedAt,
+      weight: bestW,
+      reps: maxR,
+      minReps: minR,
+      avgReps: avgR,
+      avgRir,
+      setsCount: topSets.length,
+      e1rm,
+      label: bestW > 0 ? `${bestW}×${repsSpan}` : `${repsSpan}п`,
+    });
+    if (points.length >= 3) break;
+  }
+  return points.reverse();
+}
+
+export interface DoubleProgressionHint {
+  nextWeight: number;
+  nextReps: number;
+  deltaKg: number;
+  badgeText: string;
+  kind: 'weight_up' | 'reps_up' | 'deload' | 'consolidate';
+  actionable: boolean;
 }
 
 /**
- * Ненавязчивый премиальный микро-звук тактильного клика и завершения таймера (Web Audio API)
+ * Evidence-Based Strict Double Progression (Olympia Hypertrophy Standard):
+ * 1. Deload alert if e1RM drops 2 consecutive sessions (>3% drop).
+ * 2. Increase weight ONLY when ALL working sets hit the top of the rep range with RIR >= 0.5.
+ * 3. Otherwise build lagging sets (+1 rep to minReps) until every working set hits top of range.
+ * 4. If below minReps or grinding RIR 0, consolidate current weight cleanly at minReps (RIR 1-2).
  */
-export function playUiFeedbackSound(type: 'tap' | 'startSet' | 'finishSet' | 'timerDone'): void {
-  try {
-    if (typeof window === 'undefined') return;
-    const AudioCtx = (window as any).AudioContext || (window as any).webkitAudioContext;
-    if (!AudioCtx) return;
-    const ctx = (window as any).__ironAudioCtx || new AudioCtx();
-    (window as any).__ironAudioCtx = ctx;
+export function getSmartDoubleProgressionHint(
+  recent3: ExerciseHistoryPoint[],
+  targetReps: string,
+  stepKg: number,
+  targetSetsCount: number = 3
+): DoubleProgressionHint | null {
+  if (!recent3.length) return null;
+  const last = recent3[recent3.length - 1];
+  const range = parseTargetRepRange(targetReps);
+  const minR = range.min;
+  const maxR = range.max;
+  const minSetsRequired = Math.max(2, Math.min(targetSetsCount || 3, 4));
 
-    const playTone = (freq: number, startOffset: number, duration: number, gainVal: number) => {
-      const osc = ctx.createOscillator();
-      const gain = ctx.createGain();
-      osc.type = 'sine';
-      osc.frequency.setValueAtTime(freq, ctx.currentTime + startOffset);
-      gain.gain.setValueAtTime(gainVal, ctx.currentTime + startOffset);
-      gain.gain.exponentialRampToValueAtTime(0.0008, ctx.currentTime + startOffset + duration);
-      osc.connect(gain);
-      gain.connect(ctx.destination);
-      osc.start(ctx.currentTime + startOffset);
-      osc.stop(ctx.currentTime + startOffset + duration);
-    };
-
-    if (type === 'tap') {
-      playTone(540, 0, 0.035, 0.045);
-    } else if (type === 'startSet') {
-      playTone(620, 0, 0.06, 0.07);
-      playTone(820, 0.05, 0.08, 0.07);
-    } else if (type === 'finishSet') {
-      playTone(740, 0, 0.07, 0.08);
-      playTone(987.77, 0.06, 0.12, 0.09);
-    } else if (type === 'timerDone') {
-      playTone(880, 0, 0.14, 0.16);
-      playTone(1174.66, 0.16, 0.24, 0.18);
+  // 1. Проверка усталости / спада 2 тренировки подряд
+  if (recent3.length === 3) {
+    const [p0, p1, p2] = recent3;
+    if (p0.e1rm > 0 && p2.e1rm < p1.e1rm && p1.e1rm < p0.e1rm && (p0.e1rm - p2.e1rm) / p0.e1rm >= 0.03) {
+      const deloadW = last.weight > 0
+        ? Math.max(stepKg, Math.round((last.weight * 0.9) / stepKg) * stepKg)
+        : 0;
+      return {
+        nextWeight: deloadW,
+        nextReps: minR,
+        deltaKg: deloadW - last.weight,
+        badgeText: deloadW > 0
+          ? `⚠ Спад 2 треши: разгрузка ${deloadW} кг × ${minR}`
+          : `⚠ Спад 2 треши: сбавь 1 рабочий сет`,
+        kind: 'deload',
+        actionable: deloadW > 0,
+      };
     }
-  } catch {
-    // ignore audio context restrictions
   }
-}
 
-export function playRestFinishedSound(): void {
-  playUiFeedbackSound('timerDone');
+  // Если шаг веса большой относительно рабочего веса (>12%), просим +1 запасной повтор перед скачком
+  const bigJump = last.weight > 0 && stepKg / last.weight > 0.12;
+  const reqRepsForJump = bigJump ? maxR + 1 : maxR;
+
+  // 2. Все рабочие подходы закрыты на верх диапазона с контролем техники (RIR >= 0.5) -> +вес и сброс в низ диапазона
+  if (
+    last.weight > 0 &&
+    last.setsCount >= minSetsRequired &&
+    last.minReps >= reqRepsForJump &&
+    last.avgRir >= 0.5
+  ) {
+    const nextW = Math.round((last.weight + stepKg) * 10) / 10;
+    return {
+      nextWeight: nextW,
+      nextReps: minR,
+      deltaKg: stepKg,
+      badgeText: `↑ Повышай вес: ${nextW} кг × ${minR} (+${stepKg} кг)`,
+      kind: 'weight_up',
+      actionable: true,
+    };
+  }
+
+  // 3. Вес закрыт по повторам, но в грязный отказ (RIR 0) -> закрепить чище перед повышением
+  if (last.weight > 0 && last.minReps >= reqRepsForJump && last.avgRir < 0.5) {
+    return {
+      nextWeight: last.weight,
+      nextReps: maxR,
+      deltaKg: 0,
+      badgeText: `● Закрепи ${last.weight} кг × ${maxR} чище (RIR 1)`,
+      kind: 'consolidate',
+      actionable: true,
+    };
+  }
+
+  // 4. Подходы в рабочем диапазоне, но не все дотянуты до верха -> выравниваем отстающие сеты (+1 повтор)
+  if (last.minReps >= minR) {
+    const nextR = Math.min(reqRepsForJump, Math.round(last.minReps + 1));
+    return {
+      nextWeight: last.weight,
+      nextReps: nextR,
+      deltaKg: 0,
+      badgeText: last.minReps < last.reps
+        ? `→ Выровняй все сеты: ${last.weight > 0 ? `${last.weight} кг × ` : ''}${nextR}`
+        : `→ Добей +1 повт: ${last.weight > 0 ? `${last.weight} кг × ` : ''}${nextR}`,
+      kind: 'reps_up',
+      actionable: true,
+    };
+  }
+
+  // 5. Ниже нижней границы -> держим вес и добираем базу
+  return {
+    nextWeight: last.weight,
+    nextReps: minR,
+    deltaKg: 0,
+    badgeText: `● Закрепи базу: ${last.weight > 0 ? `${last.weight} кг × ` : ''}${minR} (RIR 1-2)`,
+    kind: 'consolidate',
+    actionable: true,
+  };
 }

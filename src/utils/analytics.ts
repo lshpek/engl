@@ -48,6 +48,39 @@ export function formatChartDateLabel(isoDate: string, includeYear = false): stri
 }
 
 /**
+ * Trailing moving average used for the chart trend line. For every point i the
+ * trend is the mean of `value` over the last `min(i + 1, windowSize)` source
+ * observations rounded to 2 decimals, so daily weight fluctuations are smoothed
+ * without looking into the future. Non-finite values are skipped when computing
+ * the mean but still count as one of the window's source observations; if every
+ * observation in the window is non-finite the trend falls back to 0. The source
+ * array is never mutated and extra point fields are preserved.
+ */
+export function addMovingAverage<T extends AnalyticsChartPoint>(
+  data: T[],
+  windowSize = 7
+): (T & { trend: number })[] {
+  if (!Array.isArray(data) || data.length === 0) return [];
+  const requested = Math.floor(Number(windowSize));
+  const window = Math.max(1, Number.isFinite(requested) ? requested : 7);
+  const recentValues: number[] = [];
+  return data.map((point) => {
+    const value = point.value;
+    recentValues.push(typeof value === 'number' && Number.isFinite(value) ? value : Number.NaN);
+    if (recentValues.length > window) recentValues.shift();
+    let total = 0;
+    let samples = 0;
+    for (const recent of recentValues) {
+      if (!Number.isFinite(recent)) continue;
+      total += recent;
+      samples += 1;
+    }
+    const trend = samples > 0 ? Math.round((total / samples) * 100) / 100 : 0;
+    return { ...point, trend };
+  });
+}
+
+/**
  * Largest-Triangle-Three-Buckets downsampling. The source array is never mutated,
  * the first and last observations are retained, and output never exceeds maxPoints.
  * All source observations remain in storage; only the rendered chart series is sampled.

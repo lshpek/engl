@@ -1,282 +1,668 @@
-import React from 'react';
-import { View, Text, StyleSheet } from 'react-native';
-import Svg, { Path, Circle, Rect, G, Defs, LinearGradient, Stop } from 'react-native-svg';
+import React, { useEffect, useMemo, useRef, useState } from 'react';
+import {
+  Animated,
+  Easing,
+  LayoutChangeEvent,
+  StyleSheet,
+  Text,
+  TouchableOpacity,
+  View,
+} from 'react-native';
+import Body from 'react-native-body-highlighter';
 import { MuscleGroup } from '../types';
-import { COLORS, FONTS, MUSCLE_LABELS } from '../constants/theme';
+import { COLORS, FONTS, isLightTheme, useReduceMotion, useThemeId, useThemeStyles } from '../constants/theme';
+import { AnimatedPressableCard } from './AnimatedPressableCard';
 
 interface Props {
   weeklySetsByMuscle: Record<MuscleGroup, number>;
+  rangeDays: 7 | 30;
+  onRangeChange: (d: 7 | 30) => void;
 }
 
-/**
- * Детализированный анатомический силуэт атлета (Anterior + V-Taper Silhouette)
- * без обрезанных заголовков и с пропорциональной версткой.
- */
-export const MuscleAnatomyGraphic: React.FC<Props> = ({
+const MUSCLE_ROWS: { key: MuscleGroup; label: string }[] = [
+  { key: 'chest', label: 'Грудь' },
+  { key: 'back', label: 'Спина' },
+  { key: 'shoulders', label: 'Дельты' },
+  { key: 'biceps', label: 'Бицепс' },
+  { key: 'triceps', label: 'Трицепс' },
+  { key: 'legs', label: 'Ноги' },
+  { key: 'abs', label: 'Пресс' },
+];
+
+const GROUP_TO_SLUGS: Record<MuscleGroup, string[]> = {
+  chest: ['chest'],
+  back: ['upper-back', 'trapezius', 'lower-back'],
+  shoulders: ['deltoids'],
+  biceps: ['biceps'],
+  triceps: ['triceps'],
+  legs: ['quadriceps', 'hamstring', 'gluteal', 'calves', 'adductors', 'tibialis', 'abductors'],
+  abs: ['abs', 'obliques'],
+  cardio: [],
+};
+
+const SLUG_TO_GROUP: Record<string, MuscleGroup> = {
+  chest: 'chest',
+  'upper-back': 'back',
+  trapezius: 'back',
+  'lower-back': 'back',
+  deltoids: 'shoulders',
+  biceps: 'biceps',
+  forearm: 'biceps',
+  triceps: 'triceps',
+  quadriceps: 'legs',
+  hamstring: 'legs',
+  gluteal: 'legs',
+  calves: 'legs',
+  adductors: 'legs',
+  tibialis: 'legs',
+  abductors: 'legs',
+  abs: 'abs',
+  obliques: 'abs',
+};
+
+const LEGEND_STEPS = [
+  { color: '#1A2436', label: 'Отдых', range: '0' },
+  { color: '#1D4ED8', label: 'Лёгкая', range: '1–4' },
+  { color: '#0A84FF', label: 'Рабочая', range: '5–9' },
+  { color: '#38BDF8', label: 'Рост', range: '10–18' },
+  { color: COLORS.gold, label: 'Пик', range: '19+' },
+];
+
+// Уровень 1 — спокойный OLED-графит для отдыхающих мышц/силуэта; 2..5 — активная нагрузка
+const HEAT_COLORS = ['#1A2438', '#1D4ED8', '#0A84FF', '#38BDF8', '#E5C07B'];
+const BASE_BODY_SLUGS = ['head', 'neck', 'forearm', 'knees', 'ankles', 'feet', 'hands', 'hair'];
+
+function Segmented<T extends string | number>({
+  options,
+  value,
+  onChange,
+}: {
+  options: { value: T; label: string }[];
+  value: T;
+  onChange: (v: T) => void;
+}) {
+  const styles = useThemeStyles(createStyles);
+  const reduceMotion = useReduceMotion();
+  const [w, setW] = useState(0);
+  const index = Math.max(0, options.findIndex((o) => o.value === value));
+  const x = useRef(new Animated.Value(index)).current;
+  const itemW = w > 0 ? (w - 4) / options.length : 0;
+
+  useEffect(() => {
+    if (reduceMotion) {
+      x.setValue(index);
+      return;
+    }
+    const anim = Animated.spring(x, {
+      toValue: index,
+      stiffness: 420,
+      damping: 30,
+      mass: 0.7,
+      useNativeDriver: true,
+    });
+    anim.start();
+    return () => anim.stop();
+  }, [index, reduceMotion, x]);
+
+  return (
+    <View
+      style={styles.segment}
+      onLayout={(e: LayoutChangeEvent) => {
+        const nw = Math.round(e.nativeEvent.layout.width);
+        setW((prev) => (prev === nw ? prev : nw));
+      }}
+    >
+      {itemW > 0 && (
+        <Animated.View
+          pointerEvents="none"
+          style={[
+            styles.segmentThumb,
+            {
+              width: itemW,
+              transform: [
+                {
+                  translateX: x.interpolate({
+                    inputRange: [0, options.length - 1 || 1],
+                    outputRange: [0, itemW * (options.length - 1)],
+                  }),
+                },
+              ],
+            },
+          ]}
+        />
+      )}
+      {options.map((o) => {
+        const active = o.value === value;
+        return (
+          <AnimatedPressableCard
+            key={String(o.value)}
+            style={styles.segmentItem}
+            scaleTo={0.96}
+            onPress={() => onChange(o.value)}
+            accessibilityLabel={o.label}
+          >
+            <Text style={[styles.segmentText, active && styles.segmentTextActive]}>
+              {o.label}
+            </Text>
+          </AnimatedPressableCard>
+        );
+      })}
+    </View>
+  );
+}
+
+const VOLUME_CORRIDORS: Record<MuscleGroup, { mev: number; mavMin: number; mavMax: number; mrv: number }> = {
+  chest:     { mev: 8,  mavMin: 12, mavMax: 16, mrv: 20 },
+  back:      { mev: 10, mavMin: 14, mavMax: 18, mrv: 22 },
+  shoulders: { mev: 8,  mavMin: 14, mavMax: 20, mrv: 24 },
+  biceps:    { mev: 6,  mavMin: 10, mavMax: 14, mrv: 18 },
+  triceps:   { mev: 6,  mavMin: 10, mavMax: 14, mrv: 18 },
+  legs:      { mev: 8,  mavMin: 12, mavMax: 16, mrv: 20 },
+  abs:       { mev: 4,  mavMin: 8,  mavMax: 12, mrv: 16 },
+  cardio:    { mev: 2,  mavMin: 3,  mavMax: 5,  mrv: 7  },
+};
+
+const BarFill: React.FC<{ pct: number; color: string }> = React.memo(({ pct, color }) => {
+  const styles = useThemeStyles(createStyles);
+  return <View style={[styles.fill, { backgroundColor: color, width: `${pct}%` }]} />;
+});
+
+export const MuscleAnatomyGraphic: React.FC<Props> = React.memo(({
   weeklySetsByMuscle,
+  rangeDays,
+  onRangeChange,
 }) => {
-  const getMuscleFill = (m: MuscleGroup) => {
-    const sets = weeklySetsByMuscle[m] || 0;
-    if (sets >= 10) return '#38BDF8';
-    if (sets >= 5) return 'rgba(56, 189, 248, 0.65)';
-    if (sets >= 1) return 'rgba(56, 189, 248, 0.32)';
-    return '#13223D';
+  const styles = useThemeStyles(createStyles);
+  const reduceMotion = useReduceMotion();
+  const activeThemeId = useThemeId();
+  const restMuscleHex = isLightTheme() ? '#D4D4D8' : activeThemeId === 'pure_black' ? '#242429' : '#1A2438';
+  const activeHeatColors = useMemo(() => [restMuscleHex, '#1D4ED8', '#0A84FF', '#38BDF8', COLORS.gold], [restMuscleHex, COLORS.gold]);
+  const activeLegendSteps = useMemo(() => [{ ...LEGEND_STEPS[0], color: restMuscleHex }, ...LEGEND_STEPS.slice(1)], [restMuscleHex]);
+  const [side, setSide] = useState<'front' | 'back'>('front');
+  const [showLegend, setShowLegend] = useState(false);
+  const [selectedMuscle, setSelectedMuscle] = useState<MuscleGroup | null>(null);
+  const sideAnim = useRef(new Animated.Value(1)).current;
+
+  useEffect(() => () => { sideAnim.stopAnimation(); }, [sideAnim]);
+
+  const handleChangeSide = (next: 'front' | 'back') => {
+    if (next === side) return;
+    setSide(next);
+    sideAnim.stopAnimation();
+    if (reduceMotion) {
+      sideAnim.setValue(1);
+      return;
+    }
+    sideAnim.setValue(0);
+    Animated.timing(sideAnim, {
+      toValue: 1,
+      duration: 180,
+      easing: Easing.out(Easing.cubic),
+      useNativeDriver: true,
+    }).start();
   };
 
-  const getMuscleStroke = (m: MuscleGroup) => {
+  const scale = rangeDays === 7 ? 1 : 4;
+  const targetSets = rangeDays === 7 ? 12 : 48;
+
+  const getIntensity = (m: MuscleGroup): 0 | 1 | 2 | 3 | 4 => {
     const sets = weeklySetsByMuscle[m] || 0;
-    return sets >= 1 ? '#60A5FA' : '#23385E';
+    if (sets <= 0) return 0;
+    if (sets >= 19 * scale) return 4;
+    if (sets >= 10 * scale) return 3;
+    if (sets >= 5 * scale) return 2;
+    return 1;
   };
 
-  const displayMuscles: MuscleGroup[] = [
-    'chest',
-    'back',
-    'shoulders',
-    'biceps',
-    'triceps',
-    'legs',
-    'abs',
-    'cardio',
-  ];
+  const bodyData = useMemo(() => {
+    const items: { slug: any; intensity: number }[] = BASE_BODY_SLUGS.map((slug) => ({
+      slug,
+      intensity: 1,
+    }));
+    MUSCLE_ROWS.forEach(({ key }) => {
+      const activeLevel = getIntensity(key);
+      const intensity = activeLevel > 0 ? activeLevel + 1 : 1;
+      for (const slug of GROUP_TO_SLUGS[key]) {
+        items.push({ slug, intensity });
+      }
+    });
+    return items;
+  }, [weeklySetsByMuscle, rangeDays]);
 
   return (
     <View style={styles.card}>
+
       <View style={styles.headerBlock}>
-        <Text style={styles.title}>АНАТОМИЧЕСКАЯ КАРТА НАГРУЗКИ (7 ДНЕЙ)</Text>
-        <Text style={styles.subtitle}>
-          Подсветка мышечных групп по выполненным рабочим подходам
-        </Text>
+        <View style={styles.titleRow}>
+          <View style={{ flex: 1 }}>
+            <Text style={styles.title}>Нагрузка по мышцам</Text>
+            <Text style={styles.subtitle}>
+              Рабочие подходы за неделю, в норме{' '}
+              {MUSCLE_ROWS.filter(({ key }) => {
+                const c = VOLUME_CORRIDORS[key];
+                const s = weeklySetsByMuscle[key] || 0;
+                return s >= c.mavMin * scale && s <= c.mavMax * scale;
+              }).length}/{MUSCLE_ROWS.length}
+            </Text>
+          </View>
+          <TouchableOpacity
+            style={[styles.infoBtn, showLegend && styles.infoBtnActive]}
+            onPress={() => setShowLegend((v) => !v)}
+            activeOpacity={0.75}
+            hitSlop={8}
+            accessibilityLabel="Обозначения уровней нагрузки"
+          >
+            <Text style={[styles.infoBtnText, showLegend && styles.infoBtnTextActive]} numberOfLines={1} adjustsFontSizeToFit minimumFontScale={0.84}>!</Text>
+          </TouchableOpacity>
+        </View>
+
+        {showLegend && (
+          <View style={styles.legendStrip}>
+            {activeLegendSteps.map((st) => (
+              <View key={st.label} style={styles.legendItem}>
+                <View style={[styles.legendDot, { backgroundColor: st.color }]} />
+                <Text style={styles.legendText}>{st.label}</Text>
+                <Text style={styles.legendRange}>{st.range}</Text>
+              </View>
+            ))}
+          </View>
+        )}
+
+        <View style={styles.controlsRow}>
+          <Segmented
+            value={rangeDays}
+            onChange={onRangeChange}
+            options={[
+              { value: 7, label: '7 дн' },
+              { value: 30, label: '30 дн' },
+            ]}
+          />
+          <Segmented
+            value={side}
+            onChange={handleChangeSide}
+            options={[
+              { value: 'front', label: 'Спереди' },
+              { value: 'back', label: 'Сзади' },
+            ]}
+          />
+        </View>
       </View>
 
       <View style={styles.bodyRow}>
-        <View style={styles.svgBox}>
-          <Svg width={132} height={196} viewBox="0 0 160 230">
-            <Defs>
-              <LinearGradient id="bgGlow" x1="0" y1="0" x2="0" y2="1">
-                <Stop offset="0%" stopColor="#0E1B34" />
-                <Stop offset="100%" stopColor="#060C18" />
-              </LinearGradient>
-            </Defs>
-            <Rect width="160" height="230" rx="14" fill="url(#bgGlow)" />
-
-            <G>
-              {/* Голова, шея и трапеции */}
-              <Path
-                d="M80 12 C71 12 66 19 66 28 C66 36 72 42 80 42 C88 42 94 36 94 28 C94 19 89 12 80 12 Z"
-                fill="#1B2E52"
-                stroke="#2B4470"
-                strokeWidth="1.2"
-              />
-              <Path
-                d="M73 43 L87 43 L98 52 L62 52 Z"
-                fill={getMuscleFill('back')}
-                stroke={getMuscleStroke('back')}
-                strokeWidth="1.2"
-              />
-
-              {/* Передние и средние пучки дельт (Shoulders) */}
-              <Path
-                d="M60 52 C44 53 34 62 32 76 C35 82 43 83 49 78 L56 58 Z"
-                fill={getMuscleFill('shoulders')}
-                stroke={getMuscleStroke('shoulders')}
-                strokeWidth="1.3"
-              />
-              <Path
-                d="M100 52 C116 53 126 62 128 76 C125 82 117 83 111 78 L104 58 Z"
-                fill={getMuscleFill('shoulders')}
-                stroke={getMuscleStroke('shoulders')}
-                strokeWidth="1.3"
-              />
-
-              {/* Пекторальные / Грудные (Chest) */}
-              <Path
-                d="M57 53 L79 53 L79 83 C69 85 58 82 52 75 Z"
-                fill={getMuscleFill('chest')}
-                stroke={getMuscleStroke('chest')}
-                strokeWidth="1.4"
-              />
-              <Path
-                d="M103 53 L81 53 L81 83 C91 85 102 82 108 75 Z"
-                fill={getMuscleFill('chest')}
-                stroke={getMuscleStroke('chest')}
-                strokeWidth="1.4"
-              />
-
-              {/* Широчайшие мышцы спины (Lats V-Taper) */}
-              <Path
-                d="M50 77 L58 84 L62 118 C53 108 48 93 50 77 Z"
-                fill={getMuscleFill('back')}
-                stroke={getMuscleStroke('back')}
-                strokeWidth="1.2"
-              />
-              <Path
-                d="M110 77 L102 84 L98 118 C107 108 112 93 110 77 Z"
-                fill={getMuscleFill('back')}
-                stroke={getMuscleStroke('back')}
-                strokeWidth="1.2"
-              />
-
-              {/* Бицепс и Трицепс + Предплечья */}
-              <Path
-                d="M32 79 C28 91 28 104 32 114 L44 112 C46 101 47 89 48 80 Z"
-                fill={getMuscleFill('biceps')}
-                stroke={getMuscleStroke('biceps')}
-                strokeWidth="1.3"
-              />
-              <Path
-                d="M128 79 C132 91 132 104 128 114 L116 112 C114 101 113 89 112 80 Z"
-                fill={getMuscleFill('triceps')}
-                stroke={getMuscleStroke('triceps')}
-                strokeWidth="1.3"
-              />
-              <Path
-                d="M31 116 L42 114 L38 142 L28 139 Z"
-                fill="#192B4D"
-                stroke="#294270"
-                strokeWidth="1"
-              />
-              <Path
-                d="M129 116 L118 114 L122 142 L132 139 Z"
-                fill="#192B4D"
-                stroke="#294270"
-                strokeWidth="1"
-              />
-
-              {/* Прямая и косые мышцы живота (Abs) */}
-              <Path
-                d="M64 86 L78 86 L78 98 L64 98 Z M82 86 L96 86 L96 98 L82 98 Z M64 101 L78 101 L78 113 L64 113 Z M82 101 L96 101 L96 113 L82 113 Z M66 116 L78 116 L78 128 L66 128 Z M82 116 L94 116 L94 128 L82 128 Z"
-                fill={getMuscleFill('abs')}
-                stroke={getMuscleStroke('abs')}
-                strokeWidth="1.1"
-              />
-
-              {/* Квадрицепсы и Приводящие мышцы бедра (Legs) */}
-              <Path
-                d="M58 133 L78 133 L75 184 C65 186 57 180 55 166 Z"
-                fill={getMuscleFill('legs')}
-                stroke={getMuscleStroke('legs')}
-                strokeWidth="1.4"
-              />
-              <Path
-                d="M102 133 L82 133 L85 184 C95 186 103 180 105 166 Z"
-                fill={getMuscleFill('legs')}
-                stroke={getMuscleStroke('legs')}
-                strokeWidth="1.4"
-              />
-
-              {/* Голени */}
-              <Path
-                d="M57 188 L73 188 L70 220 L59 220 Z M87 188 L103 188 L101 220 L90 220 Z"
-                fill="#192B4D"
-                stroke="#294270"
-                strokeWidth="1"
-              />
-            </G>
-          </Svg>
-        </View>
+        <Animated.View
+          style={[
+            styles.svgBox,
+            {
+              opacity: sideAnim.interpolate({ inputRange: [0, 1], outputRange: [0.6, 1] }),
+              transform: [{ scale: sideAnim.interpolate({ inputRange: [0, 1], outputRange: [0.96, 1] }) }],
+            },
+          ]}
+        >
+          <Body
+            data={bodyData}
+            gender="male"
+            side={side}
+            scale={0.58}
+            colors={activeHeatColors}
+            border="#27354C"
+            defaultFill="#151E2E"
+            defaultStroke="#27354C"
+            defaultStrokeWidth={0.6}
+            onBodyPartPress={(part: any) => {
+              const mapped = part?.slug ? SLUG_TO_GROUP[String(part.slug)] : undefined;
+              if (mapped) {
+                setSelectedMuscle((cur) => (cur === mapped ? null : mapped));
+              }
+            }}
+          />
+        </Animated.View>
 
         <View style={styles.barsCol}>
-          {displayMuscles.map((mKey) => {
-            const count = weeklySetsByMuscle[mKey] || 0;
-            const target = mKey === 'cardio' ? 3 : 12;
-            const pct = Math.min(100, Math.round((count / target) * 100));
+          {MUSCLE_ROWS.map(({ key, label }) => {
+            const sets = weeklySetsByMuscle[key] || 0;
+            const c = VOLUME_CORRIDORS[key];
+            const mavMax = c.mavMax * scale;
+            const mrv = c.mrv * scale;
+            const mavMin = c.mavMin * scale;
+            const lv = getIntensity(key);
+            const pct = Math.min(100, Math.round((sets / mrv) * 100));
+            const mavMinPct = Math.round((mavMin / mrv) * 100);
+            const mavMaxPct = Math.round((mavMax / mrv) * 100);
+            const color =
+              sets === 0
+                ? '#2E3B52'
+                : sets > mrv
+                ? '#EF4444'
+                : sets >= mavMin
+                ? '#10B981'
+                : HEAT_COLORS[Math.max(0, lv - 1)];
+            const isSelected = selectedMuscle === key;
+
             return (
-              <View key={mKey} style={styles.muscleRow}>
-                <Text style={styles.muscleLabel} numberOfLines={1}>
-                  {MUSCLE_LABELS[mKey]}
+              <TouchableOpacity
+                key={key}
+                style={[styles.muscleRow, isSelected && styles.muscleRowSelected]}
+                onPress={() => setSelectedMuscle((cur) => (cur === key ? null : key))}
+                activeOpacity={0.8}
+              >
+                <Text style={[styles.muscleLabel, isSelected && { color: COLORS.neon }]} numberOfLines={1}>
+                  {label}
                 </Text>
                 <View style={styles.track}>
                   <View
+                    pointerEvents="none"
                     style={[
-                      styles.fill,
-                      {
-                        width: `${pct}%`,
-                        backgroundColor:
-                          count >= target
-                            ? COLORS.success
-                            : count >= 4
-                            ? COLORS.neon
-                            : COLORS.cyan,
-                      },
+                      styles.optimalZoneBand,
+                      { left: `${mavMinPct}%`, width: `${Math.max(8, mavMaxPct - mavMinPct)}%` },
                     ]}
                   />
+                  <BarFill pct={pct} color={color} />
                 </View>
-                <Text style={styles.setsCount}>{count}</Text>
-              </View>
+                <Text style={[styles.setsCount, { color: sets === 0 ? COLORS.textMuted : color }]}>
+                  {sets}
+                  <Text style={styles.setsTarget}>/{mavMax}</Text>
+                </Text>
+              </TouchableOpacity>
             );
           })}
         </View>
       </View>
+
+      {selectedMuscle && (() => {
+        const c = VOLUME_CORRIDORS[selectedMuscle];
+        const sets = weeklySetsByMuscle[selectedMuscle] || 0;
+        const mev = c.mev * scale;
+        const mavMin = c.mavMin * scale;
+        const mavMax = c.mavMax * scale;
+        const mrv = c.mrv * scale;
+        const rowMeta = MUSCLE_ROWS.find((r) => r.key === selectedMuscle);
+        const statusText =
+          sets === 0
+            ? 'Нет подходов'
+            : sets < mev
+            ? 'Мало для роста'
+            : sets < mavMin
+            ? 'Поддержка'
+            : sets <= mavMax
+            ? 'Оптимум роста'
+            : sets <= mrv
+            ? 'Высокий объём'
+            : 'Риск перетрена';
+        const statusColor =
+          sets === 0 || sets < mev
+            ? '#94A3B8'
+            : sets < mavMin
+            ? COLORS.cyan
+            : sets <= mavMax
+            ? '#10B981'
+            : sets <= mrv
+            ? COLORS.gold
+            : '#EF4444';
+        const advice =
+          sets < mavMin
+            ? `Добавь +${Math.max(1, mavMin - sets)}–${Math.max(2, mavMax - sets)} рабочих сет. для оптимального роста.`
+            : sets <= mavMax
+            ? 'Оптимальный объём для роста мышц — держи его и постепенно расти веса.'
+            : sets <= mrv
+            ? 'Близко к пределу восстановления — следи за запасом повторений и сном.'
+            : 'Выше предела восстановления — убери 3–4 подхода или сделай лёгкую неделю.';
+        return (
+          <View style={styles.corridorDetailBox}>
+            <View style={styles.corridorDetailTop}>
+              <Text style={styles.corridorDetailTitle}>
+                {rowMeta?.label || selectedMuscle}: {sets} сет.
+              </Text>
+              <View style={[styles.corridorStatusPill, { backgroundColor: `${statusColor}20`, borderColor: `${statusColor}55` }]}>
+                <Text style={[styles.corridorStatusText, { color: statusColor }]}>{statusText}</Text>
+              </View>
+            </View>
+            <Text style={styles.corridorMeta}>
+              Мин. {mev}, оптимум {mavMin}–{mavMax}, предел {mrv} подх./нед
+            </Text>
+            <Text style={styles.corridorAdvice}>{advice}</Text>
+          </View>
+        );
+      })()}
     </View>
   );
-};
+});
 
-const styles = StyleSheet.create({
+const createStyles = () => StyleSheet.create({
   card: {
     backgroundColor: COLORS.bgCard,
-    borderWidth: 1,
-    borderColor: COLORS.border,
-    borderRadius: 16,
-    padding: 13,
-    marginBottom: 14,
+    borderRadius: 18,
+    borderWidth: StyleSheet.hairlineWidth,
+    borderColor: COLORS.borderStrong,
+    padding: 14,
+    marginBottom: 12,
+    overflow: 'hidden',
   },
   headerBlock: {
-    marginBottom: 10,
+    gap: 10,
+    marginBottom: 12,
+  },
+  titleRow: {
+    flexDirection: 'row',
+    alignItems: 'center',
+    justifyContent: 'space-between',
+    gap: 10,
   },
   title: {
     color: COLORS.textPrimary,
-    fontSize: 11,
-    fontWeight: '900',
-    letterSpacing: 0.5,
+    fontSize: 15,
+    fontWeight: '700',
+    letterSpacing: -0.2,
   },
   subtitle: {
-    color: COLORS.textSecondary,
-    fontSize: 10,
+    color: COLORS.textMuted,
+    fontSize: 11.5,
     marginTop: 2,
+  },
+  infoBtn: {
+    width: 28,
+    height: 28,
+    borderRadius: 999,
+    borderWidth: StyleSheet.hairlineWidth,
+    borderColor: 'rgba(148, 163, 184, 0.30)',
+    backgroundColor: COLORS.bgElevated,
+    alignItems: 'center',
+    justifyContent: 'center',
+  },
+  infoBtnActive: {
+    borderColor: COLORS.border,
+    backgroundColor: 'rgba(10, 132, 255, 0.16)',
+  },
+  infoBtnText: {
+    color: COLORS.textSecondary,
+    fontSize: 13,
+    fontWeight: '700',
+  },
+  infoBtnTextActive: {
+    color: COLORS.neon,
+  },
+  legendStrip: {
+    flexDirection: 'row',
+    justifyContent: 'space-between',
+    backgroundColor: COLORS.bgInput,
+    borderRadius: 12,
+    borderWidth: StyleSheet.hairlineWidth,
+    borderColor: 'rgba(148, 163, 184, 0.16)',
+    paddingHorizontal: 8,
+    paddingVertical: 7,
+    gap: 4,
+  },
+  legendItem: {
+    alignItems: 'center',
+    gap: 2,
+    flex: 1,
+  },
+  legendDot: {
+    width: 8,
+    height: 8,
+    borderRadius: 4,
+  },
+  legendText: {
+    color: COLORS.textPrimary,
+    fontSize: 10,
+    fontWeight: '600',
+  },
+  legendRange: {
+    color: COLORS.textSecondary,
+    fontSize: 10.5,
+    fontFamily: FONTS.mono,
+  },
+  controlsRow: {
+    flexDirection: 'row',
+    justifyContent: 'space-between',
+    gap: 8,
+  },
+  segment: {
+    flex: 1,
+    flexDirection: 'row',
+    backgroundColor: COLORS.bgInput,
+    borderWidth: StyleSheet.hairlineWidth,
+    borderColor: 'rgba(148, 163, 184, 0.16)',
+    borderRadius: 11,
+    padding: 2,
+    height: 34,
+  },
+  segmentThumb: {
+    position: 'absolute',
+    left: 2,
+    top: 2,
+    bottom: 2,
+    borderRadius: 9,
+    backgroundColor: COLORS.neon,
+  },
+  segmentItem: {
+    flex: 1,
+    alignItems: 'center',
+    justifyContent: 'center',
+    borderRadius: 9,
+  },
+  segmentText: {
+    color: COLORS.textSecondary,
+    fontSize: 12,
+    fontWeight: '600',
+  },
+  segmentTextActive: {
+    color: COLORS.onAccent,
+    fontWeight: '700',
   },
   bodyRow: {
     flexDirection: 'row',
     alignItems: 'center',
-    gap: 12,
+    gap: 10,
   },
   svgBox: {
-    borderRadius: 14,
+    width: 124,
+    minHeight: 256,
+    backgroundColor: COLORS.bgInput,
+    borderRadius: 15,
+    borderWidth: StyleSheet.hairlineWidth,
+    borderColor: 'rgba(148, 163, 184, 0.16)',
+    alignItems: 'center',
+    justifyContent: 'center',
     overflow: 'hidden',
-    borderWidth: 1,
-    borderColor: COLORS.borderSubtle,
+    paddingVertical: 4,
   },
   barsCol: {
     flex: 1,
-    gap: 7,
+    backgroundColor: COLORS.bgInput,
+    borderRadius: 15,
+    borderWidth: StyleSheet.hairlineWidth,
+    borderColor: 'rgba(148, 163, 184, 0.14)',
+    paddingHorizontal: 8,
+    paddingVertical: 10,
+    gap: 9,
   },
   muscleRow: {
     flexDirection: 'row',
     alignItems: 'center',
     gap: 6,
+    paddingVertical: 3,
+    paddingHorizontal: 2,
+    borderRadius: 8,
+  },
+  muscleRowSelected: {
+    backgroundColor: 'rgba(10, 132, 255, 0.12)',
   },
   muscleLabel: {
-    width: 54,
+    width: 76,
     color: COLORS.textPrimary,
-    fontSize: 10,
-    fontWeight: '700',
+    fontSize: 12,
+    fontWeight: '600',
   },
   track: {
     flex: 1,
     height: 6,
-    backgroundColor: COLORS.bgInput,
-    borderRadius: 3,
+    backgroundColor: 'rgba(138, 175, 235, 0.10)',
+    borderRadius: 8,
     overflow: 'hidden',
   },
   fill: {
     height: 6,
-    borderRadius: 3,
+    borderRadius: 8,
+  },
+  optimalZoneBand: {
+    position: 'absolute',
+    top: 0,
+    bottom: 0,
+    backgroundColor: 'rgba(16, 185, 129, 0.18)',
+    borderLeftWidth: StyleSheet.hairlineWidth,
+    borderRightWidth: StyleSheet.hairlineWidth,
+    borderColor: 'rgba(16, 185, 129, 0.45)',
+  },
+  setsTarget: {
+    color: COLORS.textMuted,
+    fontSize: 10.5,
+    fontWeight: '600',
+  },
+  corridorDetailBox: {
+    marginTop: 12,
+    backgroundColor: COLORS.bgCard,
+    borderRadius: 13,
+    borderWidth: 1,
+    borderColor: COLORS.borderSubtle,
+    padding: 11,
+    gap: 4,
+  },
+  corridorDetailTop: {
+    flexDirection: 'row',
+    alignItems: 'center',
+    justifyContent: 'space-between',
+    gap: 8,
+  },
+  corridorDetailTitle: {
+    color: COLORS.textPrimary,
+    fontSize: 12.5,
+    fontWeight: '600',
+  },
+  corridorStatusPill: {
+    paddingHorizontal: 8,
+    paddingVertical: 2.5,
+    borderRadius: 999,
+    borderWidth: 1,
+  },
+  corridorStatusText: {
+    fontSize: 10,
+    fontWeight: '600',
+  },
+  corridorMeta: {
+    color: COLORS.gold,
+    fontSize: 10.5,
+    fontWeight: '600',
+  },
+  corridorAdvice: {
+    color: COLORS.textSecondary,
+    fontSize: 11,
+    lineHeight: 15,
   },
   setsCount: {
-    width: 22,
+    width: 32,
     textAlign: 'right',
-    color: COLORS.neon,
-    fontSize: 10,
-    fontWeight: '800',
+    fontSize: 12.5,
+    fontWeight: '600',
     fontFamily: FONTS.mono,
   },
 });

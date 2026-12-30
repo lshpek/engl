@@ -3,3 +3,6 @@
 declare module 'expo-sharing';
 declare module 'expo-document-picker';
 declare module 'expo-notifications';
+declare module 'expo-image-picker';
+declare module 'expo-clipboard';
+declare module 'expo-keep-awake';

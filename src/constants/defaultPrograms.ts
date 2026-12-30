@@ -70,52 +70,52 @@ export const CARDIO_FINISHER_TEMPLATE = {
 export const DEFAULT_PROGRAMS: ProgramTemplate[] = [
   {
     id: 'prog_3day_split',
-    name: 'Программа 1: 3-дневный Сплит (Пн / Ср / Пт)',
-    description: 'Трёхдневный силовой сплит с акцентом на верх тела. Кардио после тренировки — по желанию.',
+    name: '3-дневный Сплит (Верх / Дельты / Руки)',
+    description: 'Тяжёлый верх, 3D-дельты, толщина спины и памп рук (RIR 0–2). Кардио и добивка — по желанию.',
     isDefault: true,
     days: [
       {
         id: 'p1_day1',
-        title: 'Понедельник: жим и вертикальная тяга',
-        subtitle: 'Базовый жим под углом + широчайшие; кардио опционально',
+        title: 'Тренировка 1 — Тяжёлый верх + Ширина (Плечи / Спина)',
+        subtitle: 'Базовый наклонный жим, подтягивания с весом, средняя дельта и руки',
         exercises: [
-          { id: 'p1_d1_e1', name: 'Жим гантелей на наклонной скамье 30°', muscleGroup: 'chest', targetSets: 4, targetReps: '5-8', restSeconds: 180, defaultWeight: '30', defaultReps: '8', weightLabel: 'КГ / ГАНТЕЛЬ' },
-          { id: 'p1_d1_e2', name: 'Подтягивания (с собственным весом)', muscleGroup: 'back', targetSets: 4, targetReps: '8-12', restSeconds: 180, defaultWeight: '0', defaultReps: '12', baselineReps: '20', weightLabel: 'ДОП. КГ', usesBodyweight: true, notes: 'Обычные подтягивания: сейчас около 20 повторений за подход. В рабочих подходах начинай с диапазона 8–12; дополнительный вес пока 0 кг.' },
-          { id: 'p1_d1_e3', name: 'Т-тяга с упором в грудь', muscleGroup: 'back', targetSets: 3, targetReps: '8-10', restSeconds: 120, defaultWeight: '35', defaultReps: '8', weightLabel: 'КГ / РУКА', notes: 'Стартовый показатель: 35 кг на руку.' },
-          { id: 'p1_d1_e4', name: 'Боковые подъёмы с гантелями стоя', muscleGroup: 'shoulders', targetSets: 4, targetReps: '10-15', restSeconds: 90, defaultWeight: '10', defaultReps: '15', weightLabel: 'КГ / ГАНТЕЛЬ' },
-          { id: 'p1_d1_e5', name: 'Сгибания с EZ-грифом стоя', muscleGroup: 'biceps', targetSets: 3, targetReps: '6-10', restSeconds: 120, defaultWeight: '40', defaultReps: '6' },
-          { id: 'p1_d1_e6', name: 'Разгибания из-за головы на блоке (канат)', muscleGroup: 'triceps', targetSets: 3, targetReps: '8-12', restSeconds: 90, defaultWeight: '40', defaultReps: '7' },
-          { id: 'p1_d1_e7', name: 'Скручивания в тренажёре сидя с весом', muscleGroup: 'abs', targetSets: 3, targetReps: '8-12', restSeconds: 90 },
+          { id: 'p1_d1_e1', name: 'Жим гантелей на наклонной 30°', muscleGroup: 'chest', targetSets: 3, targetReps: '6-8', restSeconds: 165, defaultWeight: '32', defaultReps: '7', weightLabel: 'КГ / ГАНТЕЛЬ', notes: 'Рабочий: 32 кг × 7 · цель 8 повт. → шаг к 34 кг · RIR 1–2' },
+          { id: 'p1_d1_e2', name: 'Подтягивания с весом', muscleGroup: 'back', targetSets: 3, targetReps: '6-8', restSeconds: 165, defaultWeight: '15', defaultReps: '8', weightLabel: 'ДОП. КГ', usesBodyweight: true, notes: 'Рабочий: +15 кг × 8 · готов к +17.5 кг · RIR 1–2' },
+          { id: 'p1_d1_e3', name: 'Махи гантелями в стороны сидя', muscleGroup: 'shoulders', targetSets: 4, targetReps: '12-15', restSeconds: 90, defaultWeight: '10', defaultReps: '14', weightLabel: 'КГ / ГАНТЕЛЬ', notes: 'Подконтрольно 10 кг × 14 · без раскачки · RIR 0–1' },
+          { id: 'p1_d1_e4', name: 'Рычажная тяга Хаммер к животу', muscleGroup: 'back', targetSets: 3, targetReps: '8-10', restSeconds: 120, defaultWeight: '35', defaultReps: '10', weightLabel: 'КГ / РУКА', notes: '35 кг/рука × 10 · используй лямки, чтобы мозоли не резали подходы · RIR 1–2' },
+          { id: 'p1_d1_e5', name: 'Подъём EZ-грифа на бицепс стоя', muscleGroup: 'biceps', targetSets: 2, targetReps: '6-8', restSeconds: 120, defaultWeight: '40', defaultReps: '6', notes: 'Рабочий: 40 кг × 6 · добираем до 8 чистых повт. · RIR 0–1' },
+          { id: 'p1_d1_e6', name: 'Разгибания из-за головы (блок/канат)', muscleGroup: 'triceps', targetSets: 3, targetReps: '8-12', restSeconds: 90, defaultWeight: '40', defaultReps: '8', notes: 'Рабочий: 40 кг × 8 · полное растяжение длинной головки · RIR 0–1' },
+          { id: 'p1_d1_e7', name: 'Скручивания в тренажёре сидя', muscleGroup: 'abs', targetSets: 3, targetReps: '10-15', restSeconds: 90, defaultWeight: '35', defaultReps: '12', notes: 'Ориентир старта ~35 кг · скручивай грудной отдел к тазу · RIR 0–1' },
           { id: 'p1_d1_cardio', ...CARDIO_FINISHER_TEMPLATE },
         ],
       },
       {
         id: 'p1_day2',
-        title: 'Среда: тяга и жим над головой',
-        subtitle: 'Толщина спины, дельты и руки; кардио опционально',
+        title: 'Тренировка 2 — Толщина спины + 3D-Дельты + Руки',
+        subtitle: 'Т-тяга, брусья с весом, задняя/средняя дельта и изоляция рук',
         exercises: [
-          { id: 'p1_d2_e1', name: 'Тяга штанги в наклоне (или Т-тяга с упором)', muscleGroup: 'back', targetSets: 4, targetReps: '5-8', restSeconds: 180, defaultWeight: '35', defaultReps: '8', weightLabel: 'КГ / РУКА', notes: 'Стартовый показатель указан как 35 кг на руку. При необходимости уточни вариант тяги.' },
-          { id: 'p1_d2_e2', name: 'Жим сидя с гантелями', muscleGroup: 'shoulders', targetSets: 4, targetReps: '5-8', restSeconds: 180, defaultWeight: '22', defaultReps: '8', weightLabel: 'КГ / ГАНТЕЛЬ' },
-          { id: 'p1_d2_e3', name: 'Тяга верхнего блока нейтральным хватом', muscleGroup: 'back', targetSets: 3, targetReps: '8-12', restSeconds: 120, defaultWeight: '60', defaultReps: '10' },
-          { id: 'p1_d2_e4', name: 'Боковые подъёмы на блоке (одной рукой)', muscleGroup: 'shoulders', targetSets: 4, targetReps: '12-15', restSeconds: 75, defaultWeight: '10', defaultReps: '15', weightLabel: 'КГ / РУКА' },
-          { id: 'p1_d2_e5', name: 'Сгибания на наклонной скамье с гантелями', muscleGroup: 'biceps', targetSets: 3, targetReps: '8-12', restSeconds: 90 },
-          { id: 'p1_d2_e6', name: 'Разгибания на блоке книзу', muscleGroup: 'triceps', targetSets: 3, targetReps: '8-12', restSeconds: 90, defaultWeight: '70', defaultReps: '10' },
-          { id: 'p1_d2_e7', name: 'Подъём ног в висе', muscleGroup: 'abs', targetSets: 3, targetReps: '8-15', restSeconds: 90 },
+          { id: 'p1_d2_e1', name: 'Т-тяга стоя в наклоне', muscleGroup: 'back', targetSets: 3, targetReps: '8-12', restSeconds: 165, defaultWeight: '40', defaultReps: '11', notes: 'Рабочий: 40 кг × 10–12 · на 12 повт. переходи на 45 кг · RIR 1–2' },
+          { id: 'p1_d2_e2', name: 'Махи в нижнем блоке (одной рукой)', muscleGroup: 'shoulders', targetSets: 4, targetReps: '10-13', restSeconds: 90, defaultWeight: '10', defaultReps: '12', notes: 'Подконтрольно 10 кг × 12 · не гони 15 повт. с читингом · RIR 0–1' },
+          { id: 'p1_d2_e3', name: 'Брусья с весом', muscleGroup: 'chest', targetSets: 3, targetReps: '6-8', restSeconds: 165, defaultWeight: '20', defaultReps: '8', weightLabel: 'ДОП. КГ', usesBodyweight: true, notes: 'Рабочий: +20 кг × 8 · готов к шагу +22.5 кг · RIR 1–2' },
+          { id: 'p1_d2_e4', name: 'Тяга верхнего блока нейтральным', muscleGroup: 'back', targetSets: 3, targetReps: '10-12', restSeconds: 120, defaultWeight: '60', defaultReps: '12', notes: 'Рабочий: 60 кг × 12 · готов к шагу на 65 кг · RIR 1' },
+          { id: 'p1_d2_e5', name: 'Сгибания гантелей на наклонной 60°', muscleGroup: 'biceps', targetSets: 3, targetReps: '8-12', restSeconds: 90, defaultWeight: '14', defaultReps: '8', weightLabel: 'КГ / ГАНТЕЛЬ', notes: 'Рабочий: 14 кг × 8 · локти фиксированы за корпусом · RIR 0–1' },
+          { id: 'p1_d2_e6', name: 'Разгибания из-за головы (блок/канат)', muscleGroup: 'triceps', targetSets: 2, targetReps: '8-12', restSeconds: 90, defaultWeight: '40', defaultReps: '8', notes: 'Рабочий: 40 кг × 8 · RIR 0–1 · Отдых 1,5 мин' },
+          { id: 'p1_d2_e7', name: 'Обратная бабочка (задняя дельта)', muscleGroup: 'shoulders', targetSets: 4, targetReps: '10-14', restSeconds: 90, defaultWeight: '45', defaultReps: '10', notes: 'Рабочий: 45 кг × 10 · разводи локтями в стороны, не своди лопатки · RIR 0–1' },
           { id: 'p1_d2_cardio', ...CARDIO_FINISHER_TEMPLATE },
         ],
       },
       {
         id: 'p1_day3',
-        title: 'Пятница: объёмный день',
-        subtitle: 'Объёмная тренировка на гипертрофию; кардио опционально',
+        title: 'Тренировка 3 — Верх груди + Ширина дельт + Памп рук',
+        subtitle: 'Наклонный жим, бабочка, Хаммер, молотки и пампинг трицепса',
         exercises: [
-          { id: 'p1_d3_e1', name: 'Жим гантелей на наклонной скамье 30°', muscleGroup: 'chest', targetSets: 4, targetReps: '8-12', restSeconds: 120, defaultWeight: '30', defaultReps: '8', weightLabel: 'КГ / ГАНТЕЛЬ' },
-          { id: 'p1_d3_e2', name: 'Отжимания на брусьях (с собственным весом)', muscleGroup: 'chest', targetSets: 3, targetReps: '10-15', restSeconds: 120, defaultWeight: '0', defaultReps: '12', baselineReps: '25', weightLabel: 'ДОП. КГ', usesBodyweight: true, notes: 'Около 25 повторений без дополнительного веса. В рабочих подходах начинай с диапазона 10–15; дополнительный вес пока 0 кг.' },
-          { id: 'p1_d3_e3', name: 'Тяга в тренажёре с упором в грудь', muscleGroup: 'back', targetSets: 4, targetReps: '8-12', restSeconds: 120, defaultWeight: '35', defaultReps: '8', weightLabel: 'КГ / РУКА', notes: 'Стартовый показатель: 35 кг на каждую руку.' },
-          { id: 'p1_d3_e4', name: 'Разведение на заднюю дельту в тренажёре', muscleGroup: 'shoulders', targetSets: 4, targetReps: '12-20', restSeconds: 90, defaultWeight: '45', defaultReps: '10' },
-          { id: 'p1_d3_e5', name: 'Боковые подъёмы с гантелями стоя', muscleGroup: 'shoulders', targetSets: 3, targetReps: '12-20', restSeconds: 60, defaultWeight: '10', defaultReps: '15', weightLabel: 'КГ / ГАНТЕЛЬ' },
-          { id: 'p1_d3_e6', name: 'Молотковые сгибания с гантелями', muscleGroup: 'biceps', targetSets: 4, targetReps: '8-12', restSeconds: 90, defaultWeight: '18', defaultReps: '8', weightLabel: 'КГ / ГАНТЕЛЬ' },
-          { id: 'p1_d3_e7', name: 'Скручивания в тренажёре сидя с весом', muscleGroup: 'abs', targetSets: 3, targetReps: '8-12', restSeconds: 90 },
+          { id: 'p1_d3_e1', name: 'Жим гантелей на наклонной 30°', muscleGroup: 'chest', targetSets: 3, targetReps: '10-12', restSeconds: 135, defaultWeight: '30', defaultReps: '12', weightLabel: 'КГ / ГАНТЕЛЬ', notes: 'Рабочий: 30 кг × 12 · отличный запас, можно пробовать 32 кг на 10 · RIR 1–2' },
+          { id: 'p1_d3_e2', name: 'Махи в нижнем блоке (одной рукой)', muscleGroup: 'shoulders', targetSets: 4, targetReps: '10-13', restSeconds: 90, defaultWeight: '10', defaultReps: '12', notes: 'Подконтрольно 10 кг × 12 · плавная негативная фаза · RIR 0–1' },
+          { id: 'p1_d3_e3', name: 'Бабочка (Pec Deck) / кроссовер снизу', muscleGroup: 'chest', targetSets: 3, targetReps: '10-14', restSeconds: 90, defaultWeight: '55', defaultReps: '12', notes: 'Ориентир под твой жим: 50–55 кг × 12 с паузой в пике · RIR 0–1' },
+          { id: 'p1_d3_e4', name: 'Рычажная тяга Хаммер к животу', muscleGroup: 'back', targetSets: 3, targetReps: '10-12', restSeconds: 120, defaultWeight: '32.5', defaultReps: '11', weightLabel: 'КГ / РУКА', notes: '32.5–35 кг/рука · обязательно с лямками для чистого контроля спины · RIR 1' },
+          { id: 'p1_d3_e5', name: 'Молотковые сгибания с гантелями', muscleGroup: 'biceps', targetSets: 3, targetReps: '8-10', restSeconds: 90, defaultWeight: '18', defaultReps: '10', weightLabel: 'КГ / ГАНТЕЛЬ', notes: 'Рабочий: 18 кг × 10 · готов к шагу на 20 кг × 8 · RIR 0–1' },
+          { id: 'p1_d3_e6', name: 'Разгибания на блоке книзу (канат)', muscleGroup: 'triceps', targetSets: 3, targetReps: '10-14', restSeconds: 90, defaultWeight: '55', defaultReps: '10', notes: 'Рабочий: 55 кг × 10 · разводи концы каната внизу · RIR 0–1' },
+          { id: 'p1_d3_e7', name: 'Скручивания в тренажёре сидя', muscleGroup: 'abs', targetSets: 3, targetReps: '10-15', restSeconds: 90, defaultWeight: '35', defaultReps: '12', notes: 'Ориентир старта ~35 кг · подконтрольные повторы · RIR 0–1' },
           { id: 'p1_d3_cardio', ...CARDIO_FINISHER_TEMPLATE },
         ],
       },
@@ -156,4 +156,45 @@ export const DEFAULT_PROGRAMS: ProgramTemplate[] = [
       },
     ],
   },
+];
+
+export interface PostWorkoutMemoDay {
+  id: string;
+  label: string;
+  items: { name: string; volume: string }[];
+}
+
+export const POST_WORKOUT_MEMO_DAYS: PostWorkoutMemoDay[] = [
+  {
+    id: 'memo_day1',
+    label: 'День 1',
+    items: [
+      { name: 'Прыжки в длину с места', volume: '4 × 3–4' },
+      { name: 'Выкаты с роликом', volume: '3 × 8–10' },
+      { name: 'Бой с тенью (скорость/ноги)', volume: '2–3 × 2 мин' },
+    ],
+  },
+  {
+    id: 'memo_day2',
+    label: 'День 2',
+    items: [
+      { name: 'Выпрыгивания из разножки', volume: '3 × 4–5 / нога' },
+      { name: '«Дворники» на турнике', volume: '3 × 6–8 / стор.' },
+      { name: 'Мешок (резкие серии)', volume: '2–3 × 2 мин' },
+    ],
+  },
+  {
+    id: 'memo_day3',
+    label: 'День 3',
+    items: [
+      { name: 'Взрывные махи гирей (16–22 кг)', volume: '3 × 10' },
+      { name: '«Чемодан» (гантель 28–32 кг)', volume: '3 × 30 сек / рука' },
+      { name: 'Бой с тенью + спровлы', volume: '2–3 × 2 мин' },
+    ],
+  },
+];
+
+export const POST_WORKOUT_MEMO_REST = [
+  'Ноги и кор: 60–90 сек (пауза между прыжками 2–3 сек)',
+  'Раунды: 1 мин',
 ];

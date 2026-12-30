@@ -1,11 +1,13 @@
-export type GoalType = 'mass' | 'strength' | 'recomp' | 'cut';
+export type GoalType = 'mass' | 'strength' | 'recomp' | 'maintenance' | 'cut';
 export type GenderType = 'male' | 'female';
 export type SetStatus = 'W' | 'normal' | 'F' | 'drop';
 export type MuscleGroup = 'chest' | 'back' | 'shoulders' | 'biceps' | 'triceps' | 'legs' | 'abs' | 'cardio';
+export type JointFlagKey = 'shoulder' | 'elbow' | 'wrist' | 'lower_back' | 'knee';
 
 export interface BodyWeightEntry {
   date: string;
   weight: number;
+  loggedAt?: string;
   phase?: string;
 }
 
@@ -28,6 +30,9 @@ export interface ProgressPhotoEntry {
   weight: number;
   note: string;
   dataUri: string;
+  fileUri?: string;
+  poseId?: string;
+  poseLabel?: string;
 }
 
 export interface FoodCatalogItem {
@@ -51,6 +56,7 @@ export interface FoodCatalogItem {
 }
 
 export type MealType = 'breakfast' | 'lunch' | 'dinner' | 'snack';
+export type BrandIconId = 'av1' | 'av2' | 'av3' | 'av4' | 'av5' | 'av6' | 'olymp' | 'shield' | 'bolt' | 'crown' | 'flame' | 'dumbbell';
 
 
 export interface LoggedFoodEntry {
@@ -84,6 +90,11 @@ export interface UserPreferences {
   autoStartRestTimer: boolean;
   soundEnabled: boolean;
   workoutRemindersEnabled?: boolean;
+  sleepCheckinEnabled?: boolean;
+  nutritionCheckinEnabled?: boolean;
+  weeklyCheckinEnabled?: boolean;
+  /** Плавающий помощник «Хирон» в правом нижнем углу. */
+  chuggerEnabled?: boolean;
 }
 
 export interface UserProfile {
@@ -91,6 +102,8 @@ export interface UserProfile {
   name: string;
   email: string;
   avatarColor: string;
+  brandIconId?: BrandIconId;
+  avatarUri?: string;
   gender: GenderType;
   age: number;
   weight: number;
@@ -100,10 +113,13 @@ export interface UserProfile {
   measurementsHistory?: BodyMeasurementsEntry[];
   progressPhotos?: ProgressPhotoEntry[];
   foodLogs?: LoggedFoodEntry[];
+  waterLogs?: Record<string, number>;
   customFoods?: FoodCatalogItem[];
   pinnedExerciseNotes?: Record<string, string>;
   preferences?: UserPreferences;
   cardioEnabled?: boolean;
+  calorieOffset?: number;
+  jointFlags?: JointFlagKey[];
   createdAt: string;
 }
 
@@ -188,6 +204,7 @@ export interface ActiveWorkoutDraft {
   dayId: string;
   dayTitle: string;
   startedAt: string;
+  updatedAt?: string;
   elapsedSeconds: number;
   exercises: PerformedExercise[];
 }
@@ -200,6 +217,14 @@ export interface GoogleAccountSession {
   signedInAt: string;
 }
 
+export interface WallpaperConfig {
+  uri: string | null;
+  opacity: number;
+  dimOpacity: number;
+  blurRadius: number;
+  cardOpacity: number;
+}
+
 export interface AppDatabase {
   googleAccount: GoogleAccountSession | null;
   activeProfileId: string | null;
@@ -208,4 +233,7 @@ export interface AppDatabase {
   sessions: WorkoutSessionLog[];
   activeDraft?: ActiveWorkoutDraft | null;
   personalizationVersion?: number;
+  selectedTheme?: string;
+  oledBlack?: boolean;
+  wallpaper?: WallpaperConfig | null;
 }

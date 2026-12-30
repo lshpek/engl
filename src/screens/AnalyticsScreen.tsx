@@ -1,751 +1,996 @@
-import React, { useState } from 'react';
+import React, { useRef, useEffect, useMemo, useState } from 'react';
 import {
   View,
   Text,
   StyleSheet,
+  ActivityIndicator,
   ScrollView,
   TouchableOpacity,
+  TextInput,
+  Platform,
+  Animated,
+  Modal,
 } from 'react-native';
+import * as ImagePicker from 'expo-image-picker';
 import {
   UserProfile,
   WorkoutSessionLog,
   MuscleGroup,
   ProgramTemplate,
+  ExerciseTemplate,
+  BodyMeasurementsEntry,
+  ProgressPhotoEntry,
 } from '../types';
-import { COLORS, FONTS } from '../constants/theme';
+import { COLORS, FONTS, useThemeStyles, getSelectedContour , CONCENTRIC_RADII, GLASS_SURFACE, HIT_SLOP_SM } from '../constants/theme';
 import {
-  calculateEpley1RM,
   formatRestTime,
   inferMuscleGroup,
+  estimateOneRepMax,
   playUiFeedbackSound,
 } from '../utils/calculations';
 import { ConfirmDialog } from '../components/ConfirmDialog';
+import FormForecastModal from '../components/FormForecastModal';
+import FormCheckModal from '../components/FormCheckModal';
+import { FormBannersSection } from './analytics/FormBannersSection';
 import { SvgLineChart } from '../components/SvgLineChart';
+import { RevealBlock, useSheetAnimation } from '../components/ScreenReveal';
+import { FadeInImage } from '../components/FadeInImage';
 import { MuscleAnatomyGraphic } from '../components/MuscleAnatomyGraphic';
+import { askGeminiWeeklyReview, buildSmartNutritionReport, loadGeminiApiKey, loadGeminiModel } from '../utils/geminiNutrition';
+import { calculateNutritionTargets } from '../utils/calculations';
 import { getMondayIso, localIsoDate } from '../utils/week';
 import { downsampleChartData, formatChartDateLabel } from '../utils/analytics';
+import { ProgressCompareModal } from '../components/ProgressCompareModal';
+import { WeeklyCheckinModal } from '../components/WeeklyCheckinModal';
+import { hapticSelect } from '../utils/haptics';
+import { WEEKLY_FORM_POSES, FORM_PHOTO_GUIDE_NOTE } from '../constants/formPoses';
+import { SleepLogEntry, computeSleepStrengthCorrelation, computeSleepSummary, loadSleepLogs } from '../utils/sleepTracker';
 import {
   Trophy,
+
   Flame,
   Calendar,
   TrendingUp,
   Award,
-  Compass,
   Trash2,
+  Check,
+  ChevronDown,
+  ChevronUp,
+  Target,
+  Ruler,
+  Camera,
+  Plus,
+  ArrowLeftRight,
+  X,
 } from 'lucide-react-native';
 
+import { createAnalyticsStyles } from './analytics/styles';
+import { WeeklyEmptyBanner } from './analytics/WeeklyEmptyBanner';
+import { AnimatedPressableCard } from '../components/AnimatedPressableCard';
+import { SlidingSegmentBar } from '../components/MotionPrimitives';
+import { MeasKey, MEAS_FIELDS, formatStarterLoad } from './analytics/helpers';
+import { useAnalyticsCharts } from './analytics/useAnalyticsMetrics';
+import { SleepReadinessCard } from './analytics/SleepReadinessCard';
+import { BodyTabSection } from './analytics/BodyTabSection';
 interface Props {
   activeProfile: UserProfile;
   programs: ProgramTemplate[];
   sessions: WorkoutSessionLog[];
   onDeleteSession: (sessionId: string) => void;
+  onUpdatePrograms: (programs: ProgramTemplate[]) => void;
+  onUpdateProfile: (profile: UserProfile) => void; onStartWorkout?: () => void;
 }
 
-export const AnalyticsScreen: React.FC<Props> = ({
+export const AnalyticsScreen: React.FC<Props> = React.memo(({
   activeProfile,
   programs,
   sessions,
   onDeleteSession,
+  onUpdatePrograms,
+  onUpdateProfile, onStartWorkout,
 }) => {
-  const profileSessions = sessions
+  const styles = useThemeStyles(createAnalyticsStyles);
+  const profileSessions = useMemo(() => sessions
     .filter((s) => s.profileId === activeProfile.id)
     .sort(
       (a, b) =>
         new Date(b.finishedAt).getTime() - new Date(a.finishedAt).getTime()
-    );
+    ), [sessions, activeProfile.id]);
 
-  const chronologicalSessions = [...profileSessions].reverse();
+  const chronologicalSessions = useMemo(() => [...profileSessions].reverse(), [profileSessions]);
 
   const totalWorkouts = profileSessions.length;
-  const totalVolumeAllTime = profileSessions.reduce(
+  const totalVolumeAllTime = useMemo(() => profileSessions.reduce(
     (acc, s) => acc + (s.totalVolume || 0),
     0
+  ), [profileSessions]);
+
+  const [selectedProgramId, setSelectedProgramId] = useState<string>(programs[0]?.id || '');
+  const [showWeeklyCheckin, setShowWeeklyCheckin] = useState(false);
+  const [analyticsTab, setAnalyticsTab] = useState<'progress' | 'body' | 'recovery'>('progress');
+  const nutritionTargets = useMemo(
+    () =>
+      calculateNutritionTargets(
+        activeProfile.weight,
+        activeProfile.height,
+        activeProfile.age,
+        activeProfile.goal,
+        programs[0],
+        activeProfile.cardioEnabled !== false,
+        activeProfile.gender || 'male'
+      ),
+    [activeProfile.weight, activeProfile.height, activeProfile.age, activeProfile.goal, activeProfile.cardioEnabled, activeProfile.gender, programs]
   );
+  const personalProgram = useMemo(() => programs.find((program) => program.id === selectedProgramId) || programs[0], [programs, selectedProgramId]);
+  const allExercisesList = useMemo(() => Array.from(new Set((personalProgram?.days || []).flatMap((day) => day.exercises.filter((exercise) => !exercise.isCardio).map((exercise) => exercise.name)))), [personalProgram]);
 
-  // Лучший рабочий вес и 1ПМ по каждому упражнению
-  const bestMap: Record<
-    string,
-    { max1RM: number; bestWorkWeight: number; bestSet: string; date: string }
-  > = {};
-
-  const allExercisesList: string[] = [];
-  const addUniqueEx = (name: string) => {
-    if (!name.toLowerCase().includes('кардио') && !allExercisesList.includes(name)) {
-      allExercisesList.push(name);
-    }
-  };
-
-  const personalProgram = programs.find((program) => program.id === 'prog_3day_split') || programs[0];
-  personalProgram?.days.forEach((day) => day.exercises.forEach((exercise) => addUniqueEx(exercise.name)));
-
-  profileSessions.forEach((sess) => {
-    sess.exercises.forEach((ex) => {
-      addUniqueEx(ex.name);
-      if (ex.isCardio) return;
-      ex.sets.forEach((st) => {
-        if (!st.completed || st.status === 'W' || st.status === 'drop') return;
-        const addedWeight = parseFloat(st.weight.replace(',', '.')) || 0;
-        const w = addedWeight + (ex.usesBodyweight ? (ex.bodyWeightAtSession || 0) : 0);
-        const r = parseFloat(st.reps.replace(',', '.')) || 0;
-        const e1rm = calculateEpley1RM(w, r);
-        if (e1rm <= 0) return;
-
-        const current = bestMap[ex.name];
-        if (!current || e1rm > current.max1RM) {
-          bestMap[ex.name] = {
-            max1RM: e1rm,
-            bestWorkWeight: w,
-            bestSet: `${w} кг × ${r}`,
-            date: localIsoDate(new Date(sess.finishedAt)),
-          };
-        }
-      });
-    });
-  });
-
-  const [selectedExForChart, setSelectedExForChart] = useState<string>(
-    allExercisesList[0] || 'Жим гантелей на наклонной скамье 30°'
-  );
-  const [confirmSession, setConfirmSession] = useState<WorkoutSessionLog | null>(null);
-  const [selectedBodyMetric, setSelectedBodyMetric] = useState<'chest' | 'waist' | 'shoulders' | 'biceps' | 'forearm' | 'neck' | 'thigh' | 'calf' | 'hips'>('chest');
-
-  const allSessionDates = chronologicalSessions.map((session) => localIsoDate(new Date(session.finishedAt)));
-  const allWeightDates = [...activeProfile.weightHistory].map((entry) => entry.date).sort();
-  const showYearInChartLabels = (dates: string[]) => dates.length > 1 && dates[0].slice(0, 4) !== dates[dates.length - 1].slice(0, 4);
-  const sessionLabelsIncludeYear = showYearInChartLabels(allSessionDates);
-  const weightLabelsIncludeYear = showYearInChartLabels(allWeightDates);
-
-  const e1rmChartData: { label: string; value: number }[] = [];
-  chronologicalSessions.forEach((sess) => {
-    const found = sess.exercises.find((e) => e.name === selectedExForChart);
-    if (!found) return;
-    let sessionMax1RM = 0;
-    found.sets.forEach((st) => {
-      if (!st.completed || st.status === 'W' || st.status === 'drop') return;
-      const addedWeight = parseFloat(st.weight.replace(',', '.')) || 0;
-      const w = addedWeight + (found.usesBodyweight ? (found.bodyWeightAtSession || 0) : 0);
-      const r = parseFloat(st.reps.replace(',', '.')) || 0;
-      const v = calculateEpley1RM(w, r);
-      if (v > sessionMax1RM) sessionMax1RM = v;
-    });
-    if (sessionMax1RM > 0) {
-      e1rmChartData.push({
-        label: formatChartDateLabel(localIsoDate(new Date(sess.finishedAt)), sessionLabelsIncludeYear),
-        value: sessionMax1RM,
-      });
-    }
-  });
-
-  const display1RMChartData = downsampleChartData(e1rmChartData, 80);
-
-  // Keep the entire measurement timeline; only drawing density is reduced for long histories.
-  const bodyWeightChartData = downsampleChartData([...activeProfile.weightHistory]
-    .sort((a, b) => a.date.localeCompare(b.date))
-    .map((entry) => ({
-      label: formatChartDateLabel(entry.date, weightLabelsIncludeYear),
-      value: entry.weight,
-    })), 80);
-
-  const weekStartIso = getMondayIso();
-  const todayIso = localIsoDate(new Date());
-  const weeklySetsByMuscle: Record<MuscleGroup, number> = {
-    chest: 0,
-    back: 0,
-    shoulders: 0,
-    biceps: 0,
-    triceps: 0,
-    legs: 0,
-    abs: 0,
-    cardio: 0,
-  };
-
-  profileSessions
-    .filter((s) => { const date = localIsoDate(new Date(s.finishedAt)); return date >= weekStartIso && date <= todayIso; })
-    .forEach((sess) => {
+  const bestMap = useMemo(() => {
+    const map: Record<string, { bestWorkWeight: number; bestSet: string; date: string }> = {};
+    profileSessions.forEach((sess) => {
       sess.exercises.forEach((ex) => {
         if (ex.isCardio) return;
-        const m = inferMuscleGroup(ex.name, ex.muscleGroup);
-        const workingSets = ex.sets.filter(
-          (st) => st.completed && st.status !== 'W'
-        ).length;
-        weeklySetsByMuscle[m] = (weeklySetsByMuscle[m] || 0) + workingSets;
+        ex.sets.forEach((st) => {
+          if (!st.completed || st.status === 'W' || st.status === 'drop') return;
+          const addedWeight = parseFloat(st.weight.replace(',', '.')) || 0;
+          const w = addedWeight + (ex.usesBodyweight ? (ex.bodyWeightAtSession || 0) : 0);
+          const r = parseFloat(st.reps.replace(',', '.')) || 0;
+          if (w <= 0 || r <= 0) return;
+
+          const current = map[ex.name];
+          if (!current || w > current.bestWorkWeight) {
+            map[ex.name] = {
+              bestWorkWeight: w,
+              bestSet: `${w} кг × ${r}`,
+              date: localIsoDate(new Date(sess.finishedAt)),
+            };
+          }
+        });
       });
     });
+    return map;
+  }, [profileSessions]);
 
-  const workoutDatesSet = new Set(
-    profileSessions.map((s) => localIsoDate(new Date(s.finishedAt)))
-  );
-  const last28Days = Array.from({ length: 28 }, (_, i) => {
-    const d = new Date();
-    d.setHours(12, 0, 0, 0);
-    d.setDate(d.getDate() - (27 - i));
-    const iso = localIsoDate(d);
+  const [selectedExForChart, setSelectedExForChart] = useState<string>(allExercisesList[0] || '');
+  const [muscleRange, setMuscleRange] = useState<7 | 30>(7);
+  const [starterExpanded, setStarterExpanded] = useState(false);
+  const [editingStarterKey, setEditingStarterKey] = useState<string | null>(null);
+  const [starterWeightDraft, setStarterWeightDraft] = useState('');
+  const [starterRepsDraft, setStarterRepsDraft] = useState('');
+
+  useEffect(() => {
+    if (programs.length && !programs.some((program) => program.id === selectedProgramId)) setSelectedProgramId(programs[0].id);
+  }, [programs, selectedProgramId]);
+
+  useEffect(() => {
+    if (!allExercisesList.includes(selectedExForChart)) setSelectedExForChart(allExercisesList[0] || '');
+  }, [selectedProgramId, programs, allExercisesList, selectedExForChart]);
+  const [confirmSession, setConfirmSession] = useState<WorkoutSessionLog | null>(null);
+  const [exChartMode, setExChartMode] = useState<'weight' | '1rm'>('weight');
+  const [aiWeeklyReview, setAiWeeklyReview] = useState<string | null>(null);
+  const [isLoadingWeeklyReview, setIsLoadingWeeklyReview] = useState(false);
+  const reviewAbortRef = useRef<AbortController | null>(null);
+
+  const {
+    displayWorkWeightChartData,
+    bodyWeightChartData,
+    weekStartIso,
+    todayIso,
+    weeklySetsByMuscle,
+    bestRecords,
+    thisWeekSessions,
+    thisWeekVolume,
+    thisWeekWorkingSets,
+    curWeight,
+    starterExercises,
+    beginStarterEdit,
+    saveStarterEdit,
+    adherenceWeeks,
+  } = useAnalyticsCharts({
+    activeProfile,
+    programs,
+    onUpdatePrograms,
+    chronologicalSessions,
+    profileSessions,
+    personalProgram,
+    allExercisesList,
+    bestMap,
+    selectedExForChart,
+    exChartMode,
+    muscleRange,
+    setStarterExpanded,
+    setEditingStarterKey,
+    starterWeightDraft,
+    setStarterWeightDraft,
+    starterRepsDraft,
+    setStarterRepsDraft,
+  });
+
+  const handleGenerateAiWeeklyReview = async () => {
+    if (isLoadingWeeklyReview) { reviewAbortRef.current?.abort(); return; }
+    const key = await loadGeminiApiKey();
+    if (!key.trim()) {
+      setAiWeeklyReview('Добавь бесплатный Gemini API-ключ в «Питание → Нутрициолог → Настройки» для разбора недели.');
+      return;
+    }
+    setIsLoadingWeeklyReview(true);
+    try {
+      const model = await loadGeminiModel();
+      const targets = calculateNutritionTargets(
+        activeProfile.weight,
+        activeProfile.height,
+        activeProfile.age,
+        activeProfile.goal,
+        personalProgram,
+        activeProfile.cardioEnabled !== false,
+        activeProfile.gender
+      );
+      const nutRep = buildSmartNutritionReport({
+        foodLogs: activeProfile.foodLogs || [],
+        waterLogs: activeProfile.waterLogs || {},
+        targets,
+        range: 7,
+        profileName: activeProfile.name,
+      });
+      const summaryText = [
+        `Профиль: ${activeProfile.weight} кг, рост ${activeProfile.height} см, цель: ${activeProfile.goal}.`,
+        `Тренировки за 7 дней: ${thisWeekSessions.length} треш, рабочих подходов: ${thisWeekWorkingSets}, тоннаж: ${Math.round(thisWeekVolume)} кг.`,
+        `Питание за 7 дней: заполнено ${nutRep.loggedDays}/7 дн., в норме ${nutRep.okDays}, недоел ${nutRep.underDays}, пропусков ${nutRep.unloggedDays}.`,
+        `Средние КБЖУ (по записанным дням): ${nutRep.avgLogged.kcal} ккал (цель ${targets.kcal}), Б ${nutRep.avgLogged.protein}г (цель ${targets.protein}г), Ж ${nutRep.avgLogged.fats}г, У ${nutRep.avgLogged.carbs}г.`,
+      ].join('\n');
+      const ctrl = typeof AbortController !== 'undefined' ? new AbortController() : null;
+      reviewAbortRef.current = ctrl;
+      const review = await askGeminiWeeklyReview({ apiKey: key, preferredModel: model, summaryText, signal: ctrl?.signal });
+      setAiWeeklyReview(review);
+    } catch (err: any) {
+      setAiWeeklyReview(`Не удалось собрать разбор: ${err?.message || 'проверь ключ и интернет'}`);
+    } finally {
+      reviewAbortRef.current = null;
+      setIsLoadingWeeklyReview(false);
+    }
+  };
+
+
+  // --- Сон за 7 дней и корреляция с тоннажем ---
+  const [sleepLogs, setSleepLogs] = useState<SleepLogEntry[]>([]);
+  useEffect(() => {
+    loadSleepLogs().then(setSleepLogs);
+  }, [activeProfile.id, sessions.length]);
+  const sleepSummary = useMemo(() => computeSleepSummary(sleepLogs, 0), [sleepLogs]);
+  // --- Офлайн-итог недели простыми словами + 1 главная рекомендация ---
+  const offlineWeeklyVerdict = useMemo(() => {
+    const targetDays = personalProgram?.days.length || 3;
+    const doneDays = thisWeekSessions.length;
+    const avgSleep = sleepSummary.avg7dHours;
+    const recentFood = (activeProfile.foodLogs || []).filter((e) => String(e.date || '').slice(0, 10) >= weekStartIso);
+    const foodDays = new Set(recentFood.map((e) => String(e.date || '').slice(0, 10))).size;
+    const avgKcal = foodDays > 0 ? Math.round(recentFood.reduce((a, e) => a + (e.kcal || 0), 0) / foodDays) : 0;
+    const avgProt = foodDays > 0 ? Math.round(recentFood.reduce((a, e) => a + (e.protein || 0), 0) / foodDays) : 0;
+    const targetProt = Math.round((activeProfile.weight || 72) * 1.8);
+
+    const summaryParts: string[] = [
+      doneDays > 0
+        ? `За неделю сделано ${doneDays} из ${targetDays} тренировок (${thisWeekWorkingSets} рабочих подходов)`
+        : `На этой неделе тренировок пока не было (план — ${targetDays})`,
+    ];
+    if (avgSleep !== null) summaryParts.push(`средний сон ${avgSleep} ч`);
+    if (avgKcal > 0) summaryParts.push(`питание ~${avgKcal} ккал (белок ${avgProt} г)`);
+
+    let recommendation = 'Хороший темп — сохраняй текущий график и шаг прогрессии на следующей тренировке.';
+    if (avgSleep !== null && avgSleep < 6.5) {
+      recommendation = 'Главный приоритет: добери сон до 7.5+ ч — при недосыпе падают веса и восстановление.';
+    } else if (doneDays === 0) {
+      recommendation = 'Главный приоритет: выйди на первую тренировку недели, даже если начнёшь с умеренных весов.';
+    } else if (avgProt > 0 && avgProt < targetProt * 0.8) {
+      recommendation = `Главный приоритет: добирай белок (сейчас ~${avgProt} г/д, ориентир ~${targetProt} г/д для роста мышц).`;
+    } else if (doneDays < targetDays) {
+      recommendation = `Главный приоритет: закрой оставшиеся ${targetDays - doneDays} трен. на неделе, чтобы удержать прогресс.`;
+    }
+
     return {
-      iso,
-      dayNum: d.getDate(),
-      active: workoutDatesSet.has(iso),
+      summary: `${summaryParts.join(', ')}.`,
+      recommendation,
     };
-  });
+  }, [personalProgram, thisWeekSessions.length, thisWeekWorkingSets, sleepSummary.avg7dHours, activeProfile.weight, activeProfile.foodLogs, weekStartIso]);
 
-  const bestRecords = Object.entries(bestMap).sort(
-    (a, b) => b[1].max1RM - a[1].max1RM
+  const sleepCorr = useMemo(
+    () => computeSleepStrengthCorrelation(sleepLogs, sessions, activeProfile.id),
+    [sleepLogs, sessions, activeProfile.id]
   );
-  const thisWeekSessions = profileSessions.filter((session) => {
-    const date = localIsoDate(new Date(session.finishedAt));
-    return date >= weekStartIso && date <= todayIso;
-  });
-  const thisWeekVolume = thisWeekSessions.reduce((sum, session) => sum + (session.totalVolume || 0), 0);
-  const thisWeekWorkingSets = Object.values(weeklySetsByMuscle).reduce((sum, count) => sum + count, 0);
-  const sessionVolumeChartData = downsampleChartData(chronologicalSessions.map((session) => ({
-    label: formatChartDateLabel(localIsoDate(new Date(session.finishedAt)), sessionLabelsIncludeYear),
-    value: session.totalVolume || 0,
-  })), 80);
-  const bodyMeasurementHistory = [...(activeProfile.measurementsHistory || [])].sort((a, b) => a.date.localeCompare(b.date));
-  const measurementDates = bodyMeasurementHistory.map((entry) => entry.date);
-  const measurementLabelsIncludeYear = showYearInChartLabels(measurementDates);
-  const measurementLabels: Record<typeof selectedBodyMetric, string> = { chest: 'Грудь', waist: 'Талия', shoulders: 'Плечи', biceps: 'Бицепс', forearm: 'Предплечье', neck: 'Шея', thigh: 'Бедро', calf: 'Икра', hips: 'Таз' };
-  const measurementChart = (key: typeof selectedBodyMetric) => downsampleChartData(bodyMeasurementHistory
-    .filter((entry) => typeof entry[key] === 'number' && Number(entry[key]) > 0)
-    .map((entry) => ({ label: formatChartDateLabel(entry.date, measurementLabelsIncludeYear), value: Number(entry[key]) })), 80);
 
-  const curWeight = activeProfile.weight || 72;
+  // --- Замеры тела (Обхваты) ---
+  const sortedMeasurements = useMemo(
+    () =>
+      (activeProfile.measurementsHistory || [])
+        .map((m, idx) => ({ m, idx }))
+        .sort((a, b) => b.m.date.localeCompare(a.m.date)),
+    [activeProfile.measurementsHistory]
+  );
+  const latestMeas = sortedMeasurements[0]?.m;
+  const prevMeas = sortedMeasurements[1]?.m;
+  const [editingMeasKey, setEditingMeasKey] = useState<MeasKey | null>(null);
+  const [editingMeasVal, setEditingMeasVal] = useState('');
+  const [showMeasHistory, setShowMeasHistory] = useState(false);
+  const [showFormForecast, setShowFormForecast] = useState(false);
+  const [showFormCheck, setShowFormCheck] = useState(false);
+  const [confirmDeleteMeas, setConfirmDeleteMeas] = useState<{ index: number; date: string } | null>(null);
+
+  const handleOpenMeasTile = (key: MeasKey) => {
+    playUiFeedbackSound('tap');
+    setEditingMeasKey(key);
+    const cur = latestMeas?.[key];
+    setEditingMeasVal(typeof cur === 'number' ? String(cur) : '');
+  };
+
+  const handleSaveSingleMeasurement = () => {
+    if (!editingMeasKey) return;
+    const parsed = parseFloat(editingMeasVal.replace(',', '.'));
+    if (!Number.isFinite(parsed) || parsed <= 0 || parsed > 250) return;
+    playUiFeedbackSound('finishSet');
+    const today = localIsoDate(new Date());
+    const prevList = activeProfile.measurementsHistory || [];
+    const todayIndex = prevList.findIndex((item) => item.date === today);
+    const nextList = [...prevList];
+    if (todayIndex >= 0) {
+      nextList[todayIndex] = { ...nextList[todayIndex], [editingMeasKey]: parsed };
+    } else {
+      nextList.push({
+        ...(latestMeas || {}),
+        date: today,
+        [editingMeasKey]: parsed,
+      });
+    }
+    onUpdateProfile({ ...activeProfile, measurementsHistory: nextList });
+    setEditingMeasKey(null);
+    setEditingMeasVal('');
+  };
+
+  // --- Еженедельные фотоотчёты формы (сгруппированы по датам) ---
+  const [selectedUploadPoseId, setSelectedUploadPoseId] = useState<string>(WEEKLY_FORM_POSES[0].id);
+  const [showPhotoCompare, setShowPhotoCompare] = useState(false);
+  const [previewPhoto, setPreviewPhoto] = useState<ProgressPhotoEntry | null>(null);
+  const lastPreviewPhotoRef = useRef<ProgressPhotoEntry | null>(null);
+  if (previewPhoto) lastPreviewPhotoRef.current = previewPhoto;
+  const photoPreviewAnim = useSheetAnimation(!!previewPhoto, { scaleFrom: 0.94, slideOffset: 10 });
+  const [confirmDeletePhotoId, setConfirmDeletePhotoId] = useState<string | null>(null);
+  const [collapsedPhotoDates, setCollapsedPhotoDates] = useState<Record<string, boolean>>({});
+
+  const groupedPhotosByDate = useMemo(() => {
+    const groups: Record<string, ProgressPhotoEntry[]> = {};
+    (activeProfile.progressPhotos || []).forEach((ph) => {
+      const dateKey = (ph.date || localIsoDate(new Date())).slice(0, 10);
+      if (!groups[dateKey]) groups[dateKey] = [];
+      groups[dateKey].push(ph);
+    });
+    return Object.entries(groups)
+      .sort(([dA], [dB]) => dB.localeCompare(dA))
+      .map(([date, photos]) => {
+        const uniquePoseIds = new Set(photos.map((p) => p.poseId).filter(Boolean));
+        return {
+          date,
+          displayDate: date.split('-').reverse().join('.'),
+          weight: photos[0]?.weight ?? activeProfile.weight,
+          photos,
+          poseCount: uniquePoseIds.size,
+        };
+      });
+  }, [activeProfile.progressPhotos, activeProfile.weight]);
+
+  const handleUploadFormPhoto = async () => {
+    const poseObj = WEEKLY_FORM_POSES.find((p) => p.id === selectedUploadPoseId) || WEEKLY_FORM_POSES[0];
+    const appendPhoto = (dataUri: string) => {
+      const newPhoto: ProgressPhotoEntry = {
+        id: 'ph_' + Date.now(),
+        date: localIsoDate(new Date()),
+        weight: activeProfile.weight,
+        note: poseObj.label,
+        poseId: poseObj.id,
+        poseLabel: poseObj.label,
+        dataUri,
+      };
+      onUpdateProfile({
+        ...activeProfile,
+        progressPhotos: [newPhoto, ...(activeProfile.progressPhotos || [])],
+      });
+      playUiFeedbackSound('finishSet');
+      const curIdx = WEEKLY_FORM_POSES.findIndex((p) => p.id === poseObj.id);
+      if (curIdx >= 0 && curIdx + 1 < WEEKLY_FORM_POSES.length) {
+        setSelectedUploadPoseId(WEEKLY_FORM_POSES[curIdx + 1].id);
+      }
+    };
+
+    if (Platform.OS !== 'web') {
+      try {
+        const perm = await ImagePicker.requestMediaLibraryPermissionsAsync();
+        if (!perm.granted) return;
+        const res = await ImagePicker.launchImageLibraryAsync({
+          mediaTypes: (ImagePicker as any).MediaType?.Images ? ['images'] : (ImagePicker as any).MediaTypeOptions?.Images,
+          quality: 0.72,
+          base64: true,
+        });
+        if (!res.canceled && res.assets?.[0]) {
+          const asset = res.assets[0];
+          const dataUri = asset.base64
+            ? `data:${asset.mimeType || 'image/jpeg'};base64,${asset.base64}`
+            : asset.uri;
+          appendPhoto(dataUri);
+        }
+      } catch {}
+      return;
+    }
+
+    if (Platform.OS === 'web' && typeof document !== 'undefined') {
+      const input = document.createElement('input');
+      input.type = 'file';
+      input.accept = 'image/*';
+      input.onchange = (e: any) => {
+        const file = e?.target?.files?.[0];
+        if (!file) return;
+        const reader = new FileReader();
+        reader.onload = () => {
+          if (typeof reader.result === 'string') {
+            appendPhoto(reader.result);
+          }
+        };
+        reader.readAsDataURL(file);
+      };
+      input.click();
+    }
+  };
 
   return (
-    <ScrollView style={styles.screen} contentContainerStyle={styles.content}>
+    <ScrollView style={styles.screen} contentContainerStyle={styles.content} showsVerticalScrollIndicator={false}>
+
+      <SlidingSegmentBar
+        items={[
+          { id: 'progress' as const, label: 'Прогресс', flex: 1 },
+          { id: 'body' as const, label: 'Тело', flex: 0.72 },
+          { id: 'recovery' as const, label: 'Восстановление', flex: 1.35 },
+        ]}
+        activeId={analyticsTab}
+        onSelect={(tabId) => {
+          playUiFeedbackSound('tap');
+          setAnalyticsTab(tabId);
+        }}
+        containerStyle={styles.analyticsTabBar}
+        pillStyle={styles.analyticsTabBtnActive}
+        btnStyle={styles.analyticsTabBtn}
+        textStyle={styles.analyticsTabText}
+        activeTextStyle={styles.analyticsTabTextActive}
+      />
+
+      {analyticsTab === 'recovery' && (
+      <View style={styles.aiReviewCard}>
+        <View style={styles.aiReviewTop}>
+          <View style={styles.aiReviewIcon}>
+            <Calendar size={15} color={COLORS.neon} />
+          </View>
+          <View style={{ flex: 1 }}>
+            <Text style={styles.aiReviewTitle}>Разбор недели</Text>
+            <Text style={styles.aiReviewSub}>Тренировки, КБЖУ, сон и динамика веса</Text>
+          </View>
+          <TouchableOpacity
+            style={[styles.aiReviewBtn, { backgroundColor: COLORS.bgElevated, marginRight: 6 }]}
+            onPress={() => { hapticSelect(); setShowWeeklyCheckin(true); }}
+            hitSlop={HIT_SLOP_SM}
+            activeOpacity={0.82}
+            accessibilityRole="button"
+          >
+            <Text style={[styles.aiReviewBtnText, { color: COLORS.textPrimary }]} numberOfLines={1} adjustsFontSizeToFit minimumFontScale={0.84}>Итоги</Text>
+          </TouchableOpacity>
+          <TouchableOpacity
+            style={styles.aiReviewBtn}
+            onPress={handleGenerateAiWeeklyReview}
+
+            activeOpacity={0.82}
+            accessibilityRole="button"
+            accessibilityLabel={isLoadingWeeklyReview ? 'Остановить анализ недели' : 'Проанализировать неделю'}
+            accessibilityState={{ busy: isLoadingWeeklyReview }}
+          >
+            {isLoadingWeeklyReview ? (
+              <ActivityIndicator size="small" color={COLORS.onAccent} />
+            ) : (
+              <Text style={styles.aiReviewBtnText} numberOfLines={1} adjustsFontSizeToFit minimumFontScale={0.84}>{aiWeeklyReview ? 'Обновить' : 'Анализ'}</Text>
+            )}
+          </TouchableOpacity>
+        </View>
+        {aiWeeklyReview ? <Text style={styles.aiReviewBody}>{aiWeeklyReview}</Text> : null}
+      </View>
+      )}
+
+      {analyticsTab === 'progress' && (
+      <>
       <Text style={styles.sectionTitle}>
-        ПРОГРЕССИЯ И АНАТОМИЯ • {activeProfile.name.toUpperCase()}
+        Статистика
       </Text>
 
       <View style={styles.kpiRow}>
         <View style={styles.kpiCard}>
-          <Flame size={15} color={COLORS.neon} />
-          <Text style={styles.kpiValue}>{totalWorkouts}</Text>
-          <Text style={styles.kpiLabel}>Сессий</Text>
-        </View>
-
-        <View style={styles.kpiCard}>
-          <TrendingUp size={15} color={COLORS.cyan} />
-          <Text style={styles.kpiValue}>
-            {Math.round(totalVolumeAllTime).toLocaleString('ru-RU')} кг
-          </Text>
-          <Text style={styles.kpiLabel}>Объём работы</Text>
-        </View>
-
-        <View style={styles.kpiCard}>
-          <Award size={15} color={COLORS.gold} />
-          <Text style={styles.kpiValue}>{curWeight} кг</Text>
-          <Text style={styles.kpiLabel}>Текущий вес</Text>
-        </View>
-      </View>
-
-      <View style={styles.weekPerformanceCard}>
-        <View style={{ flex: 1 }}>
-          <Text style={styles.weekPerformanceEyebrow}>ТЕКУЩАЯ НЕДЕЛЯ · С ПОНЕДЕЛЬНИКА</Text>
-          <Text style={styles.weekPerformanceTitle}>{thisWeekSessions.length} тренировок · {thisWeekWorkingSets} рабочих подходов</Text>
-          <Text style={styles.weekPerformanceSub}>Объём: {Math.round(thisWeekVolume).toLocaleString('ru-RU')} кг. При смене календарной недели этот блок начнёт новый подсчёт; архив и рекорды не сбрасываются.</Text>
-        </View>
-      </View>
-
-      <View style={styles.reboundCard}>
-        <View style={styles.reboundHeader}>
-          <TrendingUp size={14} color={COLORS.cyan} />
-          <Text style={styles.reboundTitle}>КАК ЧИТАТЬ ОБЪЁМ РАБОТЫ</Text>
-        </View>
-        <Text style={styles.reboundDesc}>
-          Объём работы — сумма нагрузки × повторения во всех выполненных подходах. Если вводишь вес одной гантели или одной руки, расчёт учитывает обе стороны. Для подтягиваний и брусьев добавляется масса тела и дополнительное отягощение. Это показатель выполненной работы, а не масса набранных мышц.
-        </Text>
-      </View>
-
-      <MuscleAnatomyGraphic weeklySetsByMuscle={weeklySetsByMuscle} />
-
-      <View style={styles.matrixCard}>
-        <View style={styles.matrixHeader}>
-          <Compass size={14} color={COLORS.neon} />
-          <View style={{ flex: 1 }}>
-            <Text style={styles.matrixTitle}>ТВОИ СТАРТОВЫЕ РАБОЧИЕ ПОКАЗАТЕЛИ</Text>
-            <Text style={styles.matrixSub}>Это введённая тобой база для новых тренировок. Пустые значения заполни после выполнения упражнения.</Text>
+          <Text style={[styles.kpiValue, { color: COLORS.textPrimary }]} numberOfLines={1}>{totalWorkouts}</Text>
+          <View style={styles.kpiLabelRow}>
+            <Flame size={11} color={COLORS.neon} />
+            <Text style={styles.kpiLabel} numberOfLines={1}>{totalWorkouts % 10 === 1 && totalWorkouts % 100 !== 11 ? 'Сессия' : totalWorkouts % 10 >= 2 && totalWorkouts % 10 <= 4 && (totalWorkouts % 100 < 10 || totalWorkouts % 100 >= 20) ? 'Сессии' : 'Сессий'}</Text>
           </View>
         </View>
-        <View style={styles.tableHeadRow}>
-          <Text style={[styles.thText, { flex: 1.5 }]}>УПРАЖНЕНИЕ</Text>
-          <Text style={[styles.thText, { width: 64, textAlign: 'center' }]}>ВЕС</Text>
-          <Text style={[styles.thText, { width: 50, textAlign: 'right' }]}>ПОВТ.</Text>
-        </View>
-        {(personalProgram?.days || []).flatMap((day) => day.exercises.filter((exercise) => !exercise.isCardio)).map((exercise) => (
-          <TouchableOpacity
-            key={exercise.id}
-            style={[styles.tableDataRow, selectedExForChart === exercise.name && styles.tableDataRowSelected]}
-            onPress={() => { playUiFeedbackSound('tap'); setSelectedExForChart(exercise.name); }}
-          >
-            <Text style={[styles.tdName, { flex: 1.5 }]} numberOfLines={2}>{exercise.name}</Text>
-            <Text style={[styles.tdVal, { width: 64 }]}>
-              {exercise.usesBodyweight ? 'Свой вес' : exercise.defaultWeight !== undefined ? `${exercise.defaultWeight} ${exercise.weightLabel || 'кг'}` : '—'}
-            </Text>
-            <Text style={[styles.tdVal, { width: 50, textAlign: 'right' }]}>{exercise.baselineReps || exercise.defaultReps || '—'}</Text>
-          </TouchableOpacity>
-        ))}
-      </View>
 
-      <SvgLineChart
-        title={`ИСТОРИЯ РАБОЧИХ ПОКАЗАТЕЛЕЙ: ${selectedExForChart.toUpperCase()}`}
-        unit="кг"
-        data={display1RMChartData}
-        accentColor={COLORS.neon}
-      />
+        <View style={styles.weeklyDivider} />
 
-      <SvgLineChart
-        title="ДИНАМИКА ВЕСА ТЕЛА · ФАКТИЧЕСКИЕ ЗАМЕРЫ"
-        unit="кг"
-        data={bodyWeightChartData}
-        accentColor={COLORS.success}
-      />
-
-      <SvgLineChart
-        title="ОБЪЁМ ВЫПОЛНЕННОЙ РАБОТЫ ПО ТРЕНИРОВКАМ"
-        unit="кг"
-        data={sessionVolumeChartData}
-        accentColor={COLORS.cyan}
-      />
-      {bodyMeasurementHistory.length > 0 && (
-        <View style={styles.measurementAnalyticsCard}>
-          <Text style={styles.measurementAnalyticsTitle}>ИСТОРИЯ ОБХВАТОВ · ВСЕ ЗАМЕРЫ</Text>
-          <View style={styles.metricSelector}>
-            {(Object.keys(measurementLabels) as (keyof typeof measurementLabels)[]).map((key) => (
-              <TouchableOpacity
-                key={key}
-                onPress={() => setSelectedBodyMetric(key)}
-                style={[styles.metricChip, selectedBodyMetric === key && styles.metricChipActive]}
-              >
-                <Text style={[styles.metricChipText, selectedBodyMetric === key && styles.metricChipTextActive]}>{measurementLabels[key]}</Text>
-              </TouchableOpacity>
-            ))}
-          </View>
-          <SvgLineChart
-            title={`${measurementLabels[selectedBodyMetric].toUpperCase()} · ИСТОРИЯ`}
-            unit="см"
-            data={measurementChart(selectedBodyMetric)}
-            accentColor={COLORS.cyan}
-          />
-          <Text style={styles.measurementAnalyticsFootnote}>График строится только по сохранённым измерениям. Пропущенные даты не интерполируются.</Text>
-        </View>
-      )}
-
-      <View style={styles.heatmapCard}>
-        <Text style={styles.heatmapTitle}>
-          МАТРИЦА ДИСЦИПЛИНЫ (28 ДНЕЙ)
-        </Text>
-        <View style={styles.heatmapGrid}>
-          {last28Days.map((item) => (
-            <View
-              key={item.iso}
-              style={[
-                styles.heatCell,
-                item.active && styles.heatCellActive,
-              ]}
-            >
-              <Text
-                style={[
-                  styles.heatCellText,
-                  item.active && { color: '#050A14', fontWeight: '900' },
-                ]}
-              >
-                {item.dayNum}
-              </Text>
-            </View>
-          ))}
-        </View>
-      </View>
-
-      <Text style={styles.sectionTitle}>ЛИЧНЫЕ РЕКОРДЫ · РАСЧЁТНЫЙ 1ПМ</Text>
-      {bestRecords.length === 0 ? (
-        <View style={styles.emptyCard}>
-          <Trophy size={18} color={COLORS.textMuted} />
-          <Text style={styles.emptySub}>
-            Рекорды появятся после отметки выполненных рабочих подходов. 1ПМ здесь — расчётная оценка по весу и повторениям, а не проверка максимума.
+        <View style={styles.kpiCard}>
+          <Text style={[styles.kpiValue, { color: COLORS.cyan }]} numberOfLines={1}>
+            {Math.round(totalVolumeAllTime).toLocaleString('ru-RU')}<Text style={styles.kpiUnit}> кг</Text>
           </Text>
+          <View style={styles.kpiLabelRow}>
+            <TrendingUp size={11} color={COLORS.cyan} />
+            <Text style={styles.kpiLabel} numberOfLines={1}>Общий объём</Text>
+          </View>
         </View>
-      ) : (
-        <View style={styles.recordsList}>
-          {bestRecords.map(([exName, rec]) => (
-            <View key={exName} style={styles.recordRow}>
-              <View style={{ flex: 1 }}>
-                <Text style={styles.recName}>{exName}</Text>
-                <Text style={styles.recSub}>
-                  Лучший сет: {rec.bestSet} ({rec.date})
+
+        <View style={styles.weeklyDivider} />
+
+        <View style={styles.kpiCard}>
+          <Text style={[styles.kpiValue, { color: COLORS.gold }]} numberOfLines={1}>
+            {curWeight}<Text style={styles.kpiUnit}> кг</Text>
+          </Text>
+          <View style={styles.kpiLabelRow}>
+            <Award size={11} color={COLORS.gold} />
+            <Text style={styles.kpiLabel} numberOfLines={1}>Вес тела</Text>
+          </View>
+        </View>
+      </View>
+
+      <View style={styles.weeklySummaryCard}>
+        {thisWeekSessions.length === 0 ? (
+          <WeeklyEmptyBanner weekRangeLabel={`${weekStartIso.slice(8, 10)}.${weekStartIso.slice(5, 7)} – ${todayIso.slice(8, 10)}.${todayIso.slice(5, 7)}`} onStartWorkout={onStartWorkout} />
+        ) : (
+          <>
+            <View style={styles.weeklySummaryHeader}>
+              <Text style={styles.weeklySummaryTitle}>Текущая неделя</Text>
+              <View style={styles.weeklyDatePill}>
+                <Text style={styles.weeklySummaryDates}>
+                  {weekStartIso.slice(8, 10)}.{weekStartIso.slice(5, 7)} – {todayIso.slice(8, 10)}.{todayIso.slice(5, 7)}
                 </Text>
               </View>
-              <View style={styles.oneRmBadge}>
-                <Text style={styles.oneRmLabel}>1ПМ</Text>
-                <Text style={styles.oneRmValue}>{rec.max1RM} кг</Text>
+            </View>
+            <View style={styles.weeklySummaryGrid}>
+              <View style={styles.weeklySummaryCell}>
+                <Text style={styles.weeklySummaryValue}>{thisWeekSessions.length}</Text>
+                <Text style={styles.weeklySummaryLabel}>Тренировок</Text>
+              </View>
+              <View style={styles.weeklyDivider} />
+              <View style={styles.weeklySummaryCell}>
+                <Text style={styles.weeklySummaryValue}>{thisWeekWorkingSets}</Text>
+                <Text style={styles.weeklySummaryLabel}>Рабочих сетов</Text>
+              </View>
+              <View style={styles.weeklyDivider} />
+              <View style={styles.weeklySummaryCell}>
+                <Text style={[styles.weeklySummaryValue, { color: COLORS.neon }]}>
+                  {Math.round(thisWeekVolume).toLocaleString('ru-RU')} <Text style={styles.weeklyUnit}>кг</Text>
+                </Text>
+                <Text style={styles.weeklySummaryLabel}>Тоннаж</Text>
               </View>
             </View>
-          ))}
+          </>
+        )}
+        {thisWeekSessions.length > 0 && (
+          <View style={[styles.weeklyPlainBox, { borderLeftColor: sleepSummary.avg7dHours !== null && sleepSummary.avg7dHours < 6.5 ? '#F59E0B' : COLORS.neon }]}>
+            <Text style={styles.weeklyPlainSummary}>{offlineWeeklyVerdict.summary}</Text>
+            <Text style={styles.weeklyPlainRec}>{offlineWeeklyVerdict.recommendation}</Text>
+          </View>
+        )}
+      </View>
+
+      <RevealBlock index={1} deferMs={28}>
+        <MuscleAnatomyGraphic
+          weeklySetsByMuscle={weeklySetsByMuscle}
+          rangeDays={muscleRange}
+          onRangeChange={setMuscleRange}
+        />
+      </RevealBlock>
+
+      </>
+      )}
+
+      {analyticsTab === 'body' && (
+      <>
+      <RevealBlock index={1} deferMs={28}>
+        <SvgLineChart
+          title="Динамика веса тела"
+          unit="кг"
+          data={bodyWeightChartData}
+          accentColor={COLORS.gold}
+        />
+      </RevealBlock>
+
+      <View style={styles.bodyMacroSummaryCard}>
+        <View style={styles.weeklySummaryHeader}>
+          <Text style={styles.weeklySummaryTitle}>Дневной ориентир КБЖУ</Text>
+          <View style={styles.weeklyDatePill}>
+            <Text style={styles.weeklySummaryDates}>{curWeight} кг</Text>
+          </View>
+        </View>
+        <View style={styles.weeklySummaryGrid}>
+          <View style={styles.weeklySummaryCell}>
+            <Text style={[styles.weeklySummaryValue, { color: COLORS.neon }]}>
+              {nutritionTargets.kcal + (activeProfile.calorieOffset || 0)}
+            </Text>
+            <Text style={styles.weeklySummaryLabel}>ккал</Text>
+          </View>
+          <View style={styles.weeklyDivider} />
+          <View style={styles.weeklySummaryCell}>
+            <Text style={styles.weeklySummaryValue}>{nutritionTargets.protein} г</Text>
+            <Text style={styles.weeklySummaryLabel}>Белок</Text>
+          </View>
+          <View style={styles.weeklyDivider} />
+          <View style={styles.weeklySummaryCell}>
+            <Text style={styles.weeklySummaryValue}>{nutritionTargets.fats} / {nutritionTargets.carbs}</Text>
+            <Text style={styles.weeklySummaryLabel}>Ж / У, г</Text>
+          </View>
+        </View>
+      </View>
+      </>
+      )}
+
+      {analyticsTab === 'progress' && (
+      <>
+
+      {programs.length > 1 && (
+        <View style={styles.programFilterCard}>
+          <Text style={styles.subHeader}>Программа для графиков и рекордов</Text>
+          <ScrollView horizontal showsHorizontalScrollIndicator={false} style={styles.chipsScroll} showsVerticalScrollIndicator={false}>
+            {programs.map((program) => (
+              <TouchableOpacity
+                key={program.id}
+                style={[styles.exChip, selectedProgramId === program.id && styles.exChipActive]}
+                onPress={() => { playUiFeedbackSound('tap'); setSelectedProgramId(program.id); }}
+                accessibilityRole="button"
+                accessibilityState={{ selected: selectedProgramId === program.id }}
+              >
+                <Text style={[styles.exChipText, selectedProgramId === program.id && styles.exChipTextActive]} numberOfLines={1} ellipsizeMode="tail">
+                  {program.name}
+                </Text>
+              </TouchableOpacity>
+            ))}
+          </ScrollView>
         </View>
       )}
 
-      <Text style={[styles.sectionTitle, { marginTop: 18 }]}>
-        АРХИВ ТРЕНИРОВОК
-      </Text>
-      {profileSessions.length === 0 ? (
-        <View style={styles.emptyCard}>
-          <Calendar size={18} color={COLORS.textMuted} />
-          <Text style={styles.emptySub}>Архив сессий пуст.</Text>
-        </View>
-      ) : (
-        <View style={styles.sessionsList}>
-          {profileSessions.map((sess) => (
-            <View key={sess.id} style={styles.sessionCard}>
-              <View style={styles.sessionHeader}>
-                <View style={{ flex: 1 }}>
-                  <Text style={styles.sessionTitle}>{sess.dayTitle}</Text>
-                  <Text style={styles.sessionDate}>{new Date(sess.finishedAt).toLocaleDateString('ru-RU')}</Text>
-                </View>
-                <TouchableOpacity style={styles.deleteSessionBtn} onPress={() => setConfirmSession(sess)}>
-                  <Trash2 size={13} color={COLORS.danger} />
-                </TouchableOpacity>
-              </View>
-              <Text style={styles.sessionStats}>
-                Время: {formatRestTime(sess.durationSeconds)} • Объём:{' '}
-                <Text style={{ color: COLORS.neon }}>{sess.totalVolume} кг</Text>
-              </Text>
-              {sess.exercises.map((ex) => {
-                const doneSets = ex.sets.filter((set) => set.completed && set.status !== 'W');
-                if (doneSets.length === 0 && !ex.exerciseCompleted) return null;
-                return (
-                  <Text key={ex.exerciseId} style={styles.sessionExLine}>
-                    • {ex.exerciseCompleted ? '✓ ' : ''}{ex.name}{doneSets.length ? `: ${doneSets.map((set) => `${set.weight}×${set.reps}`).join(', ')}` : ' — отмечено выполненным'}
-                  </Text>
-                );
-              })}
+      {allExercisesList.length > 0 && (
+        <View style={styles.chartSelectorCard}>
+          <View style={styles.chartHeaderRow}>
+            <Text style={styles.subHeader}>{exChartMode === '1rm' ? 'График силы (1RM)' : 'График рабочего веса'}</Text>
+            <View style={styles.chartModeSwitch}>
+              <TouchableOpacity
+                style={[styles.chartModeBtn, exChartMode === 'weight' && styles.chartModeBtnActive]}
+                onPress={() => setExChartMode('weight')}
+                accessibilityRole="button"
+                accessibilityState={{ selected: exChartMode === 'weight' }}
+              >
+                <Text style={[styles.chartModeText, exChartMode === 'weight' && styles.chartModeTextActive]}>Вес</Text>
+              </TouchableOpacity>
+              <TouchableOpacity
+                style={[styles.chartModeBtn, exChartMode === '1rm' && styles.chartModeBtnActive]}
+                onPress={() => setExChartMode('1rm')}
+                accessibilityRole="button"
+                accessibilityState={{ selected: exChartMode === '1rm' }}
+              >
+                <Text style={[styles.chartModeText, exChartMode === '1rm' && styles.chartModeTextActive]}>1RM</Text>
+              </TouchableOpacity>
             </View>
-          ))}
+          </View>
+          <ScrollView horizontal showsHorizontalScrollIndicator={false} style={styles.chipsScroll} showsVerticalScrollIndicator={false}>
+            {allExercisesList.map((exName) => (
+              <TouchableOpacity
+                key={exName}
+                style={[
+                  styles.exChip,
+                  selectedExForChart === exName && styles.exChipActive,
+                ]}
+                onPress={() => { playUiFeedbackSound('tap'); setSelectedExForChart(exName); }}
+                accessibilityRole="button"
+                accessibilityState={{ selected: selectedExForChart === exName }}
+              >
+                <Text
+                  style={[
+                    styles.exChipText,
+                    selectedExForChart === exName && styles.exChipTextActive,
+                  ]}
+                 numberOfLines={1} adjustsFontSizeToFit minimumFontScale={0.84}>
+                  {exName}
+                </Text>
+              </TouchableOpacity>
+            ))}
+          </ScrollView>
+
+          <SvgLineChart
+            title={selectedExForChart}
+            unit="кг"
+            data={displayWorkWeightChartData}
+            accentColor={COLORS.neon}
+          />
         </View>
       )}
+
+      <View style={[styles.blockCard, { borderColor: 'rgba(245, 158, 11, 0.24)' }]}>
+        <View style={styles.blockHeader}>
+          <View style={[styles.blockIconBadge, { backgroundColor: 'rgba(245, 158, 11, 0.15)', borderWidth: StyleSheet.hairlineWidth, borderColor: 'rgba(245, 158, 11, 0.32)' }]}>
+            <Trophy size={13} color="#F59E0B" />
+          </View>
+          <View style={{ flex: 1, minWidth: 0 }}>
+            <Text style={styles.blockTitle} numberOfLines={1}>Лучшие рабочие веса</Text>
+            <Text style={styles.blockSub} numberOfLines={1}>{personalProgram?.name || 'Программа'}</Text>
+          </View>
+        </View>
+
+        {bestRecords.length === 0 ? (
+          <View style={styles.emptyInsetBox}>
+            <Text style={styles.emptyText}>
+              Заверши первую тренировку — здесь появятся рекорды рабочих весов.
+            </Text>
+          </View>
+        ) : (
+          bestRecords.map(([exName, info]) => (
+            <View key={exName} style={styles.prRow}>
+              <View style={{ flex: 1, paddingRight: 10 }}>
+                <Text style={styles.prExercise}>{exName}</Text>
+                <Text style={styles.prMeta}>Лучший сет: {info.bestSet} • {info.date.split('-').reverse().join('.')}</Text>
+              </View>
+              <View style={styles.prBadge}>
+                <Text style={styles.prValue}>{info.bestWorkWeight} кг</Text>
+                <Text style={styles.prSub}>Макс</Text>
+              </View>
+            </View>
+          ))
+        )}
+      </View>
+
+      </>
+      )}
+
+      {analyticsTab === 'recovery' && (
+      <>
+      <View style={styles.blockCard}>
+        <View style={styles.blockHeader}>
+          <View style={[styles.blockIconBadge, { backgroundColor: COLORS.neonDim }]}>
+            <Target size={13} color={COLORS.neon} />
+          </View>
+          <Text style={styles.blockTitle}>Регулярность за 4 недели</Text>
+        </View>
+        <View style={styles.adherenceBox}>
+          {adherenceWeeks.map((week, idx) => {
+            const shortStart = `${week.start.slice(8, 10)}.${week.start.slice(5, 7)}`;
+            const isCurrent = idx === adherenceWeeks.length - 1;
+            return (
+              <View key={week.start} style={styles.adherenceRow}>
+                <Text style={[styles.adherenceDate, isCurrent && { color: COLORS.textPrimary }]} numberOfLines={1}>
+                  с {shortStart}
+                </Text>
+                <View style={styles.adherenceTrack}>
+                  <View style={[styles.adherenceFill, { width: `${week.percent}%` }]} />
+                </View>
+                <View style={[styles.adherencePill, week.actual >= week.target && week.target > 0 && styles.adherencePillDone]}>
+                  <Text style={[styles.adherenceScore, week.actual >= week.target && week.target > 0 && { color: COLORS.success }]}>
+                    {week.actual}/{week.target}
+                  </Text>
+                </View>
+              </View>
+            );
+          })}
+        </View>
+      </View>
+
+      <SleepReadinessCard
+        sleepSummary={sleepSummary}
+        sleepCorr={sleepCorr}
+        styles={styles}
+      />
+
+      </>
+      )}
+
+      {analyticsTab === 'progress' && (
+        <FormBannersSection
+          styles={styles}
+          onOpenFormCheck={() => setShowFormCheck(true)}
+          onOpenFormForecast={() => setShowFormForecast(true)}
+        />
+      )}
+
+      {analyticsTab === 'body' && (
+        <BodyTabSection
+          activeProfile={activeProfile}
+          styles={styles}
+          latestMeas={latestMeas}
+          prevMeas={prevMeas}
+          sortedMeasurements={sortedMeasurements}
+          editingMeasKey={editingMeasKey}
+          editingMeasVal={editingMeasVal}
+          setEditingMeasKey={setEditingMeasKey}
+          setEditingMeasVal={setEditingMeasVal}
+          handleOpenMeasTile={handleOpenMeasTile}
+          handleSaveSingleMeasurement={handleSaveSingleMeasurement}
+          showMeasHistory={showMeasHistory}
+          setShowMeasHistory={setShowMeasHistory}
+          setConfirmDeleteMeas={setConfirmDeleteMeas}
+          selectedUploadPoseId={selectedUploadPoseId}
+          setSelectedUploadPoseId={setSelectedUploadPoseId}
+          handleUploadFormPhoto={handleUploadFormPhoto}
+          setShowPhotoCompare={setShowPhotoCompare}
+          groupedPhotosByDate={groupedPhotosByDate}
+          collapsedPhotoDates={collapsedPhotoDates}
+          setCollapsedPhotoDates={setCollapsedPhotoDates}
+          setPreviewPhoto={setPreviewPhoto}
+          setConfirmDeletePhotoId={setConfirmDeletePhotoId}
+        />
+      )}
+
+      {analyticsTab === 'progress' && (
+      <View style={styles.blockCard}>
+        <View style={styles.blockHeader}>
+          <View style={[styles.blockIconBadge, { backgroundColor: COLORS.neonDim }]}>
+            <Calendar size={13} color={COLORS.cyan} />
+          </View>
+          <Text style={styles.blockTitle}>Архив тренировок</Text>
+        </View>
+
+        {profileSessions.length === 0 ? (
+          <View style={styles.emptyInsetBox}>
+            <Text style={styles.emptyText}>История тренировок пока пуста.</Text>
+          </View>
+        ) : (
+          profileSessions.slice(0, 15).map((sess) => {
+            const dStr = localIsoDate(new Date(sess.finishedAt));
+            return (
+              <View key={sess.id} style={styles.historyCard}>
+                <View style={styles.historyTop}>
+                  <Text style={styles.historyTitle}>{sess.dayTitle}</Text>
+                  <View style={styles.historyRightActions}>
+                    <Text style={styles.historyDate}>{dStr.split('-').reverse().join('.')}</Text>
+                    <TouchableOpacity
+                      style={styles.deleteSessionBtn}
+                      onPress={() => setConfirmSession(sess)}
+                      hitSlop={HIT_SLOP_SM}
+                      accessibilityRole="button"
+                      accessibilityLabel={`Удалить тренировку: ${sess.dayTitle}`}
+                    >
+                      <Trash2 size={13} color={COLORS.danger} />
+                    </TouchableOpacity>
+                  </View>
+                </View>
+                <Text style={styles.historyMeta}>
+                  Длительность: {formatRestTime(sess.durationSeconds)}, тоннаж:{' '}
+                  {Math.round(sess.totalVolume).toLocaleString('ru-RU')} кг
+                </Text>
+              </View>
+            );
+          })
+        )}
+      </View>
+
+      )}
+
+      <WeeklyCheckinModal
+        visible={showWeeklyCheckin}
+        onClose={() => setShowWeeklyCheckin(false)}
+        activeProfile={activeProfile}
+        profileSessions={profileSessions}
+        thisWeekVolume={thisWeekVolume}
+        weekStartIso={weekStartIso}
+        sleepSummary={sleepSummary}
+        onApplyPlan={(patch) => {
+          if (patch.calorieOffsetDelta) {
+            onUpdateProfile({
+              ...activeProfile,
+              calorieOffset: (activeProfile.calorieOffset || 0) + patch.calorieOffsetDelta,
+            });
+          }
+        }}
+      />
+
+      <FormCheckModal
+        visible={showFormCheck}
+        onClose={() => setShowFormCheck(false)}
+        profile={activeProfile}
+      />
+
+      <FormForecastModal
+          visible={showFormForecast}
+          onClose={() => setShowFormForecast(false)}
+          profile={activeProfile}
+          strengthSummary={
+            profileSessions.length > 0
+              ? profileSessions[0].exercises
+                  .filter((e) => !e.isCardio)
+                  .slice(0, 5)
+                  .map((e) => {
+                    const best = e.sets.find((s) => s.completed && s.weight);
+                    return best ? `${e.name}: ${best.weight} кг × ${best.reps}` : null;
+                  })
+                  .filter(Boolean)
+                  .join('; ')
+              : undefined
+          }
+        />
+
       <ConfirmDialog
         visible={!!confirmSession}
         title="Удалить тренировку из архива?"
-        message={confirmSession ? `Запись «${confirmSession.dayTitle}» от ${new Date(confirmSession.finishedAt).toLocaleDateString('ru-RU')} будет удалена. Личные рекорды пересчитаются по оставшимся тренировкам.` : ''}
+        message={confirmSession ? `Запись «${confirmSession.dayTitle}» (${localIsoDate(new Date(confirmSession.finishedAt))}) будет удалена из истории и расчётов прогрессии.` : ''}
+        confirmLabel="Удалить"
         onCancel={() => setConfirmSession(null)}
-        onConfirm={() => { if (confirmSession) onDeleteSession(confirmSession.id); setConfirmSession(null); }}
+        onConfirm={() => {
+          if (confirmSession) onDeleteSession(confirmSession.id);
+          setConfirmSession(null);
+        }}
       />
+      <ConfirmDialog
+        visible={!!confirmDeleteMeas}
+        title="Удалить замер тела?"
+        message={confirmDeleteMeas ? `Все обхваты из записи ${confirmDeleteMeas.date.split('-').reverse().join('.')} будут удалены.` : ''}
+        confirmLabel="Удалить"
+        onCancel={() => setConfirmDeleteMeas(null)}
+        onConfirm={() => {
+          if (confirmDeleteMeas) {
+            onUpdateProfile({
+              ...activeProfile,
+              measurementsHistory: (activeProfile.measurementsHistory || []).filter((_, i) => i !== confirmDeleteMeas.index),
+            });
+          }
+          setConfirmDeleteMeas(null);
+        }}
+      />
+
+      <ConfirmDialog
+        visible={!!confirmDeletePhotoId}
+        title="Удалить фото из отчёта?"
+        message="Снимок будет удалён без возможности восстановления."
+        confirmLabel="Удалить"
+        onCancel={() => setConfirmDeletePhotoId(null)}
+        onConfirm={() => {
+          if (confirmDeletePhotoId) {
+            onUpdateProfile({
+              ...activeProfile,
+              progressPhotos: (activeProfile.progressPhotos || []).filter((p) => p.id !== confirmDeletePhotoId),
+            });
+          }
+          setConfirmDeletePhotoId(null);
+        }}
+      />
+
+      <ProgressCompareModal
+        visible={showPhotoCompare}
+        photos={activeProfile.progressPhotos || []}
+        measurementsHistory={activeProfile.measurementsHistory || []}
+        onClose={() => setShowPhotoCompare(false)}
+      />
+
+      {photoPreviewAnim.mounted && (() => {
+        const activePhoto = previewPhoto || lastPreviewPhotoRef.current;
+        if (!activePhoto) return null;
+        return (
+      <Modal visible transparent animationType="none" onRequestClose={() => setPreviewPhoto(null)}>
+        <Animated.View style={[styles.photoPreviewBackdrop, photoPreviewAnim.backdropStyle]}>
+          <TouchableOpacity
+            style={styles.photoPreviewClose}
+            onPress={() => setPreviewPhoto(null)}
+            accessibilityRole="button"
+            accessibilityLabel="Закрыть фотографию"
+          >
+            <X size={20} color="#F2EEE6" />
+          </TouchableOpacity>
+          {activePhoto && (
+            <>
+              <FadeInImage source={{ uri: activePhoto.dataUri }} style={styles.photoPreviewFull} resizeMode="contain" />
+              <View style={styles.photoPreviewCaption}>
+                <Text style={styles.photoPreviewTitle}>{activePhoto.poseLabel || activePhoto.note}</Text>
+                <Text style={styles.photoPreviewSub}>
+                  {activePhoto.date.split('-').reverse().join('.')} — {activePhoto.weight} кг
+                </Text>
+              </View>
+            </>
+          )}
+        </Animated.View>
+      </Modal>
+        );
+      })()}
     </ScrollView>
   );
-};
-
-const styles = StyleSheet.create({
-  screen: {
-    flex: 1,
-    backgroundColor: COLORS.bgDeep,
-  },
-  content: {
-    padding: 12,
-    paddingBottom: 40,
-  },
-  sectionTitle: {
-    color: COLORS.textSecondary,
-    fontSize: 10,
-    fontWeight: '900',
-    letterSpacing: 0.9,
-    marginBottom: 10,
-  },
-  kpiRow: {
-    flexDirection: 'row',
-    gap: 8,
-    marginBottom: 12,
-  },
-  kpiCard: {
-    flex: 1,
-    backgroundColor: COLORS.bgCard,
-    borderWidth: 1,
-    borderColor: COLORS.border,
-    borderRadius: 14,
-    padding: 10,
-    alignItems: 'center',
-    gap: 2,
-  },
-  kpiValue: {
-    color: COLORS.textPrimary,
-    fontSize: 16,
-    fontWeight: '900',
-    fontFamily: FONTS.mono,
-  },
-  kpiLabel: {
-    color: COLORS.textSecondary,
-    fontSize: 10,
-    fontWeight: '700',
-  },
-  reboundCard: {
-    backgroundColor: COLORS.bgCard,
-    borderWidth: 1,
-    borderColor: COLORS.borderActive,
-    borderRadius: 16,
-    padding: 13,
-    marginBottom: 14,
-  },
-  reboundHeader: {
-    flexDirection: 'row',
-    alignItems: 'center',
-    gap: 6,
-    marginBottom: 6,
-  },
-  reboundTitle: {
-    color: COLORS.cyan,
-    fontSize: 10,
-    fontWeight: '900',
-    letterSpacing: 0.5,
-  },
-  reboundDesc: {
-    color: COLORS.textSecondary,
-    fontSize: 11,
-    lineHeight: 16,
-    marginBottom: 10,
-  },
-  goldBold: {
-    color: COLORS.gold,
-    fontWeight: '900',
-  },
-  neonBold: {
-    color: COLORS.neon,
-    fontWeight: '900',
-  },
-  weightProjRow: {
-    flexDirection: 'row',
-    gap: 6,
-  },
-  weightProjBox: {
-    flex: 1,
-    backgroundColor: COLORS.bgElevated,
-    borderRadius: 9,
-    paddingVertical: 7,
-    alignItems: 'center',
-    borderWidth: 1,
-    borderColor: COLORS.borderSubtle,
-  },
-  weightProjLabel: {
-    color: COLORS.textSecondary,
-    fontSize: 9,
-    fontWeight: '700',
-  },
-  weightProjVal: {
-    color: COLORS.textPrimary,
-    fontSize: 12,
-    fontWeight: '900',
-    fontFamily: FONTS.mono,
-    marginTop: 2,
-  },
-  matrixCard: {
-    backgroundColor: COLORS.bgCard,
-    borderWidth: 1,
-    borderColor: COLORS.border,
-    borderRadius: 16,
-    padding: 12,
-    marginBottom: 14,
-  },
-  matrixHeader: {
-    flexDirection: 'row',
-    alignItems: 'flex-start',
-    gap: 7,
-    marginBottom: 10,
-  },
-  matrixTitle: {
-    color: COLORS.textPrimary,
-    fontSize: 10,
-    fontWeight: '900',
-    letterSpacing: 0.4,
-  },
-  matrixSub: {
-    color: COLORS.textSecondary,
-    fontSize: 9,
-    marginTop: 2,
-  },
-  tableHeadRow: {
-    flexDirection: 'row',
-    alignItems: 'center',
-    paddingBottom: 6,
-    borderBottomWidth: 1,
-    borderBottomColor: COLORS.border,
-    marginBottom: 4,
-  },
-  thText: {
-    color: COLORS.textMuted,
-    fontSize: 8,
-    fontWeight: '900',
-  },
-  tableDataRow: {
-    flexDirection: 'row',
-    alignItems: 'center',
-    paddingVertical: 7,
-    paddingHorizontal: 6,
-    borderRadius: 8,
-    borderBottomWidth: 1,
-    borderBottomColor: COLORS.borderSubtle,
-  },
-  tableDataRowSelected: {
-    backgroundColor: COLORS.bgElevated,
-    borderColor: COLORS.neon,
-  },
-  tdName: {
-    color: COLORS.textPrimary,
-    fontSize: 11,
-    fontWeight: '800',
-  },
-  tdUnit: {
-    color: COLORS.textMuted,
-    fontSize: 9,
-  },
-  tdVal: {
-    width: 46,
-    textAlign: 'center',
-    color: COLORS.textPrimary,
-    fontSize: 11,
-    fontWeight: '800',
-    fontFamily: FONTS.mono,
-  },
-  measurementAnalyticsCard: { backgroundColor: COLORS.bgCard, borderWidth: 1, borderColor: COLORS.border, borderRadius: 16, padding: 12, marginBottom: 14 },
-  measurementAnalyticsTitle: { color: COLORS.textSecondary, fontSize: 11, fontWeight: '900', letterSpacing: 0.6, marginBottom: 10 },
-  metricSelector: { flexDirection: 'row', flexWrap: 'wrap', gap: 6, marginBottom: 8 },
-  metricChip: { paddingHorizontal: 10, paddingVertical: 7, borderRadius: 16, backgroundColor: 'rgba(148,163,184,0.08)', borderWidth: 1, borderColor: COLORS.border },
-  metricChipActive: { backgroundColor: 'rgba(56,189,248,0.16)', borderColor: COLORS.neon },
-  metricChipText: { color: COLORS.textSecondary, fontSize: 10, fontWeight: '700' },
-  metricChipTextActive: { color: COLORS.neon },
-  measurementAnalyticsFootnote: { color: COLORS.textMuted, fontSize: 9, lineHeight: 13, marginTop: -4 },
-  weekPerformanceCard: { flexDirection: 'row', backgroundColor: '#0B1930', borderWidth: 1, borderColor: '#1D3A5D', borderRadius: 14, padding: 12, marginBottom: 12 },
-  weekPerformanceEyebrow: { color: COLORS.cyan, fontSize: 8, fontWeight: '900', letterSpacing: 1 },
-  weekPerformanceTitle: { color: COLORS.textPrimary, fontSize: 14, fontWeight: '900', marginTop: 5 },
-  weekPerformanceSub: { color: COLORS.textSecondary, fontSize: 9, lineHeight: 14, marginTop: 5 },
-  heatmapCard: {
-    backgroundColor: COLORS.bgCard,
-    borderWidth: 1,
-    borderColor: COLORS.border,
-    borderRadius: 16,
-    padding: 13,
-    marginBottom: 16,
-  },
-  heatmapTitle: {
-    color: COLORS.textSecondary,
-    fontSize: 10,
-    fontWeight: '900',
-    letterSpacing: 0.7,
-    marginBottom: 10,
-  },
-  heatmapGrid: {
-    flexDirection: 'row',
-    flexWrap: 'wrap',
-    gap: 6,
-  },
-  heatCell: {
-    width: 34,
-    height: 30,
-    borderRadius: 7,
-    backgroundColor: COLORS.bgElevated,
-    borderWidth: 1,
-    borderColor: COLORS.borderSubtle,
-    alignItems: 'center',
-    justifyContent: 'center',
-  },
-  heatCellActive: {
-    backgroundColor: COLORS.neon,
-    borderColor: COLORS.neon,
-  },
-  heatCellText: {
-    color: COLORS.textMuted,
-    fontSize: 10,
-    fontFamily: FONTS.mono,
-    fontWeight: '700',
-  },
-  emptyCard: {
-    backgroundColor: COLORS.bgCard,
-    borderWidth: 1,
-    borderColor: COLORS.border,
-    borderRadius: 14,
-    padding: 15,
-    alignItems: 'center',
-    gap: 6,
-  },
-  emptySub: {
-    color: COLORS.textSecondary,
-    fontSize: 11,
-    textAlign: 'center',
-  },
-  recordsList: {
-    gap: 7,
-  },
-  recordRow: {
-    flexDirection: 'row',
-    alignItems: 'center',
-    backgroundColor: COLORS.bgCard,
-    borderWidth: 1,
-    borderColor: COLORS.border,
-    borderRadius: 12,
-    padding: 11,
-    gap: 10,
-  },
-  recName: {
-    color: COLORS.textPrimary,
-    fontSize: 12,
-    fontWeight: '800',
-  },
-  recSub: {
-    color: COLORS.textSecondary,
-    fontSize: 10,
-    marginTop: 2,
-    fontFamily: FONTS.mono,
-  },
-  oneRmBadge: {
-    backgroundColor: COLORS.neonDim,
-    borderWidth: 1,
-    borderColor: COLORS.neon,
-    borderRadius: 8,
-    paddingHorizontal: 9,
-    paddingVertical: 4,
-    alignItems: 'center',
-  },
-  oneRmLabel: {
-    color: COLORS.neon,
-    fontSize: 8,
-    fontWeight: '900',
-  },
-  oneRmValue: {
-    color: COLORS.neon,
-    fontSize: 12,
-    fontWeight: '900',
-    fontFamily: FONTS.mono,
-  },
-  sessionsList: {
-    gap: 8,
-  },
-  sessionCard: {
-    backgroundColor: COLORS.bgCard,
-    borderWidth: 1,
-    borderColor: COLORS.border,
-    borderRadius: 14,
-    padding: 12,
-  },
-  deleteSessionBtn: { width: 30, height: 30, borderRadius: 8, backgroundColor: COLORS.dangerDim, alignItems: 'center', justifyContent: 'center' },
-  sessionHeader: {
-    flexDirection: 'row',
-    justifyContent: 'space-between',
-    marginBottom: 3,
-  },
-  sessionTitle: {
-    color: COLORS.textPrimary,
-    fontSize: 13,
-    fontWeight: '900',
-  },
-  sessionDate: {
-    color: COLORS.textMuted,
-    fontSize: 10,
-    fontFamily: FONTS.mono,
-  },
-  sessionStats: {
-    color: COLORS.textSecondary,
-    fontSize: 11,
-    fontWeight: '700',
-    marginBottom: 5,
-  },
-  sessionExLine: {
-    color: COLORS.textSecondary,
-    fontSize: 11,
-    marginTop: 2,
-  },
 });

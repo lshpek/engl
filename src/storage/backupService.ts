@@ -6,7 +6,6 @@ import {
   PerformedExercise,
   ProgramTemplate,
   UserProfile,
-  WorkoutDayTemplate,
   WorkoutSessionLog,
 } from '../types';
 
@@ -79,7 +78,7 @@ function validateProfile(profile: unknown): profile is UserProfile {
     typeof profile.id === 'string' && profile.id.trim().length > 0 &&
     typeof profile.name === 'string' && profile.name.trim().length > 0 &&
     (profile.gender === 'male' || profile.gender === 'female') &&
-    ['mass', 'strength', 'recomp', 'cut'].includes(profile.goal) &&
+    ['mass', 'strength', 'recomp', 'maintenance', 'cut'].includes(profile.goal) &&
     isFiniteRange(profile.age, 9, 120) &&
     isFiniteRange(profile.weight, 20, 350) &&
     isFiniteRange(profile.height, 100, 250) &&
@@ -93,14 +92,7 @@ function validateProfile(profile: unknown): profile is UserProfile {
       isRecord(food) && typeof food.id === 'string' && food.id.length > 0 && isIsoDate(food.date) &&
       typeof food.name === 'string' && isFiniteRange(food.grams, 0, 100000) &&
       isFiniteRange(food.kcal, 0, 1000000) && isFiniteRange(food.protein ?? 0, 0, 100000) &&
-      isFiniteRange(food.fats ?? 0, 0, 100000) && isFiniteRange(food.carbs ?? 0, 0, 100000) &&
-      (food.meal === undefined || ['breakfast', 'lunch', 'dinner', 'snack'].includes(food.meal))
-    ))) &&
-    (profile.customFoods === undefined || (Array.isArray(profile.customFoods) && profile.customFoods.every((food: unknown) =>
-      isRecord(food) && typeof food.id === 'string' && food.id.length > 0 && typeof food.name === 'string' && food.name.trim().length > 0 &&
-      ['protein', 'carbs', 'fats', 'dairy', 'shake', 'vegetables', 'fruit', 'other'].includes(food.category) &&
-      isFiniteRange(food.kcalPer100g, 0, 1000) && isFiniteRange(food.proteinPer100g, 0, 100) &&
-      isFiniteRange(food.fatsPer100g, 0, 100) && isFiniteRange(food.carbsPer100g, 0, 100)
+      isFiniteRange(food.fats ?? 0, 0, 100000) && isFiniteRange(food.carbs ?? 0, 0, 100000)
     )));
 }
 
@@ -159,7 +151,7 @@ export function validateBackupObject(input: unknown): BackupValidationResult {
   }
 
   const rawDatabase = isEnvelope ? input.database : input;
-  if (!isRecord(rawDatabase)) return { ok: false, error: 'В файле отсутствует база данных приложения МОЙЯ.' };
+  if (!isRecord(rawDatabase)) return { ok: false, error: 'В файле отсутствует база данных IRON FORGE.' };
 
   const profiles = rawDatabase.profiles;
   const programs = rawDatabase.programs;

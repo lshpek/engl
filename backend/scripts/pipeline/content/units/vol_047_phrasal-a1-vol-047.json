@@ -1,0 +1,272 @@
+{
+  "type": "unit",
+  "order_idx": 47,
+  "cefr_level": "A1",
+  "slug": "phrasal-a1-vol-047",
+  "title": "PHRASAL A1 · Volume 47",
+  "grammar_topic": "PHRASAL vocabulary · A1",
+  "grammar_micro_note": "Отработка высокочастотной лексики в коротких контекстах и повторение по FSRS.",
+  "story_text": "Practice these high-frequency English words in short, clear everyday sentences. Read each example aloud and notice how the target word works in context.",
+  "story_translation": "Отработайте эти частотные английские слова в коротких и понятных предложениях. Читайте примеры вслух и обращайте внимание на употребление целевого слова в контексте.",
+  "sparring_prompt_seed": {
+    "scenario_title": "Vocabulary in everyday speech",
+    "ai_role": "friendly English coach",
+    "user_goal_ru": "Составь короткие предложения с новыми словами и обсуди их.",
+    "opening_line_en": "Let's practice a few new words together.",
+    "opening_line_ru": "Давай потренируем несколько новых слов вместе.",
+    "forbidden_grammar": [],
+    "max_words_per_sentence": 12
+  },
+  "lexicon_items": [
+    {
+      "headword": "come from",
+      "pos": "phrasal_verb",
+      "cefr_level": "A1",
+      "freq_rank": 106,
+      "ipa": "/kʌm frɒm/",
+      "chunk_en": "come from Russia",
+      "chunk_ru": "родом из России",
+      "cloze_sentence_en": "Where do you ___ originally?",
+      "cloze_target": "come from",
+      "sentence_ru": "Откуда ты родом?",
+      "usage_tip_ru": "Означает 'быть родом из', не путать с 'come from' в значении 'происходить'.",
+      "source": "phrasal",
+      "register": "neutral",
+      "slot_pattern": "come from Russia",
+      "situation_tags": [
+        "phrasal"
+      ],
+      "contrasts": [
+        "come from Russia"
+      ],
+      "source_layers": [
+        "phrasal"
+      ]
+    },
+    {
+      "headword": "come in",
+      "pos": "phrasal_verb",
+      "cefr_level": "A1",
+      "freq_rank": 103,
+      "ipa": "/kʌm ɪn/",
+      "chunk_en": "come in and sit",
+      "chunk_ru": "войти и сесть",
+      "cloze_sentence_en": "Please ___ and sit down.",
+      "cloze_target": "come in",
+      "sentence_ru": "Пожалуйста, входи и садись.",
+      "usage_tip_ru": "Используется для приглашения войти.",
+      "source": "phrasal",
+      "register": "neutral",
+      "slot_pattern": "come in and sit",
+      "situation_tags": [
+        "phrasal"
+      ],
+      "contrasts": [
+        "come in and sit"
+      ],
+      "source_layers": [
+        "phrasal"
+      ]
+    },
+    {
+      "headword": "get up",
+      "pos": "phrasal_verb",
+      "cefr_level": "A1",
+      "freq_rank": 47,
+      "ipa": "/ɡet ʌp/",
+      "chunk_en": "get up at seven",
+      "chunk_ru": "вставать в семь",
+      "cloze_sentence_en": "I ___ at seven on weekdays.",
+      "cloze_target": "get up",
+      "sentence_ru": "Я встаю в семь по будням.",
+      "usage_tip_ru": "Означает 'вставать с кровати'.",
+      "source": "phrasal",
+      "register": "neutral",
+      "slot_pattern": "get up at seven",
+      "situation_tags": [
+        "phrasal"
+      ],
+      "contrasts": [
+        "get up at seven"
+      ],
+      "source_layers": [
+        "phrasal"
+      ]
+    },
+    {
+      "headword": "go away",
+      "pos": "phrasal_verb",
+      "cefr_level": "A1",
+      "freq_rank": 229,
+      "ipa": "/ɡəʊ əˈweɪ/",
+      "chunk_en": "go away from here",
+      "chunk_ru": "уйти отсюда",
+      "cloze_sentence_en": "Please ___ from here now.",
+      "cloze_target": "go away",
+      "sentence_ru": "Пожалуйста, уйди отсюда сейчас.",
+      "usage_tip_ru": "Используется как команда или просьба уйти.",
+      "source": "phrasal",
+      "register": "neutral",
+      "slot_pattern": "go away from here",
+      "situation_tags": [
+        "phrasal"
+      ],
+      "contrasts": [
+        "go away from here"
+      ],
+      "source_layers": [
+        "phrasal"
+      ]
+    },
+    {
+      "headword": "put on",
+      "pos": "phrasal_verb",
+      "cefr_level": "A1",
+      "freq_rank": 239,
+      "ipa": "/pʊt ɒn/",
+      "chunk_en": "put on your coat",
+      "chunk_ru": "надеть пальто",
+      "cloze_sentence_en": "___ your coat, it's cold outside.",
+      "cloze_target": "Put on",
+      "sentence_ru": "Надень пальто, на улице холодно.",
+      "usage_tip_ru": "Означает 'надевать' (одежду, обувь, макияж). Противоположность — take off.",
+      "source": "phrasal",
+      "register": "neutral",
+      "slot_pattern": "put on your coat",
+      "situation_tags": [
+        "phrasal"
+      ],
+      "contrasts": [
+        "put on your coat"
+      ],
+      "source_layers": [
+        "phrasal"
+      ]
+    },
+    {
+      "headword": "sit down",
+      "pos": "phrasal_verb",
+      "cefr_level": "A1",
+      "freq_rank": 623,
+      "ipa": "/sɪt daʊn/",
+      "chunk_en": "sit down and relax",
+      "chunk_ru": "сесть и расслабиться",
+      "cloze_sentence_en": "Please ___ and make yourself comfortable.",
+      "cloze_target": "sit down",
+      "sentence_ru": "Пожалуйста, садитесь и располагайтесь.",
+      "usage_tip_ru": "Прямое значение — сесть. В отличие от 'sit' (сидеть), 'sit down' — действие.",
+      "source": "phrasal",
+      "register": "neutral",
+      "slot_pattern": "sit down and relax",
+      "situation_tags": [
+        "phrasal"
+      ],
+      "contrasts": [
+        "sit down and relax"
+      ],
+      "source_layers": [
+        "phrasal"
+      ]
+    },
+    {
+      "headword": "stand up",
+      "pos": "phrasal_verb",
+      "cefr_level": "A1",
+      "freq_rank": 702,
+      "ipa": "/stænd ʌp/",
+      "chunk_en": "stand up straight",
+      "chunk_ru": "стоять прямо",
+      "cloze_sentence_en": "Please ___ when the teacher enters.",
+      "cloze_target": "stand up",
+      "sentence_ru": "Пожалуйста, встаньте, когда входит учитель.",
+      "usage_tip_ru": "Означает 'встать', противоположно 'sit down'.",
+      "source": "phrasal",
+      "register": "neutral",
+      "slot_pattern": "stand up straight",
+      "situation_tags": [
+        "phrasal"
+      ],
+      "contrasts": [
+        "stand up straight"
+      ],
+      "source_layers": [
+        "phrasal"
+      ]
+    },
+    {
+      "headword": "turn off",
+      "pos": "phrasal_verb",
+      "cefr_level": "A1",
+      "freq_rank": 541,
+      "ipa": "/tɜːrn ɔːf/",
+      "chunk_en": "turn off the light",
+      "chunk_ru": "выключить свет",
+      "cloze_sentence_en": "___ your phones, please.",
+      "cloze_target": "Turn off",
+      "sentence_ru": "Выключите свои телефоны, пожалуйста.",
+      "usage_tip_ru": "Разделяемое: turn it off.",
+      "source": "phrasal",
+      "register": "neutral",
+      "slot_pattern": "turn off the light",
+      "situation_tags": [
+        "phrasal"
+      ],
+      "contrasts": [
+        "turn off the light"
+      ],
+      "source_layers": [
+        "phrasal"
+      ]
+    },
+    {
+      "headword": "turn on",
+      "pos": "phrasal_verb",
+      "cefr_level": "A1",
+      "freq_rank": 537,
+      "ipa": "/tɜːrn ɒn/",
+      "chunk_en": "turn on the lights",
+      "chunk_ru": "включить свет",
+      "cloze_sentence_en": "Can you ___ the lights?",
+      "cloze_target": "turn on",
+      "sentence_ru": "Можешь включить свет?",
+      "usage_tip_ru": "Разделяемое: turn it on.",
+      "source": "phrasal",
+      "register": "neutral",
+      "slot_pattern": "turn on the lights",
+      "situation_tags": [
+        "phrasal"
+      ],
+      "contrasts": [
+        "turn on the lights"
+      ],
+      "source_layers": [
+        "phrasal"
+      ]
+    },
+    {
+      "headword": "wake up",
+      "pos": "phrasal_verb",
+      "cefr_level": "A1",
+      "freq_rank": 1212,
+      "ipa": "/weɪk ʌp/",
+      "chunk_en": "wake up early",
+      "chunk_ru": "просыпаться рано",
+      "cloze_sentence_en": "I ___ at six this morning.",
+      "cloze_target": "woke up",
+      "sentence_ru": "Я проснулся в шесть утра.",
+      "usage_tip_ru": "Неправильный глагол: wake-woke-woken.",
+      "source": "phrasal",
+      "register": "neutral",
+      "slot_pattern": "wake up early",
+      "situation_tags": [
+        "phrasal"
+      ],
+      "contrasts": [
+        "wake up early"
+      ],
+      "source_layers": [
+        "phrasal"
+      ]
+    }
+  ]
+}

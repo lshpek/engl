@@ -1,0 +1,4272 @@
+{
+  "type": "unit",
+  "order_idx": 54,
+  "cefr_level": "B1",
+  "slug": "collocation-b1-vol-054",
+  "title": "COLLOCATION B1 · Volume 54",
+  "grammar_topic": "COLLOCATION vocabulary · B1",
+  "grammar_micro_note": "Отработка высокочастотной лексики в коротких контекстах и повторение по FSRS.",
+  "story_text": "Practice these high-frequency English words in short, clear everyday sentences. Read each example aloud and notice how the target word works in context.",
+  "story_translation": "Отработайте эти частотные английские слова в коротких и понятных предложениях. Читайте примеры вслух и обращайте внимание на употребление целевого слова в контексте.",
+  "sparring_prompt_seed": {
+    "scenario_title": "Vocabulary in everyday speech",
+    "ai_role": "friendly English coach",
+    "user_goal_ru": "Составь короткие предложения с новыми словами и обсуди их.",
+    "opening_line_en": "Let's practice a few new words together.",
+    "opening_line_ru": "Давай потренируем несколько новых слов вместе.",
+    "forbidden_grammar": [],
+    "max_words_per_sentence": 12
+  },
+  "lexicon_items": [
+    {
+      "headword": "pay attention",
+      "pos": "phrase",
+      "cefr_level": "B1",
+      "freq_rank": 1221,
+      "ipa": "/peɪ əˈtenʃn/",
+      "chunk_en": "pay attention to",
+      "chunk_ru": "обращать внимание на",
+      "cloze_sentence_en": "Please ___ to the road.",
+      "cloze_target": "pay attention",
+      "sentence_ru": "Пожалуйста, обращай внимание на дорогу.",
+      "usage_tip_ru": "Используйте с предлогом 'to' перед объектом внимания.",
+      "source": "collocation",
+      "register": "neutral",
+      "slot_pattern": "pay attention to",
+      "situation_tags": [
+        "collocation"
+      ],
+      "contrasts": [
+        "pay attention to"
+      ],
+      "source_layers": [
+        "collocation"
+      ]
+    },
+    {
+      "headword": "focus your attention",
+      "pos": "phrase",
+      "cefr_level": "B1",
+      "freq_rank": 2650,
+      "ipa": "/ˈfoʊkəs jɔːr əˈtenʃn/",
+      "chunk_en": "focus your attention on",
+      "chunk_ru": "сосредоточить внимание на",
+      "cloze_sentence_en": "___ on the main idea.",
+      "cloze_target": "Focus your attention",
+      "sentence_ru": "Сосредоточьте внимание на главной идее.",
+      "usage_tip_ru": "Требует предлога 'on' перед объектом концентрации.",
+      "source": "collocation",
+      "register": "neutral",
+      "slot_pattern": "focus your attention on",
+      "situation_tags": [
+        "collocation"
+      ],
+      "contrasts": [
+        "focus your attention on"
+      ],
+      "source_layers": [
+        "collocation"
+      ]
+    },
+    {
+      "headword": "full attention",
+      "pos": "phrase",
+      "cefr_level": "B1",
+      "freq_rank": 1223,
+      "ipa": "/fʊl əˈtenʃn/",
+      "chunk_en": "full attention",
+      "chunk_ru": "полное внимание",
+      "cloze_sentence_en": "Can I have your ___, please?",
+      "cloze_target": "full attention",
+      "sentence_ru": "Можно мне ваше полное внимание, пожалуйста?",
+      "usage_tip_ru": "Часто используется с глаголом 'have'.",
+      "source": "collocation",
+      "register": "neutral",
+      "slot_pattern": "full attention",
+      "situation_tags": [
+        "collocation"
+      ],
+      "contrasts": [
+        "full attention"
+      ],
+      "source_layers": [
+        "collocation"
+      ]
+    },
+    {
+      "headword": "close attention",
+      "pos": "phrase",
+      "cefr_level": "B1",
+      "freq_rank": 1222,
+      "ipa": "/kloʊs əˈtenʃn/",
+      "chunk_en": "pay close attention",
+      "chunk_ru": "уделять пристальное внимание",
+      "cloze_sentence_en": "Pay ___ to the spelling.",
+      "cloze_target": "close attention",
+      "sentence_ru": "Уделяйте пристальное внимание правописанию.",
+      "usage_tip_ru": "Обычно сочетается с 'pay' для усиления.",
+      "source": "collocation",
+      "register": "neutral",
+      "slot_pattern": "pay close attention",
+      "situation_tags": [
+        "collocation"
+      ],
+      "contrasts": [
+        "pay close attention"
+      ],
+      "source_layers": [
+        "collocation"
+      ]
+    },
+    {
+      "headword": "get attention",
+      "pos": "phrase",
+      "cefr_level": "B1",
+      "freq_rank": 1220,
+      "ipa": "/ɡet əˈtenʃn/",
+      "chunk_en": "get attention",
+      "chunk_ru": "получить внимание",
+      "cloze_sentence_en": "Children sometimes misbehave to ___.",
+      "cloze_target": "get attention",
+      "sentence_ru": "Дети иногда плохо себя ведут, чтобы получить внимание.",
+      "usage_tip_ru": "Часто используется в контексте поведения или потребности.",
+      "source": "collocation",
+      "register": "neutral",
+      "slot_pattern": "get attention",
+      "situation_tags": [
+        "collocation"
+      ],
+      "contrasts": [
+        "get attention"
+      ],
+      "source_layers": [
+        "collocation"
+      ]
+    },
+    {
+      "headword": "media attention",
+      "pos": "phrase",
+      "cefr_level": "B1",
+      "freq_rank": 3855,
+      "ipa": "/ˈmiːdiə əˈtenʃn/",
+      "chunk_en": "media attention",
+      "chunk_ru": "внимание СМИ",
+      "cloze_sentence_en": "The case got a lot of ___.",
+      "cloze_target": "media attention",
+      "sentence_ru": "Это дело привлекло много внимания СМИ.",
+      "usage_tip_ru": "Часто используется с глаголами 'get', 'receive', 'attract'.",
+      "source": "collocation",
+      "register": "neutral",
+      "slot_pattern": "media attention",
+      "situation_tags": [
+        "collocation"
+      ],
+      "contrasts": [
+        "media attention"
+      ],
+      "source_layers": [
+        "collocation"
+      ]
+    },
+    {
+      "headword": "medical attention",
+      "pos": "phrase",
+      "cefr_level": "B1",
+      "freq_rank": 1680,
+      "ipa": "/ˈmedɪkl əˈtenʃn/",
+      "chunk_en": "medical attention",
+      "chunk_ru": "медицинская помощь",
+      "cloze_sentence_en": "She needed urgent ___ after the accident.",
+      "cloze_target": "medical attention",
+      "sentence_ru": "После аварии ей потребовалась срочная медицинская помощь.",
+      "usage_tip_ru": "Синоним 'medical care', но 'attention' подчёркивает срочность.",
+      "source": "collocation",
+      "register": "neutral",
+      "slot_pattern": "medical attention",
+      "situation_tags": [
+        "collocation"
+      ],
+      "contrasts": [
+        "medical attention"
+      ],
+      "source_layers": [
+        "collocation"
+      ]
+    },
+    {
+      "headword": "special attention",
+      "pos": "phrase",
+      "cefr_level": "B1",
+      "freq_rank": 1224,
+      "ipa": "/ˈspeʃl əˈtenʃn/",
+      "chunk_en": "special attention",
+      "chunk_ru": "особое внимание",
+      "cloze_sentence_en": "Pay ___ to the last exercise.",
+      "cloze_target": "special attention",
+      "sentence_ru": "Уделите особое внимание последнему упражнению.",
+      "usage_tip_ru": "Часто с глаголом 'pay': pay special attention to something.",
+      "source": "collocation",
+      "register": "neutral",
+      "slot_pattern": "special attention",
+      "situation_tags": [
+        "collocation"
+      ],
+      "contrasts": [
+        "special attention"
+      ],
+      "source_layers": [
+        "collocation"
+      ]
+    },
+    {
+      "headword": "unwanted attention",
+      "pos": "phrase",
+      "cefr_level": "B1",
+      "freq_rank": 5232,
+      "ipa": "/ʌnˈwɒntɪd əˈtenʃn/",
+      "chunk_en": "unwanted attention",
+      "chunk_ru": "нежелательное внимание",
+      "cloze_sentence_en": "Celebrities get a lot of ___.",
+      "cloze_target": "unwanted attention",
+      "sentence_ru": "Знаменитости получают много нежелательного внимания.",
+      "usage_tip_ru": "Обычно используется в негативном контексте, часто о назойливых фанатах или папарацци.",
+      "source": "collocation",
+      "register": "neutral",
+      "slot_pattern": "unwanted attention",
+      "situation_tags": [
+        "collocation"
+      ],
+      "contrasts": [
+        "unwanted attention"
+      ],
+      "source_layers": [
+        "collocation"
+      ]
+    },
+    {
+      "headword": "attention span",
+      "pos": "phrase",
+      "cefr_level": "B1",
+      "freq_rank": 5231,
+      "ipa": "/əˈtenʃn spæn/",
+      "chunk_en": "attention span",
+      "chunk_ru": "продолжительность концентрации внимания",
+      "cloze_sentence_en": "Young children have a short ___.",
+      "cloze_target": "attention span",
+      "sentence_ru": "У маленьких детей короткая продолжительность концентрации внимания.",
+      "usage_tip_ru": "Можно сказать 'short/long attention span'.",
+      "source": "collocation",
+      "register": "neutral",
+      "slot_pattern": "attention span",
+      "situation_tags": [
+        "collocation"
+      ],
+      "contrasts": [
+        "attention span"
+      ],
+      "source_layers": [
+        "collocation"
+      ]
+    },
+    {
+      "headword": "center of attention",
+      "pos": "phrase",
+      "cefr_level": "B1",
+      "freq_rank": 2305,
+      "ipa": "/ˈsentər əv əˈtenʃn/",
+      "chunk_en": "center of attention",
+      "chunk_ru": "центр внимания",
+      "cloze_sentence_en": "She loves being the ___.",
+      "cloze_target": "center of attention",
+      "sentence_ru": "Она любит быть в центре внимания.",
+      "usage_tip_ru": "В британском английском пишется 'centre'. Часто с глаголом 'be'.",
+      "source": "collocation",
+      "register": "neutral",
+      "slot_pattern": "center of attention",
+      "situation_tags": [
+        "collocation"
+      ],
+      "contrasts": [
+        "center of attention"
+      ],
+      "source_layers": [
+        "collocation"
+      ]
+    },
+    {
+      "headword": "break the law",
+      "pos": "phrase",
+      "cefr_level": "B1",
+      "freq_rank": 947,
+      "ipa": "/breɪk ðə lɔː/",
+      "chunk_en": "break the law",
+      "chunk_ru": "нарушать закон",
+      "cloze_sentence_en": "If you ___, you may go to prison.",
+      "cloze_target": "break the law",
+      "sentence_ru": "Если ты нарушишь закон, ты можешь попасть в тюрьму.",
+      "usage_tip_ru": "Устойчивое выражение, не говорится 'break a law'.",
+      "source": "collocation",
+      "register": "neutral",
+      "slot_pattern": "break the law",
+      "situation_tags": [
+        "collocation"
+      ],
+      "contrasts": [
+        "break the law"
+      ],
+      "source_layers": [
+        "collocation"
+      ]
+    },
+    {
+      "headword": "break a rule",
+      "pos": "phrase",
+      "cefr_level": "B1",
+      "freq_rank": 1828,
+      "ipa": "/breɪk ə ruːl/",
+      "chunk_en": "break the rules",
+      "chunk_ru": "нарушать правила",
+      "cloze_sentence_en": "Students who ___ will be punished.",
+      "cloze_target": "break a rule",
+      "sentence_ru": "Студенты, которые нарушают правило, будут наказаны.",
+      "usage_tip_ru": "Часто используется во множественном числе: 'break the rules'.",
+      "source": "collocation",
+      "register": "neutral",
+      "slot_pattern": "break the rules",
+      "situation_tags": [
+        "collocation"
+      ],
+      "contrasts": [
+        "break the rules"
+      ],
+      "source_layers": [
+        "collocation"
+      ]
+    },
+    {
+      "headword": "break a record",
+      "pos": "phrase",
+      "cefr_level": "B1",
+      "freq_rank": 1116,
+      "ipa": "/breɪk ə ˈrekɔːd/",
+      "chunk_en": "break a world record",
+      "chunk_ru": "побить мировой рекорд",
+      "cloze_sentence_en": "She hopes to ___ in the marathon.",
+      "cloze_target": "break a record",
+      "sentence_ru": "Она надеется побить рекорд в марафоне.",
+      "usage_tip_ru": "Используйте с 'world', 'national' и т.д. для уточнения.",
+      "source": "collocation",
+      "register": "neutral",
+      "slot_pattern": "break a world record",
+      "situation_tags": [
+        "collocation"
+      ],
+      "contrasts": [
+        "break a world record"
+      ],
+      "source_layers": [
+        "collocation"
+      ]
+    },
+    {
+      "headword": "break the silence",
+      "pos": "phrase",
+      "cefr_level": "B1",
+      "freq_rank": 3510,
+      "ipa": "/breɪk ðə ˈsaɪləns/",
+      "chunk_en": "break the awkward silence",
+      "chunk_ru": "нарушить неловкое молчание",
+      "cloze_sentence_en": "He told a joke to ___ in the room.",
+      "cloze_target": "break the silence",
+      "sentence_ru": "Он рассказал шутку, чтобы нарушить тишину в комнате.",
+      "usage_tip_ru": "Часто используется в ситуациях, когда никто не говорит.",
+      "source": "collocation",
+      "register": "neutral",
+      "slot_pattern": "break the awkward silence",
+      "situation_tags": [
+        "collocation"
+      ],
+      "contrasts": [
+        "break the awkward silence"
+      ],
+      "source_layers": [
+        "collocation"
+      ]
+    },
+    {
+      "headword": "break the ice",
+      "pos": "phrase",
+      "cefr_level": "B1",
+      "freq_rank": 1251,
+      "ipa": "/breɪk ðə aɪs/",
+      "chunk_en": "break the ice with a game",
+      "chunk_ru": "разрядить обстановку игрой",
+      "cloze_sentence_en": "Let's play a game to ___ at the party.",
+      "cloze_target": "break the ice",
+      "sentence_ru": "Давай сыграем в игру, чтобы разрядить обстановку на вечеринке.",
+      "usage_tip_ru": "Идиома: означает сделать общение менее напряжённым.",
+      "source": "collocation",
+      "register": "neutral",
+      "slot_pattern": "break the ice with a game",
+      "situation_tags": [
+        "collocation"
+      ],
+      "contrasts": [
+        "break the ice with a game"
+      ],
+      "source_layers": [
+        "collocation"
+      ]
+    },
+    {
+      "headword": "break a habit",
+      "pos": "phrase",
+      "cefr_level": "B1",
+      "freq_rank": 3805,
+      "ipa": "/breɪk ə ˈhæbɪt/",
+      "chunk_en": "break a bad habit",
+      "chunk_ru": "избавиться от вредной привычки",
+      "cloze_sentence_en": "It's difficult to ___ like smoking.",
+      "cloze_target": "break a habit",
+      "sentence_ru": "Трудно избавиться от такой привычки, как курение.",
+      "usage_tip_ru": "Обычно говорится о негативных привычках.",
+      "source": "collocation",
+      "register": "neutral",
+      "slot_pattern": "break a bad habit",
+      "situation_tags": [
+        "collocation"
+      ],
+      "contrasts": [
+        "break a bad habit"
+      ],
+      "source_layers": [
+        "collocation"
+      ]
+    },
+    {
+      "headword": "break the news",
+      "pos": "phrase",
+      "cefr_level": "B1",
+      "freq_rank": 779,
+      "ipa": "/breɪk ðə njuːz/",
+      "chunk_en": "break the bad news",
+      "chunk_ru": "сообщить плохие новости",
+      "cloze_sentence_en": "Who will ___ to her about the accident?",
+      "cloze_target": "break the news",
+      "sentence_ru": "Кто сообщит ей новости об аварии?",
+      "usage_tip_ru": "Часто используется с 'to someone'.",
+      "source": "collocation",
+      "register": "neutral",
+      "slot_pattern": "break the bad news",
+      "situation_tags": [
+        "collocation"
+      ],
+      "contrasts": [
+        "break the bad news"
+      ],
+      "source_layers": [
+        "collocation"
+      ]
+    },
+    {
+      "headword": "break someone's heart",
+      "pos": "phrase",
+      "cefr_level": "B1",
+      "freq_rank": 5269,
+      "ipa": "/breɪk ˈsʌmwʌnz hɑːt/",
+      "chunk_en": "break my heart",
+      "chunk_ru": "разбить мне сердце",
+      "cloze_sentence_en": "It would ___ to see you leave.",
+      "cloze_target": "break someone's heart",
+      "sentence_ru": "Мне было бы очень больно видеть, как ты уходишь.",
+      "usage_tip_ru": "Идиома: означает причинить сильную эмоциональную боль.",
+      "source": "collocation",
+      "register": "neutral",
+      "slot_pattern": "break my heart",
+      "situation_tags": [
+        "collocation"
+      ],
+      "contrasts": [
+        "break my heart"
+      ],
+      "source_layers": [
+        "collocation"
+      ]
+    },
+    {
+      "headword": "break down in tears",
+      "pos": "phrase",
+      "cefr_level": "B1",
+      "freq_rank": 3010,
+      "ipa": "/breɪk daʊn ɪn tɪəz/",
+      "chunk_en": "break down in tears",
+      "chunk_ru": "разрыдаться",
+      "cloze_sentence_en": "She suddenly ___ when she heard the news.",
+      "cloze_target": "broke down in tears",
+      "sentence_ru": "Она внезапно разрыдалась, услышав новости.",
+      "usage_tip_ru": "Означает внезапно начать плакать, часто от эмоций.",
+      "source": "collocation",
+      "register": "neutral",
+      "slot_pattern": "break down in tears",
+      "situation_tags": [
+        "collocation"
+      ],
+      "contrasts": [
+        "break down in tears"
+      ],
+      "source_layers": [
+        "collocation"
+      ]
+    },
+    {
+      "headword": "break a leg",
+      "pos": "phrase",
+      "cefr_level": "B1",
+      "freq_rank": 1513,
+      "ipa": "/breɪk ə leɡ/",
+      "chunk_en": "break a leg",
+      "chunk_ru": "ни пуха ни пера",
+      "cloze_sentence_en": "Before the performance, they said ___ to the actor.",
+      "cloze_target": "break a leg",
+      "sentence_ru": "Перед выступлением актёру пожелали удачи.",
+      "usage_tip_ru": "Идиома: пожелание удачи, особенно перед выступлением.",
+      "source": "collocation",
+      "register": "neutral",
+      "slot_pattern": "break a leg",
+      "situation_tags": [
+        "collocation"
+      ],
+      "contrasts": [
+        "break a leg"
+      ],
+      "source_layers": [
+        "collocation"
+      ]
+    },
+    {
+      "headword": "break an arm",
+      "pos": "phrase",
+      "cefr_level": "B1",
+      "freq_rank": 1380,
+      "ipa": "/breɪk ən ɑːm/",
+      "chunk_en": "break your arm",
+      "chunk_ru": "сломать руку",
+      "cloze_sentence_en": "He fell and managed to ___ while playing football.",
+      "cloze_target": "break an arm",
+      "sentence_ru": "Он упал и сломал руку, играя в футбол.",
+      "usage_tip_ru": "Буквальное значение: сломать кость руки.",
+      "source": "collocation",
+      "register": "neutral",
+      "slot_pattern": "break your arm",
+      "situation_tags": [
+        "collocation"
+      ],
+      "contrasts": [
+        "break your arm"
+      ],
+      "source_layers": [
+        "collocation"
+      ]
+    },
+    {
+      "headword": "break a glass",
+      "pos": "phrase",
+      "cefr_level": "B1",
+      "freq_rank": 1500,
+      "ipa": "/breɪk ə ɡlɑːs/",
+      "chunk_en": "break a glass",
+      "chunk_ru": "разбить стакан",
+      "cloze_sentence_en": "Please be careful not to ___ in the kitchen.",
+      "cloze_target": "break a glass",
+      "sentence_ru": "Пожалуйста, будь осторожен, не разбей стакан на кухне.",
+      "usage_tip_ru": "Используйте 'glass' для стакана, 'cup' для чашки.",
+      "source": "collocation",
+      "register": "neutral",
+      "slot_pattern": "break a glass",
+      "situation_tags": [
+        "collocation"
+      ],
+      "contrasts": [
+        "break a glass"
+      ],
+      "source_layers": [
+        "collocation"
+      ]
+    },
+    {
+      "headword": "break for lunch",
+      "pos": "phrase",
+      "cefr_level": "B1",
+      "freq_rank": 1004,
+      "ipa": "/breɪk fɔː lʌntʃ/",
+      "chunk_en": "break for lunch",
+      "chunk_ru": "сделать перерыв на обед",
+      "cloze_sentence_en": "Let's ___ at one.",
+      "cloze_target": "break for lunch",
+      "sentence_ru": "Давай сделаем перерыв на обед в час.",
+      "usage_tip_ru": "'Break for' означает 'прерваться ради чего-то'. Часто используется в рабочем контексте.",
+      "source": "collocation",
+      "register": "neutral",
+      "slot_pattern": "break for lunch",
+      "situation_tags": [
+        "collocation"
+      ],
+      "contrasts": [
+        "break for lunch"
+      ],
+      "source_layers": [
+        "collocation"
+      ]
+    },
+    {
+      "headword": "catch a bus",
+      "pos": "phrase",
+      "cefr_level": "B1",
+      "freq_rank": 1280,
+      "ipa": "/kætʃ ə bʌs/",
+      "chunk_en": "catch a bus",
+      "chunk_ru": "успеть на автобус",
+      "cloze_sentence_en": "I have to ___ at 7:15.",
+      "cloze_target": "catch a bus",
+      "sentence_ru": "Мне нужно успеть на автобус в 7:15.",
+      "usage_tip_ru": "'Catch' с транспортом означает 'успеть сесть на него'. Не путайте с 'take' (просто поехать).",
+      "source": "collocation",
+      "register": "neutral",
+      "slot_pattern": "catch a bus",
+      "situation_tags": [
+        "collocation"
+      ],
+      "contrasts": [
+        "catch a bus"
+      ],
+      "source_layers": [
+        "collocation"
+      ]
+    },
+    {
+      "headword": "catch a cold",
+      "pos": "phrase",
+      "cefr_level": "B1",
+      "freq_rank": 883,
+      "ipa": "/kætʃ ə kəʊld/",
+      "chunk_en": "catch a cold",
+      "chunk_ru": "простудиться",
+      "cloze_sentence_en": "Wear a coat or you'll ___.",
+      "cloze_target": "catch a cold",
+      "sentence_ru": "Надень пальто, иначе простудишься.",
+      "usage_tip_ru": "'Catch' с болезнью означает 'заболеть'. Это устойчивое выражение, не говорите 'get a cold' в формальном стиле.",
+      "source": "collocation",
+      "register": "neutral",
+      "slot_pattern": "catch a cold",
+      "situation_tags": [
+        "collocation"
+      ],
+      "contrasts": [
+        "catch a cold"
+      ],
+      "source_layers": [
+        "collocation"
+      ]
+    },
+    {
+      "headword": "catch someone's eye",
+      "pos": "phrase",
+      "cefr_level": "B1",
+      "freq_rank": 5270,
+      "ipa": "/kætʃ ˈsʌmwʌnz aɪ/",
+      "chunk_en": "catch someone's eye",
+      "chunk_ru": "привлечь чье-то внимание",
+      "cloze_sentence_en": "The bright sign caught my ___ in the street.",
+      "cloze_target": "eye",
+      "sentence_ru": "Яркая вывеска привлекла мое внимание на улице.",
+      "usage_tip_ru": "Используйте, когда что-то привлекает внимание, часто неожиданно.",
+      "source": "collocation",
+      "register": "neutral",
+      "slot_pattern": "catch someone's eye",
+      "situation_tags": [
+        "collocation"
+      ],
+      "contrasts": [
+        "catch someone's eye"
+      ],
+      "source_layers": [
+        "collocation"
+      ]
+    },
+    {
+      "headword": "catch a glimpse",
+      "pos": "phrase",
+      "cefr_level": "B1",
+      "freq_rank": 5252,
+      "ipa": "/kætʃ ə ɡlɪmps/",
+      "chunk_en": "catch a glimpse",
+      "chunk_ru": "увидеть мельком",
+      "cloze_sentence_en": "We caught a ___ of the famous actor.",
+      "cloze_target": "glimpse",
+      "sentence_ru": "Мы мельком увидели известного актера.",
+      "usage_tip_ru": "Говорит о кратком, неполном видении.",
+      "source": "collocation",
+      "register": "neutral",
+      "slot_pattern": "catch a glimpse",
+      "situation_tags": [
+        "collocation"
+      ],
+      "contrasts": [
+        "catch a glimpse"
+      ],
+      "source_layers": [
+        "collocation"
+      ]
+    },
+    {
+      "headword": "catch sight of",
+      "pos": "phrase",
+      "cefr_level": "B1",
+      "freq_rank": 1778,
+      "ipa": "/kætʃ saɪt əv/",
+      "chunk_en": "catch sight of",
+      "chunk_ru": "заметить, увидеть",
+      "cloze_sentence_en": "I caught ___ of my neighbor in the park.",
+      "cloze_target": "sight",
+      "sentence_ru": "Я заметил своего соседа в парке.",
+      "usage_tip_ru": "Означает внезапное обнаружение кого-то/чего-то.",
+      "source": "collocation",
+      "register": "neutral",
+      "slot_pattern": "catch sight of",
+      "situation_tags": [
+        "collocation"
+      ],
+      "contrasts": [
+        "catch sight of"
+      ],
+      "source_layers": [
+        "collocation"
+      ]
+    },
+    {
+      "headword": "catch your name",
+      "pos": "phrase",
+      "cefr_level": "B1",
+      "freq_rank": 875,
+      "ipa": "/kætʃ jɔːr neɪm/",
+      "chunk_en": "catch your name",
+      "chunk_ru": "расслышать ваше имя",
+      "cloze_sentence_en": "Sorry, I didn't catch your ___ at the party.",
+      "cloze_target": "name",
+      "sentence_ru": "Извините, я не расслышал ваше имя на вечеринке.",
+      "usage_tip_ru": "Часто используется в вежливых извинениях, когда не расслышали.",
+      "source": "collocation",
+      "register": "neutral",
+      "slot_pattern": "catch your name",
+      "situation_tags": [
+        "collocation"
+      ],
+      "contrasts": [
+        "catch your name"
+      ],
+      "source_layers": [
+        "collocation"
+      ]
+    },
+    {
+      "headword": "catch what someone said",
+      "pos": "phrase",
+      "cefr_level": "B1",
+      "freq_rank": 874,
+      "ipa": "/kætʃ wʌt ˈsʌmwʌn sed/",
+      "chunk_en": "catch what someone said",
+      "chunk_ru": "расслышать, что кто-то сказал",
+      "cloze_sentence_en": "I didn't catch what she ___ in the noisy room.",
+      "cloze_target": "said",
+      "sentence_ru": "Я не расслышал, что она сказала в шумной комнате.",
+      "usage_tip_ru": "Используйте в отрицательных предложениях, чтобы показать, что не поняли.",
+      "source": "collocation",
+      "register": "neutral",
+      "slot_pattern": "catch what someone said",
+      "situation_tags": [
+        "collocation"
+      ],
+      "contrasts": [
+        "catch what someone said"
+      ],
+      "source_layers": [
+        "collocation"
+      ]
+    },
+    {
+      "headword": "catch a joke",
+      "pos": "phrase",
+      "cefr_level": "B1",
+      "freq_rank": 1267,
+      "ipa": "/kætʃ ə dʒoʊk/",
+      "chunk_en": "catch a joke",
+      "chunk_ru": "понять шутку",
+      "cloze_sentence_en": "It took me a moment to catch the ___ he told.",
+      "cloze_target": "joke",
+      "sentence_ru": "Мне потребовалось мгновение, чтобы понять шутку, которую он рассказал.",
+      "usage_tip_ru": "Означает понять смысл шутки, часто после паузы.",
+      "source": "collocation",
+      "register": "neutral",
+      "slot_pattern": "catch a joke",
+      "situation_tags": [
+        "collocation"
+      ],
+      "contrasts": [
+        "catch a joke"
+      ],
+      "source_layers": [
+        "collocation"
+      ]
+    },
+    {
+      "headword": "catch a thief",
+      "pos": "phrase",
+      "cefr_level": "B1",
+      "freq_rank": 2818,
+      "ipa": "/kætʃ ə θiːf/",
+      "chunk_en": "catch a thief",
+      "chunk_ru": "поймать вора",
+      "cloze_sentence_en": "The police finally caught the ___ after a long chase.",
+      "cloze_target": "thief",
+      "sentence_ru": "Полиция наконец поймала вора после долгой погони.",
+      "usage_tip_ru": "Обычно используется в контексте преступлений и правопорядка.",
+      "source": "collocation",
+      "register": "neutral",
+      "slot_pattern": "catch a thief",
+      "situation_tags": [
+        "collocation"
+      ],
+      "contrasts": [
+        "catch a thief"
+      ],
+      "source_layers": [
+        "collocation"
+      ]
+    },
+    {
+      "headword": "catch fire",
+      "pos": "phrase",
+      "cefr_level": "B1",
+      "freq_rank": 877,
+      "ipa": "/kætʃ ˈfaɪər/",
+      "chunk_en": "catch fire",
+      "chunk_ru": "загореться",
+      "cloze_sentence_en": "The dry leaves caught ___ quickly in the sun.",
+      "cloze_target": "fire",
+      "sentence_ru": "Сухие листья быстро загорелись на солнце.",
+      "usage_tip_ru": "Означает начать гореть; часто используется в новостях.",
+      "source": "collocation",
+      "register": "neutral",
+      "slot_pattern": "catch fire",
+      "situation_tags": [
+        "collocation"
+      ],
+      "contrasts": [
+        "catch fire"
+      ],
+      "source_layers": [
+        "collocation"
+      ]
+    },
+    {
+      "headword": "catch your breath",
+      "pos": "phrase",
+      "cefr_level": "B1",
+      "freq_rank": 1795,
+      "ipa": "/kætʃ jɔːr breθ/",
+      "chunk_en": "catch your breath",
+      "chunk_ru": "перевести дыхание",
+      "cloze_sentence_en": "After running, I stopped to catch my ___.",
+      "cloze_target": "breath",
+      "sentence_ru": "После бега я остановился, чтобы перевести дыхание.",
+      "usage_tip_ru": "Используйте, когда нужно отдохнуть после физической нагрузки.",
+      "source": "collocation",
+      "register": "neutral",
+      "slot_pattern": "catch your breath",
+      "situation_tags": [
+        "collocation"
+      ],
+      "contrasts": [
+        "catch your breath"
+      ],
+      "source_layers": [
+        "collocation"
+      ]
+    },
+    {
+      "headword": "catch someone by surprise",
+      "pos": "phrase",
+      "cefr_level": "B1",
+      "freq_rank": 1199,
+      "ipa": "/kætʃ ˈsʌmwʌn baɪ sərˈpraɪz/",
+      "chunk_en": "catch someone by surprise",
+      "chunk_ru": "застать кого-то врасплох",
+      "cloze_sentence_en": "The news caught everyone by ___ this morning.",
+      "cloze_target": "surprise",
+      "sentence_ru": "Эта новость застала всех врасплох сегодня утром.",
+      "usage_tip_ru": "Означает неожиданное событие, которое удивляет.",
+      "source": "collocation",
+      "register": "neutral",
+      "slot_pattern": "catch someone by surprise",
+      "situation_tags": [
+        "collocation"
+      ],
+      "contrasts": [
+        "catch someone by surprise"
+      ],
+      "source_layers": [
+        "collocation"
+      ]
+    },
+    {
+      "headword": "hard work",
+      "pos": "phrase",
+      "cefr_level": "B1",
+      "freq_rank": 468,
+      "ipa": "/hɑːrd wɜːrk/",
+      "chunk_en": "hard work pays off",
+      "chunk_ru": "упорный труд окупается",
+      "cloze_sentence_en": "Success comes from ___.",
+      "cloze_target": "hard work",
+      "sentence_ru": "Успех приходит через упорный труд.",
+      "usage_tip_ru": "Неисчисляемое существительное, не используется с 'a'.",
+      "source": "collocation",
+      "register": "neutral",
+      "slot_pattern": "hard work pays off",
+      "situation_tags": [
+        "collocation"
+      ],
+      "contrasts": [
+        "hard work pays off"
+      ],
+      "source_layers": [
+        "collocation"
+      ]
+    },
+    {
+      "headword": "hard worker",
+      "pos": "phrase",
+      "cefr_level": "B1",
+      "freq_rank": 4244,
+      "ipa": "/hɑːrd ˈwɜːrkər/",
+      "chunk_en": "a very hard worker",
+      "chunk_ru": "очень трудолюбивый человек",
+      "cloze_sentence_en": "She's a very ___.",
+      "cloze_target": "hard worker",
+      "sentence_ru": "Она очень трудолюбивая.",
+      "usage_tip_ru": "Исчисляемое существительное, используется с 'a'.",
+      "source": "collocation",
+      "register": "neutral",
+      "slot_pattern": "a very hard worker",
+      "situation_tags": [
+        "collocation"
+      ],
+      "contrasts": [
+        "a very hard worker"
+      ],
+      "source_layers": [
+        "collocation"
+      ]
+    },
+    {
+      "headword": "hard time",
+      "pos": "phrase",
+      "cefr_level": "B1",
+      "freq_rank": 467,
+      "ipa": "/hɑːrd taɪm/",
+      "chunk_en": "have a hard time",
+      "chunk_ru": "переживать трудные времена",
+      "cloze_sentence_en": "He's having a ___ at school.",
+      "cloze_target": "hard time",
+      "sentence_ru": "У него трудные времена в школе.",
+      "usage_tip_ru": "Часто используется с 'have' + 'a'.",
+      "source": "collocation",
+      "register": "neutral",
+      "slot_pattern": "have a hard time",
+      "situation_tags": [
+        "collocation"
+      ],
+      "contrasts": [
+        "have a hard time"
+      ],
+      "source_layers": [
+        "collocation"
+      ]
+    },
+    {
+      "headword": "hard day",
+      "pos": "phrase",
+      "cefr_level": "B1",
+      "freq_rank": 469,
+      "ipa": "/hɑːrd deɪ/",
+      "chunk_en": "have a hard day",
+      "chunk_ru": "иметь тяжёлый день",
+      "cloze_sentence_en": "I had a ___ at the office.",
+      "cloze_target": "hard day",
+      "sentence_ru": "У меня был тяжёлый день в офисе.",
+      "usage_tip_ru": "Обычно используется с 'have' и 'a'.",
+      "source": "collocation",
+      "register": "neutral",
+      "slot_pattern": "have a hard day",
+      "situation_tags": [
+        "collocation"
+      ],
+      "contrasts": [
+        "have a hard day"
+      ],
+      "source_layers": [
+        "collocation"
+      ]
+    },
+    {
+      "headword": "hard choice",
+      "pos": "phrase",
+      "cefr_level": "B1",
+      "freq_rank": 1022,
+      "ipa": "/hɑːrd tʃɔɪs/",
+      "chunk_en": "make a hard choice",
+      "chunk_ru": "сделать трудный выбор",
+      "cloze_sentence_en": "It was a ___ between two good options.",
+      "cloze_target": "hard choice",
+      "sentence_ru": "Это был трудный выбор между двумя хорошими вариантами.",
+      "usage_tip_ru": "Часто используется с 'make'.",
+      "source": "collocation",
+      "register": "neutral",
+      "slot_pattern": "make a hard choice",
+      "situation_tags": [
+        "collocation"
+      ],
+      "contrasts": [
+        "make a hard choice"
+      ],
+      "source_layers": [
+        "collocation"
+      ]
+    },
+    {
+      "headword": "hard question",
+      "pos": "phrase",
+      "cefr_level": "B1",
+      "freq_rank": 665,
+      "ipa": "/hɑːrd ˈkwɛstʃən/",
+      "chunk_en": "a hard question to answer",
+      "chunk_ru": "трудный вопрос, на который нужно ответить",
+      "cloze_sentence_en": "That's a ___ to answer.",
+      "cloze_target": "hard question",
+      "sentence_ru": "Это трудный вопрос, на который нужно ответить.",
+      "usage_tip_ru": "Используется для вопросов, требующих усилий или размышлений.",
+      "source": "collocation",
+      "register": "neutral",
+      "slot_pattern": "a hard question to answer",
+      "situation_tags": [
+        "collocation"
+      ],
+      "contrasts": [
+        "a hard question to answer"
+      ],
+      "source_layers": [
+        "collocation"
+      ]
+    },
+    {
+      "headword": "hard times",
+      "pos": "phrase",
+      "cefr_level": "B1",
+      "freq_rank": 636,
+      "ipa": "/hɑːrd taɪmz/",
+      "chunk_en": "going through hard times",
+      "chunk_ru": "переживать трудные времена",
+      "cloze_sentence_en": "Many families are going through ___.",
+      "cloze_target": "hard times",
+      "sentence_ru": "Многие семьи переживают трудные времена.",
+      "usage_tip_ru": "Часто используется с 'go through' (переживать).",
+      "source": "collocation",
+      "register": "neutral",
+      "slot_pattern": "going through hard times",
+      "situation_tags": [
+        "collocation"
+      ],
+      "contrasts": [
+        "going through hard times"
+      ],
+      "source_layers": [
+        "collocation"
+      ]
+    },
+    {
+      "headword": "hard luck",
+      "pos": "phrase",
+      "cefr_level": "B1",
+      "freq_rank": 784,
+      "ipa": "/hɑːrd lʌk/",
+      "chunk_en": "Hard luck! You nearly won.",
+      "chunk_ru": "Не повезло! Ты почти выиграл.",
+      "cloze_sentence_en": "___! You nearly won.",
+      "cloze_target": "Hard luck",
+      "sentence_ru": "Не повезло! Ты почти выиграл.",
+      "usage_tip_ru": "Выражение сочувствия при неудаче, часто с восклицанием.",
+      "source": "collocation",
+      "register": "neutral",
+      "slot_pattern": "Hard luck! You nearly won.",
+      "situation_tags": [
+        "collocation"
+      ],
+      "contrasts": [
+        "Hard luck! You nearly won."
+      ],
+      "source_layers": [
+        "collocation"
+      ]
+    },
+    {
+      "headword": "hard feelings",
+      "pos": "phrase",
+      "cefr_level": "B1",
+      "freq_rank": 1496,
+      "ipa": "/hɑːrd ˈfiːlɪŋz/",
+      "chunk_en": "No hard feelings, I hope.",
+      "chunk_ru": "Надеюсь, без обид.",
+      "cloze_sentence_en": "No ___, I hope.",
+      "cloze_target": "hard feelings",
+      "sentence_ru": "Надеюсь, без обид.",
+      "usage_tip_ru": "Используется после спора, чтобы показать, что нет злобы.",
+      "source": "collocation",
+      "register": "neutral",
+      "slot_pattern": "No hard feelings, I hope.",
+      "situation_tags": [
+        "collocation"
+      ],
+      "contrasts": [
+        "No hard feelings, I hope."
+      ],
+      "source_layers": [
+        "collocation"
+      ]
+    },
+    {
+      "headword": "hard truth",
+      "pos": "phrase",
+      "cefr_level": "B1",
+      "freq_rank": 692,
+      "ipa": "/hɑːrd truːθ/",
+      "chunk_en": "the hard truth is",
+      "chunk_ru": "горькая правда заключается в том",
+      "cloze_sentence_en": "The ___ is that we need to save money.",
+      "cloze_target": "hard truth",
+      "sentence_ru": "Горькая правда в том, что нам нужно экономить деньги.",
+      "usage_tip_ru": "Означает неприятный, но реальный факт.",
+      "source": "collocation",
+      "register": "neutral",
+      "slot_pattern": "the hard truth is",
+      "situation_tags": [
+        "collocation"
+      ],
+      "contrasts": [
+        "the hard truth is"
+      ],
+      "source_layers": [
+        "collocation"
+      ]
+    },
+    {
+      "headword": "hard floor",
+      "pos": "phrase",
+      "cefr_level": "B1",
+      "freq_rank": 995,
+      "ipa": "/hɑːrd flɔːr/",
+      "chunk_en": "slept on a hard floor",
+      "chunk_ru": "спал на твердом полу",
+      "cloze_sentence_en": "I slept on a ___.",
+      "cloze_target": "hard floor",
+      "sentence_ru": "Я спал на твердом полу.",
+      "usage_tip_ru": "Описывает пол без ковра или мягкого покрытия.",
+      "source": "collocation",
+      "register": "neutral",
+      "slot_pattern": "slept on a hard floor",
+      "situation_tags": [
+        "collocation"
+      ],
+      "contrasts": [
+        "slept on a hard floor"
+      ],
+      "source_layers": [
+        "collocation"
+      ]
+    },
+    {
+      "headword": "hard bed",
+      "pos": "phrase",
+      "cefr_level": "B1",
+      "freq_rank": 687,
+      "ipa": "/hɑːrd bɛd/",
+      "chunk_en": "sleep on a hard bed",
+      "chunk_ru": "спать на жесткой кровати",
+      "cloze_sentence_en": "I can't sleep on a ___.",
+      "cloze_target": "hard bed",
+      "sentence_ru": "Я не могу спать на жесткой кровати.",
+      "usage_tip_ru": "Означает кровать с твердым матрасом.",
+      "source": "collocation",
+      "register": "neutral",
+      "slot_pattern": "sleep on a hard bed",
+      "situation_tags": [
+        "collocation"
+      ],
+      "contrasts": [
+        "sleep on a hard bed"
+      ],
+      "source_layers": [
+        "collocation"
+      ]
+    },
+    {
+      "headword": "hard surface",
+      "pos": "phrase",
+      "cefr_level": "B1",
+      "freq_rank": 3314,
+      "ipa": "/hɑːrd ˈsɜːrfɪs/",
+      "chunk_en": "put on a hard surface",
+      "chunk_ru": "положить на твердую поверхность",
+      "cloze_sentence_en": "Put the laptop on a ___.",
+      "cloze_target": "hard surface",
+      "sentence_ru": "Положи ноутбук на твердую поверхность.",
+      "usage_tip_ru": "Используется для поверхностей, которые не гнутся, например, стол.",
+      "source": "collocation",
+      "register": "neutral",
+      "slot_pattern": "put on a hard surface",
+      "situation_tags": [
+        "collocation"
+      ],
+      "contrasts": [
+        "put on a hard surface"
+      ],
+      "source_layers": [
+        "collocation"
+      ]
+    },
+    {
+      "headword": "hard copy",
+      "pos": "phrase",
+      "cefr_level": "B1",
+      "freq_rank": 1946,
+      "ipa": "/hɑːrd ˈkɒpi/",
+      "chunk_en": "send a hard copy",
+      "chunk_ru": "отправить печатную копию",
+      "cloze_sentence_en": "Please send a ___ of the contract.",
+      "cloze_target": "hard copy",
+      "sentence_ru": "Пожалуйста, отправьте печатную копию контракта.",
+      "usage_tip_ru": "Противопоставляется электронной версии (soft copy).",
+      "source": "collocation",
+      "register": "neutral",
+      "slot_pattern": "send a hard copy",
+      "situation_tags": [
+        "collocation"
+      ],
+      "contrasts": [
+        "send a hard copy"
+      ],
+      "source_layers": [
+        "collocation"
+      ]
+    },
+    {
+      "headword": "hard evidence",
+      "pos": "phrase",
+      "cefr_level": "B1",
+      "freq_rank": 1136,
+      "ipa": "/hɑːrd ˈɛvɪdəns/",
+      "chunk_en": "no hard evidence",
+      "chunk_ru": "нет веских доказательств",
+      "cloze_sentence_en": "There is no ___ that he took it.",
+      "cloze_target": "hard evidence",
+      "sentence_ru": "Нет веских доказательств, что он это взял.",
+      "usage_tip_ru": "Означает четкие, неопровержимые доказательства.",
+      "source": "collocation",
+      "register": "neutral",
+      "slot_pattern": "no hard evidence",
+      "situation_tags": [
+        "collocation"
+      ],
+      "contrasts": [
+        "no hard evidence"
+      ],
+      "source_layers": [
+        "collocation"
+      ]
+    },
+    {
+      "headword": "hard facts",
+      "pos": "phrase",
+      "cefr_level": "B1",
+      "freq_rank": 2545,
+      "ipa": "/hɑːrd fækts/",
+      "chunk_en": "present hard facts",
+      "chunk_ru": "представить неопровержимые факты",
+      "cloze_sentence_en": "We need ___, not opinions.",
+      "cloze_target": "hard facts",
+      "sentence_ru": "Нам нужны неопровержимые факты, а не мнения.",
+      "usage_tip_ru": "Используется для подчеркивания объективной истины, часто в деловом или научном контексте.",
+      "source": "collocation",
+      "register": "neutral",
+      "slot_pattern": "present hard facts",
+      "situation_tags": [
+        "collocation"
+      ],
+      "contrasts": [
+        "present hard facts"
+      ],
+      "source_layers": [
+        "collocation"
+      ]
+    },
+    {
+      "headword": "hard drugs",
+      "pos": "phrase",
+      "cefr_level": "B1",
+      "freq_rank": 1775,
+      "ipa": "/hɑːrd drʌɡz/",
+      "chunk_en": "use hard drugs",
+      "chunk_ru": "употреблять тяжелые наркотики",
+      "cloze_sentence_en": "The film shows the dangers of ___.",
+      "cloze_target": "hard drugs",
+      "sentence_ru": "Фильм показывает опасность тяжелых наркотиков.",
+      "usage_tip_ru": "Относится к опасным запрещенным веществам, таким как героин или кокаин.",
+      "source": "collocation",
+      "register": "neutral",
+      "slot_pattern": "use hard drugs",
+      "situation_tags": [
+        "collocation"
+      ],
+      "contrasts": [
+        "use hard drugs"
+      ],
+      "source_layers": [
+        "collocation"
+      ]
+    },
+    {
+      "headword": "hard cash",
+      "pos": "phrase",
+      "cefr_level": "B1",
+      "freq_rank": 1388,
+      "ipa": "/hɑːrd kæʃ/",
+      "chunk_en": "pay in hard cash",
+      "chunk_ru": "платить наличными",
+      "cloze_sentence_en": "They only accept ___.",
+      "cloze_target": "hard cash",
+      "sentence_ru": "Они принимают только наличные.",
+      "usage_tip_ru": "Означает физические деньги (монеты и банкноты), в отличие от карт или чеков.",
+      "source": "collocation",
+      "register": "neutral",
+      "slot_pattern": "pay in hard cash",
+      "situation_tags": [
+        "collocation"
+      ],
+      "contrasts": [
+        "pay in hard cash"
+      ],
+      "source_layers": [
+        "collocation"
+      ]
+    },
+    {
+      "headword": "heavy rain",
+      "pos": "phrase",
+      "cefr_level": "B1",
+      "freq_rank": 1814,
+      "ipa": "/ˈhevi reɪn/",
+      "chunk_en": "heavy rain",
+      "chunk_ru": "сильный дождь",
+      "cloze_sentence_en": "___ caused flooding in the north.",
+      "cloze_target": "Heavy rain",
+      "sentence_ru": "Сильный дождь вызвал наводнение на севере.",
+      "usage_tip_ru": "'Heavy' с погодой означает 'интенсивный', не 'тяжёлый'.",
+      "source": "collocation",
+      "register": "neutral",
+      "slot_pattern": "heavy rain",
+      "situation_tags": [
+        "collocation"
+      ],
+      "contrasts": [
+        "heavy rain"
+      ],
+      "source_layers": [
+        "collocation"
+      ]
+    },
+    {
+      "headword": "heavy snow",
+      "pos": "phrase",
+      "cefr_level": "B1",
+      "freq_rank": 2645,
+      "ipa": "/ˈhevi snəʊ/",
+      "chunk_en": "heavy snow",
+      "chunk_ru": "сильный снегопад",
+      "cloze_sentence_en": "Schools closed because of ___.",
+      "cloze_target": "heavy snow",
+      "sentence_ru": "Школы закрылись из-за сильного снегопада.",
+      "usage_tip_ru": "Не говорите 'strong snow', используйте 'heavy snow'.",
+      "source": "collocation",
+      "register": "neutral",
+      "slot_pattern": "heavy snow",
+      "situation_tags": [
+        "collocation"
+      ],
+      "contrasts": [
+        "heavy snow"
+      ],
+      "source_layers": [
+        "collocation"
+      ]
+    },
+    {
+      "headword": "heavy storm",
+      "pos": "phrase",
+      "cefr_level": "B1",
+      "freq_rank": 2528,
+      "ipa": "/ˈhevi stɔːm/",
+      "chunk_en": "heavy storm",
+      "chunk_ru": "сильная буря",
+      "cloze_sentence_en": "A ___ hit the coast last night.",
+      "cloze_target": "heavy storm",
+      "sentence_ru": "Сильная буря обрушилась на побережье прошлой ночью.",
+      "usage_tip_ru": "'Heavy storm' подчёркивает интенсивность, часто с ветром и дождём.",
+      "source": "collocation",
+      "register": "neutral",
+      "slot_pattern": "heavy storm",
+      "situation_tags": [
+        "collocation"
+      ],
+      "contrasts": [
+        "heavy storm"
+      ],
+      "source_layers": [
+        "collocation"
+      ]
+    },
+    {
+      "headword": "heavy fog",
+      "pos": "phrase",
+      "cefr_level": "B1",
+      "freq_rank": 4376,
+      "ipa": "/ˈhevi fɒɡ/",
+      "chunk_en": "heavy fog",
+      "chunk_ru": "густой туман",
+      "cloze_sentence_en": "Flights were delayed by ___.",
+      "cloze_target": "heavy fog",
+      "sentence_ru": "Рейсы были задержаны из-за густого тумана.",
+      "usage_tip_ru": "Для тумана 'heavy' означает 'густой', а не 'сильный'.",
+      "source": "collocation",
+      "register": "neutral",
+      "slot_pattern": "heavy fog",
+      "situation_tags": [
+        "collocation"
+      ],
+      "contrasts": [
+        "heavy fog"
+      ],
+      "source_layers": [
+        "collocation"
+      ]
+    },
+    {
+      "headword": "heavy traffic",
+      "pos": "phrase",
+      "cefr_level": "B1",
+      "freq_rank": 2660,
+      "ipa": "/ˈhevi ˈtræfɪk/",
+      "chunk_en": "heavy traffic",
+      "chunk_ru": "интенсивное движение",
+      "cloze_sentence_en": "We were stuck in ___ for an hour.",
+      "cloze_target": "heavy traffic",
+      "sentence_ru": "Мы застряли в пробке на час.",
+      "usage_tip_ru": "'Heavy traffic' — это пробка, не 'big traffic'.",
+      "source": "collocation",
+      "register": "neutral",
+      "slot_pattern": "heavy traffic",
+      "situation_tags": [
+        "collocation"
+      ],
+      "contrasts": [
+        "heavy traffic"
+      ],
+      "source_layers": [
+        "collocation"
+      ]
+    },
+    {
+      "headword": "heavy smoker",
+      "pos": "phrase",
+      "cefr_level": "B1",
+      "freq_rank": 5236,
+      "ipa": "/ˈhevi ˈsməʊkə/",
+      "chunk_en": "heavy smoker",
+      "chunk_ru": "заядлый курильщик",
+      "cloze_sentence_en": "He was a ___ for twenty years.",
+      "cloze_target": "heavy smoker",
+      "sentence_ru": "Он был заядлым курильщиком двадцать лет.",
+      "usage_tip_ru": "'Heavy' перед профессией/привычкой означает 'заядлый'.",
+      "source": "collocation",
+      "register": "neutral",
+      "slot_pattern": "heavy smoker",
+      "situation_tags": [
+        "collocation"
+      ],
+      "contrasts": [
+        "heavy smoker"
+      ],
+      "source_layers": [
+        "collocation"
+      ]
+    },
+    {
+      "headword": "heavy drinker",
+      "pos": "phrase",
+      "cefr_level": "B1",
+      "freq_rank": 5234,
+      "ipa": "/ˈhevi ˈdrɪŋkə/",
+      "chunk_en": "heavy drinker",
+      "chunk_ru": "запойный пьяница",
+      "cloze_sentence_en": "Her father was a ___.",
+      "cloze_target": "heavy drinker",
+      "sentence_ru": "Её отец был запойным пьяницей.",
+      "usage_tip_ru": "Используйте 'heavy drinker' для человека, который много пьёт алкоголь.",
+      "source": "collocation",
+      "register": "neutral",
+      "slot_pattern": "heavy drinker",
+      "situation_tags": [
+        "collocation"
+      ],
+      "contrasts": [
+        "heavy drinker"
+      ],
+      "source_layers": [
+        "collocation"
+      ]
+    },
+    {
+      "headword": "heavy industry",
+      "pos": "phrase",
+      "cefr_level": "B1",
+      "freq_rank": 4168,
+      "ipa": "/ˈhevi ˈɪndəstri/",
+      "chunk_en": "heavy industry",
+      "chunk_ru": "тяжёлая промышленность",
+      "cloze_sentence_en": "The city grew around ___.",
+      "cloze_target": "heavy industry",
+      "sentence_ru": "Город вырос вокруг тяжёлой промышленности.",
+      "usage_tip_ru": "Используется как неисчисляемое существительное, обычно без артикля.",
+      "source": "collocation",
+      "register": "neutral",
+      "slot_pattern": "heavy industry",
+      "situation_tags": [
+        "collocation"
+      ],
+      "contrasts": [
+        "heavy industry"
+      ],
+      "source_layers": [
+        "collocation"
+      ]
+    },
+    {
+      "headword": "high price",
+      "pos": "phrase",
+      "cefr_level": "B1",
+      "freq_rank": 1709,
+      "ipa": "/haɪ praɪs/",
+      "chunk_en": "high price",
+      "chunk_ru": "высокая цена",
+      "cloze_sentence_en": "The ___ of rent forces people to move.",
+      "cloze_target": "high price",
+      "sentence_ru": "Высокая цена аренды заставляет людей переезжать.",
+      "usage_tip_ru": "Часто используется с 'of' для указания на товар или услугу.",
+      "source": "collocation",
+      "register": "neutral",
+      "slot_pattern": "high price",
+      "situation_tags": [
+        "collocation"
+      ],
+      "contrasts": [
+        "high price"
+      ],
+      "source_layers": [
+        "collocation"
+      ]
+    },
+    {
+      "headword": "high salary",
+      "pos": "phrase",
+      "cefr_level": "B1",
+      "freq_rank": 4249,
+      "ipa": "/haɪ ˈsæləri/",
+      "chunk_en": "high salary",
+      "chunk_ru": "высокая зарплата",
+      "cloze_sentence_en": "Doctors earn a ___.",
+      "cloze_target": "high salary",
+      "sentence_ru": "Врачи получают высокую зарплату.",
+      "usage_tip_ru": "Синоним 'good salary', но 'high' подчёркивает величину.",
+      "source": "collocation",
+      "register": "neutral",
+      "slot_pattern": "high salary",
+      "situation_tags": [
+        "collocation"
+      ],
+      "contrasts": [
+        "high salary"
+      ],
+      "source_layers": [
+        "collocation"
+      ]
+    },
+    {
+      "headword": "high cost",
+      "pos": "phrase",
+      "cefr_level": "B1",
+      "freq_rank": 1570,
+      "ipa": "/haɪ kɒst/",
+      "chunk_en": "high cost",
+      "chunk_ru": "высокая стоимость",
+      "cloze_sentence_en": "The ___ of living is a big problem.",
+      "cloze_target": "high cost",
+      "sentence_ru": "Высокая стоимость жизни — большая проблема.",
+      "usage_tip_ru": "Часто в сочетании 'high cost of living' (стоимость жизни).",
+      "source": "collocation",
+      "register": "neutral",
+      "slot_pattern": "high cost",
+      "situation_tags": [
+        "collocation"
+      ],
+      "contrasts": [
+        "high cost"
+      ],
+      "source_layers": [
+        "collocation"
+      ]
+    },
+    {
+      "headword": "high income",
+      "pos": "phrase",
+      "cefr_level": "B1",
+      "freq_rank": 5223,
+      "ipa": "/haɪ ˈɪnkʌm/",
+      "chunk_en": "high income",
+      "chunk_ru": "высокий доход",
+      "cloze_sentence_en": "Families on a ___ pay more tax.",
+      "cloze_target": "high income",
+      "sentence_ru": "Семьи с высоким доходом платят больше налогов.",
+      "usage_tip_ru": "Используется с предлогом 'on' в значении 'с доходом'.",
+      "source": "collocation",
+      "register": "neutral",
+      "slot_pattern": "high income",
+      "situation_tags": [
+        "collocation"
+      ],
+      "contrasts": [
+        "high income"
+      ],
+      "source_layers": [
+        "collocation"
+      ]
+    },
+    {
+      "headword": "high rate",
+      "pos": "phrase",
+      "cefr_level": "B1",
+      "freq_rank": 2655,
+      "ipa": "/haɪ reɪt/",
+      "chunk_en": "high rate",
+      "chunk_ru": "высокий уровень/ставка",
+      "cloze_sentence_en": "The country has a ___ of unemployment.",
+      "cloze_target": "high rate",
+      "sentence_ru": "В стране высокий уровень безработицы.",
+      "usage_tip_ru": "Часто с 'of' + существительное (rate of unemployment).",
+      "source": "collocation",
+      "register": "neutral",
+      "slot_pattern": "high rate",
+      "situation_tags": [
+        "collocation"
+      ],
+      "contrasts": [
+        "high rate"
+      ],
+      "source_layers": [
+        "collocation"
+      ]
+    },
+    {
+      "headword": "high temperature",
+      "pos": "phrase",
+      "cefr_level": "B1",
+      "freq_rank": 4102,
+      "ipa": "/haɪ ˈtemprətʃə/",
+      "chunk_en": "high temperature",
+      "chunk_ru": "высокая температура",
+      "cloze_sentence_en": "You have a ___. Stay in bed.",
+      "cloze_target": "high temperature",
+      "sentence_ru": "У тебя высокая температура. Оставайся в постели.",
+      "usage_tip_ru": "В медицине часто говорят 'have a temperature'.",
+      "source": "collocation",
+      "register": "neutral",
+      "slot_pattern": "high temperature",
+      "situation_tags": [
+        "collocation"
+      ],
+      "contrasts": [
+        "high temperature"
+      ],
+      "source_layers": [
+        "collocation"
+      ]
+    },
+    {
+      "headword": "high speed",
+      "pos": "phrase",
+      "cefr_level": "B1",
+      "freq_rank": 2038,
+      "ipa": "/haɪ spiːd/",
+      "chunk_en": "high speed",
+      "chunk_ru": "высокая скорость",
+      "cloze_sentence_en": "The train travels at ___.",
+      "cloze_target": "high speed",
+      "sentence_ru": "Поезд движется на высокой скорости.",
+      "usage_tip_ru": "Используется с 'at' (at high speed).",
+      "source": "collocation",
+      "register": "neutral",
+      "slot_pattern": "high speed",
+      "situation_tags": [
+        "collocation"
+      ],
+      "contrasts": [
+        "high speed"
+      ],
+      "source_layers": [
+        "collocation"
+      ]
+    },
+    {
+      "headword": "high level",
+      "pos": "phrase",
+      "cefr_level": "B1",
+      "freq_rank": 1676,
+      "ipa": "/haɪ ˈlevl/",
+      "chunk_en": "high level",
+      "chunk_ru": "высокий уровень",
+      "cloze_sentence_en": "The job needs a ___ of English.",
+      "cloze_target": "high level",
+      "sentence_ru": "Работа требует высокого уровня английского.",
+      "usage_tip_ru": "Часто с 'of' + абстрактное существительное.",
+      "source": "collocation",
+      "register": "neutral",
+      "slot_pattern": "high level",
+      "situation_tags": [
+        "collocation"
+      ],
+      "contrasts": [
+        "high level"
+      ],
+      "source_layers": [
+        "collocation"
+      ]
+    },
+    {
+      "headword": "high risk",
+      "pos": "phrase",
+      "cefr_level": "B1",
+      "freq_rank": 1673,
+      "ipa": "/haɪ rɪsk/",
+      "chunk_en": "high risk",
+      "chunk_ru": "высокий риск",
+      "cloze_sentence_en": "Smoking puts you at ___ of disease.",
+      "cloze_target": "high risk",
+      "sentence_ru": "Курение подвергает вас высокому риску заболеваний.",
+      "usage_tip_ru": "Используется с 'at' (at high risk of).",
+      "source": "collocation",
+      "register": "neutral",
+      "slot_pattern": "high risk",
+      "situation_tags": [
+        "collocation"
+      ],
+      "contrasts": [
+        "high risk"
+      ],
+      "source_layers": [
+        "collocation"
+      ]
+    },
+    {
+      "headword": "high pressure",
+      "pos": "phrase",
+      "cefr_level": "B1",
+      "freq_rank": 1639,
+      "ipa": "/haɪ ˈpreʃər/",
+      "chunk_en": "under high pressure",
+      "chunk_ru": "под высоким давлением",
+      "cloze_sentence_en": "The team performs well under ___ pressure.",
+      "cloze_target": "high",
+      "sentence_ru": "Команда хорошо работает под высоким давлением.",
+      "usage_tip_ru": "Используется как в прямом (физическом), так и в переносном смысле (стресс).",
+      "source": "collocation",
+      "register": "neutral",
+      "slot_pattern": "under high pressure",
+      "situation_tags": [
+        "collocation"
+      ],
+      "contrasts": [
+        "under high pressure"
+      ],
+      "source_layers": [
+        "collocation"
+      ]
+    },
+    {
+      "headword": "high quality",
+      "pos": "phrase",
+      "cefr_level": "B1",
+      "freq_rank": 3309,
+      "ipa": "/haɪ ˈkwɒləti/",
+      "chunk_en": "high quality ingredients",
+      "chunk_ru": "высококачественные ингредиенты",
+      "cloze_sentence_en": "We only use ___ quality ingredients.",
+      "cloze_target": "high",
+      "sentence_ru": "Мы используем только высококачественные ингредиенты.",
+      "usage_tip_ru": "Часто пишется через дефис перед существительным: high-quality.",
+      "source": "collocation",
+      "register": "neutral",
+      "slot_pattern": "high quality ingredients",
+      "situation_tags": [
+        "collocation"
+      ],
+      "contrasts": [
+        "high quality ingredients"
+      ],
+      "source_layers": [
+        "collocation"
+      ]
+    },
+    {
+      "headword": "high standards",
+      "pos": "phrase",
+      "cefr_level": "B1",
+      "freq_rank": 5224,
+      "ipa": "/haɪ ˈstændədz/",
+      "chunk_en": "set high standards",
+      "chunk_ru": "устанавливать высокие стандарты",
+      "cloze_sentence_en": "Our school has ___ standards.",
+      "cloze_target": "high",
+      "sentence_ru": "В нашей школе высокие стандарты.",
+      "usage_tip_ru": "Часто используется с глаголами set, maintain, meet.",
+      "source": "collocation",
+      "register": "neutral",
+      "slot_pattern": "set high standards",
+      "situation_tags": [
+        "collocation"
+      ],
+      "contrasts": [
+        "set high standards"
+      ],
+      "source_layers": [
+        "collocation"
+      ]
+    },
+    {
+      "headword": "high hopes",
+      "pos": "phrase",
+      "cefr_level": "B1",
+      "freq_rank": 3692,
+      "ipa": "/haɪ həʊps/",
+      "chunk_en": "have high hopes for",
+      "chunk_ru": "возлагать большие надежды на",
+      "cloze_sentence_en": "We have ___ hopes for this year's team.",
+      "cloze_target": "high",
+      "sentence_ru": "Мы возлагаем большие надежды на команду в этом году.",
+      "usage_tip_ru": "Обычно используется с глаголом have и предлогом for.",
+      "source": "collocation",
+      "register": "neutral",
+      "slot_pattern": "have high hopes for",
+      "situation_tags": [
+        "collocation"
+      ],
+      "contrasts": [
+        "have high hopes for"
+      ],
+      "source_layers": [
+        "collocation"
+      ]
+    },
+    {
+      "headword": "high expectations",
+      "pos": "phrase",
+      "cefr_level": "B1",
+      "freq_rank": 5222,
+      "ipa": "/haɪ ˌekspekˈteɪʃənz/",
+      "chunk_en": "have high expectations of",
+      "chunk_ru": "иметь высокие ожидания от",
+      "cloze_sentence_en": "Parents often have ___ expectations.",
+      "cloze_target": "high",
+      "sentence_ru": "Родители часто имеют высокие ожидания.",
+      "usage_tip_ru": "Может использоваться с предлогами of или for.",
+      "source": "collocation",
+      "register": "neutral",
+      "slot_pattern": "have high expectations of",
+      "situation_tags": [
+        "collocation"
+      ],
+      "contrasts": [
+        "have high expectations of"
+      ],
+      "source_layers": [
+        "collocation"
+      ]
+    },
+    {
+      "headword": "high opinion",
+      "pos": "phrase",
+      "cefr_level": "B1",
+      "freq_rank": 1866,
+      "ipa": "/haɪ əˈpɪnjən/",
+      "chunk_en": "have a high opinion of",
+      "chunk_ru": "быть высокого мнения о",
+      "cloze_sentence_en": "She has a ___ opinion of her teacher.",
+      "cloze_target": "high",
+      "sentence_ru": "Она высокого мнения о своём учителе.",
+      "usage_tip_ru": "Обычно используется с глаголом have и предлогом of.",
+      "source": "collocation",
+      "register": "neutral",
+      "slot_pattern": "have a high opinion of",
+      "situation_tags": [
+        "collocation"
+      ],
+      "contrasts": [
+        "have a high opinion of"
+      ],
+      "source_layers": [
+        "collocation"
+      ]
+    },
+    {
+      "headword": "high priority",
+      "pos": "phrase",
+      "cefr_level": "B1",
+      "freq_rank": 4334,
+      "ipa": "/haɪ praɪˈɒrəti/",
+      "chunk_en": "be a high priority",
+      "chunk_ru": "быть приоритетным",
+      "cloze_sentence_en": "Student safety is a ___ priority.",
+      "cloze_target": "high",
+      "sentence_ru": "Безопасность студентов является приоритетом.",
+      "usage_tip_ru": "Часто используется с глаголом be и артиклем a.",
+      "source": "collocation",
+      "register": "neutral",
+      "slot_pattern": "be a high priority",
+      "situation_tags": [
+        "collocation"
+      ],
+      "contrasts": [
+        "be a high priority"
+      ],
+      "source_layers": [
+        "collocation"
+      ]
+    },
+    {
+      "headword": "high season",
+      "pos": "phrase",
+      "cefr_level": "B1",
+      "freq_rank": 2376,
+      "ipa": "/haɪ ˈsiːzən/",
+      "chunk_en": "in high season",
+      "chunk_ru": "в высокий сезон",
+      "cloze_sentence_en": "Hotels are expensive in ___ season.",
+      "cloze_target": "high",
+      "sentence_ru": "Отели дорогие в высокий сезон.",
+      "usage_tip_ru": "Противоположность - low season (низкий сезон).",
+      "source": "collocation",
+      "register": "neutral",
+      "slot_pattern": "in high season",
+      "situation_tags": [
+        "collocation"
+      ],
+      "contrasts": [
+        "in high season"
+      ],
+      "source_layers": [
+        "collocation"
+      ]
+    },
+    {
+      "headword": "high point",
+      "pos": "phrase",
+      "cefr_level": "B1",
+      "freq_rank": 733,
+      "ipa": "/haɪ pɔɪnt/",
+      "chunk_en": "the high point of",
+      "chunk_ru": "кульминация, лучший момент",
+      "cloze_sentence_en": "The concert was the ___ point of the trip.",
+      "cloze_target": "high",
+      "sentence_ru": "Концерт был лучшим моментом поездки.",
+      "usage_tip_ru": "Часто используется с определённым артиклем the.",
+      "source": "collocation",
+      "register": "neutral",
+      "slot_pattern": "the high point of",
+      "situation_tags": [
+        "collocation"
+      ],
+      "contrasts": [
+        "the high point of"
+      ],
+      "source_layers": [
+        "collocation"
+      ]
+    },
+    {
+      "headword": "lose a game",
+      "pos": "phrase",
+      "cefr_level": "B1",
+      "freq_rank": 749,
+      "ipa": "/luːz ə ɡeɪm/",
+      "chunk_en": "lose a game",
+      "chunk_ru": "проиграть игру",
+      "cloze_sentence_en": "We ___ the game three to one.",
+      "cloze_target": "lost",
+      "sentence_ru": "Мы проиграли игру со счётом три один.",
+      "usage_tip_ru": "Используйте 'lose' с названием игры или матча, не 'loose'.",
+      "source": "collocation",
+      "register": "neutral",
+      "slot_pattern": "lose a game",
+      "situation_tags": [
+        "collocation"
+      ],
+      "contrasts": [
+        "lose a game"
+      ],
+      "source_layers": [
+        "collocation"
+      ]
+    },
+    {
+      "headword": "lose money",
+      "pos": "phrase",
+      "cefr_level": "B1",
+      "freq_rank": 750,
+      "ipa": "/luːz ˈmʌni/",
+      "chunk_en": "lose money",
+      "chunk_ru": "потерять деньги",
+      "cloze_sentence_en": "Many people ___ money in the crisis.",
+      "cloze_target": "lost",
+      "sentence_ru": "Многие люди потеряли деньги во время кризиса.",
+      "usage_tip_ru": "Говорите 'lose money on something' (потерять деньги на чём-то).",
+      "source": "collocation",
+      "register": "neutral",
+      "slot_pattern": "lose money",
+      "situation_tags": [
+        "collocation"
+      ],
+      "contrasts": [
+        "lose money"
+      ],
+      "source_layers": [
+        "collocation"
+      ]
+    },
+    {
+      "headword": "lose weight",
+      "pos": "phrase",
+      "cefr_level": "B1",
+      "freq_rank": 2080,
+      "ipa": "/luːz weɪt/",
+      "chunk_en": "lose weight",
+      "chunk_ru": "похудеть",
+      "cloze_sentence_en": "She ___ weight by walking every day.",
+      "cloze_target": "lost",
+      "sentence_ru": "Она похудела, гуляя каждый день.",
+      "usage_tip_ru": "Не говорите 'lose kilograms' — используйте 'lose weight'.",
+      "source": "collocation",
+      "register": "neutral",
+      "slot_pattern": "lose weight",
+      "situation_tags": [
+        "collocation"
+      ],
+      "contrasts": [
+        "lose weight"
+      ],
+      "source_layers": [
+        "collocation"
+      ]
+    },
+    {
+      "headword": "lose your temper",
+      "pos": "phrase",
+      "cefr_level": "B1",
+      "freq_rank": 4229,
+      "ipa": "/luːz jɔː ˈtempə/",
+      "chunk_en": "lose your temper",
+      "chunk_ru": "выйти из себя",
+      "cloze_sentence_en": "He ___ his temper and shouted.",
+      "cloze_target": "lost",
+      "sentence_ru": "Он вышел из себя и закричал.",
+      "usage_tip_ru": "Это идиома: 'lose your temper' означает 'разозлиться', а не 'потерять температуру'.",
+      "source": "collocation",
+      "register": "neutral",
+      "slot_pattern": "lose your temper",
+      "situation_tags": [
+        "collocation"
+      ],
+      "contrasts": [
+        "lose your temper"
+      ],
+      "source_layers": [
+        "collocation"
+      ]
+    },
+    {
+      "headword": "lose patience",
+      "pos": "phrase",
+      "cefr_level": "B1",
+      "freq_rank": 4207,
+      "ipa": "/luːz ˈpeɪʃns/",
+      "chunk_en": "lose patience",
+      "chunk_ru": "потерять терпение",
+      "cloze_sentence_en": "The audience began to ___ patience.",
+      "cloze_target": "lose",
+      "sentence_ru": "Публика начала терять терпение.",
+      "usage_tip_ru": "Можно сказать 'lose patience with someone' (потерять терпение с кем-то).",
+      "source": "collocation",
+      "register": "neutral",
+      "slot_pattern": "lose patience",
+      "situation_tags": [
+        "collocation"
+      ],
+      "contrasts": [
+        "lose patience"
+      ],
+      "source_layers": [
+        "collocation"
+      ]
+    },
+    {
+      "headword": "lose interest",
+      "pos": "phrase",
+      "cefr_level": "B1",
+      "freq_rank": 1606,
+      "ipa": "/luːz ˈɪntrəst/",
+      "chunk_en": "lose interest",
+      "chunk_ru": "потерять интерес",
+      "cloze_sentence_en": "The kids ___ interest after ten minutes.",
+      "cloze_target": "lost",
+      "sentence_ru": "Дети потеряли интерес через десять минут.",
+      "usage_tip_ru": "Используйте 'lose interest in something' (потерять интерес к чему-то).",
+      "source": "collocation",
+      "register": "neutral",
+      "slot_pattern": "lose interest",
+      "situation_tags": [
+        "collocation"
+      ],
+      "contrasts": [
+        "lose interest"
+      ],
+      "source_layers": [
+        "collocation"
+      ]
+    },
+    {
+      "headword": "lose control",
+      "pos": "phrase",
+      "cefr_level": "B1",
+      "freq_rank": 900,
+      "ipa": "/luːz kənˈtrəʊl/",
+      "chunk_en": "lose control",
+      "chunk_ru": "потерять контроль",
+      "cloze_sentence_en": "The driver ___ control of the car.",
+      "cloze_target": "lost",
+      "sentence_ru": "Водитель потерял контроль над машиной.",
+      "usage_tip_ru": "Часто говорят 'lose control of something' (потерять контроль над чем-то).",
+      "source": "collocation",
+      "register": "neutral",
+      "slot_pattern": "lose control",
+      "situation_tags": [
+        "collocation"
+      ],
+      "contrasts": [
+        "lose control"
+      ],
+      "source_layers": [
+        "collocation"
+      ]
+    },
+    {
+      "headword": "lose hope",
+      "pos": "phrase",
+      "cefr_level": "B1",
+      "freq_rank": 751,
+      "ipa": "/luːz həʊp/",
+      "chunk_en": "lose hope",
+      "chunk_ru": "потерять надежду",
+      "cloze_sentence_en": "Don't ___ hope. Things will get better.",
+      "cloze_target": "lose",
+      "sentence_ru": "Не теряй надежду. Всё наладится.",
+      "usage_tip_ru": "Можно сказать 'lose hope of doing something' (потерять надежду на что-то).",
+      "source": "collocation",
+      "register": "neutral",
+      "slot_pattern": "lose hope",
+      "situation_tags": [
+        "collocation"
+      ],
+      "contrasts": [
+        "lose hope"
+      ],
+      "source_layers": [
+        "collocation"
+      ]
+    },
+    {
+      "headword": "lose your nerve",
+      "pos": "phrase",
+      "cefr_level": "B1",
+      "freq_rank": 2796,
+      "ipa": "/luːz jɔː nɜːv/",
+      "chunk_en": "lose your nerve",
+      "chunk_ru": "струсить, потерять смелость",
+      "cloze_sentence_en": "I wanted to jump but ___ my nerve.",
+      "cloze_target": "lost",
+      "sentence_ru": "Я хотел прыгнуть, но струсил.",
+      "usage_tip_ru": "Идиома: 'lose your nerve' — испугаться в решающий момент.",
+      "source": "collocation",
+      "register": "neutral",
+      "slot_pattern": "lose your nerve",
+      "situation_tags": [
+        "collocation"
+      ],
+      "contrasts": [
+        "lose your nerve"
+      ],
+      "source_layers": [
+        "collocation"
+      ]
+    },
+    {
+      "headword": "lose touch",
+      "pos": "phrase",
+      "cefr_level": "B1",
+      "freq_rank": 807,
+      "ipa": "/luːz tʌtʃ/",
+      "chunk_en": "lose touch",
+      "chunk_ru": "потерять связь",
+      "cloze_sentence_en": "We ___ touch after school.",
+      "cloze_target": "lost",
+      "sentence_ru": "Мы потеряли связь после школы.",
+      "usage_tip_ru": "Говорите 'lose touch with someone' (потерять связь с кем-то).",
+      "source": "collocation",
+      "register": "neutral",
+      "slot_pattern": "lose touch",
+      "situation_tags": [
+        "collocation"
+      ],
+      "contrasts": [
+        "lose touch"
+      ],
+      "source_layers": [
+        "collocation"
+      ]
+    },
+    {
+      "headword": "lose track of time",
+      "pos": "phrase",
+      "cefr_level": "B1",
+      "freq_rank": 1555,
+      "ipa": "/luːz træk əv taɪm/",
+      "chunk_en": "lose track of time",
+      "chunk_ru": "потерять счёт времени",
+      "cloze_sentence_en": "I was so absorbed that I ___ and missed dinner.",
+      "cloze_target": "lost track of time",
+      "sentence_ru": "Я так увлёкся, что потерял счёт времени и пропустил ужин.",
+      "usage_tip_ru": "Используйте с глаголом 'lose' в прошедшем времени 'lost'. Часто с 'so...that'.",
+      "source": "collocation",
+      "register": "neutral",
+      "slot_pattern": "lose track of time",
+      "situation_tags": [
+        "collocation"
+      ],
+      "contrasts": [
+        "lose track of time"
+      ],
+      "source_layers": [
+        "collocation"
+      ]
+    },
+    {
+      "headword": "lose sleep",
+      "pos": "phrase",
+      "cefr_level": "B1",
+      "freq_rank": 752,
+      "ipa": "/luːz sliːp/",
+      "chunk_en": "lose sleep over",
+      "chunk_ru": "не спать из-за (переживать)",
+      "cloze_sentence_en": "Don't ___ over such a small mistake.",
+      "cloze_target": "lose sleep",
+      "sentence_ru": "Не переживай так из-за такой маленькой ошибки.",
+      "usage_tip_ru": "Обычно в отрицательных предложениях: 'don't lose sleep over it'.",
+      "source": "collocation",
+      "register": "neutral",
+      "slot_pattern": "lose sleep over",
+      "situation_tags": [
+        "collocation"
+      ],
+      "contrasts": [
+        "lose sleep over"
+      ],
+      "source_layers": [
+        "collocation"
+      ]
+    },
+    {
+      "headword": "lose count",
+      "pos": "phrase",
+      "cefr_level": "B1",
+      "freq_rank": 1273,
+      "ipa": "/luːz kaʊnt/",
+      "chunk_en": "lose count of",
+      "chunk_ru": "потерять счёт (чему-то)",
+      "cloze_sentence_en": "I've ___ of how many cups of coffee I've had today.",
+      "cloze_target": "lost count",
+      "sentence_ru": "Я потерял счёт тому, сколько чашек кофе выпил сегодня.",
+      "usage_tip_ru": "Часто с 'of' + существительное. В перфектных временах: 'have lost count'.",
+      "source": "collocation",
+      "register": "neutral",
+      "slot_pattern": "lose count of",
+      "situation_tags": [
+        "collocation"
+      ],
+      "contrasts": [
+        "lose count of"
+      ],
+      "source_layers": [
+        "collocation"
+      ]
+    },
+    {
+      "headword": "lose your voice",
+      "pos": "phrase",
+      "cefr_level": "B1",
+      "freq_rank": 1126,
+      "ipa": "/luːz jɔːr vɔɪs/",
+      "chunk_en": "lose your voice",
+      "chunk_ru": "потерять голос",
+      "cloze_sentence_en": "After shouting at the game, I ___ and couldn't speak.",
+      "cloze_target": "lost my voice",
+      "sentence_ru": "После криков на игре я потерял голос и не мог говорить.",
+      "usage_tip_ru": "Притяжательное местоимение меняется: my, your, his и т.д.",
+      "source": "collocation",
+      "register": "neutral",
+      "slot_pattern": "lose your voice",
+      "situation_tags": [
+        "collocation"
+      ],
+      "contrasts": [
+        "lose your voice"
+      ],
+      "source_layers": [
+        "collocation"
+      ]
+    },
+    {
+      "headword": "lose blood",
+      "pos": "phrase",
+      "cefr_level": "B1",
+      "freq_rank": 753,
+      "ipa": "/luːz blʌd/",
+      "chunk_en": "lose a lot of blood",
+      "chunk_ru": "потерять много крови",
+      "cloze_sentence_en": "The patient ___ a lot of blood during the surgery.",
+      "cloze_target": "lost",
+      "sentence_ru": "Пациент потерял много крови во время операции.",
+      "usage_tip_ru": "Часто с 'a lot of' или количеством. Форма прошедшего времени - 'lost'.",
+      "source": "collocation",
+      "register": "neutral",
+      "slot_pattern": "lose a lot of blood",
+      "situation_tags": [
+        "collocation"
+      ],
+      "contrasts": [
+        "lose a lot of blood"
+      ],
+      "source_layers": [
+        "collocation"
+      ]
+    },
+    {
+      "headword": "lose your balance",
+      "pos": "phrase",
+      "cefr_level": "B1",
+      "freq_rank": 3861,
+      "ipa": "/luːz jɔːr ˈbæləns/",
+      "chunk_en": "lose your balance",
+      "chunk_ru": "потерять равновесие",
+      "cloze_sentence_en": "She slipped on the ice and ___ her balance.",
+      "cloze_target": "lost",
+      "sentence_ru": "Она поскользнулась на льду и потеряла равновесие.",
+      "usage_tip_ru": "Часто с 'on' (поверхность). Прошедшее время - 'lost'.",
+      "source": "collocation",
+      "register": "neutral",
+      "slot_pattern": "lose your balance",
+      "situation_tags": [
+        "collocation"
+      ],
+      "contrasts": [
+        "lose your balance"
+      ],
+      "source_layers": [
+        "collocation"
+      ]
+    },
+    {
+      "headword": "pay a bill",
+      "pos": "phrase",
+      "cefr_level": "B1",
+      "freq_rank": 1118,
+      "ipa": "/peɪ ə bɪl/",
+      "chunk_en": "pay a bill online",
+      "chunk_ru": "оплатить счёт онлайн",
+      "cloze_sentence_en": "I ___ the electricity bill online.",
+      "cloze_target": "paid",
+      "sentence_ru": "Я оплатил счёт за электричество онлайн.",
+      "usage_tip_ru": "Глагол pay неправильный: pay-paid-paid.",
+      "source": "collocation",
+      "register": "neutral",
+      "slot_pattern": "pay a bill online",
+      "situation_tags": [
+        "collocation"
+      ],
+      "contrasts": [
+        "pay a bill online"
+      ],
+      "source_layers": [
+        "collocation"
+      ]
+    },
+    {
+      "headword": "pay cash",
+      "pos": "phrase",
+      "cefr_level": "B1",
+      "freq_rank": 1389,
+      "ipa": "/peɪ kæʃ/",
+      "chunk_en": "pay cash for something",
+      "chunk_ru": "платить наличными за что-то",
+      "cloze_sentence_en": "Can I ___?",
+      "cloze_target": "pay cash",
+      "sentence_ru": "Можно заплатить наличными?",
+      "usage_tip_ru": "Без артикля, cash — неисчисляемое.",
+      "source": "collocation",
+      "register": "neutral",
+      "slot_pattern": "pay cash for something",
+      "situation_tags": [
+        "collocation"
+      ],
+      "contrasts": [
+        "pay cash for something"
+      ],
+      "source_layers": [
+        "collocation"
+      ]
+    },
+    {
+      "headword": "pay by card",
+      "pos": "phrase",
+      "cefr_level": "B1",
+      "freq_rank": 1122,
+      "ipa": "/peɪ baɪ kɑːd/",
+      "chunk_en": "pay by card",
+      "chunk_ru": "платить картой",
+      "cloze_sentence_en": "Most people ___ now.",
+      "cloze_target": "pay by card",
+      "sentence_ru": "Большинство людей сейчас платят картой.",
+      "usage_tip_ru": "Предлог by обязателен: pay by card, не pay with card.",
+      "source": "collocation",
+      "register": "neutral",
+      "slot_pattern": "pay by card",
+      "situation_tags": [
+        "collocation"
+      ],
+      "contrasts": [
+        "pay by card"
+      ],
+      "source_layers": [
+        "collocation"
+      ]
+    },
+    {
+      "headword": "pay rent",
+      "pos": "phrase",
+      "cefr_level": "B1",
+      "freq_rank": 2145,
+      "ipa": "/peɪ rent/",
+      "chunk_en": "pay rent monthly",
+      "chunk_ru": "платить аренду ежемесячно",
+      "cloze_sentence_en": "We ___ on the first of the month.",
+      "cloze_target": "pay rent",
+      "sentence_ru": "Мы платим аренду первого числа каждого месяца.",
+      "usage_tip_ru": "Rent — неисчисляемое, без артикля.",
+      "source": "collocation",
+      "register": "neutral",
+      "slot_pattern": "pay rent monthly",
+      "situation_tags": [
+        "collocation"
+      ],
+      "contrasts": [
+        "pay rent monthly"
+      ],
+      "source_layers": [
+        "collocation"
+      ]
+    },
+    {
+      "headword": "pay taxes",
+      "pos": "phrase",
+      "cefr_level": "B1",
+      "freq_rank": 4352,
+      "ipa": "/peɪ ˈtæksɪz/",
+      "chunk_en": "pay taxes to the government",
+      "chunk_ru": "платить налоги государству",
+      "cloze_sentence_en": "Everyone who works has to ___.",
+      "cloze_target": "pay taxes",
+      "sentence_ru": "Каждый, кто работает, должен платить налоги.",
+      "usage_tip_ru": "Taxes всегда во множественном числе.",
+      "source": "collocation",
+      "register": "neutral",
+      "slot_pattern": "pay taxes to the government",
+      "situation_tags": [
+        "collocation"
+      ],
+      "contrasts": [
+        "pay taxes to the government"
+      ],
+      "source_layers": [
+        "collocation"
+      ]
+    },
+    {
+      "headword": "pay a fine",
+      "pos": "phrase",
+      "cefr_level": "B1",
+      "freq_rank": 555,
+      "ipa": "/peɪ ə faɪn/",
+      "chunk_en": "pay a fine for speeding",
+      "chunk_ru": "заплатить штраф за превышение скорости",
+      "cloze_sentence_en": "He had to ___ for parking there.",
+      "cloze_target": "pay a fine",
+      "sentence_ru": "Ему пришлось заплатить штраф за парковку там.",
+      "usage_tip_ru": "Используйте 'pay a fine' с предлогом 'for' + причина.",
+      "source": "collocation",
+      "register": "neutral",
+      "slot_pattern": "pay a fine for speeding",
+      "situation_tags": [
+        "collocation"
+      ],
+      "contrasts": [
+        "pay a fine for speeding"
+      ],
+      "source_layers": [
+        "collocation"
+      ]
+    },
+    {
+      "headword": "pay a deposit",
+      "pos": "phrase",
+      "cefr_level": "B1",
+      "freq_rank": 4265,
+      "ipa": "/peɪ ə dɪˈpɒzɪt/",
+      "chunk_en": "pay a deposit to book",
+      "chunk_ru": "внести задаток, чтобы забронировать",
+      "cloze_sentence_en": "You need to ___ to book the room.",
+      "cloze_target": "pay a deposit",
+      "sentence_ru": "Вам нужно внести задаток, чтобы забронировать комнату.",
+      "usage_tip_ru": "Обычно 'pay a deposit' + 'to' + инфинитив цели.",
+      "source": "collocation",
+      "register": "neutral",
+      "slot_pattern": "pay a deposit to book",
+      "situation_tags": [
+        "collocation"
+      ],
+      "contrasts": [
+        "pay a deposit to book"
+      ],
+      "source_layers": [
+        "collocation"
+      ]
+    },
+    {
+      "headword": "pay a compliment",
+      "pos": "phrase",
+      "cefr_level": "B1",
+      "freq_rank": 4282,
+      "ipa": "/peɪ ə ˈkɒmplɪmənt/",
+      "chunk_en": "pay someone a compliment",
+      "chunk_ru": "сделать кому-то комплимент",
+      "cloze_sentence_en": "He ___ on my English.",
+      "cloze_target": "paid me a compliment",
+      "sentence_ru": "Он сделал мне комплимент по поводу моего английского.",
+      "usage_tip_ru": "Глагол 'pay' меняется на 'paid' в прошедшем времени.",
+      "source": "collocation",
+      "register": "neutral",
+      "slot_pattern": "pay someone a compliment",
+      "situation_tags": [
+        "collocation"
+      ],
+      "contrasts": [
+        "pay someone a compliment"
+      ],
+      "source_layers": [
+        "collocation"
+      ]
+    },
+    {
+      "headword": "pay your respects",
+      "pos": "phrase",
+      "cefr_level": "B1",
+      "freq_rank": 5266,
+      "ipa": "/peɪ jɔː rɪˈspekts/",
+      "chunk_en": "pay your respects to the family",
+      "chunk_ru": "выразить соболезнования семье",
+      "cloze_sentence_en": "Hundreds came to ___ at the funeral.",
+      "cloze_target": "pay their respects",
+      "sentence_ru": "Сотни людей пришли выразить соболезнования на похоронах.",
+      "usage_tip_ru": "Часто используется с притяжательным местоимением (my, your, their).",
+      "source": "collocation",
+      "register": "neutral",
+      "slot_pattern": "pay your respects to the family",
+      "situation_tags": [
+        "collocation"
+      ],
+      "contrasts": [
+        "pay your respects to the family"
+      ],
+      "source_layers": [
+        "collocation"
+      ]
+    },
+    {
+      "headword": "pay tribute",
+      "pos": "phrase",
+      "cefr_level": "B1",
+      "freq_rank": 5218,
+      "ipa": "/peɪ ˈtrɪbjuːt/",
+      "chunk_en": "pay tribute to the nurses",
+      "chunk_ru": "отдать дань уважения медсёстрам",
+      "cloze_sentence_en": "The president ___ to the nurses.",
+      "cloze_target": "paid tribute",
+      "sentence_ru": "Президент отдал дань уважения медсёстрам.",
+      "usage_tip_ru": "После 'pay tribute' используйте 'to' + человек/группа.",
+      "source": "collocation",
+      "register": "neutral",
+      "slot_pattern": "pay tribute to the nurses",
+      "situation_tags": [
+        "collocation"
+      ],
+      "contrasts": [
+        "pay tribute to the nurses"
+      ],
+      "source_layers": [
+        "collocation"
+      ]
+    },
+    {
+      "headword": "pay a visit",
+      "pos": "phrase",
+      "cefr_level": "B1",
+      "freq_rank": 1475,
+      "ipa": "/peɪ ə ˈvɪzɪt/",
+      "chunk_en": "pay a visit to the museum",
+      "chunk_ru": "нанести визит в музей",
+      "cloze_sentence_en": "We ___ to my grandparents.",
+      "cloze_target": "paid a visit",
+      "sentence_ru": "Мы навестили моих бабушку и дедушку.",
+      "usage_tip_ru": "Синоним 'visit', но более формально.",
+      "source": "collocation",
+      "register": "neutral",
+      "slot_pattern": "pay a visit to the museum",
+      "situation_tags": [
+        "collocation"
+      ],
+      "contrasts": [
+        "pay a visit to the museum"
+      ],
+      "source_layers": [
+        "collocation"
+      ]
+    },
+    {
+      "headword": "pay the price",
+      "pos": "phrase",
+      "cefr_level": "B1",
+      "freq_rank": 1708,
+      "ipa": "/peɪ ðə praɪs/",
+      "chunk_en": "pay the price for mistakes",
+      "chunk_ru": "расплачиваться за ошибки",
+      "cloze_sentence_en": "He ate too much and ___ the next day.",
+      "cloze_target": "paid the price",
+      "sentence_ru": "Он слишком много съел и поплатился на следующий день.",
+      "usage_tip_ru": "Идиома: означает 'пострадать из-за последствий'.",
+      "source": "collocation",
+      "register": "neutral",
+      "slot_pattern": "pay the price for mistakes",
+      "situation_tags": [
+        "collocation"
+      ],
+      "contrasts": [
+        "pay the price for mistakes"
+      ],
+      "source_layers": [
+        "collocation"
+      ]
+    },
+    {
+      "headword": "pay off",
+      "pos": "phrase",
+      "cefr_level": "B1",
+      "freq_rank": 557,
+      "ipa": "/peɪ ɒf/",
+      "chunk_en": "hard work pays off",
+      "chunk_ru": "упорный труд окупается",
+      "cloze_sentence_en": "All that practice ___ in the end.",
+      "cloze_target": "paid off",
+      "sentence_ru": "Вся эта практика в конце концов окупилась.",
+      "usage_tip_ru": "Фразовый глагол: 'pay off' = приносить результат.",
+      "source": "collocation",
+      "register": "neutral",
+      "slot_pattern": "hard work pays off",
+      "situation_tags": [
+        "collocation"
+      ],
+      "contrasts": [
+        "hard work pays off"
+      ],
+      "source_layers": [
+        "collocation"
+      ]
+    },
+    {
+      "headword": "pay a salary",
+      "pos": "phrase",
+      "cefr_level": "B1",
+      "freq_rank": 4248,
+      "ipa": "/peɪ ə ˈsæləri/",
+      "chunk_en": "pay a good salary",
+      "chunk_ru": "платить хорошую зарплату",
+      "cloze_sentence_en": "The company ___ a good salary.",
+      "cloze_target": "pays",
+      "sentence_ru": "Компания платит хорошую зарплату.",
+      "usage_tip_ru": "Обычно 'pay' + 'a' + прилагательное + 'salary'.",
+      "source": "collocation",
+      "register": "neutral",
+      "slot_pattern": "pay a good salary",
+      "situation_tags": [
+        "collocation"
+      ],
+      "contrasts": [
+        "pay a good salary"
+      ],
+      "source_layers": [
+        "collocation"
+      ]
+    },
+    {
+      "headword": "face a problem",
+      "pos": "phrase",
+      "cefr_level": "B1",
+      "freq_rank": 485,
+      "ipa": "/feɪs ə ˈprɒbləm/",
+      "chunk_en": "face a serious problem",
+      "chunk_ru": "столкнуться с серьёзной проблемой",
+      "cloze_sentence_en": "Many schools ___ the same problem.",
+      "cloze_target": "face",
+      "sentence_ru": "Многие школы сталкиваются с одной и той же проблемой.",
+      "usage_tip_ru": "Глагол 'face' = 'сталкиваться с' (проблемой).",
+      "source": "collocation",
+      "register": "neutral",
+      "slot_pattern": "face a serious problem",
+      "situation_tags": [
+        "collocation"
+      ],
+      "contrasts": [
+        "face a serious problem"
+      ],
+      "source_layers": [
+        "collocation"
+      ]
+    },
+    {
+      "headword": "cause a problem",
+      "pos": "phrase",
+      "cefr_level": "B1",
+      "freq_rank": 657,
+      "ipa": "/kɔːz ə ˈprɒbləm/",
+      "chunk_en": "cause a problem",
+      "chunk_ru": "создать проблему",
+      "cloze_sentence_en": "The heavy rain may ___ on the roads.",
+      "cloze_target": "cause a problem",
+      "sentence_ru": "Сильный дождь может создать проблему на дорогах.",
+      "usage_tip_ru": "Используйте 'cause a problem' когда что-то становится источником трудности.",
+      "source": "collocation",
+      "register": "neutral",
+      "slot_pattern": "cause a problem",
+      "situation_tags": [
+        "collocation"
+      ],
+      "contrasts": [
+        "cause a problem"
+      ],
+      "source_layers": [
+        "collocation"
+      ]
+    },
+    {
+      "headword": "run into a problem",
+      "pos": "phrase",
+      "cefr_level": "B1",
+      "freq_rank": 459,
+      "ipa": "/rʌn ˈɪntə ə ˈprɒbləm/",
+      "chunk_en": "run into a problem",
+      "chunk_ru": "столкнуться с проблемой",
+      "cloze_sentence_en": "We ___ with the new system yesterday.",
+      "cloze_target": "ran into a problem",
+      "sentence_ru": "Вчера мы столкнулись с проблемой с новой системой.",
+      "usage_tip_ru": "Фраза 'run into' означает неожиданную встречу с проблемой.",
+      "source": "collocation",
+      "register": "neutral",
+      "slot_pattern": "run into a problem",
+      "situation_tags": [
+        "collocation"
+      ],
+      "contrasts": [
+        "run into a problem"
+      ],
+      "source_layers": [
+        "collocation"
+      ]
+    },
+    {
+      "headword": "create a problem",
+      "pos": "phrase",
+      "cefr_level": "B1",
+      "freq_rank": 2647,
+      "ipa": "/kriˈeɪt ə ˈprɒbləm/",
+      "chunk_en": "create a problem",
+      "chunk_ru": "создать проблему",
+      "cloze_sentence_en": "Changing the schedule may ___ for everyone.",
+      "cloze_target": "create a problem",
+      "sentence_ru": "Изменение расписания может создать проблему для всех.",
+      "usage_tip_ru": "'Create' подчёркивает, что проблема возникает из-за действия.",
+      "source": "collocation",
+      "register": "neutral",
+      "slot_pattern": "create a problem",
+      "situation_tags": [
+        "collocation"
+      ],
+      "contrasts": [
+        "create a problem"
+      ],
+      "source_layers": [
+        "collocation"
+      ]
+    },
+    {
+      "headword": "solve a problem",
+      "pos": "phrase",
+      "cefr_level": "B1",
+      "freq_rank": 3127,
+      "ipa": "/sɒlv ə ˈprɒbləm/",
+      "chunk_en": "solve a problem",
+      "chunk_ru": "решить проблему",
+      "cloze_sentence_en": "We need to ___ before the deadline.",
+      "cloze_target": "solve this problem",
+      "sentence_ru": "Нам нужно решить эту проблему до дедлайна.",
+      "usage_tip_ru": "'Solve' обычно используется для логических или математических задач.",
+      "source": "collocation",
+      "register": "neutral",
+      "slot_pattern": "solve a problem",
+      "situation_tags": [
+        "collocation"
+      ],
+      "contrasts": [
+        "solve a problem"
+      ],
+      "source_layers": [
+        "collocation"
+      ]
+    },
+    {
+      "headword": "fix a problem",
+      "pos": "phrase",
+      "cefr_level": "B1",
+      "freq_rank": 1159,
+      "ipa": "/fɪks ə ˈprɒbləm/",
+      "chunk_en": "fix a problem",
+      "chunk_ru": "исправить проблему",
+      "cloze_sentence_en": "The technician came to ___ with the internet.",
+      "cloze_target": "fix the problem",
+      "sentence_ru": "Техник пришёл, чтобы исправить проблему с интернетом.",
+      "usage_tip_ru": "'Fix' более разговорное, чем 'solve', часто для технических неполадок.",
+      "source": "collocation",
+      "register": "neutral",
+      "slot_pattern": "fix a problem",
+      "situation_tags": [
+        "collocation"
+      ],
+      "contrasts": [
+        "fix a problem"
+      ],
+      "source_layers": [
+        "collocation"
+      ]
+    },
+    {
+      "headword": "deal with a problem",
+      "pos": "phrase",
+      "cefr_level": "B1",
+      "freq_rank": 526,
+      "ipa": "/diːl wɪð ə ˈprɒbləm/",
+      "chunk_en": "deal with a problem",
+      "chunk_ru": "разобраться с проблемой",
+      "cloze_sentence_en": "The manager will ___ as soon as possible.",
+      "cloze_target": "deal with the problem",
+      "sentence_ru": "Менеджер разберётся с проблемой как можно скорее.",
+      "usage_tip_ru": "'Deal with' означает предпринять действия, не обязательно решить полностью.",
+      "source": "collocation",
+      "register": "neutral",
+      "slot_pattern": "deal with a problem",
+      "situation_tags": [
+        "collocation"
+      ],
+      "contrasts": [
+        "deal with a problem"
+      ],
+      "source_layers": [
+        "collocation"
+      ]
+    },
+    {
+      "headword": "tackle a problem",
+      "pos": "phrase",
+      "cefr_level": "B1",
+      "freq_rank": 5262,
+      "ipa": "/ˈtækəl ə ˈprɒbləm/",
+      "chunk_en": "tackle a problem",
+      "chunk_ru": "взяться за проблему",
+      "cloze_sentence_en": "The city is ___ of traffic congestion.",
+      "cloze_target": "tackling the problem",
+      "sentence_ru": "Город берётся за проблему пробок.",
+      "usage_tip_ru": "'Tackle' подразумевает активные, решительные действия.",
+      "source": "collocation",
+      "register": "neutral",
+      "slot_pattern": "tackle a problem",
+      "situation_tags": [
+        "collocation"
+      ],
+      "contrasts": [
+        "tackle a problem"
+      ],
+      "source_layers": [
+        "collocation"
+      ]
+    },
+    {
+      "headword": "avoid a problem",
+      "pos": "phrase",
+      "cefr_level": "B1",
+      "freq_rank": 2758,
+      "ipa": "/əˈvɔɪd ə ˈprɒbləm/",
+      "chunk_en": "avoid a problem",
+      "chunk_ru": "избежать проблемы",
+      "cloze_sentence_en": "Double-check your work to ___ later.",
+      "cloze_target": "avoid problems",
+      "sentence_ru": "Перепроверьте свою работу, чтобы избежать проблем позже.",
+      "usage_tip_ru": "'Avoid' означает предотвратить возникновение проблемы.",
+      "source": "collocation",
+      "register": "neutral",
+      "slot_pattern": "avoid a problem",
+      "situation_tags": [
+        "collocation"
+      ],
+      "contrasts": [
+        "avoid a problem"
+      ],
+      "source_layers": [
+        "collocation"
+      ]
+    },
+    {
+      "headword": "serious problem",
+      "pos": "phrase",
+      "cefr_level": "B1",
+      "freq_rank": 794,
+      "ipa": "/ˈsɪəriəs ˈprɒbləm/",
+      "chunk_en": "serious problem",
+      "chunk_ru": "серьёзная проблема",
+      "cloze_sentence_en": "Pollution is a ___ in many cities.",
+      "cloze_target": "serious problem",
+      "sentence_ru": "Загрязнение — серьёзная проблема во многих городах.",
+      "usage_tip_ru": "'Serious' указывает на высокую степень важности или опасности.",
+      "source": "collocation",
+      "register": "neutral",
+      "slot_pattern": "serious problem",
+      "situation_tags": [
+        "collocation"
+      ],
+      "contrasts": [
+        "serious problem"
+      ],
+      "source_layers": [
+        "collocation"
+      ]
+    },
+    {
+      "headword": "major problem",
+      "pos": "phrase",
+      "cefr_level": "B1",
+      "freq_rank": 1467,
+      "ipa": "/ˈmeɪdʒə ˈprɒbləm/",
+      "chunk_en": "major problem",
+      "chunk_ru": "основная проблема",
+      "cloze_sentence_en": "Lack of funding is a ___ for the project.",
+      "cloze_target": "major problem",
+      "sentence_ru": "Недостаток финансирования — основная проблема для проекта.",
+      "usage_tip_ru": "'Major' подчёркивает масштаб и значимость проблемы.",
+      "source": "collocation",
+      "register": "neutral",
+      "slot_pattern": "major problem",
+      "situation_tags": [
+        "collocation"
+      ],
+      "contrasts": [
+        "major problem"
+      ],
+      "source_layers": [
+        "collocation"
+      ]
+    },
+    {
+      "headword": "minor problem",
+      "pos": "phrase",
+      "cefr_level": "B1",
+      "freq_rank": 4177,
+      "ipa": "/ˈmaɪnər ˈprɒbləm/",
+      "chunk_en": "a minor problem",
+      "chunk_ru": "небольшая проблема",
+      "cloze_sentence_en": "There's a ___ with the design.",
+      "cloze_target": "minor problem",
+      "sentence_ru": "Есть небольшая проблема с дизайном.",
+      "usage_tip_ru": "Используйте 'minor' для описания чего-то незначительного, несерьёзного.",
+      "source": "collocation",
+      "register": "neutral",
+      "slot_pattern": "a minor problem",
+      "situation_tags": [
+        "collocation"
+      ],
+      "contrasts": [
+        "a minor problem"
+      ],
+      "source_layers": [
+        "collocation"
+      ]
+    },
+    {
+      "headword": "common problem",
+      "pos": "phrase",
+      "cefr_level": "B1",
+      "freq_rank": 1840,
+      "ipa": "/ˈkɒmən ˈprɒbləm/",
+      "chunk_en": "a common problem",
+      "chunk_ru": "распространённая проблема",
+      "cloze_sentence_en": "Back pain is a ___.",
+      "cloze_target": "common problem",
+      "sentence_ru": "Боль в спине — распространённая проблема.",
+      "usage_tip_ru": "'Common' означает 'частый, обычный', часто используется с 'problem'.",
+      "source": "collocation",
+      "register": "neutral",
+      "slot_pattern": "a common problem",
+      "situation_tags": [
+        "collocation"
+      ],
+      "contrasts": [
+        "a common problem"
+      ],
+      "source_layers": [
+        "collocation"
+      ]
+    },
+    {
+      "headword": "no problem",
+      "pos": "phrase",
+      "cefr_level": "B1",
+      "freq_rank": 423,
+      "ipa": "/nəʊ ˈprɒbləm/",
+      "chunk_en": "no problem",
+      "chunk_ru": "без проблем",
+      "cloze_sentence_en": "___, I'm happy to help.",
+      "cloze_target": "No problem",
+      "sentence_ru": "Без проблем, я рад помочь.",
+      "usage_tip_ru": "Используется как вежливый ответ на 'спасибо' или 'извините'.",
+      "source": "collocation",
+      "register": "neutral",
+      "slot_pattern": "no problem",
+      "situation_tags": [
+        "collocation"
+      ],
+      "contrasts": [
+        "no problem"
+      ],
+      "source_layers": [
+        "collocation"
+      ]
+    },
+    {
+      "headword": "the root of the problem",
+      "pos": "phrase",
+      "cefr_level": "B1",
+      "freq_rank": 4350,
+      "ipa": "/ðə ruːt əv ðə ˈprɒbləm/",
+      "chunk_en": "the root of the problem",
+      "chunk_ru": "корень проблемы",
+      "cloze_sentence_en": "Stress is ___.",
+      "cloze_target": "root of the problem",
+      "sentence_ru": "Стресс — корень проблемы.",
+      "usage_tip_ru": "Идиоматическое выражение, означает 'основная причина'.",
+      "source": "collocation",
+      "register": "neutral",
+      "slot_pattern": "the root of the problem",
+      "situation_tags": [
+        "collocation"
+      ],
+      "contrasts": [
+        "the root of the problem"
+      ],
+      "source_layers": [
+        "collocation"
+      ]
+    },
+    {
+      "headword": "a problem with",
+      "pos": "phrase",
+      "cefr_level": "B1",
+      "freq_rank": 422,
+      "ipa": "/ə ˈprɒbləm wɪð/",
+      "chunk_en": "a problem with",
+      "chunk_ru": "проблема с",
+      "cloze_sentence_en": "Is there ___ your order?",
+      "cloze_target": "problem with",
+      "sentence_ru": "Есть проблема с вашим заказом?",
+      "usage_tip_ru": "После 'problem with' используйте существительное или герундий.",
+      "source": "collocation",
+      "register": "neutral",
+      "slot_pattern": "a problem with",
+      "situation_tags": [
+        "collocation"
+      ],
+      "contrasts": [
+        "a problem with"
+      ],
+      "source_layers": [
+        "collocation"
+      ]
+    },
+    {
+      "headword": "save energy",
+      "pos": "phrase",
+      "cefr_level": "B1",
+      "freq_rank": 2239,
+      "ipa": "/seɪv ˈenədʒi/",
+      "chunk_en": "save energy",
+      "chunk_ru": "экономить энергию",
+      "cloze_sentence_en": "Turn off the lights to ___.",
+      "cloze_target": "save energy",
+      "sentence_ru": "Выключайте свет, чтобы экономить энергию.",
+      "usage_tip_ru": "Глагол 'save' означает 'экономить, беречь'.",
+      "source": "collocation",
+      "register": "neutral",
+      "slot_pattern": "save energy",
+      "situation_tags": [
+        "collocation"
+      ],
+      "contrasts": [
+        "save energy"
+      ],
+      "source_layers": [
+        "collocation"
+      ]
+    },
+    {
+      "headword": "save water",
+      "pos": "phrase",
+      "cefr_level": "B1",
+      "freq_rank": 844,
+      "ipa": "/seɪv ˈwɔːtər/",
+      "chunk_en": "save water",
+      "chunk_ru": "экономить воду",
+      "cloze_sentence_en": "Take short showers to ___.",
+      "cloze_target": "save water",
+      "sentence_ru": "Принимайте короткий душ, чтобы экономить воду.",
+      "usage_tip_ru": "Используется в контексте экологии и быта.",
+      "source": "collocation",
+      "register": "neutral",
+      "slot_pattern": "save water",
+      "situation_tags": [
+        "collocation"
+      ],
+      "contrasts": [
+        "save water"
+      ],
+      "source_layers": [
+        "collocation"
+      ]
+    },
+    {
+      "headword": "save space",
+      "pos": "phrase",
+      "cefr_level": "B1",
+      "freq_rank": 1426,
+      "ipa": "/seɪv speɪs/",
+      "chunk_en": "save space",
+      "chunk_ru": "экономить место",
+      "cloze_sentence_en": "Folding beds ___ in small flats.",
+      "cloze_target": "save space",
+      "sentence_ru": "Складные кровати экономят место в маленьких квартирах.",
+      "usage_tip_ru": "Означает 'занимать меньше места', часто о мебели.",
+      "source": "collocation",
+      "register": "neutral",
+      "slot_pattern": "save space",
+      "situation_tags": [
+        "collocation"
+      ],
+      "contrasts": [
+        "save space"
+      ],
+      "source_layers": [
+        "collocation"
+      ]
+    },
+    {
+      "headword": "save time",
+      "pos": "phrase",
+      "cefr_level": "B1",
+      "freq_rank": 841,
+      "ipa": "/seɪv taɪm/",
+      "chunk_en": "save time on the way",
+      "chunk_ru": "экономить время в пути",
+      "cloze_sentence_en": "Taking the highway will ___ on the way.",
+      "cloze_target": "save time",
+      "sentence_ru": "Поездка по шоссе сэкономит время в пути.",
+      "usage_tip_ru": "Используется с существительным 'time' без артикля.",
+      "source": "collocation",
+      "register": "neutral",
+      "slot_pattern": "save time on the way",
+      "situation_tags": [
+        "collocation"
+      ],
+      "contrasts": [
+        "save time on the way"
+      ],
+      "source_layers": [
+        "collocation"
+      ]
+    },
+    {
+      "headword": "save fuel",
+      "pos": "phrase",
+      "cefr_level": "B1",
+      "freq_rank": 3576,
+      "ipa": "/seɪv fjuːəl/",
+      "chunk_en": "save fuel by driving slowly",
+      "chunk_ru": "экономить топливо, медленно водя машину",
+      "cloze_sentence_en": "Driving at a steady speed helps ___ on long trips.",
+      "cloze_target": "save fuel",
+      "sentence_ru": "Езда с постоянной скоростью помогает экономить топливо в дальних поездках.",
+      "usage_tip_ru": "'Fuel' — неисчисляемое, без артикля.",
+      "source": "collocation",
+      "register": "neutral",
+      "slot_pattern": "save fuel by driving slowly",
+      "situation_tags": [
+        "collocation"
+      ],
+      "contrasts": [
+        "save fuel by driving slowly"
+      ],
+      "source_layers": [
+        "collocation"
+      ]
+    },
+    {
+      "headword": "save a life",
+      "pos": "phrase",
+      "cefr_level": "B1",
+      "freq_rank": 839,
+      "ipa": "/seɪv ə laɪf/",
+      "chunk_en": "save a life in an emergency",
+      "chunk_ru": "спасти жизнь в чрезвычайной ситуации",
+      "cloze_sentence_en": "Learning CPR can help you ___ in an emergency.",
+      "cloze_target": "save a life",
+      "sentence_ru": "Обучение сердечно-лёгочной реанимации может помочь спасти жизнь в чрезвычайной ситуации.",
+      "usage_tip_ru": "Артикль 'a' обязателен, так как 'life' исчисляемое.",
+      "source": "collocation",
+      "register": "neutral",
+      "slot_pattern": "save a life in an emergency",
+      "situation_tags": [
+        "collocation"
+      ],
+      "contrasts": [
+        "save a life in an emergency"
+      ],
+      "source_layers": [
+        "collocation"
+      ]
+    },
+    {
+      "headword": "save someone from danger",
+      "pos": "phrase",
+      "cefr_level": "B1",
+      "freq_rank": 1900,
+      "ipa": "/seɪv ˈsʌmwʌn frɒm ˈdeɪndʒə/",
+      "chunk_en": "save someone from danger quickly",
+      "chunk_ru": "быстро спасти кого-то от опасности",
+      "cloze_sentence_en": "The lifeguard managed to ___ from drowning.",
+      "cloze_target": "save someone from danger",
+      "sentence_ru": "Спасателю удалось спасти кого-то от утопления.",
+      "usage_tip_ru": "После 'save' ставится объект (кого-то), затем 'from' + опасность.",
+      "source": "collocation",
+      "register": "neutral",
+      "slot_pattern": "save someone from danger quickly",
+      "situation_tags": [
+        "collocation"
+      ],
+      "contrasts": [
+        "save someone from danger quickly"
+      ],
+      "source_layers": [
+        "collocation"
+      ]
+    },
+    {
+      "headword": "save the planet",
+      "pos": "phrase",
+      "cefr_level": "B1",
+      "freq_rank": 2082,
+      "ipa": "/seɪv ðə ˈplænɪt/",
+      "chunk_en": "save the planet for future generations",
+      "chunk_ru": "спасти планету для будущих поколений",
+      "cloze_sentence_en": "We must act now to ___ for our children.",
+      "cloze_target": "save the planet",
+      "sentence_ru": "Мы должны действовать сейчас, чтобы спасти планету для наших детей.",
+      "usage_tip_ru": "С 'planet' всегда используется определённый артикль 'the'.",
+      "source": "collocation",
+      "register": "neutral",
+      "slot_pattern": "save the planet for future generations",
+      "situation_tags": [
+        "collocation"
+      ],
+      "contrasts": [
+        "save the planet for future generations"
+      ],
+      "source_layers": [
+        "collocation"
+      ]
+    },
+    {
+      "headword": "save a species",
+      "pos": "phrase",
+      "cefr_level": "B1",
+      "freq_rank": 3968,
+      "ipa": "/seɪv ə ˈspiːʃiːz/",
+      "chunk_en": "save a species from extinction",
+      "chunk_ru": "спасти вид от вымирания",
+      "cloze_sentence_en": "Conservation efforts aim to ___ from extinction.",
+      "cloze_target": "save a species",
+      "sentence_ru": "Природоохранные усилия направлены на спасение вида от вымирания.",
+      "usage_tip_ru": "'Species' — неизменяемое слово, форма единственного и множественного числа одинакова.",
+      "source": "collocation",
+      "register": "neutral",
+      "slot_pattern": "save a species from extinction",
+      "situation_tags": [
+        "collocation"
+      ],
+      "contrasts": [
+        "save a species from extinction"
+      ],
+      "source_layers": [
+        "collocation"
+      ]
+    },
+    {
+      "headword": "save a file",
+      "pos": "phrase",
+      "cefr_level": "B1",
+      "freq_rank": 1868,
+      "ipa": "/seɪv ə faɪl/",
+      "chunk_en": "save a file to the desktop",
+      "chunk_ru": "сохранить файл на рабочий стол",
+      "cloze_sentence_en": "Remember to ___ before closing the program.",
+      "cloze_target": "save a file",
+      "sentence_ru": "Не забудьте сохранить файл перед закрытием программы.",
+      "usage_tip_ru": "В компьютерном контексте 'save' — сохранить, часто с 'to' + место.",
+      "source": "collocation",
+      "register": "neutral",
+      "slot_pattern": "save a file to the desktop",
+      "situation_tags": [
+        "collocation"
+      ],
+      "contrasts": [
+        "save a file to the desktop"
+      ],
+      "source_layers": [
+        "collocation"
+      ]
+    },
+    {
+      "headword": "save changes",
+      "pos": "phrase",
+      "cefr_level": "B1",
+      "freq_rank": 2398,
+      "ipa": "/seɪv ˈtʃeɪndʒɪz/",
+      "chunk_en": "save changes to the document",
+      "chunk_ru": "сохранить изменения в документе",
+      "cloze_sentence_en": "Click the button to ___ you just made.",
+      "cloze_target": "save changes",
+      "sentence_ru": "Нажмите кнопку, чтобы сохранить только что внесённые изменения.",
+      "usage_tip_ru": "'Changes' всегда во множественном числе, без артикля.",
+      "source": "collocation",
+      "register": "neutral",
+      "slot_pattern": "save changes to the document",
+      "situation_tags": [
+        "collocation"
+      ],
+      "contrasts": [
+        "save changes to the document"
+      ],
+      "source_layers": [
+        "collocation"
+      ]
+    },
+    {
+      "headword": "save a document",
+      "pos": "phrase",
+      "cefr_level": "B1",
+      "freq_rank": 4309,
+      "ipa": "/seɪv ə ˈdɒkjʊmənt/",
+      "chunk_en": "save a document as a PDF",
+      "chunk_ru": "сохранить документ в формате PDF",
+      "cloze_sentence_en": "I need to ___ before sending it by email.",
+      "cloze_target": "save a document",
+      "sentence_ru": "Мне нужно сохранить документ перед отправкой по электронной почте.",
+      "usage_tip_ru": "Часто используется 'save as' для указания формата.",
+      "source": "collocation",
+      "register": "neutral",
+      "slot_pattern": "save a document as a PDF",
+      "situation_tags": [
+        "collocation"
+      ],
+      "contrasts": [
+        "save a document as a PDF"
+      ],
+      "source_layers": [
+        "collocation"
+      ]
+    },
+    {
+      "headword": "save a password",
+      "pos": "phrase",
+      "cefr_level": "B1",
+      "freq_rank": 5260,
+      "ipa": "/seɪv ə ˈpɑːswɜːd/",
+      "chunk_en": "save a password in the browser",
+      "chunk_ru": "сохранить пароль в браузере",
+      "cloze_sentence_en": "The browser asked if I wanted to ___ for this site.",
+      "cloze_target": "save a password",
+      "sentence_ru": "Браузер спросил, хочу ли я сохранить пароль для этого сайта.",
+      "usage_tip_ru": "В контексте браузера 'save a password' — запомнить пароль.",
+      "source": "collocation",
+      "register": "neutral",
+      "slot_pattern": "save a password in the browser",
+      "situation_tags": [
+        "collocation"
+      ],
+      "contrasts": [
+        "save a password in the browser"
+      ],
+      "source_layers": [
+        "collocation"
+      ]
+    },
+    {
+      "headword": "save a seat",
+      "pos": "phrase",
+      "cefr_level": "B1",
+      "freq_rank": 1203,
+      "ipa": "/seɪv ə siːt/",
+      "chunk_en": "save a seat for someone",
+      "chunk_ru": "занять место для кого-то",
+      "cloze_sentence_en": "Can you ___ for me at the cinema?",
+      "cloze_target": "save a seat",
+      "sentence_ru": "Можешь занять мне место в кино?",
+      "usage_tip_ru": "Используется, когда просишь кого-то занять место заранее.",
+      "source": "collocation",
+      "register": "neutral",
+      "slot_pattern": "save a seat for someone",
+      "situation_tags": [
+        "collocation"
+      ],
+      "contrasts": [
+        "save a seat for someone"
+      ],
+      "source_layers": [
+        "collocation"
+      ]
+    },
+    {
+      "headword": "save the date",
+      "pos": "phrase",
+      "cefr_level": "B1",
+      "freq_rank": 842,
+      "ipa": "/seɪv ðə deɪt/",
+      "chunk_en": "save the date for the event",
+      "chunk_ru": "зарезервировать дату для события",
+      "cloze_sentence_en": "___: our wedding is on June 5.",
+      "cloze_target": "Save the date",
+      "sentence_ru": "Зарезервируйте дату: наша свадьба 5 июня.",
+      "usage_tip_ru": "Часто используется в приглашениях, чтобы попросить гостей не планировать ничего на эту дату.",
+      "source": "collocation",
+      "register": "neutral",
+      "slot_pattern": "save the date for the event",
+      "situation_tags": [
+        "collocation"
+      ],
+      "contrasts": [
+        "save the date for the event"
+      ],
+      "source_layers": [
+        "collocation"
+      ]
+    },
+    {
+      "headword": "save your strength",
+      "pos": "phrase",
+      "cefr_level": "B1",
+      "freq_rank": 2034,
+      "ipa": "/seɪv jɔːr streŋθ/",
+      "chunk_en": "save your strength for later",
+      "chunk_ru": "беречь силы на потом",
+      "cloze_sentence_en": "___ for the last kilometer.",
+      "cloze_target": "Save your strength",
+      "sentence_ru": "Береги силы на последний километр.",
+      "usage_tip_ru": "Совет не тратить энергию впустую, чтобы хватило на важное.",
+      "source": "collocation",
+      "register": "neutral",
+      "slot_pattern": "save your strength for later",
+      "situation_tags": [
+        "collocation"
+      ],
+      "contrasts": [
+        "save your strength for later"
+      ],
+      "source_layers": [
+        "collocation"
+      ]
+    },
+    {
+      "headword": "save face",
+      "pos": "phrase",
+      "cefr_level": "B1",
+      "freq_rank": 843,
+      "ipa": "/seɪv feɪs/",
+      "chunk_en": "save face in public",
+      "chunk_ru": "сохранить лицо на людях",
+      "cloze_sentence_en": "He made an excuse to ___ in front of his colleagues.",
+      "cloze_target": "save face",
+      "sentence_ru": "Он придумал оправдание, чтобы сохранить лицо перед коллегами.",
+      "usage_tip_ru": "Означает избежать унижения или потери уважения.",
+      "source": "collocation",
+      "register": "neutral",
+      "slot_pattern": "save face in public",
+      "situation_tags": [
+        "collocation"
+      ],
+      "contrasts": [
+        "save face in public"
+      ],
+      "source_layers": [
+        "collocation"
+      ]
+    },
+    {
+      "headword": "save a penalty",
+      "pos": "phrase",
+      "cefr_level": "B1",
+      "freq_rank": 4390,
+      "ipa": "/seɪv ə ˈpenəlti/",
+      "chunk_en": "save a penalty in the match",
+      "chunk_ru": "отбить пенальти в матче",
+      "cloze_sentence_en": "The goalkeeper ___ in the final.",
+      "cloze_target": "saved a penalty",
+      "sentence_ru": "Вратарь отбил пенальти в финале.",
+      "usage_tip_ru": "Говорится о вратаре, который предотвращает гол с пенальти.",
+      "source": "collocation",
+      "register": "neutral",
+      "slot_pattern": "save a penalty in the match",
+      "situation_tags": [
+        "collocation"
+      ],
+      "contrasts": [
+        "save a penalty in the match"
+      ],
+      "source_layers": [
+        "collocation"
+      ]
+    },
+    {
+      "headword": "spend a fortune",
+      "pos": "phrase",
+      "cefr_level": "B1",
+      "freq_rank": 2480,
+      "ipa": "/spend ə ˈfɔːrtʃən/",
+      "chunk_en": "spend a fortune on something",
+      "chunk_ru": "потратить целое состояние на что-то",
+      "cloze_sentence_en": "They ___ on the wedding.",
+      "cloze_target": "spent a fortune",
+      "sentence_ru": "Они потратили целое состояние на свадьбу.",
+      "usage_tip_ru": "Используется для подчеркивания очень больших трат.",
+      "source": "collocation",
+      "register": "neutral",
+      "slot_pattern": "spend a fortune on something",
+      "situation_tags": [
+        "collocation"
+      ],
+      "contrasts": [
+        "spend a fortune on something"
+      ],
+      "source_layers": [
+        "collocation"
+      ]
+    },
+    {
+      "headword": "spend wisely",
+      "pos": "phrase",
+      "cefr_level": "B1",
+      "freq_rank": 5228,
+      "ipa": "/spend ˈwaɪzli/",
+      "chunk_en": "spend wisely on essentials",
+      "chunk_ru": "тратить с умом на необходимое",
+      "cloze_sentence_en": "Students need to learn to ___.",
+      "cloze_target": "spend wisely",
+      "sentence_ru": "Студентам нужно научиться тратить с умом.",
+      "usage_tip_ru": "Означает тратить деньги разумно, не растрачивая их впустую.",
+      "source": "collocation",
+      "register": "neutral",
+      "slot_pattern": "spend wisely on essentials",
+      "situation_tags": [
+        "collocation"
+      ],
+      "contrasts": [
+        "spend wisely on essentials"
+      ],
+      "source_layers": [
+        "collocation"
+      ]
+    },
+    {
+      "headword": "spend a budget",
+      "pos": "phrase",
+      "cefr_level": "B1",
+      "freq_rank": 4315,
+      "ipa": "/spend ə ˈbʌdʒɪt/",
+      "chunk_en": "spend the whole budget",
+      "chunk_ru": "потратить весь бюджет",
+      "cloze_sentence_en": "We ___ in a month.",
+      "cloze_target": "spent the whole budget",
+      "sentence_ru": "Мы потратили весь бюджет за месяц.",
+      "usage_tip_ru": "Обычно говорится о деньгах, выделенных на проект или период.",
+      "source": "collocation",
+      "register": "neutral",
+      "slot_pattern": "spend the whole budget",
+      "situation_tags": [
+        "collocation"
+      ],
+      "contrasts": [
+        "spend the whole budget"
+      ],
+      "source_layers": [
+        "collocation"
+      ]
+    },
+    {
+      "headword": "spend cash",
+      "pos": "phrase",
+      "cefr_level": "B1",
+      "freq_rank": 1390,
+      "ipa": "/spend kæʃ/",
+      "chunk_en": "spend cash on small items",
+      "chunk_ru": "тратить наличные на мелочи",
+      "cloze_sentence_en": "I rarely ___ these days.",
+      "cloze_target": "spend cash",
+      "sentence_ru": "Я редко трачу наличные в наши дни.",
+      "usage_tip_ru": "Означает платить наличными, а не картой.",
+      "source": "collocation",
+      "register": "neutral",
+      "slot_pattern": "spend cash on small items",
+      "situation_tags": [
+        "collocation"
+      ],
+      "contrasts": [
+        "spend cash on small items"
+      ],
+      "source_layers": [
+        "collocation"
+      ]
+    },
+    {
+      "headword": "spend time",
+      "pos": "phrase",
+      "cefr_level": "B1",
+      "freq_rank": 1054,
+      "ipa": "/spend taɪm/",
+      "chunk_en": "spend time with friends",
+      "chunk_ru": "проводить время с друзьями",
+      "cloze_sentence_en": "I ___ with friends at weekends.",
+      "cloze_target": "spend time",
+      "sentence_ru": "Я провожу время с друзьями по выходным.",
+      "usage_tip_ru": "Используется для описания того, как ты используешь свое время.",
+      "source": "collocation",
+      "register": "neutral",
+      "slot_pattern": "spend time with friends",
+      "situation_tags": [
+        "collocation"
+      ],
+      "contrasts": [
+        "spend time with friends"
+      ],
+      "source_layers": [
+        "collocation"
+      ]
+    },
+    {
+      "headword": "spend a day",
+      "pos": "phrase",
+      "cefr_level": "B1",
+      "freq_rank": 1052,
+      "ipa": "/spend ə deɪ/",
+      "chunk_en": "spend a day at the beach",
+      "chunk_ru": "провести день на пляже",
+      "cloze_sentence_en": "We ___ at the beach yesterday.",
+      "cloze_target": "spent a day",
+      "sentence_ru": "Мы провели день на пляже вчера.",
+      "usage_tip_ru": "Используйте 'spend a day' с предлогом 'at' или 'in' для указания места.",
+      "source": "collocation",
+      "register": "neutral",
+      "slot_pattern": "spend a day at the beach",
+      "situation_tags": [
+        "collocation"
+      ],
+      "contrasts": [
+        "spend a day at the beach"
+      ],
+      "source_layers": [
+        "collocation"
+      ]
+    },
+    {
+      "headword": "spend the night",
+      "pos": "phrase",
+      "cefr_level": "B1",
+      "freq_rank": 1051,
+      "ipa": "/spend ðə naɪt/",
+      "chunk_en": "spend the night at a friend's house",
+      "chunk_ru": "переночевать у друга",
+      "cloze_sentence_en": "Can I ___ at your place?",
+      "cloze_target": "spend the night",
+      "sentence_ru": "Можно мне переночевать у тебя?",
+      "usage_tip_ru": "Часто используется в вопросах о ночлеге.",
+      "source": "collocation",
+      "register": "neutral",
+      "slot_pattern": "spend the night at a friend's house",
+      "situation_tags": [
+        "collocation"
+      ],
+      "contrasts": [
+        "spend the night at a friend's house"
+      ],
+      "source_layers": [
+        "collocation"
+      ]
+    },
+    {
+      "headword": "spend hours",
+      "pos": "phrase",
+      "cefr_level": "B1",
+      "freq_rank": 1056,
+      "ipa": "/spend ˈaʊərz/",
+      "chunk_en": "spend hours playing games",
+      "chunk_ru": "проводить часы за играми",
+      "cloze_sentence_en": "He ___ playing video games.",
+      "cloze_target": "spends hours",
+      "sentence_ru": "Он проводит часы за видеоиграми.",
+      "usage_tip_ru": "После 'spend hours' используйте герундий (-ing).",
+      "source": "collocation",
+      "register": "neutral",
+      "slot_pattern": "spend hours playing games",
+      "situation_tags": [
+        "collocation"
+      ],
+      "contrasts": [
+        "spend hours playing games"
+      ],
+      "source_layers": [
+        "collocation"
+      ]
+    },
+    {
+      "headword": "spend a weekend",
+      "pos": "phrase",
+      "cefr_level": "B1",
+      "freq_rank": 1429,
+      "ipa": "/spend ə ˈwiːkend/",
+      "chunk_en": "spend a weekend in Paris",
+      "chunk_ru": "провести выходные в Париже",
+      "cloze_sentence_en": "We ___ in Paris last month.",
+      "cloze_target": "spent a weekend",
+      "sentence_ru": "Мы провели выходные в Париже в прошлом месяце.",
+      "usage_tip_ru": "С 'weekend' часто используется 'in' + город.",
+      "source": "collocation",
+      "register": "neutral",
+      "slot_pattern": "spend a weekend in Paris",
+      "situation_tags": [
+        "collocation"
+      ],
+      "contrasts": [
+        "spend a weekend in Paris"
+      ],
+      "source_layers": [
+        "collocation"
+      ]
+    },
+    {
+      "headword": "spend your life",
+      "pos": "phrase",
+      "cefr_level": "B1",
+      "freq_rank": 1053,
+      "ipa": "/spend jɔːr laɪf/",
+      "chunk_en": "spend your life helping others",
+      "chunk_ru": "провести жизнь, помогая другим",
+      "cloze_sentence_en": "She ___ helping others.",
+      "cloze_target": "spent her life",
+      "sentence_ru": "Она провела жизнь, помогая другим.",
+      "usage_tip_ru": "Используйте притяжательное местоимение (my, your, his и т.д.) перед 'life'.",
+      "source": "collocation",
+      "register": "neutral",
+      "slot_pattern": "spend your life helping others",
+      "situation_tags": [
+        "collocation"
+      ],
+      "contrasts": [
+        "spend your life helping others"
+      ],
+      "source_layers": [
+        "collocation"
+      ]
+    },
+    {
+      "headword": "spend a holiday",
+      "pos": "phrase",
+      "cefr_level": "B1",
+      "freq_rank": 3294,
+      "ipa": "/spend ə ˈhɒlədeɪ/",
+      "chunk_en": "spend a holiday abroad",
+      "chunk_ru": "провести отпуск за границей",
+      "cloze_sentence_en": "Where did you ___ last summer?",
+      "cloze_target": "spend your holiday",
+      "sentence_ru": "Где ты провел отпуск прошлым летом?",
+      "usage_tip_ru": "В британском английском 'holiday' означает отпуск, в американском чаще 'vacation'.",
+      "source": "collocation",
+      "register": "neutral",
+      "slot_pattern": "spend a holiday abroad",
+      "situation_tags": [
+        "collocation"
+      ],
+      "contrasts": [
+        "spend a holiday abroad"
+      ],
+      "source_layers": [
+        "collocation"
+      ]
+    },
+    {
+      "headword": "spend energy",
+      "pos": "phrase",
+      "cefr_level": "B1",
+      "freq_rank": 2240,
+      "ipa": "/spend ˈenədʒi/",
+      "chunk_en": "spend energy on something",
+      "chunk_ru": "тратить энергию на что-то",
+      "cloze_sentence_en": "Don't ___ all your energy at the start.",
+      "cloze_target": "spend",
+      "sentence_ru": "Не трать всю свою энергию в начале.",
+      "usage_tip_ru": "Синоним 'use up' (расходовать).",
+      "source": "collocation",
+      "register": "neutral",
+      "slot_pattern": "spend energy on something",
+      "situation_tags": [
+        "collocation"
+      ],
+      "contrasts": [
+        "spend energy on something"
+      ],
+      "source_layers": [
+        "collocation"
+      ]
+    },
+    {
+      "headword": "spend effort",
+      "pos": "phrase",
+      "cefr_level": "B1",
+      "freq_rank": 3089,
+      "ipa": "/spend ˈefərt/",
+      "chunk_en": "spend effort on a task",
+      "chunk_ru": "приложить усилия к задаче",
+      "cloze_sentence_en": "We ___ a lot of effort on the design.",
+      "cloze_target": "spent",
+      "sentence_ru": "Мы приложили много усилий к дизайну.",
+      "usage_tip_ru": "Часто с 'on' + существительное.",
+      "source": "collocation",
+      "register": "neutral",
+      "slot_pattern": "spend effort on a task",
+      "situation_tags": [
+        "collocation"
+      ],
+      "contrasts": [
+        "spend effort on a task"
+      ],
+      "source_layers": [
+        "collocation"
+      ]
+    },
+    {
+      "headword": "spend your savings",
+      "pos": "phrase",
+      "cefr_level": "B1",
+      "freq_rank": 5267,
+      "ipa": "/spend jɔːr ˈseɪvɪŋz/",
+      "chunk_en": "spend your savings on a car",
+      "chunk_ru": "потратить сбережения на машину",
+      "cloze_sentence_en": "They ___ on a boat.",
+      "cloze_target": "spent their savings",
+      "sentence_ru": "Они потратили свои сбережения на лодку.",
+      "usage_tip_ru": "Используйте 'savings' во множественном числе.",
+      "source": "collocation",
+      "register": "neutral",
+      "slot_pattern": "spend your savings on a car",
+      "situation_tags": [
+        "collocation"
+      ],
+      "contrasts": [
+        "spend your savings on a car"
+      ],
+      "source_layers": [
+        "collocation"
+      ]
+    },
+    {
+      "headword": "spend a year abroad",
+      "pos": "phrase",
+      "cefr_level": "B1",
+      "freq_rank": 5274,
+      "ipa": "/spend ə jɪər əˈbrɔːd/",
+      "chunk_en": "spend a year abroad in Spain",
+      "chunk_ru": "провести год за границей в Испании",
+      "cloze_sentence_en": "I ___ in Spain.",
+      "cloze_target": "spent a year abroad",
+      "sentence_ru": "Я провел год за границей в Испании.",
+      "usage_tip_ru": "Порядок: 'spend a year abroad' + 'in' + страна.",
+      "source": "collocation",
+      "register": "neutral",
+      "slot_pattern": "spend a year abroad in Spain",
+      "situation_tags": [
+        "collocation"
+      ],
+      "contrasts": [
+        "spend a year abroad in Spain"
+      ],
+      "source_layers": [
+        "collocation"
+      ]
+    },
+    {
+      "headword": "spend years",
+      "pos": "phrase",
+      "cefr_level": "B1",
+      "freq_rank": 1055,
+      "ipa": "/spend jɪərz/",
+      "chunk_en": "spend years doing something",
+      "chunk_ru": "провести годы, делая что-то",
+      "cloze_sentence_en": "He ___ years writing the book.",
+      "cloze_target": "spent",
+      "sentence_ru": "Он потратил годы на написание книги.",
+      "usage_tip_ru": "Глагол spend в прошедшем времени — spent. После spend + время используйте герундий (doing).",
+      "source": "collocation",
+      "register": "neutral",
+      "slot_pattern": "spend years doing something",
+      "situation_tags": [
+        "collocation"
+      ],
+      "contrasts": [
+        "spend years doing something"
+      ],
+      "source_layers": [
+        "collocation"
+      ]
+    },
+    {
+      "headword": "spend a semester",
+      "pos": "phrase",
+      "cefr_level": "B1",
+      "freq_rank": 5261,
+      "ipa": "/spend ə sɪˈmestər/",
+      "chunk_en": "spend a semester abroad",
+      "chunk_ru": "провести семестр за границей",
+      "cloze_sentence_en": "She ___ a semester in Berlin.",
+      "cloze_target": "spent",
+      "sentence_ru": "Она провела семестр в Берлине.",
+      "usage_tip_ru": "Слово semester — американский вариант; в Британии чаще говорят term.",
+      "source": "collocation",
+      "register": "neutral",
+      "slot_pattern": "spend a semester abroad",
+      "situation_tags": [
+        "collocation"
+      ],
+      "contrasts": [
+        "spend a semester abroad"
+      ],
+      "source_layers": [
+        "collocation"
+      ]
+    },
+    {
+      "headword": "spend your childhood",
+      "pos": "phrase",
+      "cefr_level": "B1",
+      "freq_rank": 3887,
+      "ipa": "/spend jɔːr ˈtʃaɪldhʊd/",
+      "chunk_en": "spend your childhood in a place",
+      "chunk_ru": "провести детство в каком-то месте",
+      "cloze_sentence_en": "I ___ my childhood by the sea.",
+      "cloze_target": "spent",
+      "sentence_ru": "Я провёл детство у моря.",
+      "usage_tip_ru": "После spend + период времени часто указывают место с предлогом in или by.",
+      "source": "collocation",
+      "register": "neutral",
+      "slot_pattern": "spend your childhood in a place",
+      "situation_tags": [
+        "collocation"
+      ],
+      "contrasts": [
+        "spend your childhood in a place"
+      ],
+      "source_layers": [
+        "collocation"
+      ]
+    },
+    {
+      "headword": "strong coffee",
+      "pos": "phrase",
+      "cefr_level": "B1",
+      "freq_rank": 1143,
+      "ipa": "/strɒŋ ˈkɒfi/",
+      "chunk_en": "a cup of strong coffee",
+      "chunk_ru": "чашка крепкого кофе",
+      "cloze_sentence_en": "I need a cup of ___ coffee.",
+      "cloze_target": "strong",
+      "sentence_ru": "Мне нужна чашка крепкого кофе.",
+      "usage_tip_ru": "Strong описывает насыщенный вкус; для слабого кофе используйте weak.",
+      "source": "collocation",
+      "register": "neutral",
+      "slot_pattern": "a cup of strong coffee",
+      "situation_tags": [
+        "collocation"
+      ],
+      "contrasts": [
+        "a cup of strong coffee"
+      ],
+      "source_layers": [
+        "collocation"
+      ]
+    },
+    {
+      "headword": "strong tea",
+      "pos": "phrase",
+      "cefr_level": "B1",
+      "freq_rank": 1579,
+      "ipa": "/strɒŋ tiː/",
+      "chunk_en": "strong tea with milk",
+      "chunk_ru": "крепкий чай с молоком",
+      "cloze_sentence_en": "My mum likes ___ tea with milk.",
+      "cloze_target": "strong",
+      "sentence_ru": "Моя мама любит крепкий чай с молоком.",
+      "usage_tip_ru": "Strong tea — крепкий чай; не путайте с thick tea (густой).",
+      "source": "collocation",
+      "register": "neutral",
+      "slot_pattern": "strong tea with milk",
+      "situation_tags": [
+        "collocation"
+      ],
+      "contrasts": [
+        "strong tea with milk"
+      ],
+      "source_layers": [
+        "collocation"
+      ]
+    },
+    {
+      "headword": "strong flavor",
+      "pos": "phrase",
+      "cefr_level": "B1",
+      "freq_rank": 5229,
+      "ipa": "/strɒŋ ˈfleɪvər/",
+      "chunk_en": "have a strong flavor",
+      "chunk_ru": "иметь насыщенный вкус",
+      "cloze_sentence_en": "This cheese has a very ___ flavor.",
+      "cloze_target": "strong",
+      "sentence_ru": "Этот сыр имеет очень насыщенный вкус.",
+      "usage_tip_ru": "Flavor — американское написание; в британском — flavour.",
+      "source": "collocation",
+      "register": "neutral",
+      "slot_pattern": "have a strong flavor",
+      "situation_tags": [
+        "collocation"
+      ],
+      "contrasts": [
+        "have a strong flavor"
+      ],
+      "source_layers": [
+        "collocation"
+      ]
+    },
+    {
+      "headword": "strong smell",
+      "pos": "phrase",
+      "cefr_level": "B1",
+      "freq_rank": 1195,
+      "ipa": "/strɒŋ smel/",
+      "chunk_en": "a strong smell of something",
+      "chunk_ru": "сильный запах чего-то",
+      "cloze_sentence_en": "There's a ___ smell of paint in here.",
+      "cloze_target": "strong",
+      "sentence_ru": "Здесь сильный запах краски.",
+      "usage_tip_ru": "Strong smell может быть приятным или неприятным; для неприятного часто говорят bad smell.",
+      "source": "collocation",
+      "register": "neutral",
+      "slot_pattern": "a strong smell of something",
+      "situation_tags": [
+        "collocation"
+      ],
+      "contrasts": [
+        "a strong smell of something"
+      ],
+      "source_layers": [
+        "collocation"
+      ]
+    },
+    {
+      "headword": "strong wind",
+      "pos": "phrase",
+      "cefr_level": "B1",
+      "freq_rank": 1551,
+      "ipa": "/strɒŋ wɪnd/",
+      "chunk_en": "strong winds blow",
+      "chunk_ru": "сильные ветры дуют",
+      "cloze_sentence_en": "___ winds knocked down several trees.",
+      "cloze_target": "Strong",
+      "sentence_ru": "Сильные ветры повалили несколько деревьев.",
+      "usage_tip_ru": "Strong wind — сильный ветер; для очень сильного используйте gale-force.",
+      "source": "collocation",
+      "register": "neutral",
+      "slot_pattern": "strong winds blow",
+      "situation_tags": [
+        "collocation"
+      ],
+      "contrasts": [
+        "strong winds blow"
+      ],
+      "source_layers": [
+        "collocation"
+      ]
+    },
+    {
+      "headword": "strong sunlight",
+      "pos": "phrase",
+      "cefr_level": "B1",
+      "freq_rank": 5230,
+      "ipa": "/strɒŋ ˈsʌnlaɪt/",
+      "chunk_en": "avoid strong sunlight",
+      "chunk_ru": "избегать яркого солнечного света",
+      "cloze_sentence_en": "Avoid ___ sunlight in the middle of the day.",
+      "cloze_target": "strong",
+      "sentence_ru": "Избегайте яркого солнечного света в середине дня.",
+      "usage_tip_ru": "Strong sunlight — яркий солнечный свет; также можно сказать bright sunlight.",
+      "source": "collocation",
+      "register": "neutral",
+      "slot_pattern": "avoid strong sunlight",
+      "situation_tags": [
+        "collocation"
+      ],
+      "contrasts": [
+        "avoid strong sunlight"
+      ],
+      "source_layers": [
+        "collocation"
+      ]
+    },
+    {
+      "headword": "strong current",
+      "pos": "phrase",
+      "cefr_level": "B1",
+      "freq_rank": 3547,
+      "ipa": "/strɒŋ ˈkʌrənt/",
+      "chunk_en": "a strong current in the water",
+      "chunk_ru": "сильное течение в воде",
+      "cloze_sentence_en": "Don't swim here. There's a ___ current.",
+      "cloze_target": "strong",
+      "sentence_ru": "Не плавай здесь. Здесь сильное течение.",
+      "usage_tip_ru": "Current — течение (воды или воздуха); не путайте с currant (смородина).",
+      "source": "collocation",
+      "register": "neutral",
+      "slot_pattern": "a strong current in the water",
+      "situation_tags": [
+        "collocation"
+      ],
+      "contrasts": [
+        "a strong current in the water"
+      ],
+      "source_layers": [
+        "collocation"
+      ]
+    },
+    {
+      "headword": "strong candidate",
+      "pos": "phrase",
+      "cefr_level": "B1",
+      "freq_rank": 4453,
+      "ipa": "/strɒŋ ˈkændɪdət/",
+      "chunk_en": "a strong candidate for",
+      "chunk_ru": "сильный кандидат на",
+      "cloze_sentence_en": "She is a ___ for the job.",
+      "cloze_target": "strong candidate",
+      "sentence_ru": "Она сильный кандидат на эту работу.",
+      "usage_tip_ru": "Используется для описания человека, который с высокой вероятностью получит должность или будет выбран.",
+      "source": "collocation",
+      "register": "neutral",
+      "slot_pattern": "a strong candidate for",
+      "situation_tags": [
+        "collocation"
+      ],
+      "contrasts": [
+        "a strong candidate for"
+      ],
+      "source_layers": [
+        "collocation"
+      ]
+    }
+  ]
+}

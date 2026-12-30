@@ -1,38 +1,26 @@
 from datetime import datetime
 
-from sqlalchemy import func, or_, select
+from sqlalchemy import false, func, or_, select
 from sqlalchemy.ext.asyncio import AsyncSession
 
 from app.models import FSRSCard, FSRSReviewLog, LexiconItem, ShadowingAttempt, SparringMessage, SparringSession, UserGap
 
 
-async def list_lexicon_with_cards(
-    db: AsyncSession,
-    user_id: int,
-    search: str = "",
-    cefr: str | None = None,
-    unit_type: str = "all",
-    limit: int = 100,
-) -> list[tuple[LexiconItem, FSRSCard | None]]:
-    stmt = (
-        select(LexiconItem, FSRSCard)
-        .outerjoin(
-            FSRSCard,
-            (FSRSCard.lexicon_item_id == LexiconItem.id) & (FSRSCard.user_id == user_id),
-        )
-        .order_by(LexiconItem.cefr_level.asc(), LexiconItem.freq_rank.asc(), LexiconItem.id.asc())
-    )
-    if unit_type == "phrase":
+def _apply_lexicon_filters(stmt, search: str = "", cefr: str | None = None, unit_type: str = "all"):
+    if unit_type == "slang":
+        stmt = stmt.where(LexiconItem.pos == "slang")
+    elif unit_type == "phrase":
         stmt = stmt.where(
+            LexiconItem.pos != "slang",
             or_(
-                LexiconItem.pos == "phrase",
-                LexiconItem.chunk_en.contains(" "),
+                LexiconItem.pos.in_(("phrase", "phrasal_verb", "collocation", "idiom")),
+                LexiconItem.headword.contains(" "),
             )
         )
     elif unit_type == "word":
         stmt = stmt.where(
-            LexiconItem.pos != "phrase",
-            ~LexiconItem.chunk_en.contains(" "),
+            LexiconItem.pos.notin_(("slang", "phrase", "phrasal_verb", "collocation", "idiom")),
+            ~LexiconItem.headword.contains(" "),
         )
     if cefr and cefr != "ALL":
         stmt = stmt.where(LexiconItem.cefr_level == cefr)
@@ -45,7 +33,79 @@ async def list_lexicon_with_cards(
                 LexiconItem.chunk_ru.ilike(pattern),
             )
         )
-    stmt = stmt.limit(limit)
+    return stmt
+
+
+def _apply_status_filter(stmt, status: str = "all"):
+    """Push vault status filters into SQL so pagination covers the whole catalog."""
+    if status == "all":
+        return stmt
+    if status == "new":
+        return stmt.where(FSRSCard.id.is_(None))
+    if status == "active":
+        return stmt.where(FSRSCard.id.is_not(None), FSRSCard.active_uses_count >= 2)
+    if status == "passive":
+        return stmt.where(
+            FSRSCard.id.is_not(None),
+            FSRSCard.active_uses_count < 2,
+            FSRSCard.stability >= 21.0,
+        )
+    if status == "learning":
+        return stmt.where(
+            FSRSCard.id.is_not(None),
+            FSRSCard.active_uses_count < 2,
+            or_(FSRSCard.stability.is_(None), FSRSCard.stability < 21.0),
+        )
+    if status == "leech":
+        leech_cards = (
+            select(FSRSReviewLog.card_id)
+            .where(FSRSReviewLog.rating == 1)
+            .group_by(FSRSReviewLog.card_id)
+            .having(func.count(FSRSReviewLog.id) >= 4)
+            .subquery()
+        )
+        return stmt.where(FSRSCard.id.in_(select(leech_cards.c.card_id)))
+    return stmt.where(false())
+
+
+async def count_lexicon_filtered(
+    db: AsyncSession,
+    search: str = "",
+    cefr: str | None = None,
+    unit_type: str = "all",
+    status: str = "all",
+    user_id: int = 1,
+) -> int:
+    stmt = select(func.count(LexiconItem.id)).outerjoin(
+        FSRSCard,
+        (FSRSCard.lexicon_item_id == LexiconItem.id) & (FSRSCard.user_id == user_id),
+    )
+    stmt = _apply_lexicon_filters(stmt, search=search, cefr=cefr, unit_type=unit_type)
+    stmt = _apply_status_filter(stmt, status)
+    return int((await db.execute(stmt)).scalar_one())
+
+
+async def list_lexicon_with_cards(
+    db: AsyncSession,
+    user_id: int,
+    search: str = "",
+    cefr: str | None = None,
+    unit_type: str = "all",
+    status: str = "all",
+    limit: int = 100,
+    offset: int = 0,
+) -> list[tuple[LexiconItem, FSRSCard | None]]:
+    stmt = (
+        select(LexiconItem, FSRSCard)
+        .outerjoin(
+            FSRSCard,
+            (FSRSCard.lexicon_item_id == LexiconItem.id) & (FSRSCard.user_id == user_id),
+        )
+        .order_by(LexiconItem.cefr_level.asc(), LexiconItem.freq_rank.asc(), LexiconItem.id.asc())
+    )
+    stmt = _apply_lexicon_filters(stmt, search=search, cefr=cefr, unit_type=unit_type)
+    stmt = _apply_status_filter(stmt, status)
+    stmt = stmt.offset(max(0, offset)).limit(limit)
     res = await db.execute(stmt)
     return list(res.all())
 

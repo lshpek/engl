@@ -4,7 +4,7 @@ from typing import Literal
 
 from pydantic import BaseModel, Field
 
-CourseLevel = Literal["A1", "A2", "B1", "B2", "C1"]
+CourseLevel = Literal["A0", "A1", "A2", "B1", "B2", "C1"]
 CourseFocus = Literal[
     "pronunciation", "listening", "vocabulary", "grammar", "speaking", "writing"
 ]

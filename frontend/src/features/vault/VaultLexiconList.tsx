@@ -2,14 +2,20 @@ import { AlertTriangle, RefreshCw, Search, Volume2 } from "lucide-react";
 import { useState } from "react";
 import type { VaultLexiconRow, VocabStatus } from "../../shared/types/vault";
 
-export type LexiconSectionFilter = "all" | "word" | "phrase";
+export type LexiconSectionFilter = "all" | "word" | "phrase" | "slang";
 
 interface VaultLexiconListProps {
   items: VaultLexiconRow[];
+  totalCount?: number;
+  hasMore?: boolean;
+  loadingMore?: boolean;
+  onLoadMore?: () => void;
   search: string;
   statusFilter: string;
   sectionFilter?: LexiconSectionFilter;
   onSectionChange?: (val: LexiconSectionFilter) => void;
+  cefrFilter?: string;
+  onCefrChange?: (val: string) => void;
   onSearchChange: (val: string) => void;
   onStatusChange: (val: string) => void;
   onPlayAudio: (audioUrl: string | null, fallbackText: string) => void;
@@ -23,16 +29,18 @@ const STATUS_META: Record<VocabStatus, { label: string; hint: string; style: str
   active: { label: "Говорю", hint: "Использую сам в речи", style: "bg-[#146B4E]/22 text-brand-success" },
 };
 
-function isPhraseItem(item: VaultLexiconRow): boolean {
-  return item.pos.toLowerCase() === "phrase" || item.chunk_en.trim().includes(" ");
-}
-
 export function VaultLexiconList({
   items,
+  totalCount,
+  hasMore = false,
+  loadingMore = false,
+  onLoadMore,
   search,
   statusFilter,
   sectionFilter: controlledSection,
   onSectionChange,
+  cefrFilter = "ALL",
+  onCefrChange,
   onSearchChange,
   onStatusChange,
   onPlayAudio,
@@ -45,13 +53,19 @@ export function VaultLexiconList({
     onSectionChange?.(next);
   };
 
-  const wordItems = items.filter((it) => !isPhraseItem(it));
-  const phraseItems = items.filter((it) => isPhraseItem(it));
-  const sections: Array<{ id: LexiconSectionFilter; label: string; count: number }> = [
-    { id: "all", label: "Всё", count: items.length },
-    { id: "word", label: "Слова", count: wordItems.length },
-    { id: "phrase", label: "Фразы", count: phraseItems.length },
+  const overallTotal = totalCount ?? items.length;
+  const sections: Array<{ id: LexiconSectionFilter; label: string }> = [
+    { id: "all", label: "Всё" },
+    { id: "word", label: "Слова" },
+    { id: "phrase", label: "Фразы" },
+    { id: "slang", label: "Сленг" },
   ];
+  const sectionTitles: Record<LexiconSectionFilter, string> = {
+    all: "Всё",
+    word: "Слова",
+    phrase: "Фразы",
+    slang: "Сленг",
+  };
   const filters: Array<{ id: string; label: string; isLeech?: boolean }> = [
     { id: "all", label: "Все" },
     { id: "active", label: "Говорю" },
@@ -59,6 +73,13 @@ export function VaultLexiconList({
     { id: "learning", label: "Учу" },
     { id: "leech", label: "Трудные", isLeech: true },
     { id: "new", label: "Новые" },
+  ];
+  const levelTabs: Array<{ id: string; label: string }> = [
+    { id: "ALL", label: "Все" },
+    { id: "A1", label: "A1" },
+    { id: "A2", label: "A2" },
+    { id: "B1", label: "B1" },
+    { id: "B2", label: "B2" },
   ];
 
   const renderGroup = (title: string, rows: VaultLexiconRow[]) => (
@@ -124,10 +145,26 @@ export function VaultLexiconList({
     </div>
   );
 
-  const visibleItems = section === "word" ? wordItems : section === "phrase" ? phraseItems : items;
+  const remaining = Math.max(0, overallTotal - items.length);
 
   return (
     <section className="space-y-3">
+      <div className="surface-l1 grid grid-cols-4 gap-1 rounded-[18px] p-1">
+        {sections.map((s) => (
+          <button
+            key={s.id}
+            type="button"
+            onClick={() => setSection(s.id)}
+            aria-pressed={section === s.id}
+            className={`tap-press touch-manipulation flex h-10 items-center justify-center gap-1 rounded-[14px] text-[11px] font-medium ${
+              section === s.id ? "app-tab-active" : "text-ink-tertiary"
+            }`}
+          >
+            <span>{s.label}</span>
+          </button>
+        ))}
+      </div>
+
       <div className="relative">
         <Search
           className="pointer-events-none absolute left-3.5 top-1/2 h-4 w-4 -translate-y-1/2 text-ink-tertiary"
@@ -143,19 +180,20 @@ export function VaultLexiconList({
         />
       </div>
 
-      <div className="surface-l1 flex gap-1 rounded-[18px] p-1">
-        {sections.map((s) => (
+      <div className="flex flex-wrap gap-1.5">
+        {levelTabs.map((lv) => (
           <button
-            key={s.id}
+            key={lv.id}
             type="button"
-            onClick={() => setSection(s.id)}
-            aria-pressed={section === s.id}
-            className={`tap-press touch-manipulation flex h-10 flex-1 items-center justify-center gap-1.5 rounded-[14px] text-[11px] font-medium ${
-              section === s.id ? "app-tab-active" : "text-ink-tertiary"
+            onClick={() => onCefrChange?.(lv.id)}
+            aria-pressed={cefrFilter === lv.id}
+            className={`tap-press touch-target touch-manipulation inline-flex h-9 shrink-0 items-center rounded-control px-3 text-[11px] font-semibold ${
+              cefrFilter === lv.id
+                ? "surface-active text-ink-primary"
+                : "surface-l1 text-ink-secondary"
             }`}
           >
-            <span>{s.label}</span>
-            <span className="tabular-nums text-[11px] opacity-70">{s.count}</span>
+            {lv.label}
           </button>
         ))}
       </div>
@@ -179,17 +217,25 @@ export function VaultLexiconList({
         ))}
       </div>
 
-      {visibleItems.length === 0 ? (
+      {items.length === 0 ? (
         <p className="surface-l1 rounded-[22px] px-4 py-8 text-center text-xs leading-relaxed text-ink-tertiary">
           Пока ничего не найдено. Попробуй другое слово или сбрось фильтр.
         </p>
       ) : (
         <div className="space-y-4">
-          {section === "all" && wordItems.length > 0 && renderGroup("Слова", wordItems)}
-          {section === "all" && phraseItems.length > 0 && renderGroup("Фразы", phraseItems)}
-          {section === "word" && renderGroup("Слова", wordItems)}
-          {section === "phrase" && renderGroup("Фразы", phraseItems)}
+          {renderGroup(sectionTitles[section], items)}
         </div>
+      )}
+
+      {hasMore && onLoadMore && (
+        <button
+          type="button"
+          disabled={loadingMore}
+          onClick={onLoadMore}
+          className="btn-secondary touch-manipulation flex h-11 w-full items-center justify-center rounded-control text-xs font-medium disabled:opacity-50"
+        >
+          {loadingMore ? "Загружаем..." : `Показать ещё · осталось ${remaining}`}
+        </button>
       )}
     </section>
   );

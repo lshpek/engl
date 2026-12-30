@@ -1,0 +1,5022 @@
+{
+  "type": "unit",
+  "order_idx": 29,
+  "cefr_level": "B1",
+  "slug": "ngsl-b1-vol-029",
+  "title": "NGSL B1 · Volume 29",
+  "grammar_topic": "NGSL vocabulary · B1",
+  "grammar_micro_note": "Отработка высокочастотной лексики в коротких контекстах и повторение по FSRS.",
+  "story_text": "Practice these high-frequency English words in short, clear everyday sentences. Read each example aloud and notice how the target word works in context.",
+  "story_translation": "Отработайте эти частотные английские слова в коротких и понятных предложениях. Читайте примеры вслух и обращайте внимание на употребление целевого слова в контексте.",
+  "sparring_prompt_seed": {
+    "scenario_title": "Vocabulary in everyday speech",
+    "ai_role": "friendly English coach",
+    "user_goal_ru": "Составь короткие предложения с новыми словами и обсуди их.",
+    "opening_line_en": "Let's practice a few new words together.",
+    "opening_line_ru": "Давай потренируем несколько новых слов вместе.",
+    "forbidden_grammar": [],
+    "max_words_per_sentence": 12
+  },
+  "lexicon_items": [
+    {
+      "headword": "soft",
+      "pos": "adjective",
+      "cefr_level": "B1",
+      "freq_rank": 2366,
+      "ipa": "/sɔːft/",
+      "chunk_en": "soft music",
+      "chunk_ru": "тихая музыка",
+      "cloze_sentence_en": "The pillow is very ___ and comfortable.",
+      "cloze_target": "soft",
+      "sentence_ru": "Подушка очень мягкая и удобная.",
+      "usage_tip_ru": "Описывает нечто нежное, тихое или податливое.",
+      "source": "ngsl",
+      "register": "neutral",
+      "slot_pattern": "soft music",
+      "situation_tags": [
+        "ngsl"
+      ],
+      "contrasts": [
+        "soft music"
+      ],
+      "source_layers": [
+        "ngsl"
+      ]
+    },
+    {
+      "headword": "row",
+      "pos": "noun",
+      "cefr_level": "B1",
+      "freq_rank": 2762,
+      "ipa": "/roʊ/",
+      "chunk_en": "a row of seats",
+      "chunk_ru": "ряд сидений",
+      "cloze_sentence_en": "We sat in the front ___ of the cinema.",
+      "cloze_target": "row",
+      "sentence_ru": "Мы сидели в первом ряду кинотеатра.",
+      "usage_tip_ru": "Существительное 'row' означает 'ряд'. Не путайте с глаголом 'row' (грести), который произносится так же.",
+      "source": "ngsl",
+      "register": "neutral",
+      "slot_pattern": "a row of seats",
+      "situation_tags": [
+        "ngsl"
+      ],
+      "contrasts": [
+        "a row of seats"
+      ],
+      "source_layers": [
+        "ngsl"
+      ]
+    },
+    {
+      "headword": "youth",
+      "pos": "noun",
+      "cefr_level": "B1",
+      "freq_rank": 3718,
+      "ipa": "/juːθ/",
+      "chunk_en": "youth culture",
+      "chunk_ru": "молодёжная культура",
+      "cloze_sentence_en": "The festival celebrates local ___ culture.",
+      "cloze_target": "youth",
+      "sentence_ru": "Фестиваль прославляет местную молодёжную культуру.",
+      "usage_tip_ru": "'Youth' — неисчисляемое существительное, означающее 'молодость' или 'молодёжь'. Часто используется в составных словах.",
+      "source": "ngsl",
+      "register": "neutral",
+      "slot_pattern": "youth culture",
+      "situation_tags": [
+        "ngsl"
+      ],
+      "contrasts": [
+        "youth culture"
+      ],
+      "source_layers": [
+        "ngsl"
+      ]
+    },
+    {
+      "headword": "lock",
+      "pos": "noun",
+      "cefr_level": "B1",
+      "freq_rank": 1771,
+      "ipa": "/lɒk/",
+      "chunk_en": "lock the door",
+      "chunk_ru": "запереть дверь",
+      "cloze_sentence_en": "Please ___ the door before you leave.",
+      "cloze_target": "lock",
+      "sentence_ru": "Пожалуйста, запри дверь перед уходом.",
+      "usage_tip_ru": "Глагол 'lock' означает 'запирать'. Существительное 'lock' — 'замок'. Не путайте с 'clock' (часы).",
+      "source": "ngsl",
+      "register": "neutral",
+      "slot_pattern": "lock the door",
+      "situation_tags": [
+        "ngsl"
+      ],
+      "contrasts": [
+        "lock the door"
+      ],
+      "source_layers": [
+        "ngsl"
+      ]
+    },
+    {
+      "headword": "fuel",
+      "pos": "noun",
+      "cefr_level": "B1",
+      "freq_rank": 3574,
+      "ipa": "/ˈfjuːəl/",
+      "chunk_en": "fuel consumption",
+      "chunk_ru": "расход топлива",
+      "cloze_sentence_en": "The car has low ___ consumption.",
+      "cloze_target": "fuel",
+      "sentence_ru": "У этой машины низкий расход топлива.",
+      "usage_tip_ru": "'Fuel' — неисчисляемое существительное, означает 'топливо'. Не используйте артикль 'a' перед ним.",
+      "source": "ngsl",
+      "register": "neutral",
+      "slot_pattern": "fuel consumption",
+      "situation_tags": [
+        "ngsl"
+      ],
+      "contrasts": [
+        "fuel consumption"
+      ],
+      "source_layers": [
+        "ngsl"
+      ]
+    },
+    {
+      "headword": "expectation",
+      "pos": "noun",
+      "cefr_level": "B1",
+      "freq_rank": 4624,
+      "ipa": "/ˌekspekˈteɪʃn/",
+      "chunk_en": "meet expectations",
+      "chunk_ru": "соответствовать ожиданиям",
+      "cloze_sentence_en": "The product failed to meet our ___.",
+      "cloze_target": "expectations",
+      "sentence_ru": "Продукт не оправдал наших ожиданий.",
+      "usage_tip_ru": "'Expectation' — исчисляемое существительное, часто используется во множественном числе. Глагол — 'expect'.",
+      "source": "ngsl",
+      "register": "neutral",
+      "slot_pattern": "meet expectations",
+      "situation_tags": [
+        "ngsl"
+      ],
+      "contrasts": [
+        "meet expectations"
+      ],
+      "source_layers": [
+        "ngsl"
+      ]
+    },
+    {
+      "headword": "employment",
+      "pos": "noun",
+      "cefr_level": "B1",
+      "freq_rank": 4625,
+      "ipa": "/ɪmˈplɔɪmənt/",
+      "chunk_en": "full-time employment",
+      "chunk_ru": "полная занятость",
+      "cloze_sentence_en": "She found full-time ___ at a bank.",
+      "cloze_target": "employment",
+      "sentence_ru": "Она нашла полную занятость в банке.",
+      "usage_tip_ru": "'Employment' — неисчисляемое существительное, означает 'занятость, работа'. Глагол — 'employ'.",
+      "source": "ngsl",
+      "register": "neutral",
+      "slot_pattern": "full-time employment",
+      "situation_tags": [
+        "ngsl"
+      ],
+      "contrasts": [
+        "full-time employment"
+      ],
+      "source_layers": [
+        "ngsl"
+      ]
+    },
+    {
+      "headword": "celebrate",
+      "pos": "verb",
+      "cefr_level": "B1",
+      "freq_rank": 2717,
+      "ipa": "/ˈselɪbreɪt/",
+      "chunk_en": "celebrate a birthday",
+      "chunk_ru": "праздновать день рождения",
+      "cloze_sentence_en": "We will ___ her birthday next week.",
+      "cloze_target": "celebrate",
+      "sentence_ru": "Мы будем праздновать её день рождения на следующей неделе.",
+      "usage_tip_ru": "Глагол 'celebrate' требует дополнение. Существительное — 'celebration'.",
+      "source": "ngsl",
+      "register": "neutral",
+      "slot_pattern": "celebrate a birthday",
+      "situation_tags": [
+        "ngsl"
+      ],
+      "contrasts": [
+        "celebrate a birthday"
+      ],
+      "source_layers": [
+        "ngsl"
+      ]
+    },
+    {
+      "headword": "sexual",
+      "pos": "adjective",
+      "cefr_level": "B1",
+      "freq_rank": 2257,
+      "ipa": "/ˈsekʃuəl/",
+      "chunk_en": "sexual orientation",
+      "chunk_ru": "сексуальная ориентация",
+      "cloze_sentence_en": "Everyone has the right to choose their ___ orientation.",
+      "cloze_target": "sexual",
+      "sentence_ru": "Каждый имеет право выбирать свою сексуальную ориентацию.",
+      "usage_tip_ru": "Прилагательное 'sexual' часто используется в формальных контекстах. Не путайте с 'sexy' (сексуальный, привлекательный).",
+      "source": "ngsl",
+      "register": "neutral",
+      "slot_pattern": "sexual orientation",
+      "situation_tags": [
+        "ngsl"
+      ],
+      "contrasts": [
+        "sexual orientation"
+      ],
+      "source_layers": [
+        "ngsl"
+      ]
+    },
+    {
+      "headword": "shoulder",
+      "pos": "noun",
+      "cefr_level": "B1",
+      "freq_rank": 2581,
+      "ipa": "/ˈʃoʊldər/",
+      "chunk_en": "shoulder to cry on",
+      "chunk_ru": "плечо, на котором можно поплакать",
+      "cloze_sentence_en": "He offered his ___ to cry on.",
+      "cloze_target": "shoulder",
+      "sentence_ru": "Он предложил своё плечо, на котором можно поплакать.",
+      "usage_tip_ru": "'Shoulder' — часть тела. Идиома 'a shoulder to cry on' означает 'поддержка'.",
+      "source": "ngsl",
+      "register": "neutral",
+      "slot_pattern": "shoulder to cry on",
+      "situation_tags": [
+        "ngsl"
+      ],
+      "contrasts": [
+        "shoulder to cry on"
+      ],
+      "source_layers": [
+        "ngsl"
+      ]
+    },
+    {
+      "headword": "breath",
+      "pos": "noun",
+      "cefr_level": "B1",
+      "freq_rank": 1794,
+      "ipa": "/breθ/",
+      "chunk_en": "take a deep breath",
+      "chunk_ru": "сделать глубокий вдох",
+      "cloze_sentence_en": "Take a deep ___ before you speak.",
+      "cloze_target": "breath",
+      "sentence_ru": "Сделай глубокий вдох перед тем, как говорить.",
+      "usage_tip_ru": "'Breath' — существительное (вдох/выдох). Глагол — 'breathe' (дышать), произносится с долгим 'и'.",
+      "source": "ngsl",
+      "register": "neutral",
+      "slot_pattern": "take a deep breath",
+      "situation_tags": [
+        "ngsl"
+      ],
+      "contrasts": [
+        "take a deep breath"
+      ],
+      "source_layers": [
+        "ngsl"
+      ]
+    },
+    {
+      "headword": "increasingly",
+      "pos": "adverb",
+      "cefr_level": "B1",
+      "freq_rank": 4626,
+      "ipa": "/ɪnˈkriːsɪŋli/",
+      "chunk_en": "increasingly popular",
+      "chunk_ru": "всё более популярный",
+      "cloze_sentence_en": "Online learning is becoming ___ popular.",
+      "cloze_target": "increasingly",
+      "sentence_ru": "Онлайн-обучение становится всё более популярным.",
+      "usage_tip_ru": "Используется перед прилагательными или наречиями для усиления степени.",
+      "source": "ngsl",
+      "register": "neutral",
+      "slot_pattern": "increasingly popular",
+      "situation_tags": [
+        "ngsl"
+      ],
+      "contrasts": [
+        "increasingly popular"
+      ],
+      "source_layers": [
+        "ngsl"
+      ]
+    },
+    {
+      "headword": "import",
+      "pos": "noun",
+      "cefr_level": "B1",
+      "freq_rank": 4627,
+      "ipa": "/ˈɪmpɔːt/",
+      "chunk_en": "import goods",
+      "chunk_ru": "импортные товары",
+      "cloze_sentence_en": "The country relies on ___ of oil.",
+      "cloze_target": "import",
+      "sentence_ru": "Страна зависит от импорта нефти.",
+      "usage_tip_ru": "Как существительное ударение на первый слог; как глагол — на второй.",
+      "source": "ngsl",
+      "register": "neutral",
+      "slot_pattern": "import goods",
+      "situation_tags": [
+        "ngsl"
+      ],
+      "contrasts": [
+        "import goods"
+      ],
+      "source_layers": [
+        "ngsl"
+      ]
+    },
+    {
+      "headword": "bottle",
+      "pos": "noun",
+      "cefr_level": "B1",
+      "freq_rank": 1636,
+      "ipa": "/ˈbɒtl/",
+      "chunk_en": "a bottle of water",
+      "chunk_ru": "бутылка воды",
+      "cloze_sentence_en": "She bought a ___ of water.",
+      "cloze_target": "bottle",
+      "sentence_ru": "Она купила бутылку воды.",
+      "usage_tip_ru": "Часто используется с предлогом 'of' для указания содержимого.",
+      "source": "ngsl",
+      "register": "neutral",
+      "slot_pattern": "a bottle of water",
+      "situation_tags": [
+        "ngsl"
+      ],
+      "contrasts": [
+        "a bottle of water"
+      ],
+      "source_layers": [
+        "ngsl"
+      ]
+    },
+    {
+      "headword": "ourselves",
+      "pos": "pronoun",
+      "cefr_level": "B1",
+      "freq_rank": 1582,
+      "ipa": "/aʊəˈselvz/",
+      "chunk_en": "by ourselves",
+      "chunk_ru": "сами, самостоятельно",
+      "cloze_sentence_en": "We can finish the project by ___.",
+      "cloze_target": "ourselves",
+      "sentence_ru": "Мы можем закончить проект сами.",
+      "usage_tip_ru": "Возвратное местоимение для 'we'; используется для подчёркивания самостоятельности.",
+      "source": "ngsl",
+      "register": "neutral",
+      "slot_pattern": "by ourselves",
+      "situation_tags": [
+        "ngsl"
+      ],
+      "contrasts": [
+        "by ourselves"
+      ],
+      "source_layers": [
+        "ngsl"
+      ]
+    },
+    {
+      "headword": "sheet",
+      "pos": "noun",
+      "cefr_level": "B1",
+      "freq_rank": 4179,
+      "ipa": "/ʃiːt/",
+      "chunk_en": "a sheet of paper",
+      "chunk_ru": "лист бумаги",
+      "cloze_sentence_en": "Please give me a ___ of paper.",
+      "cloze_target": "sheet",
+      "sentence_ru": "Пожалуйста, дай мне лист бумаги.",
+      "usage_tip_ru": "Используется для плоских тонких предметов: бумага, стекло, металл.",
+      "source": "ngsl",
+      "register": "neutral",
+      "slot_pattern": "a sheet of paper",
+      "situation_tags": [
+        "ngsl"
+      ],
+      "contrasts": [
+        "a sheet of paper"
+      ],
+      "source_layers": [
+        "ngsl"
+      ]
+    },
+    {
+      "headword": "engine",
+      "pos": "noun",
+      "cefr_level": "B1",
+      "freq_rank": 2452,
+      "ipa": "/ˈendʒɪn/",
+      "chunk_en": "car engine",
+      "chunk_ru": "автомобильный двигатель",
+      "cloze_sentence_en": "The car's ___ needs repair.",
+      "cloze_target": "engine",
+      "sentence_ru": "Двигатель машины нуждается в ремонте.",
+      "usage_tip_ru": "Обычно относится к механическому двигателю; не путать с 'motor' (электрический).",
+      "source": "ngsl",
+      "register": "neutral",
+      "slot_pattern": "car engine",
+      "situation_tags": [
+        "ngsl"
+      ],
+      "contrasts": [
+        "car engine"
+      ],
+      "source_layers": [
+        "ngsl"
+      ]
+    },
+    {
+      "headword": "cast",
+      "pos": "verb",
+      "cefr_level": "B1",
+      "freq_rank": 2934,
+      "ipa": "/kɑːst/",
+      "chunk_en": "cast a vote",
+      "chunk_ru": "отдать голос",
+      "cloze_sentence_en": "Citizens will ___ their votes tomorrow.",
+      "cloze_target": "cast",
+      "sentence_ru": "Граждане отдадут свои голоса завтра.",
+      "usage_tip_ru": "Неправильный глагол: cast - cast - cast. Также означает 'бросать'.",
+      "source": "ngsl",
+      "register": "neutral",
+      "slot_pattern": "cast a vote",
+      "situation_tags": [
+        "ngsl"
+      ],
+      "contrasts": [
+        "cast a vote"
+      ],
+      "source_layers": [
+        "ngsl"
+      ]
+    },
+    {
+      "headword": "notion",
+      "pos": "noun",
+      "cefr_level": "B1",
+      "freq_rank": 4628,
+      "ipa": "/ˈnəʊʃn/",
+      "chunk_en": "the notion of freedom",
+      "chunk_ru": "понятие свободы",
+      "cloze_sentence_en": "He rejected the ___ of absolute truth.",
+      "cloze_target": "notion",
+      "sentence_ru": "Он отверг понятие абсолютной истины.",
+      "usage_tip_ru": "Формальное слово для 'идея' или 'понятие', часто с 'of'.",
+      "source": "ngsl",
+      "register": "neutral",
+      "slot_pattern": "the notion of freedom",
+      "situation_tags": [
+        "ngsl"
+      ],
+      "contrasts": [
+        "the notion of freedom"
+      ],
+      "source_layers": [
+        "ngsl"
+      ]
+    },
+    {
+      "headword": "conservative",
+      "pos": "adjective",
+      "cefr_level": "B1",
+      "freq_rank": 4629,
+      "ipa": "/kənˈsɜːvətɪv/",
+      "chunk_en": "conservative estimate",
+      "chunk_ru": "консервативная оценка",
+      "cloze_sentence_en": "That is a ___ estimate of the cost.",
+      "cloze_target": "conservative",
+      "sentence_ru": "Это консервативная оценка стоимости.",
+      "usage_tip_ru": "Означает 'осторожный, сдержанный'; также политический термин.",
+      "source": "ngsl",
+      "register": "neutral",
+      "slot_pattern": "conservative estimate",
+      "situation_tags": [
+        "ngsl"
+      ],
+      "contrasts": [
+        "conservative estimate"
+      ],
+      "source_layers": [
+        "ngsl"
+      ]
+    },
+    {
+      "headword": "journey",
+      "pos": "noun",
+      "cefr_level": "B1",
+      "freq_rank": 3117,
+      "ipa": "/ˈdʒɜːni/",
+      "chunk_en": "long journey",
+      "chunk_ru": "долгое путешествие",
+      "cloze_sentence_en": "It was a long ___ by train.",
+      "cloze_target": "journey",
+      "sentence_ru": "Это была долгая поездка на поезде.",
+      "usage_tip_ru": "Обычно о поездке по суше; 'trip' — короткая поездка, 'voyage' — морская.",
+      "source": "ngsl",
+      "register": "neutral",
+      "slot_pattern": "long journey",
+      "situation_tags": [
+        "ngsl"
+      ],
+      "contrasts": [
+        "long journey"
+      ],
+      "source_layers": [
+        "ngsl"
+      ]
+    },
+    {
+      "headword": "opposition",
+      "pos": "noun",
+      "cefr_level": "B1",
+      "freq_rank": 4630,
+      "ipa": "/ˌɒpəˈzɪʃən/",
+      "chunk_en": "face strong opposition",
+      "chunk_ru": "столкнуться с сильной оппозицией",
+      "cloze_sentence_en": "The new law faced strong ___ from many citizens.",
+      "cloze_target": "opposition",
+      "sentence_ru": "Новый закон столкнулся с сильной оппозицией со стороны многих граждан.",
+      "usage_tip_ru": "Используйте с предлогом 'to' (opposition to something).",
+      "source": "ngsl",
+      "register": "neutral",
+      "slot_pattern": "face strong opposition",
+      "situation_tags": [
+        "ngsl"
+      ],
+      "contrasts": [
+        "face strong opposition"
+      ],
+      "source_layers": [
+        "ngsl"
+      ]
+    },
+    {
+      "headword": "relief",
+      "pos": "noun",
+      "cefr_level": "B1",
+      "freq_rank": 3853,
+      "ipa": "/rɪˈliːf/",
+      "chunk_en": "feel a sense of relief",
+      "chunk_ru": "почувствовать облегчение",
+      "cloze_sentence_en": "She felt a great sense of ___ after the exam.",
+      "cloze_target": "relief",
+      "sentence_ru": "Она почувствовала огромное облегчение после экзамена.",
+      "usage_tip_ru": "Не путайте с 'relieve' (глагол). 'Relief' - существительное.",
+      "source": "ngsl",
+      "register": "neutral",
+      "slot_pattern": "feel a sense of relief",
+      "situation_tags": [
+        "ngsl"
+      ],
+      "contrasts": [
+        "feel a sense of relief"
+      ],
+      "source_layers": [
+        "ngsl"
+      ]
+    },
+    {
+      "headword": "debt",
+      "pos": "noun",
+      "cefr_level": "B1",
+      "freq_rank": 3816,
+      "ipa": "/det/",
+      "chunk_en": "pay off a debt",
+      "chunk_ru": "выплатить долг",
+      "cloze_sentence_en": "He worked hard to pay off his ___ quickly.",
+      "cloze_target": "debt",
+      "sentence_ru": "Он усердно работал, чтобы быстро выплатить свой долг.",
+      "usage_tip_ru": "Буква 'b' не произносится. Часто используется 'in debt' (в долгу).",
+      "source": "ngsl",
+      "register": "neutral",
+      "slot_pattern": "pay off a debt",
+      "situation_tags": [
+        "ngsl"
+      ],
+      "contrasts": [
+        "pay off a debt"
+      ],
+      "source_layers": [
+        "ngsl"
+      ]
+    },
+    {
+      "headword": "honor",
+      "pos": "noun",
+      "cefr_level": "B1",
+      "freq_rank": 1458,
+      "ipa": "/ˈɒnər/",
+      "chunk_en": "it is an honor",
+      "chunk_ru": "это честь",
+      "cloze_sentence_en": "It is a great ___ to meet you today.",
+      "cloze_target": "honor",
+      "sentence_ru": "Для меня большая честь познакомиться с вами сегодня.",
+      "usage_tip_ru": "В британском английском пишется 'honour'. Используется с 'an' (an honor).",
+      "source": "ngsl",
+      "register": "neutral",
+      "slot_pattern": "it is an honor",
+      "situation_tags": [
+        "ngsl"
+      ],
+      "contrasts": [
+        "it is an honor"
+      ],
+      "source_layers": [
+        "ngsl"
+      ]
+    },
+    {
+      "headword": "outcome",
+      "pos": "noun",
+      "cefr_level": "B1",
+      "freq_rank": 4631,
+      "ipa": "/ˈaʊtkʌm/",
+      "chunk_en": "the final outcome",
+      "chunk_ru": "конечный результат",
+      "cloze_sentence_en": "We are waiting for the final ___ of the meeting.",
+      "cloze_target": "outcome",
+      "sentence_ru": "Мы ждём конечного результата встречи.",
+      "usage_tip_ru": "Синоним 'result', но часто подчёркивает итог процесса.",
+      "source": "ngsl",
+      "register": "neutral",
+      "slot_pattern": "the final outcome",
+      "situation_tags": [
+        "ngsl"
+      ],
+      "contrasts": [
+        "the final outcome"
+      ],
+      "source_layers": [
+        "ngsl"
+      ]
+    },
+    {
+      "headword": "blame",
+      "pos": "verb",
+      "cefr_level": "B1",
+      "freq_rank": 1492,
+      "ipa": "/bleɪm/",
+      "chunk_en": "blame someone for",
+      "chunk_ru": "винить кого-то за",
+      "cloze_sentence_en": "Don't ___ me for your mistakes.",
+      "cloze_target": "blame",
+      "sentence_ru": "Не вини меня за свои ошибки.",
+      "usage_tip_ru": "Конструкция: blame + person + for + thing. Также 'to be to blame' (быть виноватым).",
+      "source": "ngsl",
+      "register": "neutral",
+      "slot_pattern": "blame someone for",
+      "situation_tags": [
+        "ngsl"
+      ],
+      "contrasts": [
+        "blame someone for"
+      ],
+      "source_layers": [
+        "ngsl"
+      ]
+    },
+    {
+      "headword": "explanation",
+      "pos": "noun",
+      "cefr_level": "B1",
+      "freq_rank": 3051,
+      "ipa": "/ˌekspləˈneɪʃən/",
+      "chunk_en": "give an explanation",
+      "chunk_ru": "дать объяснение",
+      "cloze_sentence_en": "Can you give a clear ___ for your absence?",
+      "cloze_target": "explanation",
+      "sentence_ru": "Можешь дать чёткое объяснение своего отсутствия?",
+      "usage_tip_ru": "Часто с 'for' (explanation for something).",
+      "source": "ngsl",
+      "register": "neutral",
+      "slot_pattern": "give an explanation",
+      "situation_tags": [
+        "ngsl"
+      ],
+      "contrasts": [
+        "give an explanation"
+      ],
+      "source_layers": [
+        "ngsl"
+      ]
+    },
+    {
+      "headword": "arise",
+      "pos": "verb",
+      "cefr_level": "B1",
+      "freq_rank": 4632,
+      "ipa": "/əˈraɪz/",
+      "chunk_en": "problems may arise",
+      "chunk_ru": "могут возникнуть проблемы",
+      "cloze_sentence_en": "Unexpected problems may ___ during the project.",
+      "cloze_target": "arise",
+      "sentence_ru": "Во время проекта могут возникнуть непредвиденные проблемы.",
+      "usage_tip_ru": "Неправильный глагол: arise - arose - arisen. Не путайте с 'rise' (подниматься).",
+      "source": "ngsl",
+      "register": "neutral",
+      "slot_pattern": "problems may arise",
+      "situation_tags": [
+        "ngsl"
+      ],
+      "contrasts": [
+        "problems may arise"
+      ],
+      "source_layers": [
+        "ngsl"
+      ]
+    },
+    {
+      "headword": "musical",
+      "pos": "adjective",
+      "cefr_level": "B1",
+      "freq_rank": 4097,
+      "ipa": "/ˈmjuːzɪkəl/",
+      "chunk_en": "musical instrument",
+      "chunk_ru": "музыкальный инструмент",
+      "cloze_sentence_en": "She can play any ___ instrument she tries.",
+      "cloze_target": "musical",
+      "sentence_ru": "Она может играть на любом музыкальном инструменте, который попробует.",
+      "usage_tip_ru": "Также может быть существительным (мюзикл), но здесь - прилагательное.",
+      "source": "ngsl",
+      "register": "neutral",
+      "slot_pattern": "musical instrument",
+      "situation_tags": [
+        "ngsl"
+      ],
+      "contrasts": [
+        "musical instrument"
+      ],
+      "source_layers": [
+        "ngsl"
+      ]
+    },
+    {
+      "headword": "recover",
+      "pos": "verb",
+      "cefr_level": "B1",
+      "freq_rank": 4633,
+      "ipa": "/rɪˈkʌvər/",
+      "chunk_en": "recover from an illness",
+      "chunk_ru": "оправиться от болезни",
+      "cloze_sentence_en": "It took him weeks to ___ from the flu.",
+      "cloze_target": "recover",
+      "sentence_ru": "Ему потребовались недели, чтобы оправиться от гриппа.",
+      "usage_tip_ru": "Используйте 'recover from' + причина. Существительное - 'recovery'.",
+      "source": "ngsl",
+      "register": "neutral",
+      "slot_pattern": "recover from an illness",
+      "situation_tags": [
+        "ngsl"
+      ],
+      "contrasts": [
+        "recover from an illness"
+      ],
+      "source_layers": [
+        "ngsl"
+      ]
+    },
+    {
+      "headword": "dad",
+      "pos": "noun",
+      "cefr_level": "B1",
+      "freq_rank": 426,
+      "ipa": "/dæd/",
+      "chunk_en": "my dad",
+      "chunk_ru": "мой папа",
+      "cloze_sentence_en": "My ___ works in a bank.",
+      "cloze_target": "dad",
+      "sentence_ru": "Мой папа работает в банке.",
+      "usage_tip_ru": "Неформальное обращение к отцу; в формальной речи используйте 'father'.",
+      "source": "ngsl",
+      "register": "neutral",
+      "slot_pattern": "my dad",
+      "situation_tags": [
+        "ngsl"
+      ],
+      "contrasts": [
+        "my dad"
+      ],
+      "source_layers": [
+        "ngsl"
+      ]
+    },
+    {
+      "headword": "stretch",
+      "pos": "verb",
+      "cefr_level": "B1",
+      "freq_rank": 4143,
+      "ipa": "/stretʃ/",
+      "chunk_en": "stretch your legs",
+      "chunk_ru": "размять ноги",
+      "cloze_sentence_en": "Let's stop and ___ our legs.",
+      "cloze_target": "stretch",
+      "sentence_ru": "Давай остановимся и разомнём ноги.",
+      "usage_tip_ru": "Глагол 'stretch' также может означать 'растягиваться' (о ткани).",
+      "source": "ngsl",
+      "register": "neutral",
+      "slot_pattern": "stretch your legs",
+      "situation_tags": [
+        "ngsl"
+      ],
+      "contrasts": [
+        "stretch your legs"
+      ],
+      "source_layers": [
+        "ngsl"
+      ]
+    },
+    {
+      "headword": "declare",
+      "pos": "verb",
+      "cefr_level": "B1",
+      "freq_rank": 4634,
+      "ipa": "/dɪˈkleər/",
+      "chunk_en": "declare war",
+      "chunk_ru": "объявить войну",
+      "cloze_sentence_en": "The country decided to ___ war.",
+      "cloze_target": "declare",
+      "sentence_ru": "Страна решила объявить войну.",
+      "usage_tip_ru": "Часто используется с 'war', 'independence', 'bankruptcy'.",
+      "source": "ngsl",
+      "register": "neutral",
+      "slot_pattern": "declare war",
+      "situation_tags": [
+        "ngsl"
+      ],
+      "contrasts": [
+        "declare war"
+      ],
+      "source_layers": [
+        "ngsl"
+      ]
+    },
+    {
+      "headword": "retire",
+      "pos": "verb",
+      "cefr_level": "B1",
+      "freq_rank": 4354,
+      "ipa": "/rɪˈtaɪər/",
+      "chunk_en": "retire from work",
+      "chunk_ru": "уйти на пенсию",
+      "cloze_sentence_en": "My grandfather will ___ next year.",
+      "cloze_target": "retire",
+      "sentence_ru": "Мой дедушка выйдет на пенсию в следующем году.",
+      "usage_tip_ru": "Глагол непереходный; после него часто 'from' + место работы.",
+      "source": "ngsl",
+      "register": "neutral",
+      "slot_pattern": "retire from work",
+      "situation_tags": [
+        "ngsl"
+      ],
+      "contrasts": [
+        "retire from work"
+      ],
+      "source_layers": [
+        "ngsl"
+      ]
+    },
+    {
+      "headword": "tiny",
+      "pos": "adjective",
+      "cefr_level": "B1",
+      "freq_rank": 2507,
+      "ipa": "/ˈtaɪni/",
+      "chunk_en": "a tiny house",
+      "chunk_ru": "крошечный дом",
+      "cloze_sentence_en": "They live in a ___ apartment.",
+      "cloze_target": "tiny",
+      "sentence_ru": "Они живут в крошечной квартире.",
+      "usage_tip_ru": "Синоним 'very small', но более эмоционально окрашен.",
+      "source": "ngsl",
+      "register": "neutral",
+      "slot_pattern": "a tiny house",
+      "situation_tags": [
+        "ngsl"
+      ],
+      "contrasts": [
+        "a tiny house"
+      ],
+      "source_layers": [
+        "ngsl"
+      ]
+    },
+    {
+      "headword": "careful",
+      "pos": "adjective",
+      "cefr_level": "B1",
+      "freq_rank": 1088,
+      "ipa": "/ˈkeəfl/",
+      "chunk_en": "be careful",
+      "chunk_ru": "быть осторожным",
+      "cloze_sentence_en": "Please be ___ when crossing the road.",
+      "cloze_target": "careful",
+      "sentence_ru": "Пожалуйста, будь осторожен, переходя дорогу.",
+      "usage_tip_ru": "После 'careful' часто используется 'with' (осторожный с чем-то).",
+      "source": "ngsl",
+      "register": "neutral",
+      "slot_pattern": "be careful",
+      "situation_tags": [
+        "ngsl"
+      ],
+      "contrasts": [
+        "be careful"
+      ],
+      "source_layers": [
+        "ngsl"
+      ]
+    },
+    {
+      "headword": "suitable",
+      "pos": "adjective",
+      "cefr_level": "B1",
+      "freq_rank": 4635,
+      "ipa": "/ˈsuːtəbl/",
+      "chunk_en": "suitable for children",
+      "chunk_ru": "подходящий для детей",
+      "cloze_sentence_en": "This movie is not ___ for children.",
+      "cloze_target": "suitable",
+      "sentence_ru": "Этот фильм не подходит для детей.",
+      "usage_tip_ru": "Обычно используется с предлогом 'for'.",
+      "source": "ngsl",
+      "register": "neutral",
+      "slot_pattern": "suitable for children",
+      "situation_tags": [
+        "ngsl"
+      ],
+      "contrasts": [
+        "suitable for children"
+      ],
+      "source_layers": [
+        "ngsl"
+      ]
+    },
+    {
+      "headword": "native",
+      "pos": "adjective",
+      "cefr_level": "B1",
+      "freq_rank": 4636,
+      "ipa": "/ˈneɪtɪv/",
+      "chunk_en": "native language",
+      "chunk_ru": "родной язык",
+      "cloze_sentence_en": "English is her ___ language.",
+      "cloze_target": "native",
+      "sentence_ru": "Английский — её родной язык.",
+      "usage_tip_ru": "Также может быть существительным: 'a native' — местный житель.",
+      "source": "ngsl",
+      "register": "neutral",
+      "slot_pattern": "native language",
+      "situation_tags": [
+        "ngsl"
+      ],
+      "contrasts": [
+        "native language"
+      ],
+      "source_layers": [
+        "ngsl"
+      ]
+    },
+    {
+      "headword": "fruit",
+      "pos": "noun",
+      "cefr_level": "B1",
+      "freq_rank": 3074,
+      "ipa": "/fruːt/",
+      "chunk_en": "fresh fruit",
+      "chunk_ru": "свежие фрукты",
+      "cloze_sentence_en": "I eat fresh ___ every morning.",
+      "cloze_target": "fruit",
+      "sentence_ru": "Я ем свежие фрукты каждое утро.",
+      "usage_tip_ru": "Обычно неисчисляемое, но 'fruits' используется для разных видов.",
+      "source": "ngsl",
+      "register": "neutral",
+      "slot_pattern": "fresh fruit",
+      "situation_tags": [
+        "ngsl"
+      ],
+      "contrasts": [
+        "fresh fruit"
+      ],
+      "source_layers": [
+        "ngsl"
+      ]
+    },
+    {
+      "headword": "analyze",
+      "pos": "verb",
+      "cefr_level": "B1",
+      "freq_rank": 4637,
+      "ipa": "/ˈænəlaɪz/",
+      "chunk_en": "analyze the data",
+      "chunk_ru": "анализировать данные",
+      "cloze_sentence_en": "We need to ___ the results carefully.",
+      "cloze_target": "analyze",
+      "sentence_ru": "Нам нужно тщательно проанализировать результаты.",
+      "usage_tip_ru": "Американское написание; в британском — 'analyse'.",
+      "source": "ngsl",
+      "register": "neutral",
+      "slot_pattern": "analyze the data",
+      "situation_tags": [
+        "ngsl"
+      ],
+      "contrasts": [
+        "analyze the data"
+      ],
+      "source_layers": [
+        "ngsl"
+      ]
+    },
+    {
+      "headword": "witness",
+      "pos": "noun",
+      "cefr_level": "B1",
+      "freq_rank": 1659,
+      "ipa": "/ˈwɪtnəs/",
+      "chunk_en": "a witness to the accident",
+      "chunk_ru": "свидетель аварии",
+      "cloze_sentence_en": "She was a ___ to the accident.",
+      "cloze_target": "witness",
+      "sentence_ru": "Она была свидетельницей аварии.",
+      "usage_tip_ru": "Как существительное означает 'свидетель'; как глагол — 'быть свидетелем'.",
+      "source": "ngsl",
+      "register": "neutral",
+      "slot_pattern": "a witness to the accident",
+      "situation_tags": [
+        "ngsl"
+      ],
+      "contrasts": [
+        "a witness to the accident"
+      ],
+      "source_layers": [
+        "ngsl"
+      ]
+    },
+    {
+      "headword": "mail",
+      "pos": "noun",
+      "cefr_level": "B1",
+      "freq_rank": 2124,
+      "ipa": "/meɪl/",
+      "chunk_en": "check the mail",
+      "chunk_ru": "проверить почту",
+      "cloze_sentence_en": "I need to check the ___ every morning.",
+      "cloze_target": "mail",
+      "sentence_ru": "Мне нужно проверять почту каждое утро.",
+      "usage_tip_ru": "В США 'mail' — это и письма, и электронная почта; глагол 'to mail' — отправлять.",
+      "source": "ngsl",
+      "register": "neutral",
+      "slot_pattern": "check the mail",
+      "situation_tags": [
+        "ngsl"
+      ],
+      "contrasts": [
+        "check the mail"
+      ],
+      "source_layers": [
+        "ngsl"
+      ]
+    },
+    {
+      "headword": "terrible",
+      "pos": "adjective",
+      "cefr_level": "B1",
+      "freq_rank": 1081,
+      "ipa": "/ˈterəbl/",
+      "chunk_en": "terrible weather",
+      "chunk_ru": "ужасная погода",
+      "cloze_sentence_en": "We had ___ weather during our trip.",
+      "cloze_target": "terrible",
+      "sentence_ru": "У нас была ужасная погода во время поездки.",
+      "usage_tip_ru": "Синоним 'awful', но 'terrible' часто сильнее; не путать с 'terrific' (отличный).",
+      "source": "ngsl",
+      "register": "neutral",
+      "slot_pattern": "terrible weather",
+      "situation_tags": [
+        "ngsl"
+      ],
+      "contrasts": [
+        "terrible weather"
+      ],
+      "source_layers": [
+        "ngsl"
+      ]
+    },
+    {
+      "headword": "researcher",
+      "pos": "noun",
+      "cefr_level": "B1",
+      "freq_rank": 4638,
+      "ipa": "/rɪˈsɜːrtʃər/",
+      "chunk_en": "a medical researcher",
+      "chunk_ru": "медицинский исследователь",
+      "cloze_sentence_en": "The ___ published a new study.",
+      "cloze_target": "researcher",
+      "sentence_ru": "Исследователь опубликовал новое исследование.",
+      "usage_tip_ru": "Произносится с ударением на втором слоге; часто используется в научном контексте.",
+      "source": "ngsl",
+      "register": "neutral",
+      "slot_pattern": "a medical researcher",
+      "situation_tags": [
+        "ngsl"
+      ],
+      "contrasts": [
+        "a medical researcher"
+      ],
+      "source_layers": [
+        "ngsl"
+      ]
+    },
+    {
+      "headword": "ordinary",
+      "pos": "adjective",
+      "cefr_level": "B1",
+      "freq_rank": 3210,
+      "ipa": "/ˈɔːrdneri/",
+      "chunk_en": "an ordinary day",
+      "chunk_ru": "обычный день",
+      "cloze_sentence_en": "It was just an ___ day at work.",
+      "cloze_target": "ordinary",
+      "sentence_ru": "Это был просто обычный день на работе.",
+      "usage_tip_ru": "Означает 'обычный, заурядный'; не путать с 'normal' (нормальный).",
+      "source": "ngsl",
+      "register": "neutral",
+      "slot_pattern": "an ordinary day",
+      "situation_tags": [
+        "ngsl"
+      ],
+      "contrasts": [
+        "an ordinary day"
+      ],
+      "source_layers": [
+        "ngsl"
+      ]
+    },
+    {
+      "headword": "selection",
+      "pos": "noun",
+      "cefr_level": "B1",
+      "freq_rank": 4639,
+      "ipa": "/sɪˈlekʃn/",
+      "chunk_en": "a wide selection of books",
+      "chunk_ru": "широкий выбор книг",
+      "cloze_sentence_en": "The store has a wide ___ of books.",
+      "cloze_target": "selection",
+      "sentence_ru": "В магазине широкий выбор книг.",
+      "usage_tip_ru": "Часто используется с 'wide' или 'large' для описания ассортимента.",
+      "source": "ngsl",
+      "register": "neutral",
+      "slot_pattern": "a wide selection of books",
+      "situation_tags": [
+        "ngsl"
+      ],
+      "contrasts": [
+        "a wide selection of books"
+      ],
+      "source_layers": [
+        "ngsl"
+      ]
+    },
+    {
+      "headword": "anywhere",
+      "pos": "adverb",
+      "cefr_level": "B1",
+      "freq_rank": 1131,
+      "ipa": "/ˈeniwer/",
+      "chunk_en": "go anywhere",
+      "chunk_ru": "пойти куда угодно",
+      "cloze_sentence_en": "You can sit ___ you like.",
+      "cloze_target": "anywhere",
+      "sentence_ru": "Ты можешь сесть где угодно.",
+      "usage_tip_ru": "Используется в утвердительных и вопросительных предложениях; в отрицаниях — 'nowhere'.",
+      "source": "ngsl",
+      "register": "neutral",
+      "slot_pattern": "go anywhere",
+      "situation_tags": [
+        "ngsl"
+      ],
+      "contrasts": [
+        "go anywhere"
+      ],
+      "source_layers": [
+        "ngsl"
+      ]
+    },
+    {
+      "headword": "mental",
+      "pos": "adjective",
+      "cefr_level": "B1",
+      "freq_rank": 3214,
+      "ipa": "/ˈmentl/",
+      "chunk_en": "mental health",
+      "chunk_ru": "психическое здоровье",
+      "cloze_sentence_en": "Exercise is good for your ___ health.",
+      "cloze_target": "mental",
+      "sentence_ru": "Физические упражнения полезны для психического здоровья.",
+      "usage_tip_ru": "Обычно стоит перед существительным; 'mental' — не 'умный', а 'относящийся к уму'.",
+      "source": "ngsl",
+      "register": "neutral",
+      "slot_pattern": "mental health",
+      "situation_tags": [
+        "ngsl"
+      ],
+      "contrasts": [
+        "mental health"
+      ],
+      "source_layers": [
+        "ngsl"
+      ]
+    },
+    {
+      "headword": "participant",
+      "pos": "noun",
+      "cefr_level": "B1",
+      "freq_rank": 4640,
+      "ipa": "/pɑːrˈtɪsɪpənt/",
+      "chunk_en": "a study participant",
+      "chunk_ru": "участник исследования",
+      "cloze_sentence_en": "Each ___ signed a consent form.",
+      "cloze_target": "participant",
+      "sentence_ru": "Каждый участник подписал форму согласия.",
+      "usage_tip_ru": "Ударение на втором слоге; часто в контексте экспериментов или мероприятий.",
+      "source": "ngsl",
+      "register": "neutral",
+      "slot_pattern": "a study participant",
+      "situation_tags": [
+        "ngsl"
+      ],
+      "contrasts": [
+        "a study participant"
+      ],
+      "source_layers": [
+        "ngsl"
+      ]
+    },
+    {
+      "headword": "vision",
+      "pos": "noun",
+      "cefr_level": "B1",
+      "freq_rank": 2780,
+      "ipa": "/ˈvɪʒn/",
+      "chunk_en": "have a clear vision",
+      "chunk_ru": "иметь чёткое видение",
+      "cloze_sentence_en": "She has a clear ___ for the future.",
+      "cloze_target": "vision",
+      "sentence_ru": "У неё есть чёткое видение будущего.",
+      "usage_tip_ru": "Может означать 'зрение' или 'видение/перспектива'; в бизнесе — 'стратегическое видение'.",
+      "source": "ngsl",
+      "register": "neutral",
+      "slot_pattern": "have a clear vision",
+      "situation_tags": [
+        "ngsl"
+      ],
+      "contrasts": [
+        "have a clear vision"
+      ],
+      "source_layers": [
+        "ngsl"
+      ]
+    },
+    {
+      "headword": "personality",
+      "pos": "noun",
+      "cefr_level": "B1",
+      "freq_rank": 3614,
+      "ipa": "/ˌpɜːrsəˈnæləti/",
+      "chunk_en": "strong personality",
+      "chunk_ru": "сильная личность",
+      "cloze_sentence_en": "She has a very strong ___ that everyone admires.",
+      "cloze_target": "personality",
+      "sentence_ru": "У неё очень сильная личность, которой все восхищаются.",
+      "usage_tip_ru": "Используйте с прилагательными: outgoing, friendly, strong.",
+      "source": "ngsl",
+      "register": "neutral",
+      "slot_pattern": "strong personality",
+      "situation_tags": [
+        "ngsl"
+      ],
+      "contrasts": [
+        "strong personality"
+      ],
+      "source_layers": [
+        "ngsl"
+      ]
+    },
+    {
+      "headword": "specifically",
+      "pos": "adverb",
+      "cefr_level": "B1",
+      "freq_rank": 4397,
+      "ipa": "/spəˈsɪfɪkli/",
+      "chunk_en": "specifically designed for",
+      "chunk_ru": "специально разработан для",
+      "cloze_sentence_en": "This course is ___ designed for beginners.",
+      "cloze_target": "specifically",
+      "sentence_ru": "Этот курс специально разработан для начинающих.",
+      "usage_tip_ru": "Часто стоит перед причастием или прилагательным.",
+      "source": "ngsl",
+      "register": "neutral",
+      "slot_pattern": "specifically designed for",
+      "situation_tags": [
+        "ngsl"
+      ],
+      "contrasts": [
+        "specifically designed for"
+      ],
+      "source_layers": [
+        "ngsl"
+      ]
+    },
+    {
+      "headword": "fat",
+      "pos": "adjective",
+      "cefr_level": "B1",
+      "freq_rank": 1318,
+      "ipa": "/fæt/",
+      "chunk_en": "fat content",
+      "chunk_ru": "содержание жира",
+      "cloze_sentence_en": "Check the ___ content on the label.",
+      "cloze_target": "fat",
+      "sentence_ru": "Проверьте содержание жира на этикетке.",
+      "usage_tip_ru": "Как существительное — 'жир', как прилагательное — 'толстый' (может звучать грубо).",
+      "source": "ngsl",
+      "register": "neutral",
+      "slot_pattern": "fat content",
+      "situation_tags": [
+        "ngsl"
+      ],
+      "contrasts": [
+        "fat content"
+      ],
+      "source_layers": [
+        "ngsl"
+      ]
+    },
+    {
+      "headword": "entry",
+      "pos": "noun",
+      "cefr_level": "B1",
+      "freq_rank": 4175,
+      "ipa": "/ˈentri/",
+      "chunk_en": "entry ticket",
+      "chunk_ru": "входной билет",
+      "cloze_sentence_en": "You need an ___ ticket to enter the museum.",
+      "cloze_target": "entry",
+      "sentence_ru": "Вам нужен входной билет, чтобы войти в музей.",
+      "usage_tip_ru": "Также 'запись' в словаре или блоге.",
+      "source": "ngsl",
+      "register": "neutral",
+      "slot_pattern": "entry ticket",
+      "situation_tags": [
+        "ngsl"
+      ],
+      "contrasts": [
+        "entry ticket"
+      ],
+      "source_layers": [
+        "ngsl"
+      ]
+    },
+    {
+      "headword": "fellow",
+      "pos": "noun",
+      "cefr_level": "B1",
+      "freq_rank": 1505,
+      "ipa": "/ˈfeloʊ/",
+      "chunk_en": "fellow student",
+      "chunk_ru": "сокурсник",
+      "cloze_sentence_en": "My ___ student helped me with the homework.",
+      "cloze_target": "fellow",
+      "sentence_ru": "Мой сокурсник помог мне с домашним заданием.",
+      "usage_tip_ru": "Часто используется перед существительным: fellow worker, fellow citizen.",
+      "source": "ngsl",
+      "register": "neutral",
+      "slot_pattern": "fellow student",
+      "situation_tags": [
+        "ngsl"
+      ],
+      "contrasts": [
+        "fellow student"
+      ],
+      "source_layers": [
+        "ngsl"
+      ]
+    },
+    {
+      "headword": "chemical",
+      "pos": "noun",
+      "cefr_level": "B1",
+      "freq_rank": 4267,
+      "ipa": "/ˈkemɪkl/",
+      "chunk_en": "chemical reaction",
+      "chunk_ru": "химическая реакция",
+      "cloze_sentence_en": "The lab tested the ___ reaction of the mixture.",
+      "cloze_target": "chemical",
+      "sentence_ru": "Лаборатория проверила химическую реакцию смеси.",
+      "usage_tip_ru": "Как прилагательное: chemical industry, chemical substance.",
+      "source": "ngsl",
+      "register": "neutral",
+      "slot_pattern": "chemical reaction",
+      "situation_tags": [
+        "ngsl"
+      ],
+      "contrasts": [
+        "chemical reaction"
+      ],
+      "source_layers": [
+        "ngsl"
+      ]
+    },
+    {
+      "headword": "capture",
+      "pos": "verb",
+      "cefr_level": "B1",
+      "freq_rank": 4311,
+      "ipa": "/ˈkæptʃər/",
+      "chunk_en": "capture a moment",
+      "chunk_ru": "запечатлеть момент",
+      "cloze_sentence_en": "The photographer tried to ___ the beautiful sunset.",
+      "cloze_target": "capture",
+      "sentence_ru": "Фотограф пытался запечатлеть красивый закат.",
+      "usage_tip_ru": "Также 'захватить' (пленника), 'поймать'.",
+      "source": "ngsl",
+      "register": "neutral",
+      "slot_pattern": "capture a moment",
+      "situation_tags": [
+        "ngsl"
+      ],
+      "contrasts": [
+        "capture a moment"
+      ],
+      "source_layers": [
+        "ngsl"
+      ]
+    },
+    {
+      "headword": "tip",
+      "pos": "noun",
+      "cefr_level": "B1",
+      "freq_rank": 2533,
+      "ipa": "/tɪp/",
+      "chunk_en": "useful tip",
+      "chunk_ru": "полезный совет",
+      "cloze_sentence_en": "Here is a useful ___ for learning English faster.",
+      "cloze_target": "tip",
+      "sentence_ru": "Вот полезный совет, как быстрее выучить английский.",
+      "usage_tip_ru": "Также 'чаевые' (leave a tip) и 'кончик' (tip of the finger).",
+      "source": "ngsl",
+      "register": "neutral",
+      "slot_pattern": "useful tip",
+      "situation_tags": [
+        "ngsl"
+      ],
+      "contrasts": [
+        "useful tip"
+      ],
+      "source_layers": [
+        "ngsl"
+      ]
+    },
+    {
+      "headword": "discount",
+      "pos": "noun",
+      "cefr_level": "B1",
+      "freq_rank": 4641,
+      "ipa": "/ˈdɪskaʊnt/",
+      "chunk_en": "get a discount",
+      "chunk_ru": "получить скидку",
+      "cloze_sentence_en": "Students can get a ___ on museum tickets.",
+      "cloze_target": "discount",
+      "sentence_ru": "Студенты могут получить скидку на билеты в музей.",
+      "usage_tip_ru": "Глагол 'discount' — 'не принимать во внимание'.",
+      "source": "ngsl",
+      "register": "neutral",
+      "slot_pattern": "get a discount",
+      "situation_tags": [
+        "ngsl"
+      ],
+      "contrasts": [
+        "get a discount"
+      ],
+      "source_layers": [
+        "ngsl"
+      ]
+    },
+    {
+      "headword": "peak",
+      "pos": "noun",
+      "cefr_level": "B1",
+      "freq_rank": 4642,
+      "ipa": "/piːk/",
+      "chunk_en": "peak season",
+      "chunk_ru": "высокий сезон",
+      "cloze_sentence_en": "Hotel prices are highest during ___ season.",
+      "cloze_target": "peak",
+      "sentence_ru": "Цены на отели самые высокие в высокий сезон.",
+      "usage_tip_ru": "Также 'вершина' горы, 'пик'.",
+      "source": "ngsl",
+      "register": "neutral",
+      "slot_pattern": "peak season",
+      "situation_tags": [
+        "ngsl"
+      ],
+      "contrasts": [
+        "peak season"
+      ],
+      "source_layers": [
+        "ngsl"
+      ]
+    },
+    {
+      "headword": "chairman",
+      "pos": "noun",
+      "cefr_level": "B1",
+      "freq_rank": 4643,
+      "ipa": "/ˈtʃeəmən/",
+      "chunk_en": "chairman of the board",
+      "chunk_ru": "председатель совета директоров",
+      "cloze_sentence_en": "The ___ opened the meeting at nine.",
+      "cloze_target": "chairman",
+      "sentence_ru": "Председатель открыл собрание в девять.",
+      "usage_tip_ru": "Используется для мужчины; для женщины чаще 'chairwoman' или нейтральное 'chairperson'.",
+      "source": "ngsl",
+      "register": "neutral",
+      "slot_pattern": "chairman of the board",
+      "situation_tags": [
+        "ngsl"
+      ],
+      "contrasts": [
+        "chairman of the board"
+      ],
+      "source_layers": [
+        "ngsl"
+      ]
+    },
+    {
+      "headword": "proportion",
+      "pos": "noun",
+      "cefr_level": "B1",
+      "freq_rank": 4644,
+      "ipa": "/prəˈpɔːʃən/",
+      "chunk_en": "a large proportion of",
+      "chunk_ru": "большая доля/часть",
+      "cloze_sentence_en": "A large ___ of students passed the exam.",
+      "cloze_target": "proportion",
+      "sentence_ru": "Большая доля студентов сдала экзамен.",
+      "usage_tip_ru": "Означает 'доля, часть'; часто с 'of'.",
+      "source": "ngsl",
+      "register": "neutral",
+      "slot_pattern": "a large proportion of",
+      "situation_tags": [
+        "ngsl"
+      ],
+      "contrasts": [
+        "a large proportion of"
+      ],
+      "source_layers": [
+        "ngsl"
+      ]
+    },
+    {
+      "headword": "ear",
+      "pos": "noun",
+      "cefr_level": "B1",
+      "freq_rank": 2248,
+      "ipa": "/ɪər/",
+      "chunk_en": "listen with both ears",
+      "chunk_ru": "слушать внимательно",
+      "cloze_sentence_en": "She whispered something in his ___.",
+      "cloze_target": "ear",
+      "sentence_ru": "Она что-то прошептала ему на ухо.",
+      "usage_tip_ru": "Мн. число 'ears'. Идиома 'play it by ear' — действовать по обстоятельствам.",
+      "source": "ngsl",
+      "register": "neutral",
+      "slot_pattern": "listen with both ears",
+      "situation_tags": [
+        "ngsl"
+      ],
+      "contrasts": [
+        "listen with both ears"
+      ],
+      "source_layers": [
+        "ngsl"
+      ]
+    },
+    {
+      "headword": "disappear",
+      "pos": "verb",
+      "cefr_level": "B1",
+      "freq_rank": 3032,
+      "ipa": "/ˌdɪsəˈpɪər/",
+      "chunk_en": "disappear from view",
+      "chunk_ru": "исчезнуть из виду",
+      "cloze_sentence_en": "The sun seemed to ___ behind the clouds.",
+      "cloze_target": "disappear",
+      "sentence_ru": "Солнце, казалось, исчезло за облаками.",
+      "usage_tip_ru": "Непереходный глагол; не используется с дополнением.",
+      "source": "ngsl",
+      "register": "neutral",
+      "slot_pattern": "disappear from view",
+      "situation_tags": [
+        "ngsl"
+      ],
+      "contrasts": [
+        "disappear from view"
+      ],
+      "source_layers": [
+        "ngsl"
+      ]
+    },
+    {
+      "headword": "shout",
+      "pos": "verb",
+      "cefr_level": "B1",
+      "freq_rank": 3795,
+      "ipa": "/ʃaʊt/",
+      "chunk_en": "shout at someone",
+      "chunk_ru": "кричать на кого-то",
+      "cloze_sentence_en": "Don't ___ at the children; it scares them.",
+      "cloze_target": "shout",
+      "sentence_ru": "Не кричи на детей; это их пугает.",
+      "usage_tip_ru": "Может быть и существительным: 'a shout' — крик.",
+      "source": "ngsl",
+      "register": "neutral",
+      "slot_pattern": "shout at someone",
+      "situation_tags": [
+        "ngsl"
+      ],
+      "contrasts": [
+        "shout at someone"
+      ],
+      "source_layers": [
+        "ngsl"
+      ]
+    },
+    {
+      "headword": "yard",
+      "pos": "noun",
+      "cefr_level": "B1",
+      "freq_rank": 2906,
+      "ipa": "/jɑːrd/",
+      "chunk_en": "back yard",
+      "chunk_ru": "задний двор",
+      "cloze_sentence_en": "The kids are playing in the back ___.",
+      "cloze_target": "yard",
+      "sentence_ru": "Дети играют на заднем дворе.",
+      "usage_tip_ru": "Также мера длины (0.914 м). Не путать с 'garden' (сад).",
+      "source": "ngsl",
+      "register": "neutral",
+      "slot_pattern": "back yard",
+      "situation_tags": [
+        "ngsl"
+      ],
+      "contrasts": [
+        "back yard"
+      ],
+      "source_layers": [
+        "ngsl"
+      ]
+    },
+    {
+      "headword": "constant",
+      "pos": "adjective",
+      "cefr_level": "B1",
+      "freq_rank": 4344,
+      "ipa": "/ˈkɒnstənt/",
+      "chunk_en": "constant pressure",
+      "chunk_ru": "постоянное давление",
+      "cloze_sentence_en": "The machine requires ___ monitoring.",
+      "cloze_target": "constant",
+      "sentence_ru": "Машина требует постоянного контроля.",
+      "usage_tip_ru": "Означает 'постоянный, непрерывный'. Как существительное — 'константа'.",
+      "source": "ngsl",
+      "register": "neutral",
+      "slot_pattern": "constant pressure",
+      "situation_tags": [
+        "ngsl"
+      ],
+      "contrasts": [
+        "constant pressure"
+      ],
+      "source_layers": [
+        "ngsl"
+      ]
+    },
+    {
+      "headword": "significantly",
+      "pos": "adverb",
+      "cefr_level": "B1",
+      "freq_rank": 4645,
+      "ipa": "/sɪɡˈnɪfɪkəntli/",
+      "chunk_en": "significantly different",
+      "chunk_ru": "значительно отличающийся",
+      "cloze_sentence_en": "The results were ___ different from last year.",
+      "cloze_target": "significantly",
+      "sentence_ru": "Результаты значительно отличались от прошлогодних.",
+      "usage_tip_ru": "Наречие от 'significant'; часто в научных текстах.",
+      "source": "ngsl",
+      "register": "neutral",
+      "slot_pattern": "significantly different",
+      "situation_tags": [
+        "ngsl"
+      ],
+      "contrasts": [
+        "significantly different"
+      ],
+      "source_layers": [
+        "ngsl"
+      ]
+    },
+    {
+      "headword": "hill",
+      "pos": "noun",
+      "cefr_level": "B1",
+      "freq_rank": 3021,
+      "ipa": "/hɪl/",
+      "chunk_en": "top of the hill",
+      "chunk_ru": "вершина холма",
+      "cloze_sentence_en": "We climbed to the top of the ___.",
+      "cloze_target": "hill",
+      "sentence_ru": "Мы поднялись на вершину холма.",
+      "usage_tip_ru": "Меньше горы (mountain). Идиома 'over the hill' — 'в возрасте'.",
+      "source": "ngsl",
+      "register": "neutral",
+      "slot_pattern": "top of the hill",
+      "situation_tags": [
+        "ngsl"
+      ],
+      "contrasts": [
+        "top of the hill"
+      ],
+      "source_layers": [
+        "ngsl"
+      ]
+    },
+    {
+      "headword": "considerable",
+      "pos": "adjective",
+      "cefr_level": "B1",
+      "freq_rank": 4646,
+      "ipa": "/kənˈsɪdərəbl/",
+      "chunk_en": "considerable amount",
+      "chunk_ru": "значительное количество",
+      "cloze_sentence_en": "She has a ___ amount of experience.",
+      "cloze_target": "considerable",
+      "sentence_ru": "У неё значительный опыт.",
+      "usage_tip_ru": "Означает 'довольно большой, значительный'. Синоним 'substantial'.",
+      "source": "ngsl",
+      "register": "neutral",
+      "slot_pattern": "considerable amount",
+      "situation_tags": [
+        "ngsl"
+      ],
+      "contrasts": [
+        "considerable amount"
+      ],
+      "source_layers": [
+        "ngsl"
+      ]
+    },
+    {
+      "headword": "instruction",
+      "pos": "noun",
+      "cefr_level": "B1",
+      "freq_rank": 4647,
+      "ipa": "/ɪnˈstrʌkʃən/",
+      "chunk_en": "follow the instructions",
+      "chunk_ru": "следовать инструкциям",
+      "cloze_sentence_en": "Please follow the ___ carefully before using the device.",
+      "cloze_target": "instructions",
+      "sentence_ru": "Пожалуйста, внимательно следуйте инструкциям перед использованием устройства.",
+      "usage_tip_ru": "Часто используется во множественном числе 'instructions'.",
+      "source": "ngsl",
+      "register": "neutral",
+      "slot_pattern": "follow the instructions",
+      "situation_tags": [
+        "ngsl"
+      ],
+      "contrasts": [
+        "follow the instructions"
+      ],
+      "source_layers": [
+        "ngsl"
+      ]
+    },
+    {
+      "headword": "intelligence",
+      "pos": "noun",
+      "cefr_level": "B1",
+      "freq_rank": 3276,
+      "ipa": "/ɪnˈtelɪdʒəns/",
+      "chunk_en": "artificial intelligence",
+      "chunk_ru": "искусственный интеллект",
+      "cloze_sentence_en": "Artificial ___ is changing many industries today.",
+      "cloze_target": "intelligence",
+      "sentence_ru": "Искусственный интеллект сегодня меняет многие отрасли.",
+      "usage_tip_ru": "Не путайте с 'intellectual' (интеллектуальный).",
+      "source": "ngsl",
+      "register": "neutral",
+      "slot_pattern": "artificial intelligence",
+      "situation_tags": [
+        "ngsl"
+      ],
+      "contrasts": [
+        "artificial intelligence"
+      ],
+      "source_layers": [
+        "ngsl"
+      ]
+    },
+    {
+      "headword": "ideal",
+      "pos": "adjective",
+      "cefr_level": "B1",
+      "freq_rank": 4648,
+      "ipa": "/aɪˈdiːəl/",
+      "chunk_en": "ideal solution",
+      "chunk_ru": "идеальное решение",
+      "cloze_sentence_en": "This apartment is an ___ place for a young family.",
+      "cloze_target": "ideal",
+      "sentence_ru": "Эта квартира — идеальное место для молодой семьи.",
+      "usage_tip_ru": "Может быть и существительным: 'the ideal' — идеал.",
+      "source": "ngsl",
+      "register": "neutral",
+      "slot_pattern": "ideal solution",
+      "situation_tags": [
+        "ngsl"
+      ],
+      "contrasts": [
+        "ideal solution"
+      ],
+      "source_layers": [
+        "ngsl"
+      ]
+    },
+    {
+      "headword": "folk",
+      "pos": "noun",
+      "cefr_level": "B1",
+      "freq_rank": 4649,
+      "ipa": "/foʊk/",
+      "chunk_en": "folk music",
+      "chunk_ru": "народная музыка",
+      "cloze_sentence_en": "They enjoy listening to traditional ___ music.",
+      "cloze_target": "folk",
+      "sentence_ru": "Им нравится слушать традиционную народную музыку.",
+      "usage_tip_ru": "Как существительное означает 'люди', но чаще в сочетаниях.",
+      "source": "ngsl",
+      "register": "neutral",
+      "slot_pattern": "folk music",
+      "situation_tags": [
+        "ngsl"
+      ],
+      "contrasts": [
+        "folk music"
+      ],
+      "source_layers": [
+        "ngsl"
+      ]
+    },
+    {
+      "headword": "surely",
+      "pos": "adverb",
+      "cefr_level": "B1",
+      "freq_rank": 3831,
+      "ipa": "/ˈʃʊrli/",
+      "chunk_en": "surely know",
+      "chunk_ru": "наверняка знать",
+      "cloze_sentence_en": "You ___ know the answer to this simple question.",
+      "cloze_target": "surely",
+      "sentence_ru": "Ты наверняка знаешь ответ на этот простой вопрос.",
+      "usage_tip_ru": "Выражает уверенность, часто в начале или середине предложения.",
+      "source": "ngsl",
+      "register": "neutral",
+      "slot_pattern": "surely know",
+      "situation_tags": [
+        "ngsl"
+      ],
+      "contrasts": [
+        "surely know"
+      ],
+      "source_layers": [
+        "ngsl"
+      ]
+    },
+    {
+      "headword": "guard",
+      "pos": "noun",
+      "cefr_level": "B1",
+      "freq_rank": 1872,
+      "ipa": "/ɡɑːrd/",
+      "chunk_en": "security guard",
+      "chunk_ru": "охранник",
+      "cloze_sentence_en": "The security ___ checked our bags at the entrance.",
+      "cloze_target": "guard",
+      "sentence_ru": "Охранник проверил наши сумки на входе.",
+      "usage_tip_ru": "Также глагол 'to guard' — охранять.",
+      "source": "ngsl",
+      "register": "neutral",
+      "slot_pattern": "security guard",
+      "situation_tags": [
+        "ngsl"
+      ],
+      "contrasts": [
+        "security guard"
+      ],
+      "source_layers": [
+        "ngsl"
+      ]
+    },
+    {
+      "headword": "cat",
+      "pos": "noun",
+      "cefr_level": "B1",
+      "freq_rank": 1502,
+      "ipa": "/kæt/",
+      "chunk_en": "black cat",
+      "chunk_ru": "чёрная кошка",
+      "cloze_sentence_en": "The black ___ sat on the windowsill all day.",
+      "cloze_target": "cat",
+      "sentence_ru": "Чёрная кошка весь день сидела на подоконнике.",
+      "usage_tip_ru": "Простое слово, но помните: 'cat' — кошка/кот.",
+      "source": "ngsl",
+      "register": "neutral",
+      "slot_pattern": "black cat",
+      "situation_tags": [
+        "ngsl"
+      ],
+      "contrasts": [
+        "black cat"
+      ],
+      "source_layers": [
+        "ngsl"
+      ]
+    },
+    {
+      "headword": "somewhat",
+      "pos": "adverb",
+      "cefr_level": "B1",
+      "freq_rank": 4429,
+      "ipa": "/ˈsʌmwʌt/",
+      "chunk_en": "somewhat different",
+      "chunk_ru": "несколько иной",
+      "cloze_sentence_en": "The new model is ___ different from the old one.",
+      "cloze_target": "somewhat",
+      "sentence_ru": "Новая модель несколько отличается от старой.",
+      "usage_tip_ru": "Означает 'в некоторой степени', синоним 'rather'.",
+      "source": "ngsl",
+      "register": "neutral",
+      "slot_pattern": "somewhat different",
+      "situation_tags": [
+        "ngsl"
+      ],
+      "contrasts": [
+        "somewhat different"
+      ],
+      "source_layers": [
+        "ngsl"
+      ]
+    },
+    {
+      "headword": "kiss",
+      "pos": "verb",
+      "cefr_level": "B1",
+      "freq_rank": 952,
+      "ipa": "/kɪs/",
+      "chunk_en": "kiss goodbye",
+      "chunk_ru": "поцеловать на прощание",
+      "cloze_sentence_en": "She gave him a quick ___ before leaving.",
+      "cloze_target": "kiss",
+      "sentence_ru": "Она быстро поцеловала его перед уходом.",
+      "usage_tip_ru": "Может быть и существительным: 'a kiss' — поцелуй.",
+      "source": "ngsl",
+      "register": "neutral",
+      "slot_pattern": "kiss goodbye",
+      "situation_tags": [
+        "ngsl"
+      ],
+      "contrasts": [
+        "kiss goodbye"
+      ],
+      "source_layers": [
+        "ngsl"
+      ]
+    },
+    {
+      "headword": "presentation",
+      "pos": "noun",
+      "cefr_level": "B1",
+      "freq_rank": 4650,
+      "ipa": "/ˌprezənˈteɪʃən/",
+      "chunk_en": "give a presentation",
+      "chunk_ru": "делать презентацию",
+      "cloze_sentence_en": "She has to give a ___ to the board tomorrow.",
+      "cloze_target": "presentation",
+      "sentence_ru": "Завтра ей нужно сделать презентацию перед советом директоров.",
+      "usage_tip_ru": "Ударение на третьем слоге: pre-zen-TAY-shun.",
+      "source": "ngsl",
+      "register": "neutral",
+      "slot_pattern": "give a presentation",
+      "situation_tags": [
+        "ngsl"
+      ],
+      "contrasts": [
+        "give a presentation"
+      ],
+      "source_layers": [
+        "ngsl"
+      ]
+    },
+    {
+      "headword": "joint",
+      "pos": "noun",
+      "cefr_level": "B1",
+      "freq_rank": 2586,
+      "ipa": "/dʒɔɪnt/",
+      "chunk_en": "joint pain",
+      "chunk_ru": "боль в суставах",
+      "cloze_sentence_en": "My grandfather often complains about ___ pain.",
+      "cloze_target": "joint",
+      "sentence_ru": "Мой дедушка часто жалуется на боль в суставах.",
+      "usage_tip_ru": "Как существительное — 'сустав'; также может быть прилагательным 'совместный' (joint effort).",
+      "source": "ngsl",
+      "register": "neutral",
+      "slot_pattern": "joint pain",
+      "situation_tags": [
+        "ngsl"
+      ],
+      "contrasts": [
+        "joint pain"
+      ],
+      "source_layers": [
+        "ngsl"
+      ]
+    },
+    {
+      "headword": "compete",
+      "pos": "verb",
+      "cefr_level": "B1",
+      "freq_rank": 4416,
+      "ipa": "/kəmˈpiːt/",
+      "chunk_en": "compete with",
+      "chunk_ru": "соревноваться с",
+      "cloze_sentence_en": "She will ___ with the best athletes.",
+      "cloze_target": "compete",
+      "sentence_ru": "Она будет соревноваться с лучшими спортсменами.",
+      "usage_tip_ru": "Глагол требует предлога 'with' или 'against'.",
+      "source": "ngsl",
+      "register": "neutral",
+      "slot_pattern": "compete with",
+      "situation_tags": [
+        "ngsl"
+      ],
+      "contrasts": [
+        "compete with"
+      ],
+      "source_layers": [
+        "ngsl"
+      ]
+    },
+    {
+      "headword": "poll",
+      "pos": "noun",
+      "cefr_level": "B1",
+      "freq_rank": 4651,
+      "ipa": "/poʊl/",
+      "chunk_en": "opinion poll",
+      "chunk_ru": "опрос общественного мнения",
+      "cloze_sentence_en": "The latest ___ shows a close race.",
+      "cloze_target": "poll",
+      "sentence_ru": "Последний опрос показывает равную борьбу.",
+      "usage_tip_ru": "Обратите внимание: не путать с 'pole' (шест, полюс).",
+      "source": "ngsl",
+      "register": "neutral",
+      "slot_pattern": "opinion poll",
+      "situation_tags": [
+        "ngsl"
+      ],
+      "contrasts": [
+        "opinion poll"
+      ],
+      "source_layers": [
+        "ngsl"
+      ]
+    },
+    {
+      "headword": "weak",
+      "pos": "adjective",
+      "cefr_level": "B1",
+      "freq_rank": 2286,
+      "ipa": "/wiːk/",
+      "chunk_en": "weak argument",
+      "chunk_ru": "слабый аргумент",
+      "cloze_sentence_en": "He gave a ___ argument for his decision.",
+      "cloze_target": "weak",
+      "sentence_ru": "Он привёл слабый аргумент в пользу своего решения.",
+      "usage_tip_ru": "Антоним — 'strong'. Омофон 'week' (неделя).",
+      "source": "ngsl",
+      "register": "neutral",
+      "slot_pattern": "weak argument",
+      "situation_tags": [
+        "ngsl"
+      ],
+      "contrasts": [
+        "weak argument"
+      ],
+      "source_layers": [
+        "ngsl"
+      ]
+    },
+    {
+      "headword": "faith",
+      "pos": "noun",
+      "cefr_level": "B1",
+      "freq_rank": 1926,
+      "ipa": "/feɪθ/",
+      "chunk_en": "have faith in",
+      "chunk_ru": "верить в",
+      "cloze_sentence_en": "I have ___ in your abilities.",
+      "cloze_target": "faith",
+      "sentence_ru": "Я верю в твои способности.",
+      "usage_tip_ru": "Используется с 'in' — 'faith in someone/something'.",
+      "source": "ngsl",
+      "register": "neutral",
+      "slot_pattern": "have faith in",
+      "situation_tags": [
+        "ngsl"
+      ],
+      "contrasts": [
+        "have faith in"
+      ],
+      "source_layers": [
+        "ngsl"
+      ]
+    },
+    {
+      "headword": "reduction",
+      "pos": "noun",
+      "cefr_level": "B1",
+      "freq_rank": 4652,
+      "ipa": "/rɪˈdʌkʃən/",
+      "chunk_en": "price reduction",
+      "chunk_ru": "снижение цены",
+      "cloze_sentence_en": "The store announced a price ___ on all items.",
+      "cloze_target": "reduction",
+      "sentence_ru": "Магазин объявил о снижении цен на все товары.",
+      "usage_tip_ru": "Существительное от глагола 'reduce'. Часто с 'in' — 'reduction in costs'.",
+      "source": "ngsl",
+      "register": "neutral",
+      "slot_pattern": "price reduction",
+      "situation_tags": [
+        "ngsl"
+      ],
+      "contrasts": [
+        "price reduction"
+      ],
+      "source_layers": [
+        "ngsl"
+      ]
+    },
+    {
+      "headword": "reserve",
+      "pos": "verb",
+      "cefr_level": "B1",
+      "freq_rank": 4653,
+      "ipa": "/rɪˈzɜːrv/",
+      "chunk_en": "reserve a table",
+      "chunk_ru": "забронировать столик",
+      "cloze_sentence_en": "I need to ___ a table for two.",
+      "cloze_target": "reserve",
+      "sentence_ru": "Мне нужно забронировать столик на двоих.",
+      "usage_tip_ru": "Также существительное 'запас' (reserve of food).",
+      "source": "ngsl",
+      "register": "neutral",
+      "slot_pattern": "reserve a table",
+      "situation_tags": [
+        "ngsl"
+      ],
+      "contrasts": [
+        "reserve a table"
+      ],
+      "source_layers": [
+        "ngsl"
+      ]
+    },
+    {
+      "headword": "complaint",
+      "pos": "noun",
+      "cefr_level": "B1",
+      "freq_rank": 4286,
+      "ipa": "/kəmˈpleɪnt/",
+      "chunk_en": "make a complaint",
+      "chunk_ru": "подать жалобу",
+      "cloze_sentence_en": "She made a ___ about the noise.",
+      "cloze_target": "complaint",
+      "sentence_ru": "Она подала жалобу на шум.",
+      "usage_tip_ru": "Глагол — 'complain'. Часто с 'about'.",
+      "source": "ngsl",
+      "register": "neutral",
+      "slot_pattern": "make a complaint",
+      "situation_tags": [
+        "ngsl"
+      ],
+      "contrasts": [
+        "make a complaint"
+      ],
+      "source_layers": [
+        "ngsl"
+      ]
+    },
+    {
+      "headword": "bore",
+      "pos": "verb",
+      "cefr_level": "B1",
+      "freq_rank": 4654,
+      "ipa": "/bɔːr/",
+      "chunk_en": "bore someone",
+      "chunk_ru": "наскучить кому-то",
+      "cloze_sentence_en": "Long lectures ___ me quickly.",
+      "cloze_target": "bore",
+      "sentence_ru": "Длинные лекции быстро мне надоедают.",
+      "usage_tip_ru": "Прошедшая форма — 'bored'. Прилагательное 'boring' (скучный).",
+      "source": "ngsl",
+      "register": "neutral",
+      "slot_pattern": "bore someone",
+      "situation_tags": [
+        "ngsl"
+      ],
+      "contrasts": [
+        "bore someone"
+      ],
+      "source_layers": [
+        "ngsl"
+      ]
+    },
+    {
+      "headword": "mission",
+      "pos": "noun",
+      "cefr_level": "B1",
+      "freq_rank": 1833,
+      "ipa": "/ˈmɪʃən/",
+      "chunk_en": "mission statement",
+      "chunk_ru": "миссия компании",
+      "cloze_sentence_en": "The company's ___ statement is clear.",
+      "cloze_target": "mission",
+      "sentence_ru": "Миссия компании сформулирована чётко.",
+      "usage_tip_ru": "Часто в контексте космоса, военных или бизнеса.",
+      "source": "ngsl",
+      "register": "neutral",
+      "slot_pattern": "mission statement",
+      "situation_tags": [
+        "ngsl"
+      ],
+      "contrasts": [
+        "mission statement"
+      ],
+      "source_layers": [
+        "ngsl"
+      ]
+    },
+    {
+      "headword": "somehow",
+      "pos": "adverb",
+      "cefr_level": "B1",
+      "freq_rank": 2096,
+      "ipa": "/ˈsʌmhaʊ/",
+      "chunk_en": "somehow manage to",
+      "chunk_ru": "каким-то образом умудриться",
+      "cloze_sentence_en": "She ___ found the lost keys.",
+      "cloze_target": "somehow",
+      "sentence_ru": "Она каким-то образом нашла потерянные ключи.",
+      "usage_tip_ru": "Используется для выражения неопределённости или удивления, как 'как-то так получилось'.",
+      "source": "ngsl",
+      "register": "neutral",
+      "slot_pattern": "somehow manage to",
+      "situation_tags": [
+        "ngsl"
+      ],
+      "contrasts": [
+        "somehow manage to"
+      ],
+      "source_layers": [
+        "ngsl"
+      ]
+    },
+    {
+      "headword": "tone",
+      "pos": "noun",
+      "cefr_level": "B1",
+      "freq_rank": 3608,
+      "ipa": "/toʊn/",
+      "chunk_en": "in a polite tone",
+      "chunk_ru": "вежливым тоном",
+      "cloze_sentence_en": "Please speak in a calm ___.",
+      "cloze_target": "tone",
+      "sentence_ru": "Пожалуйста, говори спокойным тоном.",
+      "usage_tip_ru": "Означает 'тон голоса' или 'общий характер' (например, тон разговора).",
+      "source": "ngsl",
+      "register": "neutral",
+      "slot_pattern": "in a polite tone",
+      "situation_tags": [
+        "ngsl"
+      ],
+      "contrasts": [
+        "in a polite tone"
+      ],
+      "source_layers": [
+        "ngsl"
+      ]
+    },
+    {
+      "headword": "neighborhood",
+      "pos": "noun",
+      "cefr_level": "B1",
+      "freq_rank": 2029,
+      "ipa": "/ˈneɪbərhʊd/",
+      "chunk_en": "quiet neighborhood",
+      "chunk_ru": "тихий район",
+      "cloze_sentence_en": "They live in a safe ___.",
+      "cloze_target": "neighborhood",
+      "sentence_ru": "Они живут в безопасном районе.",
+      "usage_tip_ru": "Американский вариант написания; в британском — 'neighbourhood'.",
+      "source": "ngsl",
+      "register": "neutral",
+      "slot_pattern": "quiet neighborhood",
+      "situation_tags": [
+        "ngsl"
+      ],
+      "contrasts": [
+        "quiet neighborhood"
+      ],
+      "source_layers": [
+        "ngsl"
+      ]
+    },
+    {
+      "headword": "passenger",
+      "pos": "noun",
+      "cefr_level": "B1",
+      "freq_rank": 4398,
+      "ipa": "/ˈpæsɪndʒər/",
+      "chunk_en": "passenger seat",
+      "chunk_ru": "пассажирское сиденье",
+      "cloze_sentence_en": "The ___ boarded the plane quickly.",
+      "cloze_target": "passenger",
+      "sentence_ru": "Пассажир быстро сел в самолёт.",
+      "usage_tip_ru": "Обычно используется для людей в транспорте, не водителя или пилота.",
+      "source": "ngsl",
+      "register": "neutral",
+      "slot_pattern": "passenger seat",
+      "situation_tags": [
+        "ngsl"
+      ],
+      "contrasts": [
+        "passenger seat"
+      ],
+      "source_layers": [
+        "ngsl"
+      ]
+    },
+    {
+      "headword": "justice",
+      "pos": "noun",
+      "cefr_level": "B1",
+      "freq_rank": 2453,
+      "ipa": "/ˈdʒʌstɪs/",
+      "chunk_en": "social justice",
+      "chunk_ru": "социальная справедливость",
+      "cloze_sentence_en": "The court seeks to deliver ___.",
+      "cloze_target": "justice",
+      "sentence_ru": "Суд стремится вершить правосудие.",
+      "usage_tip_ru": "Не путать с 'just' (просто). 'Justice' — существительное, означает справедливость.",
+      "source": "ngsl",
+      "register": "neutral",
+      "slot_pattern": "social justice",
+      "situation_tags": [
+        "ngsl"
+      ],
+      "contrasts": [
+        "social justice"
+      ],
+      "source_layers": [
+        "ngsl"
+      ]
+    },
+    {
+      "headword": "phase",
+      "pos": "noun",
+      "cefr_level": "B1",
+      "freq_rank": 4300,
+      "ipa": "/feɪz/",
+      "chunk_en": "first phase",
+      "chunk_ru": "первая фаза/этап",
+      "cloze_sentence_en": "The project is in its final ___.",
+      "cloze_target": "phase",
+      "sentence_ru": "Проект находится на завершающей стадии.",
+      "usage_tip_ru": "Означает 'этап' или 'стадия' процесса. Часто используется в научном контексте.",
+      "source": "ngsl",
+      "register": "neutral",
+      "slot_pattern": "first phase",
+      "situation_tags": [
+        "ngsl"
+      ],
+      "contrasts": [
+        "first phase"
+      ],
+      "source_layers": [
+        "ngsl"
+      ]
+    },
+    {
+      "headword": "thin",
+      "pos": "adjective",
+      "cefr_level": "B1",
+      "freq_rank": 3138,
+      "ipa": "/θɪn/",
+      "chunk_en": "thin ice",
+      "chunk_ru": "тонкий лёд",
+      "cloze_sentence_en": "Be careful, the ice is very ___.",
+      "cloze_target": "thin",
+      "sentence_ru": "Осторожно, лёд очень тонкий.",
+      "usage_tip_ru": "Антоним — 'thick'. Для людей 'thin' означает худой, но лучше использовать 'slim' для комплимента.",
+      "source": "ngsl",
+      "register": "neutral",
+      "slot_pattern": "thin ice",
+      "situation_tags": [
+        "ngsl"
+      ],
+      "contrasts": [
+        "thin ice"
+      ],
+      "source_layers": [
+        "ngsl"
+      ]
+    },
+    {
+      "headword": "rush",
+      "pos": "verb",
+      "cefr_level": "B1",
+      "freq_rank": 2316,
+      "ipa": "/rʌʃ/",
+      "chunk_en": "rush hour",
+      "chunk_ru": "час пик",
+      "cloze_sentence_en": "Don't ___; we have plenty of time.",
+      "cloze_target": "rush",
+      "sentence_ru": "Не торопись; у нас полно времени.",
+      "usage_tip_ru": "Как глагол — 'спешить'. Как существительное в 'rush hour' — час пик.",
+      "source": "ngsl",
+      "register": "neutral",
+      "slot_pattern": "rush hour",
+      "situation_tags": [
+        "ngsl"
+      ],
+      "contrasts": [
+        "rush hour"
+      ],
+      "source_layers": [
+        "ngsl"
+      ]
+    },
+    {
+      "headword": "formal",
+      "pos": "adjective",
+      "cefr_level": "B1",
+      "freq_rank": 4454,
+      "ipa": "/ˈfɔːrməl/",
+      "chunk_en": "formal dress",
+      "chunk_ru": "официальная одежда",
+      "cloze_sentence_en": "The wedding requires ___ attire.",
+      "cloze_target": "formal",
+      "sentence_ru": "На свадьбе требуется официальная одежда.",
+      "usage_tip_ru": "Противоположность — 'informal' или 'casual'. Используется для официальных событий.",
+      "source": "ngsl",
+      "register": "neutral",
+      "slot_pattern": "formal dress",
+      "situation_tags": [
+        "ngsl"
+      ],
+      "contrasts": [
+        "formal dress"
+      ],
+      "source_layers": [
+        "ngsl"
+      ]
+    },
+    {
+      "headword": "religion",
+      "pos": "noun",
+      "cefr_level": "B1",
+      "freq_rank": 4061,
+      "ipa": "/rɪˈlɪdʒən/",
+      "chunk_en": "freedom of religion",
+      "chunk_ru": "свобода вероисповедания",
+      "cloze_sentence_en": "Many people practice a ___.",
+      "cloze_target": "religion",
+      "sentence_ru": "Многие люди исповедуют религию.",
+      "usage_tip_ru": "Не путать с 'religious' (прилагательное). 'Religion' — существительное, вера.",
+      "source": "ngsl",
+      "register": "neutral",
+      "slot_pattern": "freedom of religion",
+      "situation_tags": [
+        "ngsl"
+      ],
+      "contrasts": [
+        "freedom of religion"
+      ],
+      "source_layers": [
+        "ngsl"
+      ]
+    },
+    {
+      "headword": "employer",
+      "pos": "noun",
+      "cefr_level": "B1",
+      "freq_rank": 4655,
+      "ipa": "/ɪmˈplɔɪər/",
+      "chunk_en": "a fair employer",
+      "chunk_ru": "справедливый работодатель",
+      "cloze_sentence_en": "My ___ provides health insurance.",
+      "cloze_target": "employer",
+      "sentence_ru": "Мой работодатель предоставляет медицинскую страховку.",
+      "usage_tip_ru": "Означает 'работодатель' (тот, кто нанимает), не путать с employee (работник).",
+      "source": "ngsl",
+      "register": "neutral",
+      "slot_pattern": "a fair employer",
+      "situation_tags": [
+        "ngsl"
+      ],
+      "contrasts": [
+        "a fair employer"
+      ],
+      "source_layers": [
+        "ngsl"
+      ]
+    },
+    {
+      "headword": "reject",
+      "pos": "verb",
+      "cefr_level": "B1",
+      "freq_rank": 4656,
+      "ipa": "/rɪˈdʒekt/",
+      "chunk_en": "reject an offer",
+      "chunk_ru": "отклонить предложение",
+      "cloze_sentence_en": "She decided to ___ the job offer.",
+      "cloze_target": "reject",
+      "sentence_ru": "Она решила отклонить предложение о работе.",
+      "usage_tip_ru": "Глагол с ударением на втором слоге; существительное 'reject' (брак) — с ударением на первом.",
+      "source": "ngsl",
+      "register": "neutral",
+      "slot_pattern": "reject an offer",
+      "situation_tags": [
+        "ngsl"
+      ],
+      "contrasts": [
+        "reject an offer"
+      ],
+      "source_layers": [
+        "ngsl"
+      ]
+    },
+    {
+      "headword": "latter",
+      "pos": "adjective",
+      "cefr_level": "B1",
+      "freq_rank": 4657,
+      "ipa": "/ˈlætər/",
+      "chunk_en": "the latter option",
+      "chunk_ru": "последний вариант (из двух)",
+      "cloze_sentence_en": "Between tea and coffee, I prefer the ___.",
+      "cloze_target": "latter",
+      "sentence_ru": "Между чаем и кофе я предпочитаю последний.",
+      "usage_tip_ru": "Используется для второго из двух упомянутых; для первого — 'the former'.",
+      "source": "ngsl",
+      "register": "neutral",
+      "slot_pattern": "the latter option",
+      "situation_tags": [
+        "ngsl"
+      ],
+      "contrasts": [
+        "the latter option"
+      ],
+      "source_layers": [
+        "ngsl"
+      ]
+    },
+    {
+      "headword": "plate",
+      "pos": "noun",
+      "cefr_level": "B1",
+      "freq_rank": 2599,
+      "ipa": "/pleɪt/",
+      "chunk_en": "a dinner plate",
+      "chunk_ru": "обеденная тарелка",
+      "cloze_sentence_en": "He put the food on a clean ___.",
+      "cloze_target": "plate",
+      "sentence_ru": "Он положил еду на чистую тарелку.",
+      "usage_tip_ru": "Также может означать 'номерной знак' (license plate) или 'пластина'.",
+      "source": "ngsl",
+      "register": "neutral",
+      "slot_pattern": "a dinner plate",
+      "situation_tags": [
+        "ngsl"
+      ],
+      "contrasts": [
+        "a dinner plate"
+      ],
+      "source_layers": [
+        "ngsl"
+      ]
+    },
+    {
+      "headword": "ban",
+      "pos": "verb",
+      "cefr_level": "B1",
+      "freq_rank": 4658,
+      "ipa": "/bæn/",
+      "chunk_en": "ban smoking",
+      "chunk_ru": "запретить курение",
+      "cloze_sentence_en": "The city decided to ___ plastic bags.",
+      "cloze_target": "ban",
+      "sentence_ru": "Город решил запретить пластиковые пакеты.",
+      "usage_tip_ru": "Глагол и существительное одинаковы; часто используется в пассиве: 'be banned'.",
+      "source": "ngsl",
+      "register": "neutral",
+      "slot_pattern": "ban smoking",
+      "situation_tags": [
+        "ngsl"
+      ],
+      "contrasts": [
+        "ban smoking"
+      ],
+      "source_layers": [
+        "ngsl"
+      ]
+    },
+    {
+      "headword": "protest",
+      "pos": "verb",
+      "cefr_level": "B1",
+      "freq_rank": 4419,
+      "ipa": "/prəˈtest/",
+      "chunk_en": "protest against",
+      "chunk_ru": "протестовать против",
+      "cloze_sentence_en": "Workers will ___ against the pay cut.",
+      "cloze_target": "protest",
+      "sentence_ru": "Рабочие будут протестовать против сокращения зарплаты.",
+      "usage_tip_ru": "Как существительное (протест) ударение на первый слог: 'PROtest'; как глагол — на второй.",
+      "source": "ngsl",
+      "register": "neutral",
+      "slot_pattern": "protest against",
+      "situation_tags": [
+        "ngsl"
+      ],
+      "contrasts": [
+        "protest against"
+      ],
+      "source_layers": [
+        "ngsl"
+      ]
+    },
+    {
+      "headword": "index",
+      "pos": "noun",
+      "cefr_level": "B1",
+      "freq_rank": 4659,
+      "ipa": "/ˈɪndeks/",
+      "chunk_en": "the index of a book",
+      "chunk_ru": "указатель книги",
+      "cloze_sentence_en": "Check the ___ for the page number.",
+      "cloze_target": "index",
+      "sentence_ru": "Проверь указатель, чтобы найти номер страницы.",
+      "usage_tip_ru": "Множественное число — 'indexes' (указатели) или 'indices' (в математике/экономике).",
+      "source": "ngsl",
+      "register": "neutral",
+      "slot_pattern": "the index of a book",
+      "situation_tags": [
+        "ngsl"
+      ],
+      "contrasts": [
+        "the index of a book"
+      ],
+      "source_layers": [
+        "ngsl"
+      ]
+    },
+    {
+      "headword": "sad",
+      "pos": "adjective",
+      "cefr_level": "B1",
+      "freq_rank": 1457,
+      "ipa": "/sæd/",
+      "chunk_en": "feel sad",
+      "chunk_ru": "чувствовать грусть",
+      "cloze_sentence_en": "He felt ___ after hearing the news.",
+      "cloze_target": "sad",
+      "sentence_ru": "Он почувствовал грусть, услышав новости.",
+      "usage_tip_ru": "Сравнительная степень — 'sadder', превосходная — 'saddest' (удвоение 'd').",
+      "source": "ngsl",
+      "register": "neutral",
+      "slot_pattern": "feel sad",
+      "situation_tags": [
+        "ngsl"
+      ],
+      "contrasts": [
+        "feel sad"
+      ],
+      "source_layers": [
+        "ngsl"
+      ]
+    },
+    {
+      "headword": "frequently",
+      "pos": "adverb",
+      "cefr_level": "B1",
+      "freq_rank": 4660,
+      "ipa": "/ˈfriːkwəntli/",
+      "chunk_en": "frequently asked questions",
+      "chunk_ru": "часто задаваемые вопросы",
+      "cloze_sentence_en": "She ___ visits her grandmother.",
+      "cloze_target": "frequently",
+      "sentence_ru": "Она часто навещает свою бабушку.",
+      "usage_tip_ru": "Синоним 'often', но более формально; обычно ставится перед глаголом.",
+      "source": "ngsl",
+      "register": "neutral",
+      "slot_pattern": "frequently asked questions",
+      "situation_tags": [
+        "ngsl"
+      ],
+      "contrasts": [
+        "frequently asked questions"
+      ],
+      "source_layers": [
+        "ngsl"
+      ]
+    },
+    {
+      "headword": "circle",
+      "pos": "noun",
+      "cefr_level": "B1",
+      "freq_rank": 3288,
+      "ipa": "/ˈsɜːrkəl/",
+      "chunk_en": "draw a circle",
+      "chunk_ru": "нарисовать круг",
+      "cloze_sentence_en": "Please draw a ___ on the paper.",
+      "cloze_target": "circle",
+      "sentence_ru": "Пожалуйста, нарисуй круг на бумаге.",
+      "usage_tip_ru": "Также может означать 'круг людей' (circle of friends). Глагол — 'to circle' (обводить).",
+      "source": "ngsl",
+      "register": "neutral",
+      "slot_pattern": "draw a circle",
+      "situation_tags": [
+        "ngsl"
+      ],
+      "contrasts": [
+        "draw a circle"
+      ],
+      "source_layers": [
+        "ngsl"
+      ]
+    },
+    {
+      "headword": "helpful",
+      "pos": "adjective",
+      "cefr_level": "B1",
+      "freq_rank": 4141,
+      "ipa": "/ˈhelpfl/",
+      "chunk_en": "very helpful",
+      "chunk_ru": "очень полезный",
+      "cloze_sentence_en": "She gave me some very ___ advice.",
+      "cloze_target": "helpful",
+      "sentence_ru": "Она дала мне очень полезный совет.",
+      "usage_tip_ru": "Используется для описания людей или вещей, которые помогают.",
+      "source": "ngsl",
+      "register": "neutral",
+      "slot_pattern": "very helpful",
+      "situation_tags": [
+        "ngsl"
+      ],
+      "contrasts": [
+        "very helpful"
+      ],
+      "source_layers": [
+        "ngsl"
+      ]
+    },
+    {
+      "headword": "command",
+      "pos": "noun",
+      "cefr_level": "B1",
+      "freq_rank": 1998,
+      "ipa": "/kəˈmɑːnd/",
+      "chunk_en": "give a command",
+      "chunk_ru": "отдать команду",
+      "cloze_sentence_en": "The officer gave a clear ___ to his soldiers.",
+      "cloze_target": "command",
+      "sentence_ru": "Офицер отдал чёткую команду своим солдатам.",
+      "usage_tip_ru": "Может быть глаголом (командовать) и существительным (команда).",
+      "source": "ngsl",
+      "register": "neutral",
+      "slot_pattern": "give a command",
+      "situation_tags": [
+        "ngsl"
+      ],
+      "contrasts": [
+        "give a command"
+      ],
+      "source_layers": [
+        "ngsl"
+      ]
+    },
+    {
+      "headword": "attractive",
+      "pos": "adjective",
+      "cefr_level": "B1",
+      "freq_rank": 2704,
+      "ipa": "/əˈtræktɪv/",
+      "chunk_en": "attractive offer",
+      "chunk_ru": "привлекательное предложение",
+      "cloze_sentence_en": "The company made an ___ offer to the new employee.",
+      "cloze_target": "attractive",
+      "sentence_ru": "Компания сделала привлекательное предложение новому сотруднику.",
+      "usage_tip_ru": "Описывает не только внешность, но и идеи, цены, возможности.",
+      "source": "ngsl",
+      "register": "neutral",
+      "slot_pattern": "attractive offer",
+      "situation_tags": [
+        "ngsl"
+      ],
+      "contrasts": [
+        "attractive offer"
+      ],
+      "source_layers": [
+        "ngsl"
+      ]
+    },
+    {
+      "headword": "sick",
+      "pos": "adjective",
+      "cefr_level": "B1",
+      "freq_rank": 747,
+      "ipa": "/sɪk/",
+      "chunk_en": "feel sick",
+      "chunk_ru": "чувствовать тошноту",
+      "cloze_sentence_en": "I think I'm going to be ___ tomorrow.",
+      "cloze_target": "sick",
+      "sentence_ru": "Думаю, завтра я заболею.",
+      "usage_tip_ru": "В британском английском часто означает 'тошнота', в американском — 'болен'.",
+      "source": "ngsl",
+      "register": "neutral",
+      "slot_pattern": "feel sick",
+      "situation_tags": [
+        "ngsl"
+      ],
+      "contrasts": [
+        "feel sick"
+      ],
+      "source_layers": [
+        "ngsl"
+      ]
+    },
+    {
+      "headword": "impression",
+      "pos": "noun",
+      "cefr_level": "B1",
+      "freq_rank": 3165,
+      "ipa": "/ɪmˈpreʃn/",
+      "chunk_en": "make a good impression",
+      "chunk_ru": "произвести хорошее впечатление",
+      "cloze_sentence_en": "He tried to make a good ___ at the interview.",
+      "cloze_target": "impression",
+      "sentence_ru": "Он старался произвести хорошее впечатление на собеседовании.",
+      "usage_tip_ru": "Часто с глаголом 'make' — 'производить впечатление'.",
+      "source": "ngsl",
+      "register": "neutral",
+      "slot_pattern": "make a good impression",
+      "situation_tags": [
+        "ngsl"
+      ],
+      "contrasts": [
+        "make a good impression"
+      ],
+      "source_layers": [
+        "ngsl"
+      ]
+    },
+    {
+      "headword": "unable",
+      "pos": "adjective",
+      "cefr_level": "B1",
+      "freq_rank": 4372,
+      "ipa": "/ʌnˈeɪbl/",
+      "chunk_en": "unable to do",
+      "chunk_ru": "не в состоянии сделать",
+      "cloze_sentence_en": "She was ___ to attend the meeting yesterday.",
+      "cloze_target": "unable",
+      "sentence_ru": "Она не смогла присутствовать на вчерашней встрече.",
+      "usage_tip_ru": "Всегда используется с 'to + инфинитив', не с герундием.",
+      "source": "ngsl",
+      "register": "neutral",
+      "slot_pattern": "unable to do",
+      "situation_tags": [
+        "ngsl"
+      ],
+      "contrasts": [
+        "unable to do"
+      ],
+      "source_layers": [
+        "ngsl"
+      ]
+    },
+    {
+      "headword": "joke",
+      "pos": "noun",
+      "cefr_level": "B1",
+      "freq_rank": 1265,
+      "ipa": "/dʒəʊk/",
+      "chunk_en": "tell a joke",
+      "chunk_ru": "рассказать шутку",
+      "cloze_sentence_en": "He told a funny ___ at the party.",
+      "cloze_target": "joke",
+      "sentence_ru": "Он рассказал смешную шутку на вечеринке.",
+      "usage_tip_ru": "Глагол 'joke' означает 'шутить', существительное — 'шутка'.",
+      "source": "ngsl",
+      "register": "neutral",
+      "slot_pattern": "tell a joke",
+      "situation_tags": [
+        "ngsl"
+      ],
+      "contrasts": [
+        "tell a joke"
+      ],
+      "source_layers": [
+        "ngsl"
+      ]
+    },
+    {
+      "headword": "sky",
+      "pos": "noun",
+      "cefr_level": "B1",
+      "freq_rank": 1920,
+      "ipa": "/skaɪ/",
+      "chunk_en": "clear sky",
+      "chunk_ru": "ясное небо",
+      "cloze_sentence_en": "The stars were visible in the night ___.",
+      "cloze_target": "sky",
+      "sentence_ru": "Звёзды были видны на ночном небе.",
+      "usage_tip_ru": "Обычно используется с определённым артиклем 'the'.",
+      "source": "ngsl",
+      "register": "neutral",
+      "slot_pattern": "clear sky",
+      "situation_tags": [
+        "ngsl"
+      ],
+      "contrasts": [
+        "clear sky"
+      ],
+      "source_layers": [
+        "ngsl"
+      ]
+    },
+    {
+      "headword": "column",
+      "pos": "noun",
+      "cefr_level": "B1",
+      "freq_rank": 4260,
+      "ipa": "/ˈkɒləm/",
+      "chunk_en": "write a column",
+      "chunk_ru": "вести колонку",
+      "cloze_sentence_en": "She writes a weekly ___ for the newspaper.",
+      "cloze_target": "column",
+      "sentence_ru": "Она ведёт еженедельную колонку в газете.",
+      "usage_tip_ru": "Также означает 'колонна' (архитектура) или 'столбец' (в таблице).",
+      "source": "ngsl",
+      "register": "neutral",
+      "slot_pattern": "write a column",
+      "situation_tags": [
+        "ngsl"
+      ],
+      "contrasts": [
+        "write a column"
+      ],
+      "source_layers": [
+        "ngsl"
+      ]
+    },
+    {
+      "headword": "electronic",
+      "pos": "adjective",
+      "cefr_level": "B1",
+      "freq_rank": 4661,
+      "ipa": "/ɪˌlekˈtrɒnɪk/",
+      "chunk_en": "electronic device",
+      "chunk_ru": "электронное устройство",
+      "cloze_sentence_en": "Please turn off all ___ devices during the flight.",
+      "cloze_target": "electronic",
+      "sentence_ru": "Пожалуйста, выключите все электронные устройства во время полёта.",
+      "usage_tip_ru": "Отличается от 'electric' — 'электрический' (работает от электричества), 'electronic' — с микросхемами.",
+      "source": "ngsl",
+      "register": "neutral",
+      "slot_pattern": "electronic device",
+      "situation_tags": [
+        "ngsl"
+      ],
+      "contrasts": [
+        "electronic device"
+      ],
+      "source_layers": [
+        "ngsl"
+      ]
+    },
+    {
+      "headword": "impose",
+      "pos": "verb",
+      "cefr_level": "B1",
+      "freq_rank": 4662,
+      "ipa": "/ɪmˈpoʊz/",
+      "chunk_en": "impose a tax",
+      "chunk_ru": "ввести налог",
+      "cloze_sentence_en": "The government decided to ___ a new tax on imports.",
+      "cloze_target": "impose",
+      "sentence_ru": "Правительство решило ввести новый налог на импорт.",
+      "usage_tip_ru": "Глагол impose требует предлога on/upon: impose something on someone.",
+      "source": "ngsl",
+      "register": "neutral",
+      "slot_pattern": "impose a tax",
+      "situation_tags": [
+        "ngsl"
+      ],
+      "contrasts": [
+        "impose a tax"
+      ],
+      "source_layers": [
+        "ngsl"
+      ]
+    },
+    {
+      "headword": "criminal",
+      "pos": "adjective",
+      "cefr_level": "B1",
+      "freq_rank": 2210,
+      "ipa": "/ˈkrɪmɪnl/",
+      "chunk_en": "criminal activity",
+      "chunk_ru": "преступная деятельность",
+      "cloze_sentence_en": "The police are investigating the ___ activity in the area.",
+      "cloze_target": "criminal",
+      "sentence_ru": "Полиция расследует преступную деятельность в этом районе.",
+      "usage_tip_ru": "Как существительное означает 'преступник', но чаще используется как прилагательное.",
+      "source": "ngsl",
+      "register": "neutral",
+      "slot_pattern": "criminal activity",
+      "situation_tags": [
+        "ngsl"
+      ],
+      "contrasts": [
+        "criminal activity"
+      ],
+      "source_layers": [
+        "ngsl"
+      ]
+    },
+    {
+      "headword": "besides",
+      "pos": "preposition",
+      "cefr_level": "B1",
+      "freq_rank": 1407,
+      "ipa": "/bɪˈsaɪdz/",
+      "chunk_en": "besides that",
+      "chunk_ru": "кроме того",
+      "cloze_sentence_en": "___ that, we need to buy some milk.",
+      "cloze_target": "Besides",
+      "sentence_ru": "Кроме того, нам нужно купить молока.",
+      "usage_tip_ru": "Не путайте с 'beside' (рядом). 'Besides' означает 'кроме, помимо'.",
+      "source": "ngsl",
+      "register": "neutral",
+      "slot_pattern": "besides that",
+      "situation_tags": [
+        "ngsl"
+      ],
+      "contrasts": [
+        "besides that"
+      ],
+      "source_layers": [
+        "ngsl"
+      ]
+    },
+    {
+      "headword": "properly",
+      "pos": "adverb",
+      "cefr_level": "B1",
+      "freq_rank": 4071,
+      "ipa": "/ˈprɒpəli/",
+      "chunk_en": "properly done",
+      "chunk_ru": "сделано правильно",
+      "cloze_sentence_en": "Make sure the job is done ___ before you leave.",
+      "cloze_target": "properly",
+      "sentence_ru": "Убедитесь, что работа сделана правильно, прежде чем уходить.",
+      "usage_tip_ru": "Наречие от прилагательного 'proper' (правильный). Часто стоит после глагола.",
+      "source": "ngsl",
+      "register": "neutral",
+      "slot_pattern": "properly done",
+      "situation_tags": [
+        "ngsl"
+      ],
+      "contrasts": [
+        "properly done"
+      ],
+      "source_layers": [
+        "ngsl"
+      ]
+    },
+    {
+      "headword": "ancient",
+      "pos": "adjective",
+      "cefr_level": "B1",
+      "freq_rank": 3150,
+      "ipa": "/ˈeɪnʃənt/",
+      "chunk_en": "ancient history",
+      "chunk_ru": "древняя история",
+      "cloze_sentence_en": "We studied ___ history at school.",
+      "cloze_target": "ancient",
+      "sentence_ru": "Мы изучали древнюю историю в школе.",
+      "usage_tip_ru": "Описывает очень старые вещи, цивилизации. Не используется для людей в значении 'старый'.",
+      "source": "ngsl",
+      "register": "neutral",
+      "slot_pattern": "ancient history",
+      "situation_tags": [
+        "ngsl"
+      ],
+      "contrasts": [
+        "ancient history"
+      ],
+      "source_layers": [
+        "ngsl"
+      ]
+    },
+    {
+      "headword": "coast",
+      "pos": "noun",
+      "cefr_level": "B1",
+      "freq_rank": 3639,
+      "ipa": "/koʊst/",
+      "chunk_en": "on the coast",
+      "chunk_ru": "на побережье",
+      "cloze_sentence_en": "They live in a small town on the ___ of Spain.",
+      "cloze_target": "coast",
+      "sentence_ru": "Они живут в маленьком городке на побережье Испании.",
+      "usage_tip_ru": "Обычно с предлогом 'on' или 'along'. Не путать с 'coast' как глаголом (катиться по инерции).",
+      "source": "ngsl",
+      "register": "neutral",
+      "slot_pattern": "on the coast",
+      "situation_tags": [
+        "ngsl"
+      ],
+      "contrasts": [
+        "on the coast"
+      ],
+      "source_layers": [
+        "ngsl"
+      ]
+    },
+    {
+      "headword": "ill",
+      "pos": "adjective",
+      "cefr_level": "B1",
+      "freq_rank": 2959,
+      "ipa": "/ɪl/",
+      "chunk_en": "feel ill",
+      "chunk_ru": "чувствовать себя плохо",
+      "cloze_sentence_en": "She felt ___ and went home early.",
+      "cloze_target": "ill",
+      "sentence_ru": "Она почувствовала себя плохо и ушла домой рано.",
+      "usage_tip_ru": "Более формально, чем 'sick'. В британском английском 'ill' часто означает 'болен'.",
+      "source": "ngsl",
+      "register": "neutral",
+      "slot_pattern": "feel ill",
+      "situation_tags": [
+        "ngsl"
+      ],
+      "contrasts": [
+        "feel ill"
+      ],
+      "source_layers": [
+        "ngsl"
+      ]
+    },
+    {
+      "headword": "kick",
+      "pos": "verb",
+      "cefr_level": "B1",
+      "freq_rank": 1381,
+      "ipa": "/kɪk/",
+      "chunk_en": "kick the ball",
+      "chunk_ru": "ударить по мячу",
+      "cloze_sentence_en": "He tried to ___ the ball into the goal.",
+      "cloze_target": "kick",
+      "sentence_ru": "Он попытался ударить по мячу в ворота.",
+      "usage_tip_ru": "Глагол и существительное. Фразовый глагол 'kick off' означает 'начинать'.",
+      "source": "ngsl",
+      "register": "neutral",
+      "slot_pattern": "kick the ball",
+      "situation_tags": [
+        "ngsl"
+      ],
+      "contrasts": [
+        "kick the ball"
+      ],
+      "source_layers": [
+        "ngsl"
+      ]
+    },
+    {
+      "headword": "closely",
+      "pos": "adverb",
+      "cefr_level": "B1",
+      "freq_rank": 4363,
+      "ipa": "/ˈkloʊsli/",
+      "chunk_en": "closely related",
+      "chunk_ru": "тесно связанный",
+      "cloze_sentence_en": "The two languages are ___ related to each other.",
+      "cloze_target": "closely",
+      "sentence_ru": "Эти два языка тесно связаны друг с другом.",
+      "usage_tip_ru": "Означает 'близко, тесно' в переносном смысле. Часто с 'related', 'connected'.",
+      "source": "ngsl",
+      "register": "neutral",
+      "slot_pattern": "closely related",
+      "situation_tags": [
+        "ngsl"
+      ],
+      "contrasts": [
+        "closely related"
+      ],
+      "source_layers": [
+        "ngsl"
+      ]
+    },
+    {
+      "headword": "multiple",
+      "pos": "adjective",
+      "cefr_level": "B1",
+      "freq_rank": 4663,
+      "ipa": "/ˈmʌltɪpl/",
+      "chunk_en": "multiple choice",
+      "chunk_ru": "выбор из нескольких вариантов",
+      "cloze_sentence_en": "The test has ___ choice questions.",
+      "cloze_target": "multiple",
+      "sentence_ru": "В тесте есть вопросы с выбором ответа.",
+      "usage_tip_ru": "Означает 'множественный'. Часто в 'multiple choice' (тест с вариантами).",
+      "source": "ngsl",
+      "register": "neutral",
+      "slot_pattern": "multiple choice",
+      "situation_tags": [
+        "ngsl"
+      ],
+      "contrasts": [
+        "multiple choice"
+      ],
+      "source_layers": [
+        "ngsl"
+      ]
+    },
+    {
+      "headword": "yield",
+      "pos": "verb",
+      "cefr_level": "B1",
+      "freq_rank": 4664,
+      "ipa": "/jiːld/",
+      "chunk_en": "yield to pressure",
+      "chunk_ru": "уступить давлению",
+      "cloze_sentence_en": "The government refused to ___ to public pressure.",
+      "cloze_target": "yield",
+      "sentence_ru": "Правительство отказалось уступить общественному давлению.",
+      "usage_tip_ru": "Глагол 'yield' означает 'уступать' или 'давать урожай/результат'. Часто используется с предлогом 'to'.",
+      "source": "ngsl",
+      "register": "neutral",
+      "slot_pattern": "yield to pressure",
+      "situation_tags": [
+        "ngsl"
+      ],
+      "contrasts": [
+        "yield to pressure"
+      ],
+      "source_layers": [
+        "ngsl"
+      ]
+    },
+    {
+      "headword": "via",
+      "pos": "preposition",
+      "cefr_level": "B1",
+      "freq_rank": 4665,
+      "ipa": "/ˈvaɪə/",
+      "chunk_en": "travel via London",
+      "chunk_ru": "путешествовать через Лондон",
+      "cloze_sentence_en": "We flew to Paris ___ Frankfurt.",
+      "cloze_target": "via",
+      "sentence_ru": "Мы полетели в Париж через Франкфурт.",
+      "usage_tip_ru": "Предлог 'via' означает 'через' (маршрут) или 'посредством' (средство).",
+      "source": "ngsl",
+      "register": "neutral",
+      "slot_pattern": "travel via London",
+      "situation_tags": [
+        "ngsl"
+      ],
+      "contrasts": [
+        "travel via London"
+      ],
+      "source_layers": [
+        "ngsl"
+      ]
+    },
+    {
+      "headword": "legislation",
+      "pos": "noun",
+      "cefr_level": "B1",
+      "freq_rank": 4666,
+      "ipa": "/ˌledʒɪsˈleɪʃn/",
+      "chunk_en": "pass legislation",
+      "chunk_ru": "принять законодательство",
+      "cloze_sentence_en": "The parliament voted to pass new ___ on climate.",
+      "cloze_target": "legislation",
+      "sentence_ru": "Парламент проголосовал за принятие нового законодательства о климате.",
+      "usage_tip_ru": "Неисчисляемое существительное, обычно используется в единственном числе.",
+      "source": "ngsl",
+      "register": "neutral",
+      "slot_pattern": "pass legislation",
+      "situation_tags": [
+        "ngsl"
+      ],
+      "contrasts": [
+        "pass legislation"
+      ],
+      "source_layers": [
+        "ngsl"
+      ]
+    },
+    {
+      "headword": "county",
+      "pos": "noun",
+      "cefr_level": "B1",
+      "freq_rank": 3097,
+      "ipa": "/ˈkaʊnti/",
+      "chunk_en": "county council",
+      "chunk_ru": "совет графства",
+      "cloze_sentence_en": "She works for the ___ council in Texas.",
+      "cloze_target": "county",
+      "sentence_ru": "Она работает в совете графства в Техасе.",
+      "usage_tip_ru": "В США и Великобритании 'county' — административная единица, похожая на район.",
+      "source": "ngsl",
+      "register": "neutral",
+      "slot_pattern": "county council",
+      "situation_tags": [
+        "ngsl"
+      ],
+      "contrasts": [
+        "county council"
+      ],
+      "source_layers": [
+        "ngsl"
+      ]
+    },
+    {
+      "headword": "unlike",
+      "pos": "preposition",
+      "cefr_level": "B1",
+      "freq_rank": 4667,
+      "ipa": "/ʌnˈlaɪk/",
+      "chunk_en": "unlike his brother",
+      "chunk_ru": "в отличие от его брата",
+      "cloze_sentence_en": "___ his brother, he enjoys cooking.",
+      "cloze_target": "Unlike",
+      "sentence_ru": "В отличие от своего брата, он любит готовить.",
+      "usage_tip_ru": "Предлог 'unlike' означает 'в отличие от'. Также может быть прилагательным: 'they are very unlike'.",
+      "source": "ngsl",
+      "register": "neutral",
+      "slot_pattern": "unlike his brother",
+      "situation_tags": [
+        "ngsl"
+      ],
+      "contrasts": [
+        "unlike his brother"
+      ],
+      "source_layers": [
+        "ngsl"
+      ]
+    },
+    {
+      "headword": "mobile",
+      "pos": "adjective",
+      "cefr_level": "B1",
+      "freq_rank": 4668,
+      "ipa": "/ˈmoʊbaɪl/",
+      "chunk_en": "mobile phone",
+      "chunk_ru": "мобильный телефон",
+      "cloze_sentence_en": "I left my ___ phone at home.",
+      "cloze_target": "mobile",
+      "sentence_ru": "Я оставил свой мобильный телефон дома.",
+      "usage_tip_ru": "В британском английском часто говорят 'mobile', в американском — 'cell phone'.",
+      "source": "ngsl",
+      "register": "neutral",
+      "slot_pattern": "mobile phone",
+      "situation_tags": [
+        "ngsl"
+      ],
+      "contrasts": [
+        "mobile phone"
+      ],
+      "source_layers": [
+        "ngsl"
+      ]
+    },
+    {
+      "headword": "assistant",
+      "pos": "noun",
+      "cefr_level": "B1",
+      "freq_rank": 2430,
+      "ipa": "/əˈsɪstənt/",
+      "chunk_en": "personal assistant",
+      "chunk_ru": "личный помощник",
+      "cloze_sentence_en": "She works as a personal ___ for a CEO.",
+      "cloze_target": "assistant",
+      "sentence_ru": "Она работает личным помощником у генерального директора.",
+      "usage_tip_ru": "Существительное 'assistant' — помощник. Также может быть прилагательным: 'assistant manager'.",
+      "source": "ngsl",
+      "register": "neutral",
+      "slot_pattern": "personal assistant",
+      "situation_tags": [
+        "ngsl"
+      ],
+      "contrasts": [
+        "personal assistant"
+      ],
+      "source_layers": [
+        "ngsl"
+      ]
+    },
+    {
+      "headword": "implement",
+      "pos": "verb",
+      "cefr_level": "B1",
+      "freq_rank": 4669,
+      "ipa": "/ˈɪmplɪment/",
+      "chunk_en": "implement a plan",
+      "chunk_ru": "внедрить план",
+      "cloze_sentence_en": "The company will ___ the new policy next month.",
+      "cloze_target": "implement",
+      "sentence_ru": "Компания внедрит новую политику в следующем месяце.",
+      "usage_tip_ru": "Глагол 'implement' означает 'осуществлять, внедрять'. Ударение на первый слог.",
+      "source": "ngsl",
+      "register": "neutral",
+      "slot_pattern": "implement a plan",
+      "situation_tags": [
+        "ngsl"
+      ],
+      "contrasts": [
+        "implement a plan"
+      ],
+      "source_layers": [
+        "ngsl"
+      ]
+    },
+    {
+      "headword": "chart",
+      "pos": "noun",
+      "cefr_level": "B1",
+      "freq_rank": 4364,
+      "ipa": "/tʃɑːrt/",
+      "chunk_en": "pie chart",
+      "chunk_ru": "круговая диаграмма",
+      "cloze_sentence_en": "The ___ shows the sales growth over time.",
+      "cloze_target": "chart",
+      "sentence_ru": "Диаграмма показывает рост продаж со временем.",
+      "usage_tip_ru": "Существительное 'chart' — диаграмма или график. Также глагол: 'chart a course'.",
+      "source": "ngsl",
+      "register": "neutral",
+      "slot_pattern": "pie chart",
+      "situation_tags": [
+        "ngsl"
+      ],
+      "contrasts": [
+        "pie chart"
+      ],
+      "source_layers": [
+        "ngsl"
+      ]
+    },
+    {
+      "headword": "attach",
+      "pos": "verb",
+      "cefr_level": "B1",
+      "freq_rank": 4670,
+      "ipa": "/əˈtætʃ/",
+      "chunk_en": "attach a file",
+      "chunk_ru": "прикрепить файл",
+      "cloze_sentence_en": "Please ___ the document to the email.",
+      "cloze_target": "attach",
+      "sentence_ru": "Пожалуйста, прикрепите документ к электронному письму.",
+      "usage_tip_ru": "Глагол 'attach' — прикреплять. Часто используется с предлогом 'to'.",
+      "source": "ngsl",
+      "register": "neutral",
+      "slot_pattern": "attach a file",
+      "situation_tags": [
+        "ngsl"
+      ],
+      "contrasts": [
+        "attach a file"
+      ],
+      "source_layers": [
+        "ngsl"
+      ]
+    },
+    {
+      "headword": "hell",
+      "pos": "noun",
+      "cefr_level": "B1",
+      "freq_rank": 343,
+      "ipa": "/hɛl/",
+      "chunk_en": "go to hell",
+      "chunk_ru": "провалиться в ад",
+      "cloze_sentence_en": "He told the rude man to go to ___.",
+      "cloze_target": "hell",
+      "sentence_ru": "Он сказал грубияну проваливать в ад.",
+      "usage_tip_ru": "Используется как ругательство или для усиления (например, 'what the hell').",
+      "source": "ngsl",
+      "register": "neutral",
+      "slot_pattern": "go to hell",
+      "situation_tags": [
+        "ngsl"
+      ],
+      "contrasts": [
+        "go to hell"
+      ],
+      "source_layers": [
+        "ngsl"
+      ]
+    },
+    {
+      "headword": "everywhere",
+      "pos": "adverb",
+      "cefr_level": "B1",
+      "freq_rank": 1722,
+      "ipa": "/ˈɛvriwɛr/",
+      "chunk_en": "everywhere in the world",
+      "chunk_ru": "везде в мире",
+      "cloze_sentence_en": "You can find fast food restaurants ___ in the world.",
+      "cloze_target": "everywhere",
+      "sentence_ru": "Ты можешь найти рестораны быстрого питания везде в мире.",
+      "usage_tip_ru": "Означает 'во всех местах', не путать с 'anywhere' (где-нибудь).",
+      "source": "ngsl",
+      "register": "neutral",
+      "slot_pattern": "everywhere in the world",
+      "situation_tags": [
+        "ngsl"
+      ],
+      "contrasts": [
+        "everywhere in the world"
+      ],
+      "source_layers": [
+        "ngsl"
+      ]
+    },
+    {
+      "headword": "advise",
+      "pos": "verb",
+      "cefr_level": "B1",
+      "freq_rank": 4180,
+      "ipa": "/ədˈvaɪz/",
+      "chunk_en": "advise someone to do",
+      "chunk_ru": "советовать кому-то сделать",
+      "cloze_sentence_en": "I ___ you to see a doctor about that cough.",
+      "cloze_target": "advise",
+      "sentence_ru": "Я советую тебе сходить к врачу из-за этого кашля.",
+      "usage_tip_ru": "Глагол 'advise' требует дополнение + инфинитив: advise someone to do.",
+      "source": "ngsl",
+      "register": "neutral",
+      "slot_pattern": "advise someone to do",
+      "situation_tags": [
+        "ngsl"
+      ],
+      "contrasts": [
+        "advise someone to do"
+      ],
+      "source_layers": [
+        "ngsl"
+      ]
+    },
+    {
+      "headword": "household",
+      "pos": "noun",
+      "cefr_level": "B1",
+      "freq_rank": 4671,
+      "ipa": "/ˈhaʊshoʊld/",
+      "chunk_en": "household chores",
+      "chunk_ru": "домашние обязанности",
+      "cloze_sentence_en": "She spends her weekends doing ___ chores.",
+      "cloze_target": "household",
+      "sentence_ru": "Она проводит выходные, выполняя домашние обязанности.",
+      "usage_tip_ru": "Обычно используется как определение: household items, household income.",
+      "source": "ngsl",
+      "register": "neutral",
+      "slot_pattern": "household chores",
+      "situation_tags": [
+        "ngsl"
+      ],
+      "contrasts": [
+        "household chores"
+      ],
+      "source_layers": [
+        "ngsl"
+      ]
+    },
+    {
+      "headword": "reward",
+      "pos": "noun",
+      "cefr_level": "B1",
+      "freq_rank": 3286,
+      "ipa": "/rɪˈwɔːrd/",
+      "chunk_en": "a reward for",
+      "chunk_ru": "награда за",
+      "cloze_sentence_en": "The police offered a ___ for information about the theft.",
+      "cloze_target": "reward",
+      "sentence_ru": "Полиция предложила награду за информацию о краже.",
+      "usage_tip_ru": "Может быть существительным или глаголом. Как глагол: reward someone for something.",
+      "source": "ngsl",
+      "register": "neutral",
+      "slot_pattern": "a reward for",
+      "situation_tags": [
+        "ngsl"
+      ],
+      "contrasts": [
+        "a reward for"
+      ],
+      "source_layers": [
+        "ngsl"
+      ]
+    },
+    {
+      "headword": "east",
+      "pos": "noun",
+      "cefr_level": "B1",
+      "freq_rank": 2324,
+      "ipa": "/iːst/",
+      "chunk_en": "in the east",
+      "chunk_ru": "на востоке",
+      "cloze_sentence_en": "The sun rises in the ___ every morning.",
+      "cloze_target": "east",
+      "sentence_ru": "Солнце встает на востоке каждое утро.",
+      "usage_tip_ru": "Используется с 'the' как направление. Также прилагательное: east coast.",
+      "source": "ngsl",
+      "register": "neutral",
+      "slot_pattern": "in the east",
+      "situation_tags": [
+        "ngsl"
+      ],
+      "contrasts": [
+        "in the east"
+      ],
+      "source_layers": [
+        "ngsl"
+      ]
+    },
+    {
+      "headword": "hat",
+      "pos": "noun",
+      "cefr_level": "B1",
+      "freq_rank": 1421,
+      "ipa": "/hæt/",
+      "chunk_en": "wear a hat",
+      "chunk_ru": "носить шляпу",
+      "cloze_sentence_en": "You should wear a ___ to protect yourself from the sun.",
+      "cloze_target": "hat",
+      "sentence_ru": "Тебе следует носить шляпу, чтобы защититься от солнца.",
+      "usage_tip_ru": "Исчисляемое существительное. Идиома: 'keep something under your hat' - держать в секрете.",
+      "source": "ngsl",
+      "register": "neutral",
+      "slot_pattern": "wear a hat",
+      "situation_tags": [
+        "ngsl"
+      ],
+      "contrasts": [
+        "wear a hat"
+      ],
+      "source_layers": [
+        "ngsl"
+      ]
+    },
+    {
+      "headword": "academic",
+      "pos": "adjective",
+      "cefr_level": "B1",
+      "freq_rank": 4672,
+      "ipa": "/ˌækəˈdɛmɪk/",
+      "chunk_en": "academic year",
+      "chunk_ru": "учебный год",
+      "cloze_sentence_en": "The ___ year starts in September in many countries.",
+      "cloze_target": "academic",
+      "sentence_ru": "Учебный год начинается в сентябре во многих странах.",
+      "usage_tip_ru": "Прилагательное, относится к образованию и науке. Также существительное: 'academics' - учёные.",
+      "source": "ngsl",
+      "register": "neutral",
+      "slot_pattern": "academic year",
+      "situation_tags": [
+        "ngsl"
+      ],
+      "contrasts": [
+        "academic year"
+      ],
+      "source_layers": [
+        "ngsl"
+      ]
+    },
+    {
+      "headword": "voter",
+      "pos": "noun",
+      "cefr_level": "B1",
+      "freq_rank": 4673,
+      "ipa": "/ˈvoʊtər/",
+      "chunk_en": "registered voter",
+      "chunk_ru": "зарегистрированный избиратель",
+      "cloze_sentence_en": "Every registered ___ has the right to cast a ballot.",
+      "cloze_target": "voter",
+      "sentence_ru": "Каждый зарегистрированный избиратель имеет право голосовать.",
+      "usage_tip_ru": "Происходит от глагола 'vote'. Часто используется во множественном числе: voters.",
+      "source": "ngsl",
+      "register": "neutral",
+      "slot_pattern": "registered voter",
+      "situation_tags": [
+        "ngsl"
+      ],
+      "contrasts": [
+        "registered voter"
+      ],
+      "source_layers": [
+        "ngsl"
+      ]
+    },
+    {
+      "headword": "meanwhile",
+      "pos": "adverb",
+      "cefr_level": "B1",
+      "freq_rank": 3989,
+      "ipa": "/ˈmiːnwaɪl/",
+      "chunk_en": "meanwhile, at home",
+      "chunk_ru": "тем временем дома",
+      "cloze_sentence_en": "She cooked dinner; ___ he set the table.",
+      "cloze_target": "meanwhile",
+      "sentence_ru": "Она готовила ужин; тем временем он накрывал на стол.",
+      "usage_tip_ru": "Используется для связи двух одновременных действий, часто в начале предложения.",
+      "source": "ngsl",
+      "register": "neutral",
+      "slot_pattern": "meanwhile, at home",
+      "situation_tags": [
+        "ngsl"
+      ],
+      "contrasts": [
+        "meanwhile, at home"
+      ],
+      "source_layers": [
+        "ngsl"
+      ]
+    },
+    {
+      "headword": "furthermore",
+      "pos": "adverb",
+      "cefr_level": "B1",
+      "freq_rank": 4674,
+      "ipa": "/ˌfɜːðəˈmɔːr/",
+      "chunk_en": "furthermore, it is important",
+      "chunk_ru": "кроме того, это важно",
+      "cloze_sentence_en": "The plan is cheap; ___, it is easy to implement.",
+      "cloze_target": "furthermore",
+      "sentence_ru": "План дешёвый; кроме того, его легко реализовать.",
+      "usage_tip_ru": "Формальное слово для добавления аргумента, обычно в письменной речи.",
+      "source": "ngsl",
+      "register": "neutral",
+      "slot_pattern": "furthermore, it is important",
+      "situation_tags": [
+        "ngsl"
+      ],
+      "contrasts": [
+        "furthermore, it is important"
+      ],
+      "source_layers": [
+        "ngsl"
+      ]
+    },
+    {
+      "headword": "accuse",
+      "pos": "verb",
+      "cefr_level": "B1",
+      "freq_rank": 4675,
+      "ipa": "/əˈkjuːz/",
+      "chunk_en": "accuse someone of theft",
+      "chunk_ru": "обвинять кого-то в краже",
+      "cloze_sentence_en": "They ___ him of lying to the police.",
+      "cloze_target": "accused",
+      "sentence_ru": "Они обвинили его во лжи полиции.",
+      "usage_tip_ru": "Глагол требует предлога 'of' + герундий или существительное.",
+      "source": "ngsl",
+      "register": "neutral",
+      "slot_pattern": "accuse someone of theft",
+      "situation_tags": [
+        "ngsl"
+      ],
+      "contrasts": [
+        "accuse someone of theft"
+      ],
+      "source_layers": [
+        "ngsl"
+      ]
+    },
+    {
+      "headword": "scientific",
+      "pos": "adjective",
+      "cefr_level": "B1",
+      "freq_rank": 4225,
+      "ipa": "/ˌsaɪənˈtɪfɪk/",
+      "chunk_en": "scientific research",
+      "chunk_ru": "научное исследование",
+      "cloze_sentence_en": "The team published a ___ paper on climate change.",
+      "cloze_target": "scientific",
+      "sentence_ru": "Команда опубликовала научную статью об изменении климата.",
+      "usage_tip_ru": "Прилагательное, обычно стоит перед существительным, как 'scientific method'.",
+      "source": "ngsl",
+      "register": "neutral",
+      "slot_pattern": "scientific research",
+      "situation_tags": [
+        "ngsl"
+      ],
+      "contrasts": [
+        "scientific research"
+      ],
+      "source_layers": [
+        "ngsl"
+      ]
+    },
+    {
+      "headword": "wage",
+      "pos": "noun",
+      "cefr_level": "B1",
+      "freq_rank": 4676,
+      "ipa": "/weɪdʒ/",
+      "chunk_en": "minimum wage",
+      "chunk_ru": "минимальная заработная плата",
+      "cloze_sentence_en": "The workers demanded a higher ___ for their hard labor.",
+      "cloze_target": "wage",
+      "sentence_ru": "Рабочие требовали более высокой зарплаты за свой тяжёлый труд.",
+      "usage_tip_ru": "Часто используется в единственном числе, но может быть и 'wages' (зарплата рабочего).",
+      "source": "ngsl",
+      "register": "neutral",
+      "slot_pattern": "minimum wage",
+      "situation_tags": [
+        "ngsl"
+      ],
+      "contrasts": [
+        "minimum wage"
+      ],
+      "source_layers": [
+        "ngsl"
+      ]
+    },
+    {
+      "headword": "absence",
+      "pos": "noun",
+      "cefr_level": "B1",
+      "freq_rank": 4677,
+      "ipa": "/ˈæbsəns/",
+      "chunk_en": "in the absence of",
+      "chunk_ru": "в отсутствие",
+      "cloze_sentence_en": "Her ___ from work was noticed by everyone.",
+      "cloze_target": "absence",
+      "sentence_ru": "Её отсутствие на работе заметили все.",
+      "usage_tip_ru": "Существительное, часто с 'from' (absence from school).",
+      "source": "ngsl",
+      "register": "neutral",
+      "slot_pattern": "in the absence of",
+      "situation_tags": [
+        "ngsl"
+      ],
+      "contrasts": [
+        "in the absence of"
+      ],
+      "source_layers": [
+        "ngsl"
+      ]
+    },
+    {
+      "headword": "construct",
+      "pos": "verb",
+      "cefr_level": "B1",
+      "freq_rank": 4678,
+      "ipa": "/kənˈstrʌkt/",
+      "chunk_en": "construct a building",
+      "chunk_ru": "строить здание",
+      "cloze_sentence_en": "Engineers plan to ___ a new bridge over the river.",
+      "cloze_target": "construct",
+      "sentence_ru": "Инженеры планируют построить новый мост через реку.",
+      "usage_tip_ru": "Более формальный синоним 'build', часто в техническом контексте.",
+      "source": "ngsl",
+      "register": "neutral",
+      "slot_pattern": "construct a building",
+      "situation_tags": [
+        "ngsl"
+      ],
+      "contrasts": [
+        "construct a building"
+      ],
+      "source_layers": [
+        "ngsl"
+      ]
+    },
+    {
+      "headword": "remark",
+      "pos": "noun",
+      "cefr_level": "B1",
+      "freq_rank": 4679,
+      "ipa": "/rɪˈmɑːrk/",
+      "chunk_en": "make a remark",
+      "chunk_ru": "сделать замечание",
+      "cloze_sentence_en": "His rude ___ offended many people at the meeting.",
+      "cloze_target": "remark",
+      "sentence_ru": "Его грубое замечание оскорбило многих на собрании.",
+      "usage_tip_ru": "Может быть и глаголом ('remark on'), но здесь существительное.",
+      "source": "ngsl",
+      "register": "neutral",
+      "slot_pattern": "make a remark",
+      "situation_tags": [
+        "ngsl"
+      ],
+      "contrasts": [
+        "make a remark"
+      ],
+      "source_layers": [
+        "ngsl"
+      ]
+    },
+    {
+      "headword": "medicine",
+      "pos": "noun",
+      "cefr_level": "B1",
+      "freq_rank": 2269,
+      "ipa": "/ˈmedɪsɪn/",
+      "chunk_en": "take medicine",
+      "chunk_ru": "принимать лекарство",
+      "cloze_sentence_en": "You should take this ___ twice a day after meals.",
+      "cloze_target": "medicine",
+      "sentence_ru": "Вам следует принимать это лекарство два раза в день после еды.",
+      "usage_tip_ru": "Неисчисляемое в значении 'лекарство', но 'medicines' - разные виды.",
+      "source": "ngsl",
+      "register": "neutral",
+      "slot_pattern": "take medicine",
+      "situation_tags": [
+        "ngsl"
+      ],
+      "contrasts": [
+        "take medicine"
+      ],
+      "source_layers": [
+        "ngsl"
+      ]
+    },
+    {
+      "headword": "professor",
+      "pos": "noun",
+      "cefr_level": "B1",
+      "freq_rank": 1660,
+      "ipa": "/prəˈfesər/",
+      "chunk_en": "university professor",
+      "chunk_ru": "университетский профессор",
+      "cloze_sentence_en": "The ___ gave a fascinating lecture on ancient history.",
+      "cloze_target": "professor",
+      "sentence_ru": "Профессор прочитал увлекательную лекцию по древней истории.",
+      "usage_tip_ru": "Звание в университете, обычно с заглавной буквы перед именем (Professor Smith).",
+      "source": "ngsl",
+      "register": "neutral",
+      "slot_pattern": "university professor",
+      "situation_tags": [
+        "ngsl"
+      ],
+      "contrasts": [
+        "university professor"
+      ],
+      "source_layers": [
+        "ngsl"
+      ]
+    },
+    {
+      "headword": "rare",
+      "pos": "adjective",
+      "cefr_level": "B1",
+      "freq_rank": 3008,
+      "ipa": "/reər/",
+      "chunk_en": "a rare opportunity",
+      "chunk_ru": "редкая возможность",
+      "cloze_sentence_en": "This is a ___ opportunity to see the comet.",
+      "cloze_target": "rare",
+      "sentence_ru": "Это редкая возможность увидеть комету.",
+      "usage_tip_ru": "Используется для описания чего-то необычного или нечастого.",
+      "source": "ngsl",
+      "register": "neutral",
+      "slot_pattern": "a rare opportunity",
+      "situation_tags": [
+        "ngsl"
+      ],
+      "contrasts": [
+        "a rare opportunity"
+      ],
+      "source_layers": [
+        "ngsl"
+      ]
+    },
+    {
+      "headword": "intention",
+      "pos": "noun",
+      "cefr_level": "B1",
+      "freq_rank": 4204,
+      "ipa": "/ɪnˈtenʃən/",
+      "chunk_en": "good intentions",
+      "chunk_ru": "благие намерения",
+      "cloze_sentence_en": "She had good ___ but the plan failed.",
+      "cloze_target": "intentions",
+      "sentence_ru": "У неё были благие намерения, но план провалился.",
+      "usage_tip_ru": "Часто используется во множественном числе: intentions.",
+      "source": "ngsl",
+      "register": "neutral",
+      "slot_pattern": "good intentions",
+      "situation_tags": [
+        "ngsl"
+      ],
+      "contrasts": [
+        "good intentions"
+      ],
+      "source_layers": [
+        "ngsl"
+      ]
+    },
+    {
+      "headword": "dozen",
+      "pos": "noun",
+      "cefr_level": "B1",
+      "freq_rank": 2710,
+      "ipa": "/ˈdʌzən/",
+      "chunk_en": "a dozen eggs",
+      "chunk_ru": "дюжина яиц",
+      "cloze_sentence_en": "I bought a ___ eggs at the market.",
+      "cloze_target": "dozen",
+      "sentence_ru": "Я купил дюжину яиц на рынке.",
+      "usage_tip_ru": "После 'dozen' существительное стоит без 'of' (a dozen eggs), но 'dozens of' означает 'много'.",
+      "source": "ngsl",
+      "register": "neutral",
+      "slot_pattern": "a dozen eggs",
+      "situation_tags": [
+        "ngsl"
+      ],
+      "contrasts": [
+        "a dozen eggs"
+      ],
+      "source_layers": [
+        "ngsl"
+      ]
+    },
+    {
+      "headword": "settlement",
+      "pos": "noun",
+      "cefr_level": "B1",
+      "freq_rank": 4680,
+      "ipa": "/ˈsetəlmənt/",
+      "chunk_en": "peaceful settlement",
+      "chunk_ru": "мирное урегулирование",
+      "cloze_sentence_en": "The two sides reached a peaceful ___ after long talks.",
+      "cloze_target": "settlement",
+      "sentence_ru": "Две стороны достигли мирного урегулирования после долгих переговоров.",
+      "usage_tip_ru": "Может означать 'поселение' или 'урегулирование' в зависимости от контекста.",
+      "source": "ngsl",
+      "register": "neutral",
+      "slot_pattern": "peaceful settlement",
+      "situation_tags": [
+        "ngsl"
+      ],
+      "contrasts": [
+        "peaceful settlement"
+      ],
+      "source_layers": [
+        "ngsl"
+      ]
+    },
+    {
+      "headword": "gap",
+      "pos": "noun",
+      "cefr_level": "B1",
+      "freq_rank": 4681,
+      "ipa": "/ɡæp/",
+      "chunk_en": "generation gap",
+      "chunk_ru": "разрыв поколений",
+      "cloze_sentence_en": "There is a big ___ between rich and poor.",
+      "cloze_target": "gap",
+      "sentence_ru": "Существует большой разрыв между богатыми и бедными.",
+      "usage_tip_ru": "Используется для обозначения промежутка или различия.",
+      "source": "ngsl",
+      "register": "neutral",
+      "slot_pattern": "generation gap",
+      "situation_tags": [
+        "ngsl"
+      ],
+      "contrasts": [
+        "generation gap"
+      ],
+      "source_layers": [
+        "ngsl"
+      ]
+    },
+    {
+      "headword": "widely",
+      "pos": "adverb",
+      "cefr_level": "B1",
+      "freq_rank": 4682,
+      "ipa": "/ˈwaɪdli/",
+      "chunk_en": "widely known",
+      "chunk_ru": "широко известный",
+      "cloze_sentence_en": "This fact is ___ known among scientists.",
+      "cloze_target": "widely",
+      "sentence_ru": "Этот факт широко известен среди учёных.",
+      "usage_tip_ru": "Ставится перед прилагательным или глаголом.",
+      "source": "ngsl",
+      "register": "neutral",
+      "slot_pattern": "widely known",
+      "situation_tags": [
+        "ngsl"
+      ],
+      "contrasts": [
+        "widely known"
+      ],
+      "source_layers": [
+        "ngsl"
+      ]
+    },
+    {
+      "headword": "minimum",
+      "pos": "noun",
+      "cefr_level": "B1",
+      "freq_rank": 4683,
+      "ipa": "/ˈmɪnɪməm/",
+      "chunk_en": "minimum wage",
+      "chunk_ru": "минимальная зарплата",
+      "cloze_sentence_en": "The government raised the ___ wage last year.",
+      "cloze_target": "minimum",
+      "sentence_ru": "Правительство повысило минимальную зарплату в прошлом году.",
+      "usage_tip_ru": "Может быть существительным или прилагательным.",
+      "source": "ngsl",
+      "register": "neutral",
+      "slot_pattern": "minimum wage",
+      "situation_tags": [
+        "ngsl"
+      ],
+      "contrasts": [
+        "minimum wage"
+      ],
+      "source_layers": [
+        "ngsl"
+      ]
+    },
+    {
+      "headword": "northern",
+      "pos": "adjective",
+      "cefr_level": "B1",
+      "freq_rank": 4684,
+      "ipa": "/ˈnɔːðən/",
+      "chunk_en": "northern part",
+      "chunk_ru": "северная часть",
+      "cloze_sentence_en": "The ___ part of the country is colder.",
+      "cloze_target": "northern",
+      "sentence_ru": "Северная часть страны холоднее.",
+      "usage_tip_ru": "Пишется с заглавной буквы в названиях регионов (Northern Ireland).",
+      "source": "ngsl",
+      "register": "neutral",
+      "slot_pattern": "northern part",
+      "situation_tags": [
+        "ngsl"
+      ],
+      "contrasts": [
+        "northern part"
+      ],
+      "source_layers": [
+        "ngsl"
+      ]
+    },
+    {
+      "headword": "estate",
+      "pos": "noun",
+      "cefr_level": "B1",
+      "freq_rank": 3033,
+      "ipa": "/ɪˈsteɪt/",
+      "chunk_en": "real estate",
+      "chunk_ru": "недвижимость",
+      "cloze_sentence_en": "He works in real ___ and sells houses.",
+      "cloze_target": "estate",
+      "sentence_ru": "Он работает в недвижимости и продаёт дома.",
+      "usage_tip_ru": "Часто используется в сочетании 'real estate'.",
+      "source": "ngsl",
+      "register": "neutral",
+      "slot_pattern": "real estate",
+      "situation_tags": [
+        "ngsl"
+      ],
+      "contrasts": [
+        "real estate"
+      ],
+      "source_layers": [
+        "ngsl"
+      ]
+    },
+    {
+      "headword": "equally",
+      "pos": "adverb",
+      "cefr_level": "B1",
+      "freq_rank": 4685,
+      "ipa": "/ˈiːkwəli/",
+      "chunk_en": "equally important",
+      "chunk_ru": "одинаково важно",
+      "cloze_sentence_en": "Both factors are ___ important for success.",
+      "cloze_target": "equally",
+      "sentence_ru": "Оба фактора одинаково важны для успеха.",
+      "usage_tip_ru": "Обычно ставится перед прилагательным или наречием.",
+      "source": "ngsl",
+      "register": "neutral",
+      "slot_pattern": "equally important",
+      "situation_tags": [
+        "ngsl"
+      ],
+      "contrasts": [
+        "equally important"
+      ],
+      "source_layers": [
+        "ngsl"
+      ]
+    },
+    {
+      "headword": "expose",
+      "pos": "verb",
+      "cefr_level": "B1",
+      "freq_rank": 4686,
+      "ipa": "/ɪkˈspoʊz/",
+      "chunk_en": "expose the truth",
+      "chunk_ru": "раскрыть правду",
+      "cloze_sentence_en": "The journalist wanted to ___ the truth.",
+      "cloze_target": "expose",
+      "sentence_ru": "Журналист хотел раскрыть правду.",
+      "usage_tip_ru": "Глагол expose означает 'подвергать воздействию' или 'разоблачать'. Часто используется с 'to' (expose to light).",
+      "source": "ngsl",
+      "register": "neutral",
+      "slot_pattern": "expose the truth",
+      "situation_tags": [
+        "ngsl"
+      ],
+      "contrasts": [
+        "expose the truth"
+      ],
+      "source_layers": [
+        "ngsl"
+      ]
+    },
+    {
+      "headword": "alive",
+      "pos": "adjective",
+      "cefr_level": "B1",
+      "freq_rank": 776,
+      "ipa": "/əˈlaɪv/",
+      "chunk_en": "stay alive",
+      "chunk_ru": "оставаться в живых",
+      "cloze_sentence_en": "The survivors managed to stay ___ in the cold.",
+      "cloze_target": "alive",
+      "sentence_ru": "Выжившим удалось остаться в живых на холоде.",
+      "usage_tip_ru": "Alive используется только после глагола (предикативно), не перед существительным. Скажите 'the man is alive', но не 'an alive man'.",
+      "source": "ngsl",
+      "register": "neutral",
+      "slot_pattern": "stay alive",
+      "situation_tags": [
+        "ngsl"
+      ],
+      "contrasts": [
+        "stay alive"
+      ],
+      "source_layers": [
+        "ngsl"
+      ]
+    },
+    {
+      "headword": "shut",
+      "pos": "verb",
+      "cefr_level": "B1",
+      "freq_rank": 789,
+      "ipa": "/ʃʌt/",
+      "chunk_en": "shut the door",
+      "chunk_ru": "закрыть дверь",
+      "cloze_sentence_en": "Please ___ the door quietly.",
+      "cloze_target": "shut",
+      "sentence_ru": "Пожалуйста, закрой дверь тихо.",
+      "usage_tip_ru": "Shut - неправильный глагол: shut - shut - shut. Часто взаимозаменяем с close, но shut более разговорный.",
+      "source": "ngsl",
+      "register": "neutral",
+      "slot_pattern": "shut the door",
+      "situation_tags": [
+        "ngsl"
+      ],
+      "contrasts": [
+        "shut the door"
+      ],
+      "source_layers": [
+        "ngsl"
+      ]
+    },
+    {
+      "headword": "victory",
+      "pos": "noun",
+      "cefr_level": "B1",
+      "freq_rank": 3356,
+      "ipa": "/ˈvɪktəri/",
+      "chunk_en": "win a victory",
+      "chunk_ru": "одержать победу",
+      "cloze_sentence_en": "The team celebrated their ___ over the rivals.",
+      "cloze_target": "victory",
+      "sentence_ru": "Команда отпраздновала свою победу над соперниками.",
+      "usage_tip_ru": "Victory - исчисляемое существительное, часто с 'over' (победа над). Синоним - win, но victory более формально.",
+      "source": "ngsl",
+      "register": "neutral",
+      "slot_pattern": "win a victory",
+      "situation_tags": [
+        "ngsl"
+      ],
+      "contrasts": [
+        "win a victory"
+      ],
+      "source_layers": [
+        "ngsl"
+      ]
+    },
+    {
+      "headword": "resolve",
+      "pos": "verb",
+      "cefr_level": "B1",
+      "freq_rank": 4687,
+      "ipa": "/rɪˈzɑːlv/",
+      "chunk_en": "resolve a conflict",
+      "chunk_ru": "разрешить конфликт",
+      "cloze_sentence_en": "They met to ___ the conflict peacefully.",
+      "cloze_target": "resolve",
+      "sentence_ru": "Они встретились, чтобы мирно разрешить конфликт.",
+      "usage_tip_ru": "Resolve означает 'решить проблему' или 'принять решение'. Как существительное - 'решимость' (determination).",
+      "source": "ngsl",
+      "register": "neutral",
+      "slot_pattern": "resolve a conflict",
+      "situation_tags": [
+        "ngsl"
+      ],
+      "contrasts": [
+        "resolve a conflict"
+      ],
+      "source_layers": [
+        "ngsl"
+      ]
+    },
+    {
+      "headword": "critic",
+      "pos": "noun",
+      "cefr_level": "B1",
+      "freq_rank": 4688,
+      "ipa": "/ˈkrɪtɪk/",
+      "chunk_en": "film critic",
+      "chunk_ru": "кинокритик",
+      "cloze_sentence_en": "The film ___ gave the movie a bad review.",
+      "cloze_target": "critic",
+      "sentence_ru": "Кинокритик дал фильму плохую рецензию.",
+      "usage_tip_ru": "Critic - человек, который высказывает мнение (о фильмах, книгах). Не путайте с 'critical' (критический).",
+      "source": "ngsl",
+      "register": "neutral",
+      "slot_pattern": "film critic",
+      "situation_tags": [
+        "ngsl"
+      ],
+      "contrasts": [
+        "film critic"
+      ],
+      "source_layers": [
+        "ngsl"
+      ]
+    },
+    {
+      "headword": "variable",
+      "pos": "noun",
+      "cefr_level": "B1",
+      "freq_rank": 4689,
+      "ipa": "/ˈveriəbl/",
+      "chunk_en": "control variable",
+      "chunk_ru": "контролируемая переменная",
+      "cloze_sentence_en": "In the experiment, temperature was a key ___.",
+      "cloze_target": "variable",
+      "sentence_ru": "В эксперименте температура была ключевой переменной.",
+      "usage_tip_ru": "Variable - 'переменная' в науке/математике. Как прилагательное - 'изменчивый' (variable weather).",
+      "source": "ngsl",
+      "register": "neutral",
+      "slot_pattern": "control variable",
+      "situation_tags": [
+        "ngsl"
+      ],
+      "contrasts": [
+        "control variable"
+      ],
+      "source_layers": [
+        "ngsl"
+      ]
+    },
+    {
+      "headword": "enormous",
+      "pos": "adjective",
+      "cefr_level": "B1",
+      "freq_rank": 4293,
+      "ipa": "/ɪˈnɔːrməs/",
+      "chunk_en": "enormous amount",
+      "chunk_ru": "огромное количество",
+      "cloze_sentence_en": "They spent an ___ amount of money on the project.",
+      "cloze_target": "enormous",
+      "sentence_ru": "Они потратили огромное количество денег на проект.",
+      "usage_tip_ru": "Enormous - очень большой, синоним huge, massive. Часто с 'amount' или 'size'.",
+      "source": "ngsl",
+      "register": "neutral",
+      "slot_pattern": "enormous amount",
+      "situation_tags": [
+        "ngsl"
+      ],
+      "contrasts": [
+        "enormous amount"
+      ],
+      "source_layers": [
+        "ngsl"
+      ]
+    },
+    {
+      "headword": "sweet",
+      "pos": "adjective",
+      "cefr_level": "B1",
+      "freq_rank": 897,
+      "ipa": "/swiːt/",
+      "chunk_en": "sweet taste",
+      "chunk_ru": "сладкий вкус",
+      "cloze_sentence_en": "This cake has a very ___ taste.",
+      "cloze_target": "sweet",
+      "sentence_ru": "У этого торта очень сладкий вкус.",
+      "usage_tip_ru": "Sweet - 'сладкий' (вкус) или 'милый' (о человеке). Как существительное - 'конфета' (a sweet).",
+      "source": "ngsl",
+      "register": "neutral",
+      "slot_pattern": "sweet taste",
+      "situation_tags": [
+        "ngsl"
+      ],
+      "contrasts": [
+        "sweet taste"
+      ],
+      "source_layers": [
+        "ngsl"
+      ]
+    },
+    {
+      "headword": "permanent",
+      "pos": "adjective",
+      "cefr_level": "B1",
+      "freq_rank": 4151,
+      "ipa": "/ˈpɜːrmənənt/",
+      "chunk_en": "permanent job",
+      "chunk_ru": "постоянная работа",
+      "cloze_sentence_en": "She finally found a ___ job after months of searching.",
+      "cloze_target": "permanent",
+      "sentence_ru": "Она наконец нашла постоянную работу после месяцев поисков.",
+      "usage_tip_ru": "Permanent - 'постоянный, долговременный'. Антоним - temporary. Часто с 'job', 'address', 'solution'.",
+      "source": "ngsl",
+      "register": "neutral",
+      "slot_pattern": "permanent job",
+      "situation_tags": [
+        "ngsl"
+      ],
+      "contrasts": [
+        "permanent job"
+      ],
+      "source_layers": [
+        "ngsl"
+      ]
+    },
+    {
+      "headword": "emotion",
+      "pos": "noun",
+      "cefr_level": "B1",
+      "freq_rank": 4690,
+      "ipa": "/ɪˈmoʊʃən/",
+      "chunk_en": "strong emotion",
+      "chunk_ru": "сильная эмоция",
+      "cloze_sentence_en": "She tried to hide her ___ during the speech.",
+      "cloze_target": "emotion",
+      "sentence_ru": "Она пыталась скрыть свою эмоцию во время речи.",
+      "usage_tip_ru": "Используйте с прилагательными: strong, deep, mixed emotions.",
+      "source": "ngsl",
+      "register": "neutral",
+      "slot_pattern": "strong emotion",
+      "situation_tags": [
+        "ngsl"
+      ],
+      "contrasts": [
+        "strong emotion"
+      ],
+      "source_layers": [
+        "ngsl"
+      ]
+    },
+    {
+      "headword": "pursue",
+      "pos": "verb",
+      "cefr_level": "B1",
+      "freq_rank": 4691,
+      "ipa": "/pərˈsuː/",
+      "chunk_en": "pursue a goal",
+      "chunk_ru": "преследовать цель",
+      "cloze_sentence_en": "He decided to ___ a career in medicine.",
+      "cloze_target": "pursue",
+      "sentence_ru": "Он решил заняться карьерой в медицине.",
+      "usage_tip_ru": "Означает 'стремиться к чему-то', часто с career, goal, dream.",
+      "source": "ngsl",
+      "register": "neutral",
+      "slot_pattern": "pursue a goal",
+      "situation_tags": [
+        "ngsl"
+      ],
+      "contrasts": [
+        "pursue a goal"
+      ],
+      "source_layers": [
+        "ngsl"
+      ]
+    },
+    {
+      "headword": "tall",
+      "pos": "adjective",
+      "cefr_level": "B1",
+      "freq_rank": 2414,
+      "ipa": "/tɔːl/",
+      "chunk_en": "a tall building",
+      "chunk_ru": "высокое здание",
+      "cloze_sentence_en": "The ___ tree blocked the view.",
+      "cloze_target": "tall",
+      "sentence_ru": "Высокое дерево закрывало вид.",
+      "usage_tip_ru": "Для людей и объектов; для гор используйте 'high'.",
+      "source": "ngsl",
+      "register": "neutral",
+      "slot_pattern": "a tall building",
+      "situation_tags": [
+        "ngsl"
+      ],
+      "contrasts": [
+        "a tall building"
+      ],
+      "source_layers": [
+        "ngsl"
+      ]
+    },
+    {
+      "headword": "urge",
+      "pos": "verb",
+      "cefr_level": "B1",
+      "freq_rank": 4692,
+      "ipa": "/ɜːrdʒ/",
+      "chunk_en": "urge someone to do",
+      "chunk_ru": "настоятельно советовать кому-то сделать",
+      "cloze_sentence_en": "The doctor ___ her to rest more.",
+      "cloze_target": "urged",
+      "sentence_ru": "Врач настоятельно советовал ей больше отдыхать.",
+      "usage_tip_ru": "Глагол с инфинитивом: urge + person + to do.",
+      "source": "ngsl",
+      "register": "neutral",
+      "slot_pattern": "urge someone to do",
+      "situation_tags": [
+        "ngsl"
+      ],
+      "contrasts": [
+        "urge someone to do"
+      ],
+      "source_layers": [
+        "ngsl"
+      ]
+    },
+    {
+      "headword": "enemy",
+      "pos": "noun",
+      "cefr_level": "B1",
+      "freq_rank": 1739,
+      "ipa": "/ˈenəmi/",
+      "chunk_en": "sworn enemy",
+      "chunk_ru": "заклятый враг",
+      "cloze_sentence_en": "They considered him their worst ___.",
+      "cloze_target": "enemy",
+      "sentence_ru": "Они считали его своим худшим врагом.",
+      "usage_tip_ru": "Множественное число: enemies. Часто с притяжательными местоимениями.",
+      "source": "ngsl",
+      "register": "neutral",
+      "slot_pattern": "sworn enemy",
+      "situation_tags": [
+        "ngsl"
+      ],
+      "contrasts": [
+        "sworn enemy"
+      ],
+      "source_layers": [
+        "ngsl"
+      ]
+    },
+    {
+      "headword": "appoint",
+      "pos": "verb",
+      "cefr_level": "B1",
+      "freq_rank": 4693,
+      "ipa": "/əˈpɔɪnt/",
+      "chunk_en": "appoint someone as",
+      "chunk_ru": "назначить кого-то на должность",
+      "cloze_sentence_en": "The board will ___ a new director next week.",
+      "cloze_target": "appoint",
+      "sentence_ru": "Совет директоров назначит нового директора на следующей неделе.",
+      "usage_tip_ru": "Часто в пассиве: be appointed as/to.",
+      "source": "ngsl",
+      "register": "neutral",
+      "slot_pattern": "appoint someone as",
+      "situation_tags": [
+        "ngsl"
+      ],
+      "contrasts": [
+        "appoint someone as"
+      ],
+      "source_layers": [
+        "ngsl"
+      ]
+    },
+    {
+      "headword": "milk",
+      "pos": "noun",
+      "cefr_level": "B1",
+      "freq_rank": 1959,
+      "ipa": "/mɪlk/",
+      "chunk_en": "a glass of milk",
+      "chunk_ru": "стакан молока",
+      "cloze_sentence_en": "She poured some ___ into her coffee.",
+      "cloze_target": "milk",
+      "sentence_ru": "Она налила немного молока в свой кофе.",
+      "usage_tip_ru": "Неисчисляемое существительное, не используйте 'a milk'.",
+      "source": "ngsl",
+      "register": "neutral",
+      "slot_pattern": "a glass of milk",
+      "situation_tags": [
+        "ngsl"
+      ],
+      "contrasts": [
+        "a glass of milk"
+      ],
+      "source_layers": [
+        "ngsl"
+      ]
+    },
+    {
+      "headword": "talent",
+      "pos": "noun",
+      "cefr_level": "B1",
+      "freq_rank": 2600,
+      "ipa": "/ˈtælənt/",
+      "chunk_en": "natural talent",
+      "chunk_ru": "природный талант",
+      "cloze_sentence_en": "She has a real ___ for painting.",
+      "cloze_target": "talent",
+      "sentence_ru": "У неё настоящий талант к живописи.",
+      "usage_tip_ru": "Исчисляемое: a talent for something.",
+      "source": "ngsl",
+      "register": "neutral",
+      "slot_pattern": "natural talent",
+      "situation_tags": [
+        "ngsl"
+      ],
+      "contrasts": [
+        "natural talent"
+      ],
+      "source_layers": [
+        "ngsl"
+      ]
+    },
+    {
+      "headword": "smell",
+      "pos": "verb",
+      "cefr_level": "B1",
+      "freq_rank": 1194,
+      "ipa": "/smel/",
+      "chunk_en": "smell something burning",
+      "chunk_ru": "чувствовать запах гари",
+      "cloze_sentence_en": "I can ___ the flowers from here.",
+      "cloze_target": "smell",
+      "sentence_ru": "Я чувствую запах цветов отсюда.",
+      "usage_tip_ru": "Как глагол ощущения, обычно не в continuous: 'I smell'.",
+      "source": "ngsl",
+      "register": "neutral",
+      "slot_pattern": "smell something burning",
+      "situation_tags": [
+        "ngsl"
+      ],
+      "contrasts": [
+        "smell something burning"
+      ],
+      "source_layers": [
+        "ngsl"
+      ]
+    },
+    {
+      "headword": "prior",
+      "pos": "adjective",
+      "cefr_level": "B1",
+      "freq_rank": 4694,
+      "ipa": "/ˈpraɪər/",
+      "chunk_en": "prior to the meeting",
+      "chunk_ru": "до встречи",
+      "cloze_sentence_en": "Please read the report ___ to the discussion.",
+      "cloze_target": "prior",
+      "sentence_ru": "Пожалуйста, прочитайте отчёт до обсуждения.",
+      "usage_tip_ru": "Формально: 'prior to' = 'before'. Не путать с 'previous'.",
+      "source": "ngsl",
+      "register": "neutral",
+      "slot_pattern": "prior to the meeting",
+      "situation_tags": [
+        "ngsl"
+      ],
+      "contrasts": [
+        "prior to the meeting"
+      ],
+      "source_layers": [
+        "ngsl"
+      ]
+    },
+    {
+      "headword": "priority",
+      "pos": "noun",
+      "cefr_level": "B1",
+      "freq_rank": 4333,
+      "ipa": "/praɪˈɒrəti/",
+      "chunk_en": "top priority",
+      "chunk_ru": "главный приоритет",
+      "cloze_sentence_en": "Safety is our top ___ in this project.",
+      "cloze_target": "priority",
+      "sentence_ru": "Безопасность — наш главный приоритет в этом проекте.",
+      "usage_tip_ru": "Используйте 'top priority' для самого важного дела.",
+      "source": "ngsl",
+      "register": "neutral",
+      "slot_pattern": "top priority",
+      "situation_tags": [
+        "ngsl"
+      ],
+      "contrasts": [
+        "top priority"
+      ],
+      "source_layers": [
+        "ngsl"
+      ]
+    },
+    {
+      "headword": "online",
+      "pos": "adjective",
+      "cefr_level": "B1",
+      "freq_rank": 4695,
+      "ipa": "/ˌɒnˈlaɪn/",
+      "chunk_en": "online course",
+      "chunk_ru": "онлайн-курс",
+      "cloze_sentence_en": "She is taking an ___ course in marketing.",
+      "cloze_target": "online",
+      "sentence_ru": "Она проходит онлайн-курс по маркетингу.",
+      "usage_tip_ru": "Часто используется как прилагательное перед существительным.",
+      "source": "ngsl",
+      "register": "neutral",
+      "slot_pattern": "online course",
+      "situation_tags": [
+        "ngsl"
+      ],
+      "contrasts": [
+        "online course"
+      ],
+      "source_layers": [
+        "ngsl"
+      ]
+    },
+    {
+      "headword": "phrase",
+      "pos": "noun",
+      "cefr_level": "B1",
+      "freq_rank": 4374,
+      "ipa": "/freɪz/",
+      "chunk_en": "common phrase",
+      "chunk_ru": "распространённая фраза",
+      "cloze_sentence_en": "This is a common ___ used in everyday speech.",
+      "cloze_target": "phrase",
+      "sentence_ru": "Это распространённая фраза, используемая в повседневной речи.",
+      "usage_tip_ru": "Обратите внимание: 'phrase' — это группа слов, не полное предложение.",
+      "source": "ngsl",
+      "register": "neutral",
+      "slot_pattern": "common phrase",
+      "situation_tags": [
+        "ngsl"
+      ],
+      "contrasts": [
+        "common phrase"
+      ],
+      "source_layers": [
+        "ngsl"
+      ]
+    },
+    {
+      "headword": "pilot",
+      "pos": "noun",
+      "cefr_level": "B1",
+      "freq_rank": 2787,
+      "ipa": "/ˈpaɪlət/",
+      "chunk_en": "airline pilot",
+      "chunk_ru": "пилот авиакомпании",
+      "cloze_sentence_en": "The ___ landed the plane safely.",
+      "cloze_target": "pilot",
+      "sentence_ru": "Пилот благополучно посадил самолёт.",
+      "usage_tip_ru": "Также может быть глаголом: 'to pilot a project' — вести проект.",
+      "source": "ngsl",
+      "register": "neutral",
+      "slot_pattern": "airline pilot",
+      "situation_tags": [
+        "ngsl"
+      ],
+      "contrasts": [
+        "airline pilot"
+      ],
+      "source_layers": [
+        "ngsl"
+      ]
+    },
+    {
+      "headword": "stable",
+      "pos": "adjective",
+      "cefr_level": "B1",
+      "freq_rank": 4074,
+      "ipa": "/ˈsteɪbəl/",
+      "chunk_en": "stable condition",
+      "chunk_ru": "стабильное состояние",
+      "cloze_sentence_en": "The patient is in a ___ condition after surgery.",
+      "cloze_target": "stable",
+      "sentence_ru": "Пациент в стабильном состоянии после операции.",
+      "usage_tip_ru": "Антоним — 'unstable' (нестабильный).",
+      "source": "ngsl",
+      "register": "neutral",
+      "slot_pattern": "stable condition",
+      "situation_tags": [
+        "ngsl"
+      ],
+      "contrasts": [
+        "stable condition"
+      ],
+      "source_layers": [
+        "ngsl"
+      ]
+    },
+    {
+      "headword": "merely",
+      "pos": "adverb",
+      "cefr_level": "B1",
+      "freq_rank": 3778,
+      "ipa": "/ˈmɪəli/",
+      "chunk_en": "merely a suggestion",
+      "chunk_ru": "всего лишь предложение",
+      "cloze_sentence_en": "This is ___ a suggestion, not a rule.",
+      "cloze_target": "merely",
+      "sentence_ru": "Это всего лишь предложение, а не правило.",
+      "usage_tip_ru": "Синоним 'only', но более формальный.",
+      "source": "ngsl",
+      "register": "neutral",
+      "slot_pattern": "merely a suggestion",
+      "situation_tags": [
+        "ngsl"
+      ],
+      "contrasts": [
+        "merely a suggestion"
+      ],
+      "source_layers": [
+        "ngsl"
+      ]
+    },
+    {
+      "headword": "resolution",
+      "pos": "noun",
+      "cefr_level": "B1",
+      "freq_rank": 4696,
+      "ipa": "/ˌrezəˈluːʃən/",
+      "chunk_en": "conflict resolution",
+      "chunk_ru": "разрешение конфликта",
+      "cloze_sentence_en": "They discussed the ___ of the dispute.",
+      "cloze_target": "resolution",
+      "sentence_ru": "Они обсудили разрешение спора.",
+      "usage_tip_ru": "Также означает 'разрешение экрана' (screen resolution).",
+      "source": "ngsl",
+      "register": "neutral",
+      "slot_pattern": "conflict resolution",
+      "situation_tags": [
+        "ngsl"
+      ],
+      "contrasts": [
+        "conflict resolution"
+      ],
+      "source_layers": [
+        "ngsl"
+      ]
+    },
+    {
+      "headword": "communicate",
+      "pos": "verb",
+      "cefr_level": "B1",
+      "freq_rank": 4431,
+      "ipa": "/kəˈmjuːnɪkeɪt/",
+      "chunk_en": "communicate effectively",
+      "chunk_ru": "эффективно общаться",
+      "cloze_sentence_en": "It's important to ___ effectively with your team.",
+      "cloze_target": "communicate",
+      "sentence_ru": "Важно эффективно общаться со своей командой.",
+      "usage_tip_ru": "Требует предлога 'with' перед объектом.",
+      "source": "ngsl",
+      "register": "neutral",
+      "slot_pattern": "communicate effectively",
+      "situation_tags": [
+        "ngsl"
+      ],
+      "contrasts": [
+        "communicate effectively"
+      ],
+      "source_layers": [
+        "ngsl"
+      ]
+    },
+    {
+      "headword": "injury",
+      "pos": "noun",
+      "cefr_level": "B1",
+      "freq_rank": 4281,
+      "ipa": "/ˈɪndʒəri/",
+      "chunk_en": "serious injury",
+      "chunk_ru": "серьёзная травма",
+      "cloze_sentence_en": "He suffered a serious ___ in the accident.",
+      "cloze_target": "injury",
+      "sentence_ru": "Он получил серьёзную травму в аварии.",
+      "usage_tip_ru": "Множественное число — 'injuries'.",
+      "source": "ngsl",
+      "register": "neutral",
+      "slot_pattern": "serious injury",
+      "situation_tags": [
+        "ngsl"
+      ],
+      "contrasts": [
+        "serious injury"
+      ],
+      "source_layers": [
+        "ngsl"
+      ]
+    },
+    {
+      "headword": "vast",
+      "pos": "adjective",
+      "cefr_level": "B1",
+      "freq_rank": 4697,
+      "ipa": "/vɑːst/",
+      "chunk_en": "vast majority",
+      "chunk_ru": "подавляющее большинство",
+      "cloze_sentence_en": "The ___ majority of students passed the exam.",
+      "cloze_target": "vast",
+      "sentence_ru": "Подавляющее большинство студентов сдали экзамен.",
+      "usage_tip_ru": "Означает 'огромный', часто с 'majority' или 'area'.",
+      "source": "ngsl",
+      "register": "neutral",
+      "slot_pattern": "vast majority",
+      "situation_tags": [
+        "ngsl"
+      ],
+      "contrasts": [
+        "vast majority"
+      ],
+      "source_layers": [
+        "ngsl"
+      ]
+    }
+  ]
+}

@@ -49,6 +49,8 @@ def _pick_active_unit(
 
 
 def _stage_state(stage_level: str, current_level: str) -> str:
+    if current_level == "A0":
+        return "next"
     current_idx = (
         STAGE_LEVELS.index(current_level) if current_level in STAGE_LEVELS else len(STAGE_LEVELS)
     )

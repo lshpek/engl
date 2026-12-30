@@ -1,0 +1,497 @@
+{
+  "type": "unit",
+  "order_idx": 55,
+  "cefr_level": "B2",
+  "slug": "collocation-b2-vol-055",
+  "title": "COLLOCATION B2 · Volume 55",
+  "grammar_topic": "COLLOCATION vocabulary · B2",
+  "grammar_micro_note": "Отработка высокочастотной лексики в коротких контекстах и повторение по FSRS.",
+  "story_text": "Practice these high-frequency English words in short, clear everyday sentences. Read each example aloud and notice how the target word works in context.",
+  "story_translation": "Отработайте эти частотные английские слова в коротких и понятных предложениях. Читайте примеры вслух и обращайте внимание на употребление целевого слова в контексте.",
+  "sparring_prompt_seed": {
+    "scenario_title": "Vocabulary in everyday speech",
+    "ai_role": "friendly English coach",
+    "user_goal_ru": "Составь короткие предложения с новыми словами и обсуди их.",
+    "opening_line_en": "Let's practice a few new words together.",
+    "opening_line_ru": "Давай потренируем несколько новых слов вместе.",
+    "forbidden_grammar": [],
+    "max_words_per_sentence": 12
+  },
+  "lexicon_items": [
+    {
+      "headword": "deep sadness",
+      "pos": "phrase",
+      "cefr_level": "B2",
+      "freq_rank": 5233,
+      "ipa": "/diːp ˈsædnəs/",
+      "chunk_en": "deep sadness",
+      "chunk_ru": "глубокая печаль",
+      "cloze_sentence_en": "She felt ___ after the loss.",
+      "cloze_target": "deep sadness",
+      "sentence_ru": "Она почувствовала глубокую печаль после утраты.",
+      "usage_tip_ru": "Используется для сильного эмоционального состояния, часто в формальном или литературном контексте.",
+      "source": "collocation",
+      "register": "neutral",
+      "slot_pattern": "deep sadness",
+      "situation_tags": [
+        "collocation"
+      ],
+      "contrasts": [
+        "deep sadness"
+      ],
+      "source_layers": [
+        "collocation"
+      ]
+    },
+    {
+      "headword": "deep regret",
+      "pos": "phrase",
+      "cefr_level": "B2",
+      "freq_rank": 2524,
+      "ipa": "/diːp rɪˈɡret/",
+      "chunk_en": "deep regret",
+      "chunk_ru": "глубокое сожаление",
+      "cloze_sentence_en": "He expressed ___ for his words.",
+      "cloze_target": "deep regret",
+      "sentence_ru": "Он выразил глубокое сожаление о своих словах.",
+      "usage_tip_ru": "Часто используется в официальных извинениях или публичных заявлениях.",
+      "source": "collocation",
+      "register": "neutral",
+      "slot_pattern": "deep regret",
+      "situation_tags": [
+        "collocation"
+      ],
+      "contrasts": [
+        "deep regret"
+      ],
+      "source_layers": [
+        "collocation"
+      ]
+    },
+    {
+      "headword": "deep love",
+      "pos": "phrase",
+      "cefr_level": "B2",
+      "freq_rank": 1357,
+      "ipa": "/diːp lʌv/",
+      "chunk_en": "deep love",
+      "chunk_ru": "глубокая любовь",
+      "cloze_sentence_en": "They have a ___ for their country.",
+      "cloze_target": "deep love",
+      "sentence_ru": "У них глубокая любовь к своей стране.",
+      "usage_tip_ru": "Подчеркивает сильную, искреннюю привязанность, часто к чему-то абстрактному.",
+      "source": "collocation",
+      "register": "neutral",
+      "slot_pattern": "deep love",
+      "situation_tags": [
+        "collocation"
+      ],
+      "contrasts": [
+        "deep love"
+      ],
+      "source_layers": [
+        "collocation"
+      ]
+    },
+    {
+      "headword": "deep respect",
+      "pos": "phrase",
+      "cefr_level": "B2",
+      "freq_rank": 1367,
+      "ipa": "/diːp rɪˈspekt/",
+      "chunk_en": "deep respect",
+      "chunk_ru": "глубокое уважение",
+      "cloze_sentence_en": "I have ___ for nurses.",
+      "cloze_target": "deep respect",
+      "sentence_ru": "Я испытываю глубокое уважение к медсёстрам.",
+      "usage_tip_ru": "Означает сильное восхищение, часто из-за чьих-то качеств или поступков.",
+      "source": "collocation",
+      "register": "neutral",
+      "slot_pattern": "deep respect",
+      "situation_tags": [
+        "collocation"
+      ],
+      "contrasts": [
+        "deep respect"
+      ],
+      "source_layers": [
+        "collocation"
+      ]
+    },
+    {
+      "headword": "deep concern",
+      "pos": "phrase",
+      "cefr_level": "B2",
+      "freq_rank": 2548,
+      "ipa": "/diːp kənˈsɜːrn/",
+      "chunk_en": "deep concern",
+      "chunk_ru": "серьёзная озабоченность",
+      "cloze_sentence_en": "Parents expressed ___ about the changes.",
+      "cloze_target": "deep concern",
+      "sentence_ru": "Родители выразили серьёзную озабоченность по поводу изменений.",
+      "usage_tip_ru": "Используется для выражения сильного беспокойства, часто в новостях или официальных заявлениях.",
+      "source": "collocation",
+      "register": "neutral",
+      "slot_pattern": "deep concern",
+      "situation_tags": [
+        "collocation"
+      ],
+      "contrasts": [
+        "deep concern"
+      ],
+      "source_layers": [
+        "collocation"
+      ]
+    },
+    {
+      "headword": "deep knowledge",
+      "pos": "phrase",
+      "cefr_level": "B2",
+      "freq_rank": 2680,
+      "ipa": "/diːp ˈnɒlɪdʒ/",
+      "chunk_en": "deep knowledge",
+      "chunk_ru": "глубокие знания",
+      "cloze_sentence_en": "She has a ___ of history.",
+      "cloze_target": "deep knowledge",
+      "sentence_ru": "У неё глубокие знания истории.",
+      "usage_tip_ru": "Означает детальное и обширное понимание предмета, часто в академическом контексте.",
+      "source": "collocation",
+      "register": "neutral",
+      "slot_pattern": "deep knowledge",
+      "situation_tags": [
+        "collocation"
+      ],
+      "contrasts": [
+        "deep knowledge"
+      ],
+      "source_layers": [
+        "collocation"
+      ]
+    },
+    {
+      "headword": "deep understanding",
+      "pos": "phrase",
+      "cefr_level": "B2",
+      "freq_rank": 2913,
+      "ipa": "/diːp ˌʌndəˈstændɪŋ/",
+      "chunk_en": "deep understanding",
+      "chunk_ru": "глубокое понимание",
+      "cloze_sentence_en": "Good teachers have a ___ of their students.",
+      "cloze_target": "deep understanding",
+      "sentence_ru": "Хорошие учителя имеют глубокое понимание своих учеников.",
+      "usage_tip_ru": "Подчеркивает не просто знание, а полное осознание сути.",
+      "source": "collocation",
+      "register": "neutral",
+      "slot_pattern": "deep understanding",
+      "situation_tags": [
+        "collocation"
+      ],
+      "contrasts": [
+        "deep understanding"
+      ],
+      "source_layers": [
+        "collocation"
+      ]
+    },
+    {
+      "headword": "deep thought",
+      "pos": "phrase",
+      "cefr_level": "B2",
+      "freq_rank": 1358,
+      "ipa": "/diːp θɔːt/",
+      "chunk_en": "deep thought",
+      "chunk_ru": "глубокая задумчивость",
+      "cloze_sentence_en": "He was lost in ___.",
+      "cloze_target": "deep thought",
+      "sentence_ru": "Он был погружён в глубокую задумчивость.",
+      "usage_tip_ru": "Часто используется с глаголом 'lost in' — 'погружён в размышления'.",
+      "source": "collocation",
+      "register": "neutral",
+      "slot_pattern": "deep thought",
+      "situation_tags": [
+        "collocation"
+      ],
+      "contrasts": [
+        "deep thought"
+      ],
+      "source_layers": [
+        "collocation"
+      ]
+    },
+    {
+      "headword": "deep conversation",
+      "pos": "phrase",
+      "cefr_level": "B2",
+      "freq_rank": 1644,
+      "ipa": "/diːp ˌkɒnvəˈseɪʃən/",
+      "chunk_en": "deep conversation",
+      "chunk_ru": "глубокий разговор",
+      "cloze_sentence_en": "We had a ___ about life.",
+      "cloze_target": "deep conversation",
+      "sentence_ru": "У нас был глубокий разговор о жизни.",
+      "usage_tip_ru": "Означает серьёзный, личный разговор, часто о важных темах.",
+      "source": "collocation",
+      "register": "neutral",
+      "slot_pattern": "deep conversation",
+      "situation_tags": [
+        "collocation"
+      ],
+      "contrasts": [
+        "deep conversation"
+      ],
+      "source_layers": [
+        "collocation"
+      ]
+    },
+    {
+      "headword": "deep sleep",
+      "pos": "phrase",
+      "cefr_level": "B2",
+      "freq_rank": 1361,
+      "ipa": "/diːp sliːp/",
+      "chunk_en": "deep sleep",
+      "chunk_ru": "глубокий сон",
+      "cloze_sentence_en": "The baby fell into a ___.",
+      "cloze_target": "deep sleep",
+      "sentence_ru": "Ребёнок погрузился в глубокий сон.",
+      "usage_tip_ru": "Обычно используется с глаголом 'fall into' — 'погрузиться в сон'.",
+      "source": "collocation",
+      "register": "neutral",
+      "slot_pattern": "deep sleep",
+      "situation_tags": [
+        "collocation"
+      ],
+      "contrasts": [
+        "deep sleep"
+      ],
+      "source_layers": [
+        "collocation"
+      ]
+    },
+    {
+      "headword": "deep breath",
+      "pos": "phrase",
+      "cefr_level": "B2",
+      "freq_rank": 1797,
+      "ipa": "/diːp breθ/",
+      "chunk_en": "take a deep breath",
+      "chunk_ru": "сделать глубокий вдох",
+      "cloze_sentence_en": "Take a ___ and relax before the exam.",
+      "cloze_target": "deep breath",
+      "sentence_ru": "Сделай глубокий вдох и расслабься перед экзаменом.",
+      "usage_tip_ru": "Используется с глаголом 'take'.",
+      "source": "collocation",
+      "register": "neutral",
+      "slot_pattern": "take a deep breath",
+      "situation_tags": [
+        "collocation"
+      ],
+      "contrasts": [
+        "take a deep breath"
+      ],
+      "source_layers": [
+        "collocation"
+      ]
+    },
+    {
+      "headword": "deep voice",
+      "pos": "phrase",
+      "cefr_level": "B2",
+      "freq_rank": 1365,
+      "ipa": "/diːp vɔɪs/",
+      "chunk_en": "a deep voice",
+      "chunk_ru": "низкий голос",
+      "cloze_sentence_en": "The singer has a beautiful ___ that everyone loves.",
+      "cloze_target": "deep voice",
+      "sentence_ru": "У певца красивый низкий голос, который всем нравится.",
+      "usage_tip_ru": "Описывает низкий тембр голоса, часто у мужчин.",
+      "source": "collocation",
+      "register": "neutral",
+      "slot_pattern": "a deep voice",
+      "situation_tags": [
+        "collocation"
+      ],
+      "contrasts": [
+        "a deep voice"
+      ],
+      "source_layers": [
+        "collocation"
+      ]
+    },
+    {
+      "headword": "deep cut",
+      "pos": "phrase",
+      "cefr_level": "B2",
+      "freq_rank": 1363,
+      "ipa": "/diːp kʌt/",
+      "chunk_en": "get a deep cut",
+      "chunk_ru": "получить глубокий порез",
+      "cloze_sentence_en": "He got a ___ on his hand while cooking.",
+      "cloze_target": "deep cut",
+      "sentence_ru": "Он получил глубокий порез на руке, когда готовил.",
+      "usage_tip_ru": "Означает серьёзную рану, требующую внимания.",
+      "source": "collocation",
+      "register": "neutral",
+      "slot_pattern": "get a deep cut",
+      "situation_tags": [
+        "collocation"
+      ],
+      "contrasts": [
+        "get a deep cut"
+      ],
+      "source_layers": [
+        "collocation"
+      ]
+    },
+    {
+      "headword": "deep blue",
+      "pos": "phrase",
+      "cefr_level": "B2",
+      "freq_rank": 1366,
+      "ipa": "/diːp bluː/",
+      "chunk_en": "deep blue sea",
+      "chunk_ru": "тёмно-синее море",
+      "cloze_sentence_en": "The sea was a ___ that sparkled in the sun.",
+      "cloze_target": "deep blue",
+      "sentence_ru": "Море было тёмно-синим и сверкало на солнце.",
+      "usage_tip_ru": "Описывает насыщенный, тёмный оттенок синего.",
+      "source": "collocation",
+      "register": "neutral",
+      "slot_pattern": "deep blue sea",
+      "situation_tags": [
+        "collocation"
+      ],
+      "contrasts": [
+        "deep blue sea"
+      ],
+      "source_layers": [
+        "collocation"
+      ]
+    },
+    {
+      "headword": "deep red",
+      "pos": "phrase",
+      "cefr_level": "B2",
+      "freq_rank": 1364,
+      "ipa": "/diːp red/",
+      "chunk_en": "deep red dress",
+      "chunk_ru": "тёмно-красное платье",
+      "cloze_sentence_en": "She wore a ___ that matched her lipstick.",
+      "cloze_target": "deep red",
+      "sentence_ru": "На ней было тёмно-красное платье, подходящее к её помаде.",
+      "usage_tip_ru": "Используется для описания насыщенного красного цвета.",
+      "source": "collocation",
+      "register": "neutral",
+      "slot_pattern": "deep red dress",
+      "situation_tags": [
+        "collocation"
+      ],
+      "contrasts": [
+        "deep red dress"
+      ],
+      "source_layers": [
+        "collocation"
+      ]
+    },
+    {
+      "headword": "deep water",
+      "pos": "phrase",
+      "cefr_level": "B2",
+      "freq_rank": 1362,
+      "ipa": "/diːp ˈwɔːtər/",
+      "chunk_en": "swim in deep water",
+      "chunk_ru": "плавать в глубокой воде",
+      "cloze_sentence_en": "Children shouldn't swim in ___ without an adult.",
+      "cloze_target": "deep water",
+      "sentence_ru": "Детям не следует плавать в глубокой воде без взрослого.",
+      "usage_tip_ru": "Означает воду с большой глубиной, часто опасную.",
+      "source": "collocation",
+      "register": "neutral",
+      "slot_pattern": "swim in deep water",
+      "situation_tags": [
+        "collocation"
+      ],
+      "contrasts": [
+        "swim in deep water"
+      ],
+      "source_layers": [
+        "collocation"
+      ]
+    },
+    {
+      "headword": "deep end",
+      "pos": "phrase",
+      "cefr_level": "B2",
+      "freq_rank": 1359,
+      "ipa": "/diːp end/",
+      "chunk_en": "at the deep end",
+      "chunk_ru": "на глубоком конце (бассейна)",
+      "cloze_sentence_en": "Don't jump in at the ___ if you can't swim.",
+      "cloze_target": "deep end",
+      "sentence_ru": "Не прыгай на глубоком конце, если не умеешь плавать.",
+      "usage_tip_ru": "Часто используется в идиоме 'in at the deep end' — начать с трудного.",
+      "source": "collocation",
+      "register": "neutral",
+      "slot_pattern": "at the deep end",
+      "situation_tags": [
+        "collocation"
+      ],
+      "contrasts": [
+        "at the deep end"
+      ],
+      "source_layers": [
+        "collocation"
+      ]
+    },
+    {
+      "headword": "deep trouble",
+      "pos": "phrase",
+      "cefr_level": "B2",
+      "freq_rank": 1360,
+      "ipa": "/diːp ˈtrʌbl/",
+      "chunk_en": "be in deep trouble",
+      "chunk_ru": "быть в серьёзных неприятностях",
+      "cloze_sentence_en": "If the boss finds out, we're in ___ with the project.",
+      "cloze_target": "deep trouble",
+      "sentence_ru": "Если босс узнает, у нас будут серьёзные неприятности с проектом.",
+      "usage_tip_ru": "Означает очень серьёзные проблемы, часто с последствиями.",
+      "source": "collocation",
+      "register": "neutral",
+      "slot_pattern": "be in deep trouble",
+      "situation_tags": [
+        "collocation"
+      ],
+      "contrasts": [
+        "be in deep trouble"
+      ],
+      "source_layers": [
+        "collocation"
+      ]
+    },
+    {
+      "headword": "deep crisis",
+      "pos": "phrase",
+      "cefr_level": "B2",
+      "freq_rank": 3533,
+      "ipa": "/diːp ˈkraɪsɪs/",
+      "chunk_en": "in a deep crisis",
+      "chunk_ru": "в глубоком кризисе",
+      "cloze_sentence_en": "The economy is in a ___ that affects everyone.",
+      "cloze_target": "deep crisis",
+      "sentence_ru": "Экономика находится в глубоком кризисе, который затрагивает всех.",
+      "usage_tip_ru": "Используется для описания серьёзного, затяжного кризиса.",
+      "source": "collocation",
+      "register": "neutral",
+      "slot_pattern": "in a deep crisis",
+      "situation_tags": [
+        "collocation"
+      ],
+      "contrasts": [
+        "in a deep crisis"
+      ],
+      "source_layers": [
+        "collocation"
+      ]
+    }
+  ]
+}

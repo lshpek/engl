@@ -1,4 +1,5 @@
 {
+  "type": "unit",
   "order_idx": 10,
   "cefr_level": "B2",
   "slug": "b2-evaluative-nuance",
@@ -13,20 +14,323 @@
     "user_goal_ru": "Представь идею, признай слабое место и оцени риски, используя минимум пять оценочных выражений.",
     "opening_line_en": "Your idea sounds interesting, but is it realistic?",
     "opening_line_ru": "Ваша идея звучит интересно, но насколько она реалистична?",
-    "forbidden_grammar": ["Past Perfect", "Third Conditional"],
+    "forbidden_grammar": [
+      "Past Perfect",
+      "Third Conditional"
+    ],
     "max_words_per_sentence": 16
   },
   "lexicon_items": [
-    {"headword": "negligible", "pos": "adjective", "cefr_level": "B2", "ipa": "/ˈneɡlɪdʒəbəl/", "chunk_en": "negligible + noun", "chunk_ru": "ничтожный, пренебрежимо малый", "cloze_sentence_en": "The cost of the upgrade is ___ compared with the savings.", "cloze_target": "negligible", "sentence_ru": "Стоимость обновления ничтожна по сравнению с экономией.", "usage_tip_ru": "Negligible = настолько мало, что можно игнорировать. Сильнее, чем marginal.", "source": "ngsl", "register": "formal", "slot_pattern": "negligible + noun / be negligible", "situation_tags": ["оценка", "количество"], "contrasts": ["marginal — небольшой, но заметный", "significant — существенный"], "source_layers": ["ngsl", "subtlex"]},
-    {"headword": "far-fetched", "pos": "adjective", "cefr_level": "B2", "ipa": "/ˌfɑːrˈfetʃt/", "chunk_en": "far-fetched + noun / sound far-fetched", "chunk_ru": "надуманный, неправдоподобный", "cloze_sentence_en": "His explanation sounded ___ until he showed us the emails.", "cloze_target": "far-fetched", "sentence_ru": "Его объяснение звучало неправдоподобно, пока он не показал нам письма.", "usage_tip_ru": "Far-fetched = маловероятный, притянутый за уши: a far-fetched idea, story or example.", "source": "ngsl", "register": "neutral", "slot_pattern": "far-fetched + noun / sound far-fetched", "situation_tags": ["оценка", "идеи"], "contrasts": ["plausible — правдоподобный", "believable — правдоподобный"], "source_layers": ["ngsl", "subtlex"]},
-    {"headword": "counterintuitive", "pos": "adjective", "cefr_level": "B2", "ipa": "/ˌkaʊntərɪnˈtuːɪtɪv/", "chunk_en": "counterintuitive + noun / it is counterintuitive that…", "chunk_ru": "противоречащий интуиции, неочевидный", "cloze_sentence_en": "It may seem ___, but prices often fall when demand drops.", "cloze_target": "counterintuitive", "sentence_ru": "Может показаться неочевидным, но цены часто падают, когда спрос снижается.", "usage_tip_ru": "Counterintuitive = противоречит здравому смыслу или ожиданиям. В русской речи калька «неконтринтуитивный» звучит плохо.", "source": "ngsl", "register": "formal", "slot_pattern": "it is counterintuitive that + clause", "situation_tags": ["оценка", "логика"], "contrasts": ["obvious — очевидный", "surprising — удивительный"], "source_layers": ["ngsl", "subtlex"]},
-    {"headword": "plausible", "pos": "adjective", "cefr_level": "B2", "ipa": "/ˈplɔːzəbəl/", "chunk_en": "plausible + noun / it is plausible that…", "chunk_ru": "правдоподобный, вероятный", "cloze_sentence_en": "We need a ___ explanation, not just a clever story.", "cloze_target": "plausible", "sentence_ru": "Нам нужно правдоподобное объяснение, а не просто красивая история.", "usage_tip_ru": "Plausible = звучит разумно и может быть правдой, но не обязательно является правдой. Plausible deniability — формальный термин.", "source": "ngsl", "register": "formal", "slot_pattern": "plausible + noun / it is plausible that + clause", "situation_tags": ["аргументация", "оценка"], "contrasts": ["possible — возможный", "far-fetched — неправдоподобный"], "source_layers": ["ngsl", "subtlex"]},
-    {"headword": "overrated", "pos": "adjective", "cefr_level": "B2", "ipa": "/ˌoʊvərˈreɪtɪd/", "chunk_en": "overrated (predicative)", "chunk_ru": "переоценённый", "cloze_sentence_en": "Honestly, that restaurant is completely ___.", "cloze_target": "overrated", "sentence_ru": "Честно говоря, этот ресторан совершенно переоценён.", "usage_tip_ru": "Overrated = ценят выше, чем заслуживает. Opposite: underrated. В формальном письме звучит субъективно.", "source": "subtlex", "register": "spoken", "slot_pattern": "be overrated / an overrated + noun", "situation_tags": ["мнение", "оценка"], "contrasts": ["underrated — недооценённый", "popular — популярный"], "source_layers": ["subtlex", "ngsl_s"]},
-    {"headword": "underrated", "pos": "adjective", "cefr_level": "B2", "ipa": "/ˌʌndərˈreɪtɪd/", "chunk_en": "underrated (predicative)", "chunk_ru": "недооценённый", "cloze_sentence_en": "This little café is one of the most ___ places in town.", "cloze_target": "underrated", "sentence_ru": "Это маленькое кафе — одно из самых недооценённых мест в городе.", "usage_tip_ru": "Underrated = достоин большего признания. Часто an underrated gem.", "source": "subtlex", "register": "spoken", "slot_pattern": "be underrated / an underrated + noun", "situation_tags": ["мнение", "оценка"], "contrasts": ["overrated — переоценённый", "neglected — заброшенный"], "source_layers": ["subtlex", "ngsl_s"]},
-    {"headword": "inevitable", "pos": "adjective", "cefr_level": "B2", "ipa": "/ɪnˈevɪtəbəl/", "chunk_en": "inevitable + noun / it is inevitable", "chunk_ru": "неизбежный", "cloze_sentence_en": "Some change is ___ when a company grows that fast.", "cloze_target": "inevitable", "sentence_ru": "Некоторые изменения неизбежны, когда компания так быстро растёт.", "usage_tip_ru": "Inevitable = нельзя избежать. It is inevitable that… / the inevitable happened.", "source": "ngsl", "register": "formal", "slot_pattern": "be inevitable / it is inevitable that + clause", "situation_tags": ["прогнозы", "оценка"], "contrasts": ["unavoidable — неизбежный", "likely — вероятный"], "source_layers": ["ngsl", "subtlex"]},
-    {"headword": "dubious", "pos": "adjective", "cefr_level": "B2", "ipa": "/ˈduːbiəs/", "chunk_en": "dubious + noun / dubious about", "chunk_ru": "сомнительный; сомневающийся", "cloze_sentence_en": "I'm ___ about any plan that promises instant results.", "cloze_target": "dubious", "sentence_ru": "Я сомневаюсь в любом плане, который обещает мгновенный результат.", "usage_tip_ru": "Dubious = сомнительный по качеству или честности, либо сомневающийся: dubious about. Doubtful — более общий.", "source": "ngsl", "register": "formal", "slot_pattern": "be dubious about + noun / a dubious + noun", "situation_tags": ["сомнение", "оценка"], "contrasts": ["doubtful — сомнительный или сомневающийся", "suspicious — подозрительный"], "source_layers": ["ngsl", "subtlex"]},
-    {"headword": "a double-edged sword", "pos": "idiom", "cefr_level": "B2", "ipa": "/ə ˌdʌbəl ˈedʒd sɔːrd/", "chunk_en": "a double-edged sword", "chunk_ru": "палка о двух концах", "cloze_sentence_en": "Social media is ___: it connects people and spreads rumours.", "cloze_target": "a double-edged sword", "sentence_ru": "Соцсети — палка о двух концах: они соединяют людей и распространяют слухи.", "usage_tip_ru": "A double-edged sword = имеет и плюсы, и минусы. Часто can be a double-edged sword.", "source": "collocation", "register": "neutral", "slot_pattern": "be a double-edged sword", "situation_tags": ["оценка", "аргументация"], "contrasts": ["a mixed blessing — смешанное благо", "a two-way street — двусторонний процесс"], "source_layers": ["collocation", "subtlex", "ngsl"]},
-    {"headword": "at odds with", "pos": "phrase", "cefr_level": "B2", "ipa": "/æt ɑːdz wɪð/", "chunk_en": "be at odds with + noun", "chunk_ru": "противоречить; быть не в ладах с", "cloze_sentence_en": "The new policy seems ___ the company's own values.", "cloze_target": "at odds with", "sentence_ru": "Новая политика, кажется, противоречит ценностям самой компании.", "usage_tip_ru": "Be at odds with = противоречить или не совпадать; о людях — спорить, быть в конфликте. Нейтрально-формальное.", "source": "collocation", "register": "formal", "slot_pattern": "be at odds with + noun", "situation_tags": ["конфликт", "логика"], "contrasts": ["in line with — в соответствии с", "at peace with — в согласии с"], "source_layers": ["collocation", "ngsl", "subtlex"]},
-    {"headword": "weigh up", "pos": "phrasal_verb", "cefr_level": "B2", "ipa": "/weɪ ʌp/", "chunk_en": "weigh up + object", "chunk_ru": "взвешивать, оценивать за и против", "cloze_sentence_en": "Take a day to ___ the pros and cons before you decide.", "cloze_target": "weigh up", "sentence_ru": "Возьми день, чтобы взвесить все за и против перед решением.", "usage_tip_ru": "Weigh up = тщательно оценить варианты, особенно британское и нейтральное. Weigh up the pros and cons.", "source": "phrasal", "register": "neutral", "slot_pattern": "weigh up + object", "situation_tags": ["решения", "оценка"], "contrasts": ["consider — рассмотреть", "weigh — буквально «взвешивать вес»"], "source_layers": ["phrasal", "ngsl_s", "subtlex"]}
+    {
+      "headword": "negligible",
+      "pos": "adjective",
+      "cefr_level": "B2",
+      "freq_rank": 5313,
+      "ipa": "/ˈneɡlɪdʒəbəl/",
+      "chunk_en": "negligible + noun",
+      "chunk_ru": "ничтожный, пренебрежимо малый",
+      "cloze_sentence_en": "The cost of the upgrade is ___ compared with the savings.",
+      "cloze_target": "negligible",
+      "sentence_ru": "Стоимость обновления ничтожна по сравнению с экономией.",
+      "usage_tip_ru": "Negligible = настолько мало, что можно игнорировать. Сильнее, чем marginal.",
+      "source": "ngsl",
+      "register": "formal",
+      "slot_pattern": "negligible + noun / be negligible",
+      "situation_tags": [
+        "оценка",
+        "количество"
+      ],
+      "contrasts": [
+        "marginal — небольшой, но заметный",
+        "significant — существенный"
+      ],
+      "source_layers": [
+        "ngsl",
+        "subtlex"
+      ]
+    },
+    {
+      "headword": "far-fetched",
+      "pos": "adjective",
+      "cefr_level": "B2",
+      "freq_rank": 5219,
+      "ipa": "/ˌfɑːrˈfetʃt/",
+      "chunk_en": "far-fetched + noun / sound far-fetched",
+      "chunk_ru": "надуманный, неправдоподобный",
+      "cloze_sentence_en": "His explanation sounded ___ until he showed us the emails.",
+      "cloze_target": "far-fetched",
+      "sentence_ru": "Его объяснение звучало неправдоподобно, пока он не показал нам письма.",
+      "usage_tip_ru": "Far-fetched = маловероятный, притянутый за уши: a far-fetched idea, story or example.",
+      "source": "ngsl",
+      "register": "neutral",
+      "slot_pattern": "far-fetched + noun / sound far-fetched",
+      "situation_tags": [
+        "оценка",
+        "идеи"
+      ],
+      "contrasts": [
+        "plausible — правдоподобный",
+        "believable — правдоподобный"
+      ],
+      "source_layers": [
+        "ngsl",
+        "subtlex"
+      ]
+    },
+    {
+      "headword": "counterintuitive",
+      "pos": "adjective",
+      "cefr_level": "B2",
+      "freq_rank": 5321,
+      "ipa": "/ˌkaʊntərɪnˈtuːɪtɪv/",
+      "chunk_en": "counterintuitive + noun / it is counterintuitive that…",
+      "chunk_ru": "противоречащий интуиции, неочевидный",
+      "cloze_sentence_en": "It may seem ___, but prices often fall when demand drops.",
+      "cloze_target": "counterintuitive",
+      "sentence_ru": "Может показаться неочевидным, но цены часто падают, когда спрос снижается.",
+      "usage_tip_ru": "Counterintuitive = противоречит здравому смыслу или ожиданиям. В русской речи калька «неконтринтуитивный» звучит плохо.",
+      "source": "ngsl",
+      "register": "formal",
+      "slot_pattern": "it is counterintuitive that + clause",
+      "situation_tags": [
+        "оценка",
+        "логика"
+      ],
+      "contrasts": [
+        "obvious — очевидный",
+        "surprising — удивительный"
+      ],
+      "source_layers": [
+        "ngsl",
+        "subtlex"
+      ]
+    },
+    {
+      "headword": "plausible",
+      "pos": "adjective",
+      "cefr_level": "B2",
+      "freq_rank": 5318,
+      "ipa": "/ˈplɔːzəbəl/",
+      "chunk_en": "plausible + noun / it is plausible that…",
+      "chunk_ru": "правдоподобный, вероятный",
+      "cloze_sentence_en": "We need a ___ explanation, not just a clever story.",
+      "cloze_target": "plausible",
+      "sentence_ru": "Нам нужно правдоподобное объяснение, а не просто красивая история.",
+      "usage_tip_ru": "Plausible = звучит разумно и может быть правдой, но не обязательно является правдой. Plausible deniability — формальный термин.",
+      "source": "ngsl",
+      "register": "formal",
+      "slot_pattern": "plausible + noun / it is plausible that + clause",
+      "situation_tags": [
+        "аргументация",
+        "оценка"
+      ],
+      "contrasts": [
+        "possible — возможный",
+        "far-fetched — неправдоподобный"
+      ],
+      "source_layers": [
+        "ngsl",
+        "subtlex"
+      ]
+    },
+    {
+      "headword": "overrated",
+      "pos": "adjective",
+      "cefr_level": "B2",
+      "freq_rank": 5312,
+      "ipa": "/ˌoʊvərˈreɪtɪd/",
+      "chunk_en": "overrated (predicative)",
+      "chunk_ru": "переоценённый",
+      "cloze_sentence_en": "Honestly, that restaurant is completely ___.",
+      "cloze_target": "overrated",
+      "sentence_ru": "Честно говоря, этот ресторан совершенно переоценён.",
+      "usage_tip_ru": "Overrated = ценят выше, чем заслуживает. Opposite: underrated. В формальном письме звучит субъективно.",
+      "source": "subtlex",
+      "register": "spoken",
+      "slot_pattern": "be overrated / an overrated + noun",
+      "situation_tags": [
+        "мнение",
+        "оценка"
+      ],
+      "contrasts": [
+        "underrated — недооценённый",
+        "popular — популярный"
+      ],
+      "source_layers": [
+        "subtlex",
+        "ngsl_s"
+      ]
+    },
+    {
+      "headword": "underrated",
+      "pos": "adjective",
+      "cefr_level": "B2",
+      "freq_rank": 5311,
+      "ipa": "/ˌʌndərˈreɪtɪd/",
+      "chunk_en": "underrated (predicative)",
+      "chunk_ru": "недооценённый",
+      "cloze_sentence_en": "This little café is one of the most ___ places in town.",
+      "cloze_target": "underrated",
+      "sentence_ru": "Это маленькое кафе — одно из самых недооценённых мест в городе.",
+      "usage_tip_ru": "Underrated = достоин большего признания. Часто an underrated gem.",
+      "source": "subtlex",
+      "register": "spoken",
+      "slot_pattern": "be underrated / an underrated + noun",
+      "situation_tags": [
+        "мнение",
+        "оценка"
+      ],
+      "contrasts": [
+        "overrated — переоценённый",
+        "neglected — заброшенный"
+      ],
+      "source_layers": [
+        "subtlex",
+        "ngsl_s"
+      ]
+    },
+    {
+      "headword": "inevitable",
+      "pos": "adjective",
+      "cefr_level": "B2",
+      "freq_rank": 5317,
+      "ipa": "/ɪnˈevɪtəbəl/",
+      "chunk_en": "inevitable + noun / it is inevitable",
+      "chunk_ru": "неизбежный",
+      "cloze_sentence_en": "Some change is ___ when a company grows that fast.",
+      "cloze_target": "inevitable",
+      "sentence_ru": "Некоторые изменения неизбежны, когда компания так быстро растёт.",
+      "usage_tip_ru": "Inevitable = нельзя избежать. It is inevitable that… / the inevitable happened.",
+      "source": "ngsl",
+      "register": "formal",
+      "slot_pattern": "be inevitable / it is inevitable that + clause",
+      "situation_tags": [
+        "прогнозы",
+        "оценка"
+      ],
+      "contrasts": [
+        "unavoidable — неизбежный",
+        "likely — вероятный"
+      ],
+      "source_layers": [
+        "ngsl",
+        "subtlex"
+      ]
+    },
+    {
+      "headword": "dubious",
+      "pos": "adjective",
+      "cefr_level": "B2",
+      "freq_rank": 5319,
+      "ipa": "/ˈduːbiəs/",
+      "chunk_en": "dubious + noun / dubious about",
+      "chunk_ru": "сомнительный; сомневающийся",
+      "cloze_sentence_en": "I'm ___ about any plan that promises instant results.",
+      "cloze_target": "dubious",
+      "sentence_ru": "Я сомневаюсь в любом плане, который обещает мгновенный результат.",
+      "usage_tip_ru": "Dubious = сомнительный по качеству или честности, либо сомневающийся: dubious about. Doubtful — более общий.",
+      "source": "ngsl",
+      "register": "formal",
+      "slot_pattern": "be dubious about + noun / a dubious + noun",
+      "situation_tags": [
+        "сомнение",
+        "оценка"
+      ],
+      "contrasts": [
+        "doubtful — сомнительный или сомневающийся",
+        "suspicious — подозрительный"
+      ],
+      "source_layers": [
+        "ngsl",
+        "subtlex"
+      ]
+    },
+    {
+      "headword": "a double-edged sword",
+      "pos": "idiom",
+      "cefr_level": "B2",
+      "freq_rank": 5273,
+      "ipa": "/ə ˌdʌbəl ˈedʒd sɔːrd/",
+      "chunk_en": "a double-edged sword",
+      "chunk_ru": "палка о двух концах",
+      "cloze_sentence_en": "Social media is ___: it connects people and spreads rumours.",
+      "cloze_target": "a double-edged sword",
+      "sentence_ru": "Соцсети — палка о двух концах: они соединяют людей и распространяют слухи.",
+      "usage_tip_ru": "A double-edged sword = имеет и плюсы, и минусы. Часто can be a double-edged sword.",
+      "source": "collocation",
+      "register": "neutral",
+      "slot_pattern": "be a double-edged sword",
+      "situation_tags": [
+        "оценка",
+        "аргументация"
+      ],
+      "contrasts": [
+        "a mixed blessing — смешанное благо",
+        "a two-way street — двусторонний процесс"
+      ],
+      "source_layers": [
+        "collocation",
+        "subtlex",
+        "ngsl"
+      ]
+    },
+    {
+      "headword": "at odds with",
+      "pos": "phrase",
+      "cefr_level": "B2",
+      "freq_rank": 3268,
+      "ipa": "/æt ɑːdz wɪð/",
+      "chunk_en": "be at odds with + noun",
+      "chunk_ru": "противоречить; быть не в ладах с",
+      "cloze_sentence_en": "The new policy seems ___ the company's own values.",
+      "cloze_target": "at odds with",
+      "sentence_ru": "Новая политика, кажется, противоречит ценностям самой компании.",
+      "usage_tip_ru": "Be at odds with = противоречить или не совпадать; о людях — спорить, быть в конфликте. Нейтрально-формальное.",
+      "source": "collocation",
+      "register": "formal",
+      "slot_pattern": "be at odds with + noun",
+      "situation_tags": [
+        "конфликт",
+        "логика"
+      ],
+      "contrasts": [
+        "in line with — в соответствии с",
+        "at peace with — в согласии с"
+      ],
+      "source_layers": [
+        "collocation",
+        "ngsl",
+        "subtlex"
+      ]
+    },
+    {
+      "headword": "weigh up",
+      "pos": "phrasal_verb",
+      "cefr_level": "B2",
+      "freq_rank": 5211,
+      "ipa": "/weɪ ʌp/",
+      "chunk_en": "weigh up + object",
+      "chunk_ru": "взвешивать, оценивать за и против",
+      "cloze_sentence_en": "Take a day to ___ the pros and cons before you decide.",
+      "cloze_target": "weigh up",
+      "sentence_ru": "Возьми день, чтобы взвесить все за и против перед решением.",
+      "usage_tip_ru": "Weigh up = тщательно оценить варианты, особенно британское и нейтральное. Weigh up the pros and cons.",
+      "source": "phrasal",
+      "register": "neutral",
+      "slot_pattern": "weigh up + object",
+      "situation_tags": [
+        "решения",
+        "оценка"
+      ],
+      "contrasts": [
+        "consider — рассмотреть",
+        "weigh — буквально «взвешивать вес»"
+      ],
+      "source_layers": [
+        "phrasal",
+        "ngsl_s",
+        "subtlex"
+      ]
+    }
   ]
 }

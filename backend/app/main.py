@@ -14,6 +14,7 @@ from app.api.courses import router as courses_router
 from app.api.fsrs import router as fsrs_router
 from app.api.health import router as health_router
 from app.api.notebook import router as notebook_router
+from app.api.placement import router as placement_router
 from app.api.push import router as push_router
 from app.api.quest import router as quest_router
 from app.api.shadowing import router as shadowing_router
@@ -84,6 +85,7 @@ app.include_router(vault_api_router)
 app.include_router(tts_router)
 app.include_router(settings_router)
 app.include_router(courses_router)
+app.include_router(placement_router)
 
 app.mount(
     "/media",

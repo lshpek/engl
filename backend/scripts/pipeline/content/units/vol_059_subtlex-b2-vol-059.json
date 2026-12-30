@@ -1,0 +1,272 @@
+{
+  "type": "unit",
+  "order_idx": 59,
+  "cefr_level": "B2",
+  "slug": "subtlex-b2-vol-059",
+  "title": "SUBTLEX B2 · Volume 59",
+  "grammar_topic": "SUBTLEX vocabulary · B2",
+  "grammar_micro_note": "Отработка высокочастотной лексики в коротких контекстах и повторение по FSRS.",
+  "story_text": "Practice these high-frequency English words in short, clear everyday sentences. Read each example aloud and notice how the target word works in context.",
+  "story_translation": "Отработайте эти частотные английские слова в коротких и понятных предложениях. Читайте примеры вслух и обращайте внимание на употребление целевого слова в контексте.",
+  "sparring_prompt_seed": {
+    "scenario_title": "Vocabulary in everyday speech",
+    "ai_role": "friendly English coach",
+    "user_goal_ru": "Составь короткие предложения с новыми словами и обсуди их.",
+    "opening_line_en": "Let's practice a few new words together.",
+    "opening_line_ru": "Давай потренируем несколько новых слов вместе.",
+    "forbidden_grammar": [],
+    "max_words_per_sentence": 12
+  },
+  "lexicon_items": [
+    {
+      "headword": "gloria",
+      "pos": "noun",
+      "cefr_level": "B2",
+      "freq_rank": 4067,
+      "ipa": "/ˈɡlɔːriə/",
+      "chunk_en": "gloria in excelsis",
+      "chunk_ru": "слава в вышних",
+      "cloze_sentence_en": "The choir sang the ___ in Latin.",
+      "cloze_target": "gloria",
+      "sentence_ru": "Хор пел «славу» на латыни.",
+      "usage_tip_ru": "Часто используется в религиозном контексте, как часть гимна.",
+      "source": "subtlex",
+      "register": "neutral",
+      "slot_pattern": "gloria in excelsis",
+      "situation_tags": [
+        "subtlex"
+      ],
+      "contrasts": [
+        "gloria in excelsis"
+      ],
+      "source_layers": [
+        "subtlex"
+      ]
+    },
+    {
+      "headword": "palace",
+      "pos": "noun",
+      "cefr_level": "B2",
+      "freq_rank": 4068,
+      "ipa": "/ˈpælɪs/",
+      "chunk_en": "royal palace",
+      "chunk_ru": "королевский дворец",
+      "cloze_sentence_en": "The king lives in a grand ___.",
+      "cloze_target": "palace",
+      "sentence_ru": "Король живёт в величественном дворце.",
+      "usage_tip_ru": "Обычно относится к резиденции монарха или высокопоставленного лица.",
+      "source": "subtlex",
+      "register": "neutral",
+      "slot_pattern": "royal palace",
+      "situation_tags": [
+        "subtlex"
+      ],
+      "contrasts": [
+        "royal palace"
+      ],
+      "source_layers": [
+        "subtlex"
+      ]
+    },
+    {
+      "headword": "porter",
+      "pos": "noun",
+      "cefr_level": "B2",
+      "freq_rank": 4070,
+      "ipa": "/ˈpɔːtər/",
+      "chunk_en": "hotel porter",
+      "chunk_ru": "носильщик в отеле",
+      "cloze_sentence_en": "The ___ carried our luggage upstairs.",
+      "cloze_target": "porter",
+      "sentence_ru": "Носильщик поднял наш багаж наверх.",
+      "usage_tip_ru": "Также может означать тёмное пиво, но в быту чаще — работник, переносящий вещи.",
+      "source": "subtlex",
+      "register": "neutral",
+      "slot_pattern": "hotel porter",
+      "situation_tags": [
+        "subtlex"
+      ],
+      "contrasts": [
+        "hotel porter"
+      ],
+      "source_layers": [
+        "subtlex"
+      ]
+    },
+    {
+      "headword": "rubber",
+      "pos": "noun",
+      "cefr_level": "B2",
+      "freq_rank": 4072,
+      "ipa": "/ˈrʌbər/",
+      "chunk_en": "rubber band",
+      "chunk_ru": "резинка (канцелярская)",
+      "cloze_sentence_en": "She stretched the ___ band around the papers.",
+      "cloze_target": "rubber",
+      "sentence_ru": "Она натянула резинку вокруг бумаг.",
+      "usage_tip_ru": "В британском английском также означает ластик, но в США чаще говорят eraser.",
+      "source": "subtlex",
+      "register": "neutral",
+      "slot_pattern": "rubber band",
+      "situation_tags": [
+        "subtlex"
+      ],
+      "contrasts": [
+        "rubber band"
+      ],
+      "source_layers": [
+        "subtlex"
+      ]
+    },
+    {
+      "headword": "handled",
+      "pos": "verb",
+      "cefr_level": "B2",
+      "freq_rank": 4077,
+      "ipa": "/ˈhændld/",
+      "chunk_en": "handled the situation",
+      "chunk_ru": "справился с ситуацией",
+      "cloze_sentence_en": "She ___ the difficult customer calmly.",
+      "cloze_target": "handled",
+      "sentence_ru": "Она спокойно справилась с трудным клиентом.",
+      "usage_tip_ru": "Прошедшая форма глагола handle; часто используется в значении «управлять, разбираться».",
+      "source": "subtlex",
+      "register": "neutral",
+      "slot_pattern": "handled the situation",
+      "situation_tags": [
+        "subtlex"
+      ],
+      "contrasts": [
+        "handled the situation"
+      ],
+      "source_layers": [
+        "subtlex"
+      ]
+    },
+    {
+      "headword": "hooked",
+      "pos": "adjective",
+      "cefr_level": "B2",
+      "freq_rank": 4078,
+      "ipa": "/hʊkt/",
+      "chunk_en": "hooked on a game",
+      "chunk_ru": "зависим от игры",
+      "cloze_sentence_en": "He is completely ___ on that new series.",
+      "cloze_target": "hooked",
+      "sentence_ru": "Он полностью подсел на этот новый сериал.",
+      "usage_tip_ru": "В переносном смысле означает «зависимый, увлечённый»; также может быть причастием от hook.",
+      "source": "subtlex",
+      "register": "neutral",
+      "slot_pattern": "hooked on a game",
+      "situation_tags": [
+        "subtlex"
+      ],
+      "contrasts": [
+        "hooked on a game"
+      ],
+      "source_layers": [
+        "subtlex"
+      ]
+    },
+    {
+      "headword": "lap",
+      "pos": "noun",
+      "cefr_level": "B2",
+      "freq_rank": 4079,
+      "ipa": "/læp/",
+      "chunk_en": "on her lap",
+      "chunk_ru": "у неё на коленях",
+      "cloze_sentence_en": "The cat sat on her ___ while she read.",
+      "cloze_target": "lap",
+      "sentence_ru": "Кот сидел у неё на коленях, пока она читала.",
+      "usage_tip_ru": "Означает верхнюю часть бёдер в положении сидя; также может быть круг в гонке.",
+      "source": "subtlex",
+      "register": "neutral",
+      "slot_pattern": "on her lap",
+      "situation_tags": [
+        "subtlex"
+      ],
+      "contrasts": [
+        "on her lap"
+      ],
+      "source_layers": [
+        "subtlex"
+      ]
+    },
+    {
+      "headword": "phones",
+      "pos": "noun",
+      "cefr_level": "B2",
+      "freq_rank": 4080,
+      "ipa": "/foʊnz/",
+      "chunk_en": "mobile phones",
+      "chunk_ru": "мобильные телефоны",
+      "cloze_sentence_en": "Students must turn off their ___ during class.",
+      "cloze_target": "phones",
+      "sentence_ru": "Студенты должны выключать свои телефоны во время занятий.",
+      "usage_tip_ru": "Множественное число от phone; часто используется в контексте запретов или правил.",
+      "source": "subtlex",
+      "register": "neutral",
+      "slot_pattern": "mobile phones",
+      "situation_tags": [
+        "subtlex"
+      ],
+      "contrasts": [
+        "mobile phones"
+      ],
+      "source_layers": [
+        "subtlex"
+      ]
+    },
+    {
+      "headword": "sookie",
+      "pos": "noun",
+      "cefr_level": "B2",
+      "freq_rank": 4081,
+      "ipa": "/ˈsʊki/",
+      "chunk_en": "Sookie is a name",
+      "chunk_ru": "Суки — это имя",
+      "cloze_sentence_en": "___ is a character in a popular TV show.",
+      "cloze_target": "Sookie",
+      "sentence_ru": "Суки — персонаж популярного телесериала.",
+      "usage_tip_ru": "Это имя собственное, обычно женское; не переводится, используется как есть.",
+      "source": "subtlex",
+      "register": "neutral",
+      "slot_pattern": "Sookie is a name",
+      "situation_tags": [
+        "subtlex"
+      ],
+      "contrasts": [
+        "Sookie is a name"
+      ],
+      "source_layers": [
+        "subtlex"
+      ]
+    },
+    {
+      "headword": "surrender",
+      "pos": "verb",
+      "cefr_level": "B2",
+      "freq_rank": 4082,
+      "ipa": "/səˈrɛndər/",
+      "chunk_en": "surrender to the enemy",
+      "chunk_ru": "сдаться врагу",
+      "cloze_sentence_en": "The army refused to ___ despite heavy losses.",
+      "cloze_target": "surrender",
+      "sentence_ru": "Армия отказалась сдаваться, несмотря на большие потери.",
+      "usage_tip_ru": "Означает сдаться или отказаться от чего-то; также может быть существительным.",
+      "source": "subtlex",
+      "register": "neutral",
+      "slot_pattern": "surrender to the enemy",
+      "situation_tags": [
+        "subtlex"
+      ],
+      "contrasts": [
+        "surrender to the enemy"
+      ],
+      "source_layers": [
+        "subtlex"
+      ]
+    }
+  ]
+}

@@ -1,0 +1,354 @@
+{
+  "type": "unit",
+  "order_idx": 20,
+  "cefr_level": "A1",
+  "slug": "a0-unit-05-actions-questions",
+  "title": "A1 · Базовые действия и главные вопросы (Who/What/Where)",
+  "grammar_topic": "Вопросительные слова Who / What / Where / When / Why + глаголы действия",
+  "grammar_micro_note": "Вопрос строится по схеме: WH-слово + do/does (или is/are) + подлежащее + глагол. Например: 'Where do you work?', 'What do you want?'.",
+  "story_text": "What do you want to buy today? Where do you go after class? Who is that man at the table? I go to school, read a book, and write two lines. When I have time, I walk in the park and speak English. Why? Because practice helps every day.",
+  "story_translation": "Что ты хочешь купить сегодня? Куда ты идёшь после занятий? Кто этот человек за столом? Я иду в школу, читаю книгу и пишу две строки. Когда у меня есть время, я гуляю в парке и говорю по-английски. Почему? Потому что практика помогает каждый день.",
+  "sparring_prompt_seed": {
+    "scenario_title": "Simple Daily Questions",
+    "ai_role": "Friendly tutor asking easy WH-questions",
+    "user_goal_ru": "Ответь на 3 простых вопроса (what/where/when) короткими предложениями.",
+    "opening_line_en": "Where do you go after class today?",
+    "opening_line_ru": "Куда ты идёшь после занятий сегодня?",
+    "forbidden_grammar": [
+      "Present Perfect",
+      "Conditionals",
+      "Passive Voice"
+    ],
+    "max_words_per_sentence": 8
+  },
+  "lexicon_items": [
+    {
+      "headword": "go",
+      "pos": "verb",
+      "cefr_level": "A1",
+      "freq_rank": 52,
+      "ipa": "/ɡoʊ/",
+      "chunk_en": "go to school",
+      "chunk_ru": "идти в школу / на учёбу",
+      "cloze_sentence_en": "Every day I ___ by bus.",
+      "cloze_target": "go to school",
+      "sentence_ru": "Каждый день я езжу на учёбу на автобусе.",
+      "usage_tip_ru": "Перед 'home' предлог 'to' не нужен: 'go home'.",
+      "source": "ngsl_s",
+      "register": "neutral",
+      "slot_pattern": "go to + [place]",
+      "situation_tags": [
+        "A0",
+        "действия"
+      ],
+      "contrasts": [
+        "come — приходить"
+      ],
+      "source_layers": [
+        "ngsl_s",
+        "subtlex"
+      ]
+    },
+    {
+      "headword": "come",
+      "pos": "verb",
+      "cefr_level": "A1",
+      "freq_rank": 102,
+      "ipa": "/kʌm/",
+      "chunk_en": "come back",
+      "chunk_ru": "вернуться / прийти обратно",
+      "cloze_sentence_en": "Please ___ before nine.",
+      "cloze_target": "come back",
+      "sentence_ru": "Пожалуйста, вернись до девяти.",
+      "usage_tip_ru": "Come — движение к говорящему; go — от говорящего.",
+      "source": "ngsl_s",
+      "register": "neutral",
+      "slot_pattern": "come + back/here",
+      "situation_tags": [
+        "A0",
+        "действия"
+      ],
+      "contrasts": [
+        "go — идти туда"
+      ],
+      "source_layers": [
+        "ngsl_s",
+        "subtlex"
+      ]
+    },
+    {
+      "headword": "want",
+      "pos": "verb",
+      "cefr_level": "A1",
+      "freq_rank": 62,
+      "ipa": "/wɒnt/",
+      "chunk_en": "want to learn",
+      "chunk_ru": "хотеть учиться",
+      "cloze_sentence_en": "I ___ English every day.",
+      "cloze_target": "want to learn",
+      "sentence_ru": "Я хочу учить английский каждый день.",
+      "usage_tip_ru": "После 'want' перед вторым глаголом всегда нужна 'to'.",
+      "source": "ngsl_s",
+      "register": "neutral",
+      "slot_pattern": "want to + [V1]",
+      "situation_tags": [
+        "A0",
+        "действия",
+        "база"
+      ],
+      "contrasts": [
+        "would like — вежливее"
+      ],
+      "source_layers": [
+        "ngsl_s",
+        "subtlex"
+      ]
+    },
+    {
+      "headword": "know",
+      "pos": "verb",
+      "cefr_level": "A1",
+      "freq_rank": 23,
+      "ipa": "/noʊ/",
+      "chunk_en": "I know it",
+      "chunk_ru": "я знаю это",
+      "cloze_sentence_en": "Yes, ___ very well.",
+      "cloze_target": "I know it",
+      "sentence_ru": "Да, я знаю это очень хорошо.",
+      "usage_tip_ru": "Буква 'k' в начале немая: читается как /noʊ/.",
+      "source": "ngsl_s",
+      "register": "neutral",
+      "slot_pattern": "know + [noun/clause]",
+      "situation_tags": [
+        "A0",
+        "база"
+      ],
+      "contrasts": [
+        "understand — понимать смысл"
+      ],
+      "source_layers": [
+        "ngsl_s",
+        "subtlex"
+      ]
+    },
+    {
+      "headword": "work",
+      "pos": "verb",
+      "cefr_level": "A1",
+      "freq_rank": 204,
+      "ipa": "/wɜːrk/",
+      "chunk_en": "work hard",
+      "chunk_ru": "усердно работать / учиться",
+      "cloze_sentence_en": "You ___ every morning.",
+      "cloze_target": "work hard",
+      "sentence_ru": "Ты усердно работаешь каждое утро.",
+      "usage_tip_ru": "Наречие 'hard' — усердно; 'hardly' — едва ли!",
+      "source": "ngsl",
+      "register": "neutral",
+      "slot_pattern": "work + hard/here",
+      "situation_tags": [
+        "A0",
+        "действия",
+        "работа"
+      ],
+      "contrasts": [
+        "rest — отдыхать"
+      ],
+      "source_layers": [
+        "ngsl",
+        "subtlex"
+      ]
+    },
+    {
+      "headword": "speak",
+      "pos": "verb",
+      "cefr_level": "A1",
+      "freq_rank": 720,
+      "ipa": "/spiːk/",
+      "chunk_en": "speak English",
+      "chunk_ru": "говорить по-английски",
+      "cloze_sentence_en": "Do you ___ ?",
+      "cloze_target": "speak English",
+      "sentence_ru": "Вы говорите по-английски?",
+      "usage_tip_ru": "Названия языков всегда пишутся с большой буквы.",
+      "source": "ngsl_s",
+      "register": "neutral",
+      "slot_pattern": "speak + [language]",
+      "situation_tags": [
+        "A0",
+        "диалог"
+      ],
+      "contrasts": [
+        "talk — болтать"
+      ],
+      "source_layers": [
+        "ngsl_s",
+        "subtlex"
+      ]
+    },
+    {
+      "headword": "write",
+      "pos": "verb",
+      "cefr_level": "A1",
+      "freq_rank": 901,
+      "ipa": "/raɪt/",
+      "chunk_en": "write it down",
+      "chunk_ru": "записать это",
+      "cloze_sentence_en": "Wait, let me ___ .",
+      "cloze_target": "write it down",
+      "sentence_ru": "Подожди, дай мне это записать.",
+      "usage_tip_ru": "Буква 'w' не читается: /raɪt/.",
+      "source": "ngsl",
+      "register": "neutral",
+      "slot_pattern": "write + [noun] / down",
+      "situation_tags": [
+        "A0",
+        "действия",
+        "учёба"
+      ],
+      "contrasts": [
+        "read — читать"
+      ],
+      "source_layers": [
+        "ngsl",
+        "subtlex"
+      ]
+    },
+    {
+      "headword": "buy",
+      "pos": "verb",
+      "cefr_level": "A1",
+      "freq_rank": 703,
+      "ipa": "/baɪ/",
+      "chunk_en": "buy a ticket",
+      "chunk_ru": "купить билет",
+      "cloze_sentence_en": "I need to ___ now.",
+      "cloze_target": "buy a ticket",
+      "sentence_ru": "Мне нужно купить билет сейчас.",
+      "usage_tip_ru": "Омофон 'by' (рядом) и 'bye' (пока) звучат одинаково: /baɪ/.",
+      "source": "ngsl_s",
+      "register": "neutral",
+      "slot_pattern": "buy + [noun]",
+      "situation_tags": [
+        "A0",
+        "покупки"
+      ],
+      "contrasts": [
+        "sell — продавать"
+      ],
+      "source_layers": [
+        "ngsl_s",
+        "subtlex"
+      ]
+    },
+    {
+      "headword": "where",
+      "pos": "adv",
+      "cefr_level": "A1",
+      "freq_rank": 183,
+      "ipa": "/weər/",
+      "chunk_en": "where is it",
+      "chunk_ru": "где это?",
+      "cloze_sentence_en": "Excuse me, ___ ?",
+      "cloze_target": "where is it",
+      "sentence_ru": "Извините, где это находится?",
+      "usage_tip_ru": "Слово 'where' всегда про место, не про время.",
+      "source": "ngsl_s",
+      "register": "neutral",
+      "slot_pattern": "where + be/do + ...?",
+      "situation_tags": [
+        "A0",
+        "вопросы"
+      ],
+      "contrasts": [
+        "when — когда"
+      ],
+      "source_layers": [
+        "ngsl_s",
+        "subtlex"
+      ]
+    },
+    {
+      "headword": "when",
+      "pos": "adv",
+      "cefr_level": "A1",
+      "freq_rank": 124,
+      "ipa": "/wen/",
+      "chunk_en": "when do we start",
+      "chunk_ru": "когда мы начинаем?",
+      "cloze_sentence_en": "Tell me, ___ ?",
+      "cloze_target": "when do we start",
+      "sentence_ru": "Скажи, когда мы начинаем?",
+      "usage_tip_ru": "Отвечаем через 'at' (время), 'on' (день), 'in' (месяц/год).",
+      "source": "ngsl_s",
+      "register": "neutral",
+      "slot_pattern": "when + do/be + ...?",
+      "situation_tags": [
+        "A0",
+        "вопросы"
+      ],
+      "contrasts": [
+        "where — где"
+      ],
+      "source_layers": [
+        "ngsl_s",
+        "subtlex"
+      ]
+    },
+    {
+      "headword": "why",
+      "pos": "adv",
+      "cefr_level": "A1",
+      "freq_rank": 123,
+      "ipa": "/waɪ/",
+      "chunk_en": "why not",
+      "chunk_ru": "почему бы и нет",
+      "cloze_sentence_en": "Let's walk. — Sure, ___ !",
+      "cloze_target": "why not",
+      "sentence_ru": "Давай пройдёмся. — Конечно, почему бы и нет!",
+      "usage_tip_ru": "На вопрос 'Why?' часто отвечают с 'Because...'.",
+      "source": "ngsl_s",
+      "register": "spoken",
+      "slot_pattern": "why not? / why + ...?",
+      "situation_tags": [
+        "A0",
+        "вопросы",
+        "диалог"
+      ],
+      "contrasts": [
+        "because — потому что"
+      ],
+      "source_layers": [
+        "ngsl_s",
+        "subtlex"
+      ]
+    },
+    {
+      "headword": "book",
+      "pos": "noun",
+      "cefr_level": "A1",
+      "freq_rank": 737,
+      "ipa": "/bʊk/",
+      "chunk_en": "a good book",
+      "chunk_ru": "хорошая книга",
+      "cloze_sentence_en": "I read ___ at night.",
+      "cloze_target": "a good book",
+      "sentence_ru": "Я читаю хорошую книгу на ночь.",
+      "usage_tip_ru": "Как глагол 'book' означает 'забронировать' (book a table).",
+      "source": "ngsl",
+      "register": "neutral",
+      "slot_pattern": "read + a + book",
+      "situation_tags": [
+        "A0",
+        "учёба"
+      ],
+      "contrasts": [
+        "note — заметка"
+      ],
+      "source_layers": [
+        "ngsl",
+        "subtlex"
+      ]
+    }
+  ]
+}

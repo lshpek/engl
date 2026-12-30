@@ -1,10 +1,10 @@
 {
   "name": "Bringl Core English Pack",
-  "content_pack_version": "2026.12.27.1",
+  "content_pack_version": "2026.12.30.11",
   "format": "bringl.content_pack/1",
   "language": "en",
   "translation_language": "ru",
-  "description": "Curated A2-C1 English micro-lessons for Russian speakers: spoken reductions, dialogue chunks, phrasal verbs, collocations, lexis, false friends, contrast pairs and academic phrases.",
+  "description": "Curated A0-C1 English micro-lessons for Russian speakers: phonics & survival (A0), modals & equivalents, spoken reductions, dialogue chunks, phrasal verbs, collocations, false friends, contrast pairs and academic phrases.",
   "selection_note": "The five open frequency/source layers were used for selection and ranking. Every cloze, translation and usage tip in this pack was written specifically for Bringl; raw upstream lists are not redistributed.",
   "sources": [
     {
@@ -38,7 +38,21 @@
       "note": "Ackermann & Chen's ACL contains 2,469 academic collocations; used for the academic layer. Everyday action collocations were selected from general learner-corpus practice."
     }
   ],
-  "source_priority": ["ngsl", "ngsl_s", "subtlex", "phrasal", "collocation"],
-  "frequency_priority": ["subtlex", "ngsl_s", "ngsl"],
-  "frequency_note": "freq_rank is filled by build_and_embed_content.py from a vendored frequency snapshot: SUBTLEX-US first, then NGSL-S and NGSL. If an exact multiword form is absent, the rank of its main content word is used as a transparent band proxy."
+  "source_priority": [
+    "ngsl",
+    "ngsl_s",
+    "subtlex",
+    "phrasal",
+    "collocation"
+  ],
+  "frequency_priority": [
+    "subtlex",
+    "ngsl_s",
+    "ngsl"
+  ],
+  "frequency_note": "Global cross-source popularity order (1 = most frequent): SUBTLEX-US rank for single words; rarest SUBTLEX content-word rank for phrases; NGSL/NGSL-S order as fallback. The vault sorts by cefr_level, then freq_rank ascending.",
+  "counts": {
+    "units": 62,
+    "items": 5325
+  }
 }

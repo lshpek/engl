@@ -35,28 +35,41 @@ async def get_vault_lexicon(
     cefr: str | None = None,
     status_filter: str = "all",
     unit_type: str = "all",
+    limit: int = 50,
+    offset: int = 0,
     user_id: int = 1,
 ) -> VaultLexiconResponse:
     user = await fsrs_repo.get_user_or_default(db, user_id)
+    lapses_map = await vault_repo.count_lapses_by_card(db, user.id)
+    safe_limit = max(1, min(limit, 200))
+    safe_offset = max(0, offset)
+
+    total = await vault_repo.count_lexicon_filtered(
+        db=db,
+        search=search,
+        cefr=cefr,
+        unit_type=unit_type,
+        status=status_filter,
+        user_id=user.id,
+    )
     rows = await vault_repo.list_lexicon_with_cards(
         db=db,
         user_id=user.id,
         search=search,
         cefr=cefr,
         unit_type=unit_type,
-        limit=200,
+        status=status_filter,
+        limit=safe_limit,
+        offset=safe_offset,
     )
-    lapses_map = await vault_repo.count_lapses_by_card(db, user.id)
-
-    items: list[VaultLexiconRow] = []
+    matched_rows: list[tuple[object, FSRSCard | None, VocabStatus, int, bool]] = []
     for lex, card in rows:
         st = _classify_status(card)
         lapses = lapses_map.get(card.id, 0) if card is not None else 0
-        is_leech = lapses >= LEECH_LAPSES_THRESHOLD
-        if status_filter == "leech" and not is_leech:
-            continue
-        if status_filter not in {"all", "leech"} and st != status_filter:
-            continue
+        matched_rows.append((lex, card, st, lapses, lapses >= LEECH_LAPSES_THRESHOLD))
+
+    items: list[VaultLexiconRow] = []
+    for lex, card, st, lapses, is_leech in matched_rows:
         items.append(
             VaultLexiconRow(
                 lexicon_item_id=lex.id,
@@ -76,7 +89,7 @@ async def get_vault_lexicon(
             )
         )
 
-    return VaultLexiconResponse(total=len(items), items=items)
+    return VaultLexiconResponse(total=total, items=items)
 
 
 async def get_vault_overview(

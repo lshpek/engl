@@ -1,0 +1,597 @@
+{
+  "type": "unit",
+  "order_idx": 35,
+  "cefr_level": "A1",
+  "slug": "ngsl-s-a1-vol-035",
+  "title": "NGSL_S A1 · Volume 35",
+  "grammar_topic": "NGSL_S vocabulary · A1",
+  "grammar_micro_note": "Отработка высокочастотной лексики в коротких контекстах и повторение по FSRS.",
+  "story_text": "Practice these high-frequency English words in short, clear everyday sentences. Read each example aloud and notice how the target word works in context.",
+  "story_translation": "Отработайте эти частотные английские слова в коротких и понятных предложениях. Читайте примеры вслух и обращайте внимание на употребление целевого слова в контексте.",
+  "sparring_prompt_seed": {
+    "scenario_title": "Vocabulary in everyday speech",
+    "ai_role": "friendly English coach",
+    "user_goal_ru": "Составь короткие предложения с новыми словами и обсуди их.",
+    "opening_line_en": "Let's practice a few new words together.",
+    "opening_line_ru": "Давай потренируем несколько новых слов вместе.",
+    "forbidden_grammar": [],
+    "max_words_per_sentence": 12
+  },
+  "lexicon_items": [
+    {
+      "headword": "two",
+      "pos": "numeral",
+      "cefr_level": "A1",
+      "freq_rank": 184,
+      "ipa": "/tuː/",
+      "chunk_en": "two apples",
+      "chunk_ru": "два яблока",
+      "cloze_sentence_en": "I have ___ cats at home.",
+      "cloze_target": "two",
+      "sentence_ru": "У меня дома две кошки.",
+      "usage_tip_ru": "Используйте 'two' для числа 2; после него существительное во множественном числе.",
+      "source": "ngsl_s",
+      "register": "spoken",
+      "slot_pattern": "two apples",
+      "situation_tags": [
+        "ngsl_s"
+      ],
+      "contrasts": [
+        "two apples"
+      ],
+      "source_layers": [
+        "ngsl_s"
+      ]
+    },
+    {
+      "headword": "five",
+      "pos": "numeral",
+      "cefr_level": "A1",
+      "freq_rank": 607,
+      "ipa": "/faɪv/",
+      "chunk_en": "five minutes",
+      "chunk_ru": "пять минут",
+      "cloze_sentence_en": "Please wait for ___ minutes.",
+      "cloze_target": "five",
+      "sentence_ru": "Пожалуйста, подождите пять минут.",
+      "usage_tip_ru": "Число 5; произносится как 'файв'.",
+      "source": "ngsl_s",
+      "register": "spoken",
+      "slot_pattern": "five minutes",
+      "situation_tags": [
+        "ngsl_s"
+      ],
+      "contrasts": [
+        "five minutes"
+      ],
+      "source_layers": [
+        "ngsl_s"
+      ]
+    },
+    {
+      "headword": "four",
+      "pos": "numeral",
+      "cefr_level": "A1",
+      "freq_rank": 639,
+      "ipa": "/fɔːr/",
+      "chunk_en": "four seasons",
+      "chunk_ru": "четыре сезона",
+      "cloze_sentence_en": "There are ___ seasons in a year.",
+      "cloze_target": "four",
+      "sentence_ru": "В году четыре сезона.",
+      "usage_tip_ru": "Число 4; в британском произношении 'фо:', в американском 'фор'.",
+      "source": "ngsl_s",
+      "register": "spoken",
+      "slot_pattern": "four seasons",
+      "situation_tags": [
+        "ngsl_s"
+      ],
+      "contrasts": [
+        "four seasons"
+      ],
+      "source_layers": [
+        "ngsl_s"
+      ]
+    },
+    {
+      "headword": "hundred",
+      "pos": "numeral",
+      "cefr_level": "A1",
+      "freq_rank": 1209,
+      "ipa": "/ˈhʌndrəd/",
+      "chunk_en": "a hundred dollars",
+      "chunk_ru": "сто долларов",
+      "cloze_sentence_en": "She saved a ___ dollars for the trip.",
+      "cloze_target": "hundred",
+      "sentence_ru": "Она сэкономила сто долларов на поездку.",
+      "usage_tip_ru": "Означает 100; после числа (например, two hundred) не добавляйте -s.",
+      "source": "ngsl_s",
+      "register": "spoken",
+      "slot_pattern": "a hundred dollars",
+      "situation_tags": [
+        "ngsl_s"
+      ],
+      "contrasts": [
+        "a hundred dollars"
+      ],
+      "source_layers": [
+        "ngsl_s"
+      ]
+    },
+    {
+      "headword": "six",
+      "pos": "numeral",
+      "cefr_level": "A1",
+      "freq_rank": 767,
+      "ipa": "/sɪks/",
+      "chunk_en": "six o'clock",
+      "chunk_ru": "шесть часов",
+      "cloze_sentence_en": "The meeting starts at ___ o'clock.",
+      "cloze_target": "six",
+      "sentence_ru": "Встреча начинается в шесть часов.",
+      "usage_tip_ru": "Число 6; часто используется для времени.",
+      "source": "ngsl_s",
+      "register": "spoken",
+      "slot_pattern": "six o'clock",
+      "situation_tags": [
+        "ngsl_s"
+      ],
+      "contrasts": [
+        "six o'clock"
+      ],
+      "source_layers": [
+        "ngsl_s"
+      ]
+    },
+    {
+      "headword": "twenty",
+      "pos": "numeral",
+      "cefr_level": "A1",
+      "freq_rank": 3827,
+      "ipa": "/ˈtwɛnti/",
+      "chunk_en": "twenty years old",
+      "chunk_ru": "двадцать лет",
+      "cloze_sentence_en": "My brother is ___ years old.",
+      "cloze_target": "twenty",
+      "sentence_ru": "Моему брату двадцать лет.",
+      "usage_tip_ru": "Число 20; при образовании 21-29 пишется через дефис: twenty-one.",
+      "source": "ngsl_s",
+      "register": "spoken",
+      "slot_pattern": "twenty years old",
+      "situation_tags": [
+        "ngsl_s"
+      ],
+      "contrasts": [
+        "twenty years old"
+      ],
+      "source_layers": [
+        "ngsl_s"
+      ]
+    },
+    {
+      "headword": "eight",
+      "pos": "numeral",
+      "cefr_level": "A1",
+      "freq_rank": 1244,
+      "ipa": "/eɪt/",
+      "chunk_en": "eight hours",
+      "chunk_ru": "восемь часов",
+      "cloze_sentence_en": "I sleep for ___ hours every night.",
+      "cloze_target": "eight",
+      "sentence_ru": "Я сплю восемь часов каждую ночь.",
+      "usage_tip_ru": "Число 8; не путайте с 'ate' (прошедшее время 'eat').",
+      "source": "ngsl_s",
+      "register": "spoken",
+      "slot_pattern": "eight hours",
+      "situation_tags": [
+        "ngsl_s"
+      ],
+      "contrasts": [
+        "eight hours"
+      ],
+      "source_layers": [
+        "ngsl_s"
+      ]
+    },
+    {
+      "headword": "ten",
+      "pos": "numeral",
+      "cefr_level": "A1",
+      "freq_rank": 966,
+      "ipa": "/tɛn/",
+      "chunk_en": "ten fingers",
+      "chunk_ru": "десять пальцев",
+      "cloze_sentence_en": "Humans have ___ fingers on their hands.",
+      "cloze_target": "ten",
+      "sentence_ru": "У людей десять пальцев на руках.",
+      "usage_tip_ru": "Число 10; произносится как 'тэн'.",
+      "source": "ngsl_s",
+      "register": "spoken",
+      "slot_pattern": "ten fingers",
+      "situation_tags": [
+        "ngsl_s"
+      ],
+      "contrasts": [
+        "ten fingers"
+      ],
+      "source_layers": [
+        "ngsl_s"
+      ]
+    },
+    {
+      "headword": "seven",
+      "pos": "numeral",
+      "cefr_level": "A1",
+      "freq_rank": 1225,
+      "ipa": "/ˈsɛvən/",
+      "chunk_en": "seven days",
+      "chunk_ru": "семь дней",
+      "cloze_sentence_en": "There are ___ days in a week.",
+      "cloze_target": "seven",
+      "sentence_ru": "В неделе семь дней.",
+      "usage_tip_ru": "Число 7; произносится как 'сэвэн'.",
+      "source": "ngsl_s",
+      "register": "spoken",
+      "slot_pattern": "seven days",
+      "situation_tags": [
+        "ngsl_s"
+      ],
+      "contrasts": [
+        "seven days"
+      ],
+      "source_layers": [
+        "ngsl_s"
+      ]
+    },
+    {
+      "headword": "thousand",
+      "pos": "numeral",
+      "cefr_level": "A1",
+      "freq_rank": 1314,
+      "ipa": "/ˈθaʊzənd/",
+      "chunk_en": "a thousand people",
+      "chunk_ru": "тысяча людей",
+      "cloze_sentence_en": "Over a ___ people attended the concert.",
+      "cloze_target": "thousand",
+      "sentence_ru": "Более тысячи людей посетили концерт.",
+      "usage_tip_ru": "Означает 1000; после чисел (например, five thousand) не добавляйте -s.",
+      "source": "ngsl_s",
+      "register": "spoken",
+      "slot_pattern": "a thousand people",
+      "situation_tags": [
+        "ngsl_s"
+      ],
+      "contrasts": [
+        "a thousand people"
+      ],
+      "source_layers": [
+        "ngsl_s"
+      ]
+    },
+    {
+      "headword": "nine",
+      "pos": "numeral",
+      "cefr_level": "A1",
+      "freq_rank": 1619,
+      "ipa": "/naɪn/",
+      "chunk_en": "nine o'clock",
+      "chunk_ru": "девять часов",
+      "cloze_sentence_en": "The meeting starts at ___ o'clock.",
+      "cloze_target": "nine",
+      "sentence_ru": "Встреча начинается в девять часов.",
+      "usage_tip_ru": "Числительное 'nine' используется для обозначения числа 9; в разговоре о времени говорится 'nine o'clock'.",
+      "source": "ngsl_s",
+      "register": "spoken",
+      "slot_pattern": "nine o'clock",
+      "situation_tags": [
+        "ngsl_s"
+      ],
+      "contrasts": [
+        "nine o'clock"
+      ],
+      "source_layers": [
+        "ngsl_s"
+      ]
+    },
+    {
+      "headword": "thirty",
+      "pos": "numeral",
+      "cefr_level": "A1",
+      "freq_rank": 4362,
+      "ipa": "/ˈθɜːrti/",
+      "chunk_en": "thirty minutes",
+      "chunk_ru": "тридцать минут",
+      "cloze_sentence_en": "I need ___ minutes to finish this task.",
+      "cloze_target": "thirty",
+      "sentence_ru": "Мне нужно тридцать минут, чтобы закончить это задание.",
+      "usage_tip_ru": "'Thirty' — число 30; часто используется для обозначения времени (например, 'half past' = 30 минут).",
+      "source": "ngsl_s",
+      "register": "spoken",
+      "slot_pattern": "thirty minutes",
+      "situation_tags": [
+        "ngsl_s"
+      ],
+      "contrasts": [
+        "thirty minutes"
+      ],
+      "source_layers": [
+        "ngsl_s"
+      ]
+    },
+    {
+      "headword": "fifty",
+      "pos": "numeral",
+      "cefr_level": "A1",
+      "freq_rank": 4322,
+      "ipa": "/ˈfɪfti/",
+      "chunk_en": "fifty dollars",
+      "chunk_ru": "пятьдесят долларов",
+      "cloze_sentence_en": "The ticket costs ___ dollars.",
+      "cloze_target": "fifty",
+      "sentence_ru": "Билет стоит пятьдесят долларов.",
+      "usage_tip_ru": "'Fifty' — число 50; обратите внимание на произношение: 'fif' как в 'five', но с 't'.",
+      "source": "ngsl_s",
+      "register": "spoken",
+      "slot_pattern": "fifty dollars",
+      "situation_tags": [
+        "ngsl_s"
+      ],
+      "contrasts": [
+        "fifty dollars"
+      ],
+      "source_layers": [
+        "ngsl_s"
+      ]
+    },
+    {
+      "headword": "forty",
+      "pos": "numeral",
+      "cefr_level": "A1",
+      "freq_rank": 5279,
+      "ipa": "/ˈfɔːrti/",
+      "chunk_en": "forty years old",
+      "chunk_ru": "сорок лет",
+      "cloze_sentence_en": "My father is ___ years old.",
+      "cloze_target": "forty",
+      "sentence_ru": "Моему отцу сорок лет.",
+      "usage_tip_ru": "'Forty' — число 40; не путайте с 'fourteen' (14). Пишется без 'u' после 'o'.",
+      "source": "ngsl_s",
+      "register": "spoken",
+      "slot_pattern": "forty years old",
+      "situation_tags": [
+        "ngsl_s"
+      ],
+      "contrasts": [
+        "forty years old"
+      ],
+      "source_layers": [
+        "ngsl_s"
+      ]
+    },
+    {
+      "headword": "nineteen",
+      "pos": "numeral",
+      "cefr_level": "A1",
+      "freq_rank": 5280,
+      "ipa": "/ˌnaɪnˈtiːn/",
+      "chunk_en": "nineteen students",
+      "chunk_ru": "девятнадцать студентов",
+      "cloze_sentence_en": "There are ___ students in the class.",
+      "cloze_target": "nineteen",
+      "sentence_ru": "В классе девятнадцать студентов.",
+      "usage_tip_ru": "'Nineteen' — число 19; ударение на второй слог. Не путайте с 'ninety' (90).",
+      "source": "ngsl_s",
+      "register": "spoken",
+      "slot_pattern": "nineteen students",
+      "situation_tags": [
+        "ngsl_s"
+      ],
+      "contrasts": [
+        "nineteen students"
+      ],
+      "source_layers": [
+        "ngsl_s"
+      ]
+    },
+    {
+      "headword": "twelve",
+      "pos": "numeral",
+      "cefr_level": "A1",
+      "freq_rank": 4292,
+      "ipa": "/twɛlv/",
+      "chunk_en": "twelve months",
+      "chunk_ru": "двенадцать месяцев",
+      "cloze_sentence_en": "There are ___ months in a year.",
+      "cloze_target": "twelve",
+      "sentence_ru": "В году двенадцать месяцев.",
+      "usage_tip_ru": "'Twelve' — число 12; произносится с 'w' и 'v' звуками. Не путайте с 'two' (2).",
+      "source": "ngsl_s",
+      "register": "spoken",
+      "slot_pattern": "twelve months",
+      "situation_tags": [
+        "ngsl_s"
+      ],
+      "contrasts": [
+        "twelve months"
+      ],
+      "source_layers": [
+        "ngsl_s"
+      ]
+    },
+    {
+      "headword": "ninety",
+      "pos": "numeral",
+      "cefr_level": "A1",
+      "freq_rank": 5281,
+      "ipa": "/ˈnaɪnti/",
+      "chunk_en": "ninety percent",
+      "chunk_ru": "девяносто процентов",
+      "cloze_sentence_en": "He scored ___ percent on the test.",
+      "cloze_target": "ninety",
+      "sentence_ru": "Он набрал девяносто процентов на тесте.",
+      "usage_tip_ru": "'Ninety' — число 90; ударение на первый слог. Не путайте с 'nineteen' (19).",
+      "source": "ngsl_s",
+      "register": "spoken",
+      "slot_pattern": "ninety percent",
+      "situation_tags": [
+        "ngsl_s"
+      ],
+      "contrasts": [
+        "ninety percent"
+      ],
+      "source_layers": [
+        "ngsl_s"
+      ]
+    },
+    {
+      "headword": "eighty",
+      "pos": "numeral",
+      "cefr_level": "A1",
+      "freq_rank": 5282,
+      "ipa": "/ˈeɪti/",
+      "chunk_en": "eighty kilometers",
+      "chunk_ru": "восемьдесят километров",
+      "cloze_sentence_en": "The speed limit is ___ kilometers per hour.",
+      "cloze_target": "eighty",
+      "sentence_ru": "Ограничение скорости — восемьдесят километров в час.",
+      "usage_tip_ru": "'Eighty' — число 80; произносится как 'ay-tee'. Не путайте с 'eight' (8).",
+      "source": "ngsl_s",
+      "register": "spoken",
+      "slot_pattern": "eighty kilometers",
+      "situation_tags": [
+        "ngsl_s"
+      ],
+      "contrasts": [
+        "eighty kilometers"
+      ],
+      "source_layers": [
+        "ngsl_s"
+      ]
+    },
+    {
+      "headword": "sixty",
+      "pos": "numeral",
+      "cefr_level": "A1",
+      "freq_rank": 5283,
+      "ipa": "/ˈsɪksti/",
+      "chunk_en": "sixty seconds",
+      "chunk_ru": "шестьдесят секунд",
+      "cloze_sentence_en": "A minute has ___ seconds.",
+      "cloze_target": "sixty",
+      "sentence_ru": "В минуте шестьдесят секунд.",
+      "usage_tip_ru": "'Sixty' — число 60; произносится с 'ks' звуком. Не путайте с 'six' (6).",
+      "source": "ngsl_s",
+      "register": "spoken",
+      "slot_pattern": "sixty seconds",
+      "situation_tags": [
+        "ngsl_s"
+      ],
+      "contrasts": [
+        "sixty seconds"
+      ],
+      "source_layers": [
+        "ngsl_s"
+      ]
+    },
+    {
+      "headword": "fifteen",
+      "pos": "numeral",
+      "cefr_level": "A1",
+      "freq_rank": 4266,
+      "ipa": "/ˌfɪfˈtiːn/",
+      "chunk_en": "fifteen minutes",
+      "chunk_ru": "пятнадцать минут",
+      "cloze_sentence_en": "I'll be there in ___ minutes.",
+      "cloze_target": "fifteen",
+      "sentence_ru": "Я буду там через пятнадцать минут.",
+      "usage_tip_ru": "'Fifteen' — число 15; ударение на второй слог. Не путайте с 'fifty' (50).",
+      "source": "ngsl_s",
+      "register": "spoken",
+      "slot_pattern": "fifteen minutes",
+      "situation_tags": [
+        "ngsl_s"
+      ],
+      "contrasts": [
+        "fifteen minutes"
+      ],
+      "source_layers": [
+        "ngsl_s"
+      ]
+    },
+    {
+      "headword": "million",
+      "pos": "numeral",
+      "cefr_level": "A1",
+      "freq_rank": 884,
+      "ipa": "/ˈmɪljən/",
+      "chunk_en": "a million dollars",
+      "chunk_ru": "миллион долларов",
+      "cloze_sentence_en": "She won a ___ dollars in the lottery.",
+      "cloze_target": "million",
+      "sentence_ru": "Она выиграла миллион долларов в лотерею.",
+      "usage_tip_ru": "Используется с числительными: one million, two million (без -s во множественном числе).",
+      "source": "ngsl_s",
+      "register": "spoken",
+      "slot_pattern": "a million dollars",
+      "situation_tags": [
+        "ngsl_s"
+      ],
+      "contrasts": [
+        "a million dollars"
+      ],
+      "source_layers": [
+        "ngsl_s"
+      ]
+    },
+    {
+      "headword": "seventy",
+      "pos": "numeral",
+      "cefr_level": "A1",
+      "freq_rank": 5284,
+      "ipa": "/ˈsɛvənti/",
+      "chunk_en": "seventy years old",
+      "chunk_ru": "семьдесят лет",
+      "cloze_sentence_en": "My grandfather is ___ years old.",
+      "cloze_target": "seventy",
+      "sentence_ru": "Моему дедушке семьдесят лет.",
+      "usage_tip_ru": "Числительное от 70 до 79: seventy-one, seventy-two и т.д. Пишется через дефис.",
+      "source": "ngsl_s",
+      "register": "spoken",
+      "slot_pattern": "seventy years old",
+      "situation_tags": [
+        "ngsl_s"
+      ],
+      "contrasts": [
+        "seventy years old"
+      ],
+      "source_layers": [
+        "ngsl_s"
+      ]
+    },
+    {
+      "headword": "eleven",
+      "pos": "numeral",
+      "cefr_level": "A1",
+      "freq_rank": 5285,
+      "ipa": "/ɪˈlɛvən/",
+      "chunk_en": "eleven o'clock",
+      "chunk_ru": "одиннадцать часов",
+      "cloze_sentence_en": "The meeting starts at ___ o'clock.",
+      "cloze_target": "eleven",
+      "sentence_ru": "Встреча начинается в одиннадцать часов.",
+      "usage_tip_ru": "Число 11. Обратите внимание на произношение: ударение на втором слоге.",
+      "source": "ngsl_s",
+      "register": "spoken",
+      "slot_pattern": "eleven o'clock",
+      "situation_tags": [
+        "ngsl_s"
+      ],
+      "contrasts": [
+        "eleven o'clock"
+      ],
+      "source_layers": [
+        "ngsl_s"
+      ]
+    }
+  ]
+}

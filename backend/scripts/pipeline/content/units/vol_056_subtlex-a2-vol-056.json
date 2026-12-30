@@ -1,0 +1,572 @@
+{
+  "type": "unit",
+  "order_idx": 56,
+  "cefr_level": "A2",
+  "slug": "subtlex-a2-vol-056",
+  "title": "SUBTLEX A2 · Volume 56",
+  "grammar_topic": "SUBTLEX vocabulary · A2",
+  "grammar_micro_note": "Отработка высокочастотной лексики в коротких контекстах и повторение по FSRS.",
+  "story_text": "Practice these high-frequency English words in short, clear everyday sentences. Read each example aloud and notice how the target word works in context.",
+  "story_translation": "Отработайте эти частотные английские слова в коротких и понятных предложениях. Читайте примеры вслух и обращайте внимание на употребление целевого слова в контексте.",
+  "sparring_prompt_seed": {
+    "scenario_title": "Vocabulary in everyday speech",
+    "ai_role": "friendly English coach",
+    "user_goal_ru": "Составь короткие предложения с новыми словами и обсуди их.",
+    "opening_line_en": "Let's practice a few new words together.",
+    "opening_line_ru": "Давай потренируем несколько новых слов вместе.",
+    "forbidden_grammar": [],
+    "max_words_per_sentence": 12
+  },
+  "lexicon_items": [
+    {
+      "headword": "sure thing",
+      "pos": "slang",
+      "cefr_level": "A2",
+      "freq_rank": 199,
+      "ipa": "/ʃʊr θɪŋ/",
+      "chunk_en": "sure thing",
+      "chunk_ru": "конечно, без проблем",
+      "cloze_sentence_en": "Can you help me? ___, I'll be right there.",
+      "cloze_target": "Sure thing",
+      "sentence_ru": "Можешь помочь мне? Конечно, я сейчас подойду.",
+      "usage_tip_ru": "Используется как неформальное согласие или подтверждение, часто в ответ на просьбу.",
+      "source": "subtlex",
+      "register": "slang",
+      "slot_pattern": "sure thing",
+      "situation_tags": [
+        "subtlex"
+      ],
+      "contrasts": [
+        "sure thing"
+      ],
+      "source_layers": [
+        "subtlex"
+      ]
+    },
+    {
+      "headword": "chill",
+      "pos": "slang",
+      "cefr_level": "A2",
+      "freq_rank": 4202,
+      "ipa": "/tʃɪl/",
+      "chunk_en": "chill out",
+      "chunk_ru": "расслабиться, отдохнуть",
+      "cloze_sentence_en": "Let's just ___ at home tonight and watch a movie.",
+      "cloze_target": "chill",
+      "sentence_ru": "Давай просто расслабимся дома сегодня вечером и посмотрим фильм.",
+      "usage_tip_ru": "В сленге означает расслабляться или отдыхать; также может быть прилагательным 'расслабленный'.",
+      "source": "subtlex",
+      "register": "slang",
+      "slot_pattern": "chill out",
+      "situation_tags": [
+        "subtlex"
+      ],
+      "contrasts": [
+        "chill out"
+      ],
+      "source_layers": [
+        "subtlex"
+      ]
+    },
+    {
+      "headword": "check out",
+      "pos": "slang",
+      "cefr_level": "A2",
+      "freq_rank": 627,
+      "ipa": "/tʃɛk aʊt/",
+      "chunk_en": "check out the new place",
+      "chunk_ru": "посмотреть новое место",
+      "cloze_sentence_en": "You should ___ that new coffee shop downtown.",
+      "cloze_target": "check out",
+      "sentence_ru": "Тебе стоит заценить ту новую кофейню в центре.",
+      "usage_tip_ru": "Означает посмотреть, изучить или оценить что-то; часто используется в неформальной речи.",
+      "source": "subtlex",
+      "register": "slang",
+      "slot_pattern": "check out the new place",
+      "situation_tags": [
+        "subtlex"
+      ],
+      "contrasts": [
+        "check out the new place"
+      ],
+      "source_layers": [
+        "subtlex"
+      ]
+    },
+    {
+      "headword": "show up",
+      "pos": "slang",
+      "cefr_level": "A2",
+      "freq_rank": 340,
+      "ipa": "/ʃoʊ ʌp/",
+      "chunk_en": "show up late",
+      "chunk_ru": "появиться с опозданием",
+      "cloze_sentence_en": "He didn't ___ to the meeting yesterday.",
+      "cloze_target": "show up",
+      "sentence_ru": "Он не появился на встрече вчера.",
+      "usage_tip_ru": "Означает прийти или появиться где-то, часто неожиданно или с опозданием.",
+      "source": "subtlex",
+      "register": "slang",
+      "slot_pattern": "show up late",
+      "situation_tags": [
+        "subtlex"
+      ],
+      "contrasts": [
+        "show up late"
+      ],
+      "source_layers": [
+        "subtlex"
+      ]
+    },
+    {
+      "headword": "way to go",
+      "pos": "slang",
+      "cefr_level": "A2",
+      "freq_rank": 127,
+      "ipa": "/weɪ tə ɡoʊ/",
+      "chunk_en": "way to go",
+      "chunk_ru": "молодец, так держать",
+      "cloze_sentence_en": "You finished the race first? ___!",
+      "cloze_target": "Way to go",
+      "sentence_ru": "Ты пришёл первым в гонке? Молодец!",
+      "usage_tip_ru": "Выражение похвалы или одобрения; может быть ироничным, если сказано с сарказмом.",
+      "source": "subtlex",
+      "register": "slang",
+      "slot_pattern": "way to go",
+      "situation_tags": [
+        "subtlex"
+      ],
+      "contrasts": [
+        "way to go"
+      ],
+      "source_layers": [
+        "subtlex"
+      ]
+    },
+    {
+      "headword": "good job",
+      "pos": "slang",
+      "cefr_level": "A2",
+      "freq_rank": 357,
+      "ipa": "/ɡʊd dʒɒb/",
+      "chunk_en": "good job",
+      "chunk_ru": "хорошая работа, молодец",
+      "cloze_sentence_en": "___ on the presentation, everyone liked it.",
+      "cloze_target": "Good job",
+      "sentence_ru": "Хорошая работа над презентацией, всем понравилось.",
+      "usage_tip_ru": "Используется для похвалы за выполненную работу; часто в неформальной обстановке.",
+      "source": "subtlex",
+      "register": "slang",
+      "slot_pattern": "good job",
+      "situation_tags": [
+        "subtlex"
+      ],
+      "contrasts": [
+        "good job"
+      ],
+      "source_layers": [
+        "subtlex"
+      ]
+    },
+    {
+      "headword": "what's up",
+      "pos": "slang",
+      "cefr_level": "A2",
+      "freq_rank": 5212,
+      "ipa": "/wʌts ʌp/",
+      "chunk_en": "what's up?",
+      "chunk_ru": "как дела?",
+      "cloze_sentence_en": "Hey, ___? Long time no see.",
+      "cloze_target": "what's up",
+      "sentence_ru": "Эй, как дела? Давно не виделись.",
+      "usage_tip_ru": "Неформальное приветствие, ответ: 'Not much'.",
+      "source": "subtlex",
+      "register": "slang",
+      "slot_pattern": "what's up?",
+      "situation_tags": [
+        "subtlex"
+      ],
+      "contrasts": [
+        "what's up?"
+      ],
+      "source_layers": [
+        "subtlex"
+      ]
+    },
+    {
+      "headword": "how's it going",
+      "pos": "slang",
+      "cefr_level": "A2",
+      "freq_rank": 5264,
+      "ipa": "/haʊz ɪt ˈɡoʊɪŋ/",
+      "chunk_en": "how's it going?",
+      "chunk_ru": "как идут дела?",
+      "cloze_sentence_en": "Hi, ___? Everything okay?",
+      "cloze_target": "how's it going",
+      "sentence_ru": "Привет, как идут дела? Всё в порядке?",
+      "usage_tip_ru": "Часто используется как приветствие, ответ: 'Going well'.",
+      "source": "subtlex",
+      "register": "slang",
+      "slot_pattern": "how's it going?",
+      "situation_tags": [
+        "subtlex"
+      ],
+      "contrasts": [
+        "how's it going?"
+      ],
+      "source_layers": [
+        "subtlex"
+      ]
+    },
+    {
+      "headword": "see you later",
+      "pos": "slang",
+      "cefr_level": "A2",
+      "freq_rank": 496,
+      "ipa": "/siː ju ˈleɪtər/",
+      "chunk_en": "see you later",
+      "chunk_ru": "увидимся позже",
+      "cloze_sentence_en": "I have to go now, ___!",
+      "cloze_target": "see you later",
+      "sentence_ru": "Мне пора идти, увидимся позже!",
+      "usage_tip_ru": "Прощание, часто сокращают до 'see ya'.",
+      "source": "subtlex",
+      "register": "slang",
+      "slot_pattern": "see you later",
+      "situation_tags": [
+        "subtlex"
+      ],
+      "contrasts": [
+        "see you later"
+      ],
+      "source_layers": [
+        "subtlex"
+      ]
+    },
+    {
+      "headword": "catch you later",
+      "pos": "slang",
+      "cefr_level": "A2",
+      "freq_rank": 876,
+      "ipa": "/kætʃ ju ˈleɪtər/",
+      "chunk_en": "catch you later",
+      "chunk_ru": "поймаю тебя позже (увидимся)",
+      "cloze_sentence_en": "Alright, I'm off. ___!",
+      "cloze_target": "catch you later",
+      "sentence_ru": "Ладно, я ухожу. Увидимся!",
+      "usage_tip_ru": "Синоним 'see you later', более неформальный.",
+      "source": "subtlex",
+      "register": "slang",
+      "slot_pattern": "catch you later",
+      "situation_tags": [
+        "subtlex"
+      ],
+      "contrasts": [
+        "catch you later"
+      ],
+      "source_layers": [
+        "subtlex"
+      ]
+    },
+    {
+      "headword": "take it easy",
+      "pos": "slang",
+      "cefr_level": "A2",
+      "freq_rank": 615,
+      "ipa": "/teɪk ɪt ˈiːzi/",
+      "chunk_en": "take it easy",
+      "chunk_ru": "не парься / отдыхай",
+      "cloze_sentence_en": "Don't stress, just ___ for now.",
+      "cloze_target": "take it easy",
+      "sentence_ru": "Не напрягайся, просто отдохни пока.",
+      "usage_tip_ru": "Может быть прощанием или советом расслабиться.",
+      "source": "subtlex",
+      "register": "slang",
+      "slot_pattern": "take it easy",
+      "situation_tags": [
+        "subtlex"
+      ],
+      "contrasts": [
+        "take it easy"
+      ],
+      "source_layers": [
+        "subtlex"
+      ]
+    },
+    {
+      "headword": "pretty good",
+      "pos": "slang",
+      "cefr_level": "A2",
+      "freq_rank": 400,
+      "ipa": "/ˈprɪti ɡʊd/",
+      "chunk_en": "pretty good",
+      "chunk_ru": "довольно хорошо",
+      "cloze_sentence_en": "How are you? I'm ___ today.",
+      "cloze_target": "pretty good",
+      "sentence_ru": "Как ты? Я сегодня довольно хорошо.",
+      "usage_tip_ru": "'Pretty' усиливает, значит 'довольно'.",
+      "source": "subtlex",
+      "register": "slang",
+      "slot_pattern": "pretty good",
+      "situation_tags": [
+        "subtlex"
+      ],
+      "contrasts": [
+        "pretty good"
+      ],
+      "source_layers": [
+        "subtlex"
+      ]
+    },
+    {
+      "headword": "pretty much",
+      "pos": "slang",
+      "cefr_level": "A2",
+      "freq_rank": 401,
+      "ipa": "/ˈprɪti mʌtʃ/",
+      "chunk_en": "pretty much",
+      "chunk_ru": "в основном, почти",
+      "cloze_sentence_en": "I've finished the work, ___ done.",
+      "cloze_target": "pretty much",
+      "sentence_ru": "Я закончил работу, почти готово.",
+      "usage_tip_ru": "Означает 'почти' или 'в целом'.",
+      "source": "subtlex",
+      "register": "slang",
+      "slot_pattern": "pretty much",
+      "situation_tags": [
+        "subtlex"
+      ],
+      "contrasts": [
+        "pretty much"
+      ],
+      "source_layers": [
+        "subtlex"
+      ]
+    },
+    {
+      "headword": "kind of",
+      "pos": "slang",
+      "cefr_level": "A2",
+      "freq_rank": 269,
+      "ipa": "/kaɪnd əv/",
+      "chunk_en": "kind of",
+      "chunk_ru": "вроде, отчасти",
+      "cloze_sentence_en": "I'm ___ tired, but I can go.",
+      "cloze_target": "kind of",
+      "sentence_ru": "Я вроде устал, но могу пойти.",
+      "usage_tip_ru": "Смягчает утверждение, часто сокращают до 'kinda'.",
+      "source": "subtlex",
+      "register": "slang",
+      "slot_pattern": "kind of",
+      "situation_tags": [
+        "subtlex"
+      ],
+      "contrasts": [
+        "kind of"
+      ],
+      "source_layers": [
+        "subtlex"
+      ]
+    },
+    {
+      "headword": "sort of",
+      "pos": "slang",
+      "cefr_level": "A2",
+      "freq_rank": 824,
+      "ipa": "/sɔːrt əv/",
+      "chunk_en": "sort of",
+      "chunk_ru": "вроде, как бы",
+      "cloze_sentence_en": "It's ___ strange, but I like it.",
+      "cloze_target": "sort of",
+      "sentence_ru": "Это как бы странно, но мне нравится.",
+      "usage_tip_ru": "Синоним 'kind of', тоже смягчает.",
+      "source": "subtlex",
+      "register": "slang",
+      "slot_pattern": "sort of",
+      "situation_tags": [
+        "subtlex"
+      ],
+      "contrasts": [
+        "sort of"
+      ],
+      "source_layers": [
+        "subtlex"
+      ]
+    },
+    {
+      "headword": "same here",
+      "pos": "slang",
+      "cefr_level": "A2",
+      "freq_rank": 379,
+      "ipa": "/seɪm hɪər/",
+      "chunk_en": "same here",
+      "chunk_ru": "я тоже, у меня так же",
+      "cloze_sentence_en": "I'm tired. ___ here.",
+      "cloze_target": "Same",
+      "sentence_ru": "Я устал. Я тоже.",
+      "usage_tip_ru": "Используется для согласия с утверждением собеседника.",
+      "source": "subtlex",
+      "register": "slang",
+      "slot_pattern": "same here",
+      "situation_tags": [
+        "subtlex"
+      ],
+      "contrasts": [
+        "same here"
+      ],
+      "source_layers": [
+        "subtlex"
+      ]
+    },
+    {
+      "headword": "me neither",
+      "pos": "slang",
+      "cefr_level": "A2",
+      "freq_rank": 1910,
+      "ipa": "/miː ˈnaɪðər/",
+      "chunk_en": "me neither",
+      "chunk_ru": "я тоже нет",
+      "cloze_sentence_en": "I don't like coffee. ___ neither.",
+      "cloze_target": "Me",
+      "sentence_ru": "Я не люблю кофе. Я тоже нет.",
+      "usage_tip_ru": "Ответ на отрицательное утверждение; 'me too' для положительного.",
+      "source": "subtlex",
+      "register": "slang",
+      "slot_pattern": "me neither",
+      "situation_tags": [
+        "subtlex"
+      ],
+      "contrasts": [
+        "me neither"
+      ],
+      "source_layers": [
+        "subtlex"
+      ]
+    },
+    {
+      "headword": "that's cool",
+      "pos": "slang",
+      "cefr_level": "A2",
+      "freq_rank": 5225,
+      "ipa": "/ðæts kuːl/",
+      "chunk_en": "that's cool",
+      "chunk_ru": "это круто, это здорово",
+      "cloze_sentence_en": "You got a new job? ___ cool!",
+      "cloze_target": "That's",
+      "sentence_ru": "Ты получил новую работу? Это круто!",
+      "usage_tip_ru": "Неформальное одобрение; можно сказать 'cool' без 'that's'.",
+      "source": "subtlex",
+      "register": "slang",
+      "slot_pattern": "that's cool",
+      "situation_tags": [
+        "subtlex"
+      ],
+      "contrasts": [
+        "that's cool"
+      ],
+      "source_layers": [
+        "subtlex"
+      ]
+    },
+    {
+      "headword": "for real",
+      "pos": "slang",
+      "cefr_level": "A2",
+      "freq_rank": 348,
+      "ipa": "/fɔːr rɪəl/",
+      "chunk_en": "for real",
+      "chunk_ru": "серьёзно, на самом деле",
+      "cloze_sentence_en": "Are you ___ real about moving to Paris?",
+      "cloze_target": "for real",
+      "sentence_ru": "Ты серьёзно насчёт переезда в Париж?",
+      "usage_tip_ru": "Используется для подтверждения искренности или удивления.",
+      "source": "subtlex",
+      "register": "slang",
+      "slot_pattern": "for real",
+      "situation_tags": [
+        "subtlex"
+      ],
+      "contrasts": [
+        "for real"
+      ],
+      "source_layers": [
+        "subtlex"
+      ]
+    },
+    {
+      "headword": "you rock",
+      "pos": "slang",
+      "cefr_level": "A2",
+      "freq_rank": 1393,
+      "ipa": "/juː rɒk/",
+      "chunk_en": "you rock",
+      "chunk_ru": "ты супер, ты классный",
+      "cloze_sentence_en": "Thanks for helping me! ___ rock!",
+      "cloze_target": "You",
+      "sentence_ru": "Спасибо, что помог! Ты супер!",
+      "usage_tip_ru": "Высокая похвала; 'rock' как глагол.",
+      "source": "subtlex",
+      "register": "slang",
+      "slot_pattern": "you rock",
+      "situation_tags": [
+        "subtlex"
+      ],
+      "contrasts": [
+        "you rock"
+      ],
+      "source_layers": [
+        "subtlex"
+      ]
+    },
+    {
+      "headword": "me too",
+      "pos": "slang",
+      "cefr_level": "A2",
+      "freq_rank": 136,
+      "ipa": "/miː tuː/",
+      "chunk_en": "me too",
+      "chunk_ru": "я тоже",
+      "cloze_sentence_en": "I love pizza. ___ too!",
+      "cloze_target": "Me",
+      "sentence_ru": "Я люблю пиццу. Я тоже!",
+      "usage_tip_ru": "Ответ на положительное утверждение; для отрицательного - 'me neither'.",
+      "source": "subtlex",
+      "register": "slang",
+      "slot_pattern": "me too",
+      "situation_tags": [
+        "subtlex"
+      ],
+      "contrasts": [
+        "me too"
+      ],
+      "source_layers": [
+        "subtlex"
+      ]
+    },
+    {
+      "headword": "how come",
+      "pos": "slang",
+      "cefr_level": "A2",
+      "freq_rank": 107,
+      "ipa": "/haʊ kʌm/",
+      "chunk_en": "how come",
+      "chunk_ru": "почему, как так",
+      "cloze_sentence_en": "___ come you're late again?",
+      "cloze_target": "How",
+      "sentence_ru": "Почему ты снова опоздал?",
+      "usage_tip_ru": "Неформальный синоним 'why', но порядок слов как в утверждении.",
+      "source": "subtlex",
+      "register": "slang",
+      "slot_pattern": "how come",
+      "situation_tags": [
+        "subtlex"
+      ],
+      "contrasts": [
+        "how come"
+      ],
+      "source_layers": [
+        "subtlex"
+      ]
+    }
+  ]
+}

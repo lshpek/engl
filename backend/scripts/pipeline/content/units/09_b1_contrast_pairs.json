@@ -1,4 +1,5 @@
 {
+  "type": "unit",
   "order_idx": 12,
   "cefr_level": "B1",
   "slug": "b1-contrast-pairs",
@@ -13,21 +14,348 @@
     "user_goal_ru": "Объясни ситуацию и исправь ошибки, употребив минимум пять контрастных пар корректно.",
     "opening_line_en": "I heard there was a problem with the office equipment. What happened?",
     "opening_line_ru": "Я слышал, была проблема с офисной техникой. Что случилось?",
-    "forbidden_grammar": ["Third Conditional", "Future Perfect"],
+    "forbidden_grammar": [
+      "Third Conditional",
+      "Future Perfect"
+    ],
     "max_words_per_sentence": 13
   },
   "lexicon_items": [
-    {"headword": "do", "pos": "verb", "cefr_level": "B1", "ipa": "/duː/", "chunk_en": "do + tasks/activities", "chunk_ru": "делать (занятие, работу)", "cloze_sentence_en": "I have to ___ my homework before dinner.", "cloze_target": "do", "sentence_ru": "Мне нужно сделать домашнюю работу до ужина.", "usage_tip_ru": "Do — действия, занятия, обязанности: do homework, do the dishes, do business. Не do a mistake — make a mistake.", "source": "ngsl", "register": "neutral", "slot_pattern": "do + homework/job/task", "situation_tags": ["действия", "учёба"], "contrasts": ["make — создавать или производить", "make a decision — не do a decision"], "source_layers": ["ngsl", "subtlex"]},
-    {"headword": "make", "pos": "verb", "cefr_level": "B1", "ipa": "/meɪk/", "chunk_en": "make + object", "chunk_ru": "делать, создавать; заставлять", "cloze_sentence_en": "Let's ___ a plan for the weekend.", "cloze_target": "make", "sentence_ru": "Давай составим план на выходные.", "usage_tip_ru": "Make — создавать результат: make a plan, decision, mistake, coffee. Make someone do — заставлять. Не make homework.", "source": "ngsl", "register": "neutral", "slot_pattern": "make + a plan/decision/mistake", "situation_tags": ["создание", "решения"], "contrasts": ["do — выполнять действие", "create — создать (формальнее)"], "source_layers": ["ngsl", "subtlex"]},
-    {"headword": "say", "pos": "verb", "cefr_level": "B1", "ipa": "/seɪ/", "chunk_en": "say (something) (to someone)", "chunk_ru": "сказать (слова)", "cloze_sentence_en": "She didn't ___ a word about the change.", "cloze_target": "say", "sentence_ru": "Она не сказала ни слова об изменении.", "usage_tip_ru": "Say — что именно сказано: say something to someone. Не say me — tell me. Say — непереходный по структуре с прямым содержанием.", "source": "ngsl", "register": "neutral", "slot_pattern": "say + something + to + person", "situation_tags": ["речь", "коммуникация"], "contrasts": ["tell — сказать кому-то", "speak — говорить или владеть языком"], "source_layers": ["ngsl", "subtlex"]},
-    {"headword": "tell", "pos": "verb", "cefr_level": "B1", "ipa": "/tel/", "chunk_en": "tell someone something / tell someone to do", "chunk_ru": "рассказать или сказать кому-то", "cloze_sentence_en": "Can you ___ me where the station is?", "cloze_target": "tell", "sentence_ru": "Ты не скажешь мне, где станция?", "usage_tip_ru": "Tell — кому-то: tell me, tell him. Tell a story, the truth, a lie. Не tell me what is your name — tell me your name.", "source": "ngsl", "register": "neutral", "slot_pattern": "tell + person + something", "situation_tags": ["речь", "просьбы"], "contrasts": ["say — сказать (что)", "ask — спросить"], "source_layers": ["ngsl", "subtlex"]},
-    {"headword": "remind", "pos": "verb", "cefr_level": "B1", "ipa": "/rɪˈmaɪnd/", "chunk_en": "remind someone to do/of something", "chunk_ru": "напомнить кому-то", "cloze_sentence_en": "Please ___ me to call the bank tomorrow.", "cloze_target": "remind", "sentence_ru": "Пожалуйста, напомни мне позвонить в банк завтра.", "usage_tip_ru": "Remind someone to do / of something — напомнить другому. Не remember me to call — это ошибка.", "source": "ngsl", "register": "neutral", "slot_pattern": "remind + person + to + verb", "situation_tags": ["память", "просьбы"], "contrasts": ["remember — помнить самому", "memorize — заучивать"], "source_layers": ["ngsl", "subtlex"]},
-    {"headword": "remember", "pos": "verb", "cefr_level": "B1", "ipa": "/rɪˈmembər/", "chunk_en": "remember + noun/to do/-ing", "chunk_ru": "помнить; не забыть сделать", "cloze_sentence_en": "I can't ___ where I parked the car.", "cloze_target": "remember", "sentence_ru": "Не могу вспомнить, где я припарковал машину.", "usage_tip_ru": "Remember to do — не забыть сделать в будущем; remember doing — помнить, как делал. Не remember me в значении «напомни мне».", "source": "ngsl", "register": "neutral", "slot_pattern": "remember + to + verb / remember + -ing", "situation_tags": ["память", "планы"], "contrasts": ["remind — напомнить другому", "recall — вспомнить (формальнее)"], "source_layers": ["ngsl", "subtlex"]},
-    {"headword": "rob", "pos": "verb", "cefr_level": "B1", "ipa": "/rɑːb/", "chunk_en": "rob someone / rob a place", "chunk_ru": "ограбить человека или место", "cloze_sentence_en": "The thief ___ the old man near the station.", "cloze_target": "robbed", "sentence_ru": "Вор ограбил пожилого мужчину возле станции.", "usage_tip_ru": "Rob + человек или место: rob a bank. Steal + предмет: steal a wallet. Не rob the money.", "source": "ngsl", "register": "neutral", "slot_pattern": "rob + person/place", "situation_tags": ["преступление", "безопасность"], "contrasts": ["steal — украсть предмет", "burgle — ограбить дом (BrE)"], "source_layers": ["ngsl", "subtlex"]},
-    {"headword": "steal", "pos": "verb", "cefr_level": "B1", "ipa": "/stiːl/", "chunk_en": "steal something (from someone)", "chunk_ru": "украсть предмет", "cloze_sentence_en": "Someone ___ my bicycle from the yard last night.", "cloze_target": "stole", "sentence_ru": "Кто-то украл мой велосипед со двора прошлой ночью.", "usage_tip_ru": "Steal + предмет. Rob + место или человек. Stolen — украденный.", "source": "ngsl", "register": "neutral", "slot_pattern": "steal + object + from + place/person", "situation_tags": ["преступление", "вещи"], "contrasts": ["rob — ограбить человека или место", "borrow — взять на время (не кража)"], "source_layers": ["ngsl", "subtlex"]},
-    {"headword": "affect", "pos": "verb", "cefr_level": "B1", "ipa": "/əˈfekt/", "chunk_en": "affect + object", "chunk_ru": "влиять на, затрагивать", "cloze_sentence_en": "The bad weather may ___ the flight schedule.", "cloze_target": "affect", "sentence_ru": "Плохая погода может повлиять на расписание рейсов.", "usage_tip_ru": "Affect — обычно глагол «влиять». Effect — обычно существительное «эффект». Выбор части речи помогает не перепутать.", "source": "ngsl", "register": "neutral", "slot_pattern": "affect + object", "situation_tags": ["влияние", "грамматика"], "contrasts": ["effect — существительное «эффект»", "impact — влияние (существительное и глагол)"], "source_layers": ["ngsl", "subtlex"]},
-    {"headword": "effect", "pos": "noun", "cefr_level": "B1", "ipa": "/ɪˈfekt/", "chunk_en": "effect (on something)", "chunk_ru": "эффект, влияние, результат", "cloze_sentence_en": "The new rules had little ___ on waiting times.", "cloze_target": "effect", "sentence_ru": "Новые правила почти не повлияли на время ожидания.", "usage_tip_ru": "Have an effect on — оказывать влияние. Effect — существительное; affect — глагол. Have an affect — ошибка.", "source": "ngsl", "register": "neutral", "slot_pattern": "have an effect on + noun", "situation_tags": ["влияние", "грамматика"], "contrasts": ["affect — глагол", "result — результат (нейтральнее)"], "source_layers": ["ngsl", "subtlex"]},
-    {"headword": "raise", "pos": "verb", "cefr_level": "B1", "ipa": "/reɪz/", "chunk_en": "raise + object", "chunk_ru": "поднять; повысить; вырастить", "cloze_sentence_en": "The company plans to ___ salaries next year.", "cloze_target": "raise", "sentence_ru": "Компания планирует повысить зарплаты в следующем году.", "usage_tip_ru": "Raise — переходный глагол: raise your hand, salaries, children. Rise — непереходный: prices rise. Не rise your hand.", "source": "ngsl", "register": "neutral", "slot_pattern": "raise + object", "situation_tags": ["действие", "работа"], "contrasts": ["rise — подниматься (без объекта)", "increase — увеличивать(ся)"], "source_layers": ["ngsl", "subtlex"]},
-    {"headword": "rise", "pos": "verb", "cefr_level": "B1", "ipa": "/raɪz/", "chunk_en": "rise (intransitive)", "chunk_ru": "подниматься, расти", "cloze_sentence_en": "Temperatures are expected to ___ tomorrow.", "cloze_target": "rise", "sentence_ru": "Завтра ожидается повышение температуры.", "usage_tip_ru": "Rise — без объекта: the sun rises, prices rise. Raise — с объектом. Формы: rise — rose — risen.", "source": "ngsl", "register": "neutral", "slot_pattern": "subject + rise (no object)", "situation_tags": ["изменение", "погода"], "contrasts": ["raise — поднять что-то", "arise — возникнуть (о проблеме)"], "source_layers": ["ngsl", "subtlex"]}
+    {
+      "headword": "do",
+      "pos": "verb",
+      "cefr_level": "B1",
+      "freq_rank": 28,
+      "ipa": "/duː/",
+      "chunk_en": "do + tasks/activities",
+      "chunk_ru": "делать (занятие, работу)",
+      "cloze_sentence_en": "I have to ___ my homework before dinner.",
+      "cloze_target": "do",
+      "sentence_ru": "Мне нужно сделать домашнюю работу до ужина.",
+      "usage_tip_ru": "Do — действия, занятия, обязанности: do homework, do the dishes, do business. Не do a mistake — make a mistake.",
+      "source": "ngsl",
+      "register": "neutral",
+      "slot_pattern": "do + homework/job/task",
+      "situation_tags": [
+        "действия",
+        "учёба"
+      ],
+      "contrasts": [
+        "make — создавать или производить",
+        "make a decision — не do a decision"
+      ],
+      "source_layers": [
+        "ngsl",
+        "subtlex"
+      ]
+    },
+    {
+      "headword": "make",
+      "pos": "verb",
+      "cefr_level": "B1",
+      "freq_rank": 138,
+      "ipa": "/meɪk/",
+      "chunk_en": "make + object",
+      "chunk_ru": "делать, создавать; заставлять",
+      "cloze_sentence_en": "Let's ___ a plan for the weekend.",
+      "cloze_target": "make",
+      "sentence_ru": "Давай составим план на выходные.",
+      "usage_tip_ru": "Make — создавать результат: make a plan, decision, mistake, coffee. Make someone do — заставлять. Не make homework.",
+      "source": "ngsl",
+      "register": "neutral",
+      "slot_pattern": "make + a plan/decision/mistake",
+      "situation_tags": [
+        "создание",
+        "решения"
+      ],
+      "contrasts": [
+        "do — выполнять действие",
+        "create — создать (формальнее)"
+      ],
+      "source_layers": [
+        "ngsl",
+        "subtlex"
+      ]
+    },
+    {
+      "headword": "say",
+      "pos": "verb",
+      "cefr_level": "B1",
+      "freq_rank": 117,
+      "ipa": "/seɪ/",
+      "chunk_en": "say (something) (to someone)",
+      "chunk_ru": "сказать (слова)",
+      "cloze_sentence_en": "She didn't ___ a word about the change.",
+      "cloze_target": "say",
+      "sentence_ru": "Она не сказала ни слова об изменении.",
+      "usage_tip_ru": "Say — что именно сказано: say something to someone. Не say me — tell me. Say — непереходный по структуре с прямым содержанием.",
+      "source": "ngsl",
+      "register": "neutral",
+      "slot_pattern": "say + something + to + person",
+      "situation_tags": [
+        "речь",
+        "коммуникация"
+      ],
+      "contrasts": [
+        "tell — сказать кому-то",
+        "speak — говорить или владеть языком"
+      ],
+      "source_layers": [
+        "ngsl",
+        "subtlex"
+      ]
+    },
+    {
+      "headword": "tell",
+      "pos": "verb",
+      "cefr_level": "B1",
+      "freq_rank": 125,
+      "ipa": "/tel/",
+      "chunk_en": "tell someone something / tell someone to do",
+      "chunk_ru": "рассказать или сказать кому-то",
+      "cloze_sentence_en": "Can you ___ me where the station is?",
+      "cloze_target": "tell",
+      "sentence_ru": "Ты не скажешь мне, где станция?",
+      "usage_tip_ru": "Tell — кому-то: tell me, tell him. Tell a story, the truth, a lie. Не tell me what is your name — tell me your name.",
+      "source": "ngsl",
+      "register": "neutral",
+      "slot_pattern": "tell + person + something",
+      "situation_tags": [
+        "речь",
+        "просьбы"
+      ],
+      "contrasts": [
+        "say — сказать (что)",
+        "ask — спросить"
+      ],
+      "source_layers": [
+        "ngsl",
+        "subtlex"
+      ]
+    },
+    {
+      "headword": "remind",
+      "pos": "verb",
+      "cefr_level": "B1",
+      "freq_rank": 2219,
+      "ipa": "/rɪˈmaɪnd/",
+      "chunk_en": "remind someone to do/of something",
+      "chunk_ru": "напомнить кому-то",
+      "cloze_sentence_en": "Please ___ me to call the bank tomorrow.",
+      "cloze_target": "remind",
+      "sentence_ru": "Пожалуйста, напомни мне позвонить в банк завтра.",
+      "usage_tip_ru": "Remind someone to do / of something — напомнить другому. Не remember me to call — это ошибка.",
+      "source": "ngsl",
+      "register": "neutral",
+      "slot_pattern": "remind + person + to + verb",
+      "situation_tags": [
+        "память",
+        "просьбы"
+      ],
+      "contrasts": [
+        "remember — помнить самому",
+        "memorize — заучивать"
+      ],
+      "source_layers": [
+        "ngsl",
+        "subtlex"
+      ]
+    },
+    {
+      "headword": "remember",
+      "pos": "verb",
+      "cefr_level": "B1",
+      "freq_rank": 345,
+      "ipa": "/rɪˈmembər/",
+      "chunk_en": "remember + noun/to do/-ing",
+      "chunk_ru": "помнить; не забыть сделать",
+      "cloze_sentence_en": "I can't ___ where I parked the car.",
+      "cloze_target": "remember",
+      "sentence_ru": "Не могу вспомнить, где я припарковал машину.",
+      "usage_tip_ru": "Remember to do — не забыть сделать в будущем; remember doing — помнить, как делал. Не remember me в значении «напомни мне».",
+      "source": "ngsl",
+      "register": "neutral",
+      "slot_pattern": "remember + to + verb / remember + -ing",
+      "situation_tags": [
+        "память",
+        "планы"
+      ],
+      "contrasts": [
+        "remind — напомнить другому",
+        "recall — вспомнить (формальнее)"
+      ],
+      "source_layers": [
+        "ngsl",
+        "subtlex"
+      ]
+    },
+    {
+      "headword": "rob",
+      "pos": "verb",
+      "cefr_level": "B1",
+      "freq_rank": 4048,
+      "ipa": "/rɑːb/",
+      "chunk_en": "rob someone / rob a place",
+      "chunk_ru": "ограбить человека или место",
+      "cloze_sentence_en": "The thief ___ the old man near the station.",
+      "cloze_target": "robbed",
+      "sentence_ru": "Вор ограбил пожилого мужчину возле станции.",
+      "usage_tip_ru": "Rob + человек или место: rob a bank. Steal + предмет: steal a wallet. Не rob the money.",
+      "source": "ngsl",
+      "register": "neutral",
+      "slot_pattern": "rob + person/place",
+      "situation_tags": [
+        "преступление",
+        "безопасность"
+      ],
+      "contrasts": [
+        "steal — украсть предмет",
+        "burgle — ограбить дом (BrE)"
+      ],
+      "source_layers": [
+        "ngsl",
+        "subtlex"
+      ]
+    },
+    {
+      "headword": "steal",
+      "pos": "verb",
+      "cefr_level": "B1",
+      "freq_rank": 1599,
+      "ipa": "/stiːl/",
+      "chunk_en": "steal something (from someone)",
+      "chunk_ru": "украсть предмет",
+      "cloze_sentence_en": "Someone ___ my bicycle from the yard last night.",
+      "cloze_target": "stole",
+      "sentence_ru": "Кто-то украл мой велосипед со двора прошлой ночью.",
+      "usage_tip_ru": "Steal + предмет. Rob + место или человек. Stolen — украденный.",
+      "source": "ngsl",
+      "register": "neutral",
+      "slot_pattern": "steal + object + from + place/person",
+      "situation_tags": [
+        "преступление",
+        "вещи"
+      ],
+      "contrasts": [
+        "rob — ограбить человека или место",
+        "borrow — взять на время (не кража)"
+      ],
+      "source_layers": [
+        "ngsl",
+        "subtlex"
+      ]
+    },
+    {
+      "headword": "affect",
+      "pos": "verb",
+      "cefr_level": "B1",
+      "freq_rank": 4193,
+      "ipa": "/əˈfekt/",
+      "chunk_en": "affect + object",
+      "chunk_ru": "влиять на, затрагивать",
+      "cloze_sentence_en": "The bad weather may ___ the flight schedule.",
+      "cloze_target": "affect",
+      "sentence_ru": "Плохая погода может повлиять на расписание рейсов.",
+      "usage_tip_ru": "Affect — обычно глагол «влиять». Effect — обычно существительное «эффект». Выбор части речи помогает не перепутать.",
+      "source": "ngsl",
+      "register": "neutral",
+      "slot_pattern": "affect + object",
+      "situation_tags": [
+        "влияние",
+        "грамматика"
+      ],
+      "contrasts": [
+        "effect — существительное «эффект»",
+        "impact — влияние (существительное и глагол)"
+      ],
+      "source_layers": [
+        "ngsl",
+        "subtlex"
+      ]
+    },
+    {
+      "headword": "effect",
+      "pos": "noun",
+      "cefr_level": "B1",
+      "freq_rank": 2735,
+      "ipa": "/ɪˈfekt/",
+      "chunk_en": "effect (on something)",
+      "chunk_ru": "эффект, влияние, результат",
+      "cloze_sentence_en": "The new rules had little ___ on waiting times.",
+      "cloze_target": "effect",
+      "sentence_ru": "Новые правила почти не повлияли на время ожидания.",
+      "usage_tip_ru": "Have an effect on — оказывать влияние. Effect — существительное; affect — глагол. Have an affect — ошибка.",
+      "source": "ngsl",
+      "register": "neutral",
+      "slot_pattern": "have an effect on + noun",
+      "situation_tags": [
+        "влияние",
+        "грамматика"
+      ],
+      "contrasts": [
+        "affect — глагол",
+        "result — результат (нейтральнее)"
+      ],
+      "source_layers": [
+        "ngsl",
+        "subtlex"
+      ]
+    },
+    {
+      "headword": "raise",
+      "pos": "verb",
+      "cefr_level": "B1",
+      "freq_rank": 1664,
+      "ipa": "/reɪz/",
+      "chunk_en": "raise + object",
+      "chunk_ru": "поднять; повысить; вырастить",
+      "cloze_sentence_en": "The company plans to ___ salaries next year.",
+      "cloze_target": "raise",
+      "sentence_ru": "Компания планирует повысить зарплаты в следующем году.",
+      "usage_tip_ru": "Raise — переходный глагол: raise your hand, salaries, children. Rise — непереходный: prices rise. Не rise your hand.",
+      "source": "ngsl",
+      "register": "neutral",
+      "slot_pattern": "raise + object",
+      "situation_tags": [
+        "действие",
+        "работа"
+      ],
+      "contrasts": [
+        "rise — подниматься (без объекта)",
+        "increase — увеличивать(ся)"
+      ],
+      "source_layers": [
+        "ngsl",
+        "subtlex"
+      ]
+    },
+    {
+      "headword": "rise",
+      "pos": "verb",
+      "cefr_level": "B1",
+      "freq_rank": 2784,
+      "ipa": "/raɪz/",
+      "chunk_en": "rise (intransitive)",
+      "chunk_ru": "подниматься, расти",
+      "cloze_sentence_en": "Temperatures are expected to ___ tomorrow.",
+      "cloze_target": "rise",
+      "sentence_ru": "Завтра ожидается повышение температуры.",
+      "usage_tip_ru": "Rise — без объекта: the sun rises, prices rise. Raise — с объектом. Формы: rise — rose — risen.",
+      "source": "ngsl",
+      "register": "neutral",
+      "slot_pattern": "subject + rise (no object)",
+      "situation_tags": [
+        "изменение",
+        "погода"
+      ],
+      "contrasts": [
+        "raise — поднять что-то",
+        "arise — возникнуть (о проблеме)"
+      ],
+      "source_layers": [
+        "ngsl",
+        "subtlex"
+      ]
+    }
   ]
 }

@@ -1,0 +1,3572 @@
+{
+  "type": "unit",
+  "order_idx": 53,
+  "cefr_level": "A2",
+  "slug": "collocation-a2-vol-053",
+  "title": "COLLOCATION A2 · Volume 53",
+  "grammar_topic": "COLLOCATION vocabulary · A2",
+  "grammar_micro_note": "Отработка высокочастотной лексики в коротких контекстах и повторение по FSRS.",
+  "story_text": "Practice these high-frequency English words in short, clear everyday sentences. Read each example aloud and notice how the target word works in context.",
+  "story_translation": "Отработайте эти частотные английские слова в коротких и понятных предложениях. Читайте примеры вслух и обращайте внимание на употребление целевого слова в контексте.",
+  "sparring_prompt_seed": {
+    "scenario_title": "Vocabulary in everyday speech",
+    "ai_role": "friendly English coach",
+    "user_goal_ru": "Составь короткие предложения с новыми словами и обсуди их.",
+    "opening_line_en": "Let's practice a few new words together.",
+    "opening_line_ru": "Давай потренируем несколько новых слов вместе.",
+    "forbidden_grammar": [],
+    "max_words_per_sentence": 12
+  },
+  "lexicon_items": [
+    {
+      "headword": "big decision",
+      "pos": "phrase",
+      "cefr_level": "A2",
+      "freq_rank": 1530,
+      "ipa": "/bɪɡ dɪˈsɪʒn/",
+      "chunk_en": "big decision",
+      "chunk_ru": "важное решение",
+      "cloze_sentence_en": "Moving abroad is a ___.",
+      "cloze_target": "big decision",
+      "sentence_ru": "Переезд за границу — это важное решение.",
+      "usage_tip_ru": "Синоним 'major decision'. Часто с глаголом 'make'.",
+      "source": "collocation",
+      "register": "neutral",
+      "slot_pattern": "big decision",
+      "situation_tags": [
+        "collocation"
+      ],
+      "contrasts": [
+        "big decision"
+      ],
+      "source_layers": [
+        "collocation"
+      ]
+    },
+    {
+      "headword": "big mistake",
+      "pos": "phrase",
+      "cefr_level": "A2",
+      "freq_rank": 973,
+      "ipa": "/bɪɡ mɪˈsteɪk/",
+      "chunk_en": "big mistake",
+      "chunk_ru": "большая ошибка",
+      "cloze_sentence_en": "Leaving that job was a ___.",
+      "cloze_target": "big mistake",
+      "sentence_ru": "Уход с той работы был большой ошибкой.",
+      "usage_tip_ru": "Часто с глаголом 'make': make a big mistake.",
+      "source": "collocation",
+      "register": "neutral",
+      "slot_pattern": "big mistake",
+      "situation_tags": [
+        "collocation"
+      ],
+      "contrasts": [
+        "big mistake"
+      ],
+      "source_layers": [
+        "collocation"
+      ]
+    },
+    {
+      "headword": "big problem",
+      "pos": "phrase",
+      "cefr_level": "A2",
+      "freq_rank": 424,
+      "ipa": "/bɪɡ ˈprɒbləm/",
+      "chunk_en": "a big problem",
+      "chunk_ru": "большая проблема",
+      "cloze_sentence_en": "Noise is a ___ in our street.",
+      "cloze_target": "big problem",
+      "sentence_ru": "Шум — это большая проблема на нашей улице.",
+      "usage_tip_ru": "Используйте 'big problem' для серьёзных трудностей, не путайте с 'large problem' (редко).",
+      "source": "collocation",
+      "register": "neutral",
+      "slot_pattern": "a big problem",
+      "situation_tags": [
+        "collocation"
+      ],
+      "contrasts": [
+        "a big problem"
+      ],
+      "source_layers": [
+        "collocation"
+      ]
+    },
+    {
+      "headword": "big difference",
+      "pos": "phrase",
+      "cefr_level": "A2",
+      "freq_rank": 1174,
+      "ipa": "/bɪɡ ˈdɪfrəns/",
+      "chunk_en": "a big difference",
+      "chunk_ru": "большая разница",
+      "cloze_sentence_en": "There's a ___ between the two schools.",
+      "cloze_target": "big difference",
+      "sentence_ru": "Между этими двумя школами есть большая разница.",
+      "usage_tip_ru": "Часто используется с 'between' для сравнения двух вещей.",
+      "source": "collocation",
+      "register": "neutral",
+      "slot_pattern": "a big difference",
+      "situation_tags": [
+        "collocation"
+      ],
+      "contrasts": [
+        "a big difference"
+      ],
+      "source_layers": [
+        "collocation"
+      ]
+    },
+    {
+      "headword": "big risk",
+      "pos": "phrase",
+      "cefr_level": "A2",
+      "freq_rank": 1672,
+      "ipa": "/bɪɡ rɪsk/",
+      "chunk_en": "a big risk",
+      "chunk_ru": "большой риск",
+      "cloze_sentence_en": "Starting a business is a ___.",
+      "cloze_target": "big risk",
+      "sentence_ru": "Открытие бизнеса — это большой риск.",
+      "usage_tip_ru": "Синоним 'high risk', но 'big risk' более разговорное.",
+      "source": "collocation",
+      "register": "neutral",
+      "slot_pattern": "a big risk",
+      "situation_tags": [
+        "collocation"
+      ],
+      "contrasts": [
+        "a big risk"
+      ],
+      "source_layers": [
+        "collocation"
+      ]
+    },
+    {
+      "headword": "big day",
+      "pos": "phrase",
+      "cefr_level": "A2",
+      "freq_rank": 265,
+      "ipa": "/bɪɡ deɪ/",
+      "chunk_en": "the big day",
+      "chunk_ru": "важный день",
+      "cloze_sentence_en": "Tomorrow is the ___.",
+      "cloze_target": "big day",
+      "sentence_ru": "Завтра важный день.",
+      "usage_tip_ru": "Часто относится к свадьбе или важному событию, обычно с определённым артиклем 'the'.",
+      "source": "collocation",
+      "register": "neutral",
+      "slot_pattern": "the big day",
+      "situation_tags": [
+        "collocation"
+      ],
+      "contrasts": [
+        "the big day"
+      ],
+      "source_layers": [
+        "collocation"
+      ]
+    },
+    {
+      "headword": "big event",
+      "pos": "phrase",
+      "cefr_level": "A2",
+      "freq_rank": 2532,
+      "ipa": "/bɪɡ ɪˈvent/",
+      "chunk_en": "a big event",
+      "chunk_ru": "большое событие",
+      "cloze_sentence_en": "The festival is the ___ of the summer.",
+      "cloze_target": "big event",
+      "sentence_ru": "Фестиваль — это большое событие лета.",
+      "usage_tip_ru": "Используется для значимых мероприятий, часто с 'of the year/summer'.",
+      "source": "collocation",
+      "register": "neutral",
+      "slot_pattern": "a big event",
+      "situation_tags": [
+        "collocation"
+      ],
+      "contrasts": [
+        "a big event"
+      ],
+      "source_layers": [
+        "collocation"
+      ]
+    },
+    {
+      "headword": "big moment",
+      "pos": "phrase",
+      "cefr_level": "A2",
+      "freq_rank": 682,
+      "ipa": "/bɪɡ ˈmoʊmənt/",
+      "chunk_en": "a big moment",
+      "chunk_ru": "важный момент",
+      "cloze_sentence_en": "Winning the prize was a ___ for her.",
+      "cloze_target": "big moment",
+      "sentence_ru": "Выигрыш приза был важным моментом для неё.",
+      "usage_tip_ru": "Означает значимый момент в жизни, часто эмоциональный.",
+      "source": "collocation",
+      "register": "neutral",
+      "slot_pattern": "a big moment",
+      "situation_tags": [
+        "collocation"
+      ],
+      "contrasts": [
+        "a big moment"
+      ],
+      "source_layers": [
+        "collocation"
+      ]
+    },
+    {
+      "headword": "big surprise",
+      "pos": "phrase",
+      "cefr_level": "A2",
+      "freq_rank": 1200,
+      "ipa": "/bɪɡ sərˈpraɪz/",
+      "chunk_en": "a big surprise",
+      "chunk_ru": "большой сюрприз",
+      "cloze_sentence_en": "The party was a ___.",
+      "cloze_target": "big surprise",
+      "sentence_ru": "Вечеринка была большим сюрпризом.",
+      "usage_tip_ru": "Синоним 'huge surprise', но 'big' более нейтрально.",
+      "source": "collocation",
+      "register": "neutral",
+      "slot_pattern": "a big surprise",
+      "situation_tags": [
+        "collocation"
+      ],
+      "contrasts": [
+        "a big surprise"
+      ],
+      "source_layers": [
+        "collocation"
+      ]
+    },
+    {
+      "headword": "big news",
+      "pos": "phrase",
+      "cefr_level": "A2",
+      "freq_rank": 780,
+      "ipa": "/bɪɡ nuːz/",
+      "chunk_en": "the big news",
+      "chunk_ru": "важная новость",
+      "cloze_sentence_en": "Have you heard the ___?",
+      "cloze_target": "big news",
+      "sentence_ru": "Ты слышал важную новость?",
+      "usage_tip_ru": "'News' неисчисляемое, поэтому всегда 'the big news', не 'a big news'.",
+      "source": "collocation",
+      "register": "neutral",
+      "slot_pattern": "the big news",
+      "situation_tags": [
+        "collocation"
+      ],
+      "contrasts": [
+        "the big news"
+      ],
+      "source_layers": [
+        "collocation"
+      ]
+    },
+    {
+      "headword": "big fan",
+      "pos": "phrase",
+      "cefr_level": "A2",
+      "freq_rank": 2263,
+      "ipa": "/bɪɡ fæn/",
+      "chunk_en": "a big fan of",
+      "chunk_ru": "большой поклонник",
+      "cloze_sentence_en": "I'm a ___ of jazz.",
+      "cloze_target": "big fan",
+      "sentence_ru": "Я большой поклонник джаза.",
+      "usage_tip_ru": "Всегда с 'of' после: 'a big fan of something'.",
+      "source": "collocation",
+      "register": "neutral",
+      "slot_pattern": "a big fan of",
+      "situation_tags": [
+        "collocation"
+      ],
+      "contrasts": [
+        "a big fan of"
+      ],
+      "source_layers": [
+        "collocation"
+      ]
+    },
+    {
+      "headword": "big brother",
+      "pos": "phrase",
+      "cefr_level": "A2",
+      "freq_rank": 514,
+      "ipa": "/bɪɡ ˈbrʌðər/",
+      "chunk_en": "my big brother",
+      "chunk_ru": "мой старший брат",
+      "cloze_sentence_en": "My ___ taught me to swim.",
+      "cloze_target": "big brother",
+      "sentence_ru": "Мой старший брат научил меня плавать.",
+      "usage_tip_ru": "Означает старшего брата, не 'большого'. Для младшего — 'little brother'.",
+      "source": "collocation",
+      "register": "neutral",
+      "slot_pattern": "my big brother",
+      "situation_tags": [
+        "collocation"
+      ],
+      "contrasts": [
+        "my big brother"
+      ],
+      "source_layers": [
+        "collocation"
+      ]
+    },
+    {
+      "headword": "big eater",
+      "pos": "phrase",
+      "cefr_level": "A2",
+      "freq_rank": 5217,
+      "ipa": "/bɪɡ ˈiːtər/",
+      "chunk_en": "a big eater",
+      "chunk_ru": "большой любитель поесть",
+      "cloze_sentence_en": "My brother is a ___ and always finishes his plate.",
+      "cloze_target": "big eater",
+      "sentence_ru": "Мой брат большой любитель поесть и всегда доедает свою тарелку.",
+      "usage_tip_ru": "Используется для описания человека, который ест много.",
+      "source": "collocation",
+      "register": "neutral",
+      "slot_pattern": "a big eater",
+      "situation_tags": [
+        "collocation"
+      ],
+      "contrasts": [
+        "a big eater"
+      ],
+      "source_layers": [
+        "collocation"
+      ]
+    },
+    {
+      "headword": "big name",
+      "pos": "phrase",
+      "cefr_level": "A2",
+      "freq_rank": 266,
+      "ipa": "/bɪɡ neɪm/",
+      "chunk_en": "a big name in",
+      "chunk_ru": "известное имя в",
+      "cloze_sentence_en": "She is a ___ in the fashion industry.",
+      "cloze_target": "big name",
+      "sentence_ru": "Она известное имя в индустрии моды.",
+      "usage_tip_ru": "Означает знаменитого человека, часто в определённой сфере.",
+      "source": "collocation",
+      "register": "neutral",
+      "slot_pattern": "a big name in",
+      "situation_tags": [
+        "collocation"
+      ],
+      "contrasts": [
+        "a big name in"
+      ],
+      "source_layers": [
+        "collocation"
+      ]
+    },
+    {
+      "headword": "big city",
+      "pos": "phrase",
+      "cefr_level": "A2",
+      "freq_rank": 913,
+      "ipa": "/bɪɡ ˈsɪti/",
+      "chunk_en": "live in a big city",
+      "chunk_ru": "жить в большом городе",
+      "cloze_sentence_en": "Many young people dream of living in a ___.",
+      "cloze_target": "big city",
+      "sentence_ru": "Многие молодые люди мечтают жить в большом городе.",
+      "usage_tip_ru": "Обычно используется с предлогом 'in'.",
+      "source": "collocation",
+      "register": "neutral",
+      "slot_pattern": "live in a big city",
+      "situation_tags": [
+        "collocation"
+      ],
+      "contrasts": [
+        "live in a big city"
+      ],
+      "source_layers": [
+        "collocation"
+      ]
+    },
+    {
+      "headword": "big hit",
+      "pos": "phrase",
+      "cefr_level": "A2",
+      "freq_rank": 548,
+      "ipa": "/bɪɡ hɪt/",
+      "chunk_en": "become a big hit",
+      "chunk_ru": "стать большим хитом",
+      "cloze_sentence_en": "The new movie became a ___ worldwide.",
+      "cloze_target": "big hit",
+      "sentence_ru": "Новый фильм стал большим хитом по всему миру.",
+      "usage_tip_ru": "Часто используется о песнях, фильмах или продуктах.",
+      "source": "collocation",
+      "register": "neutral",
+      "slot_pattern": "become a big hit",
+      "situation_tags": [
+        "collocation"
+      ],
+      "contrasts": [
+        "become a big hit"
+      ],
+      "source_layers": [
+        "collocation"
+      ]
+    },
+    {
+      "headword": "big success",
+      "pos": "phrase",
+      "cefr_level": "A2",
+      "freq_rank": 2579,
+      "ipa": "/bɪɡ səkˈses/",
+      "chunk_en": "a big success",
+      "chunk_ru": "большой успех",
+      "cloze_sentence_en": "The charity event was a ___.",
+      "cloze_target": "big success",
+      "sentence_ru": "Благотворительное мероприятие имело большой успех.",
+      "usage_tip_ru": "Синоним 'great success', часто с глаголом 'be'.",
+      "source": "collocation",
+      "register": "neutral",
+      "slot_pattern": "a big success",
+      "situation_tags": [
+        "collocation"
+      ],
+      "contrasts": [
+        "a big success"
+      ],
+      "source_layers": [
+        "collocation"
+      ]
+    },
+    {
+      "headword": "big smile",
+      "pos": "phrase",
+      "cefr_level": "A2",
+      "freq_rank": 1690,
+      "ipa": "/bɪɡ smaɪl/",
+      "chunk_en": "with a big smile",
+      "chunk_ru": "с широкой улыбкой",
+      "cloze_sentence_en": "She answered the phone with a ___.",
+      "cloze_target": "big smile",
+      "sentence_ru": "Она ответила на звонок с широкой улыбкой.",
+      "usage_tip_ru": "Обычно используется с предлогом 'with'.",
+      "source": "collocation",
+      "register": "neutral",
+      "slot_pattern": "with a big smile",
+      "situation_tags": [
+        "collocation"
+      ],
+      "contrasts": [
+        "with a big smile"
+      ],
+      "source_layers": [
+        "collocation"
+      ]
+    },
+    {
+      "headword": "do homework",
+      "pos": "phrase",
+      "cefr_level": "A2",
+      "freq_rank": 3084,
+      "ipa": "/duː ˈhəʊmwɜːk/",
+      "chunk_en": "do your homework",
+      "chunk_ru": "делать домашнее задание",
+      "cloze_sentence_en": "Have you done your ___ for tomorrow's class?",
+      "cloze_target": "homework",
+      "sentence_ru": "Ты сделал домашнее задание на завтрашний урок?",
+      "usage_tip_ru": "Глагол 'do' обязателен; нельзя сказать 'make homework'.",
+      "source": "collocation",
+      "register": "neutral",
+      "slot_pattern": "do your homework",
+      "situation_tags": [
+        "collocation"
+      ],
+      "contrasts": [
+        "do your homework"
+      ],
+      "source_layers": [
+        "collocation"
+      ]
+    },
+    {
+      "headword": "do an exercise",
+      "pos": "phrase",
+      "cefr_level": "A2",
+      "freq_rank": 3385,
+      "ipa": "/duː ən ˈeksəsaɪz/",
+      "chunk_en": "do an exercise",
+      "chunk_ru": "делать упражнение",
+      "cloze_sentence_en": "Please ___ on page 12.",
+      "cloze_target": "do an exercise",
+      "sentence_ru": "Пожалуйста, сделайте упражнение на странице 12.",
+      "usage_tip_ru": "Используйте 'do' с упражнениями, а не 'make'.",
+      "source": "collocation",
+      "register": "neutral",
+      "slot_pattern": "do an exercise",
+      "situation_tags": [
+        "collocation"
+      ],
+      "contrasts": [
+        "do an exercise"
+      ],
+      "source_layers": [
+        "collocation"
+      ]
+    },
+    {
+      "headword": "do the dishes",
+      "pos": "phrase",
+      "cefr_level": "A2",
+      "freq_rank": 4163,
+      "ipa": "/duː ðə ˈdɪʃɪz/",
+      "chunk_en": "do the dishes",
+      "chunk_ru": "мыть посуду",
+      "cloze_sentence_en": "I'll cook if you ___.",
+      "cloze_target": "do the dishes",
+      "sentence_ru": "Я приготовлю, если ты помоешь посуду.",
+      "usage_tip_ru": "Всегда используйте 'the' с 'dishes' в этой фразе.",
+      "source": "collocation",
+      "register": "neutral",
+      "slot_pattern": "do the dishes",
+      "situation_tags": [
+        "collocation"
+      ],
+      "contrasts": [
+        "do the dishes"
+      ],
+      "source_layers": [
+        "collocation"
+      ]
+    },
+    {
+      "headword": "do the laundry",
+      "pos": "phrase",
+      "cefr_level": "A2",
+      "freq_rank": 3250,
+      "ipa": "/duː ðə ˈlɔːndri/",
+      "chunk_en": "do the laundry",
+      "chunk_ru": "стирать бельё",
+      "cloze_sentence_en": "I usually ___ on Sundays.",
+      "cloze_target": "do the laundry",
+      "sentence_ru": "Я обычно стираю бельё по воскресеньям.",
+      "usage_tip_ru": "'Laundry' - бельё для стирки, не путайте с 'washing'.",
+      "source": "collocation",
+      "register": "neutral",
+      "slot_pattern": "do the laundry",
+      "situation_tags": [
+        "collocation"
+      ],
+      "contrasts": [
+        "do the laundry"
+      ],
+      "source_layers": [
+        "collocation"
+      ]
+    },
+    {
+      "headword": "do the cleaning",
+      "pos": "phrase",
+      "cefr_level": "A2",
+      "freq_rank": 2928,
+      "ipa": "/duː ðə ˈkliːnɪŋ/",
+      "chunk_en": "do the cleaning",
+      "chunk_ru": "делать уборку",
+      "cloze_sentence_en": "We ___ together on Saturday.",
+      "cloze_target": "do the cleaning",
+      "sentence_ru": "Мы делаем уборку вместе по субботам.",
+      "usage_tip_ru": "Используйте 'do' с видами домашней работы.",
+      "source": "collocation",
+      "register": "neutral",
+      "slot_pattern": "do the cleaning",
+      "situation_tags": [
+        "collocation"
+      ],
+      "contrasts": [
+        "do the cleaning"
+      ],
+      "source_layers": [
+        "collocation"
+      ]
+    },
+    {
+      "headword": "do exercise",
+      "pos": "phrase",
+      "cefr_level": "A2",
+      "freq_rank": 3386,
+      "ipa": "/duː ˈeksəsaɪz/",
+      "chunk_en": "do exercise regularly",
+      "chunk_ru": "регулярно заниматься физическими упражнениями",
+      "cloze_sentence_en": "The doctor told me to ___ more exercise.",
+      "cloze_target": "do",
+      "sentence_ru": "Врач сказал мне больше заниматься физическими упражнениями.",
+      "usage_tip_ru": "Используйте 'do exercise' для физической активности, а не 'make exercise'.",
+      "source": "collocation",
+      "register": "neutral",
+      "slot_pattern": "do exercise regularly",
+      "situation_tags": [
+        "collocation"
+      ],
+      "contrasts": [
+        "do exercise regularly"
+      ],
+      "source_layers": [
+        "collocation"
+      ]
+    },
+    {
+      "headword": "do yoga",
+      "pos": "phrase",
+      "cefr_level": "A2",
+      "freq_rank": 5209,
+      "ipa": "/duː ˈjoʊɡə/",
+      "chunk_en": "do yoga in the morning",
+      "chunk_ru": "заниматься йогой по утрам",
+      "cloze_sentence_en": "She ___ yoga three times a week.",
+      "cloze_target": "does",
+      "sentence_ru": "Она занимается йогой три раза в неделю.",
+      "usage_tip_ru": "С 'yoga' всегда используйте 'do', а не 'play'.",
+      "source": "collocation",
+      "register": "neutral",
+      "slot_pattern": "do yoga in the morning",
+      "situation_tags": [
+        "collocation"
+      ],
+      "contrasts": [
+        "do yoga in the morning"
+      ],
+      "source_layers": [
+        "collocation"
+      ]
+    },
+    {
+      "headword": "do sport",
+      "pos": "phrase",
+      "cefr_level": "A2",
+      "freq_rank": 3186,
+      "ipa": "/duː spɔːrt/",
+      "chunk_en": "do sport after work",
+      "chunk_ru": "заниматься спортом после работы",
+      "cloze_sentence_en": "Do you ___ any sport?",
+      "cloze_target": "do",
+      "sentence_ru": "Ты занимаешься каким-нибудь спортом?",
+      "usage_tip_ru": "В британском английском 'do sport' распространено; в американском чаще 'play sports'.",
+      "source": "collocation",
+      "register": "neutral",
+      "slot_pattern": "do sport after work",
+      "situation_tags": [
+        "collocation"
+      ],
+      "contrasts": [
+        "do sport after work"
+      ],
+      "source_layers": [
+        "collocation"
+      ]
+    },
+    {
+      "headword": "do your hair",
+      "pos": "phrase",
+      "cefr_level": "A2",
+      "freq_rank": 788,
+      "ipa": "/duː jɔːr heər/",
+      "chunk_en": "do your hair before the party",
+      "chunk_ru": "уложить волосы перед вечеринкой",
+      "cloze_sentence_en": "It takes her ages to ___ her hair.",
+      "cloze_target": "do",
+      "sentence_ru": "Ей нужно много времени, чтобы уложить волосы.",
+      "usage_tip_ru": "Фраза 'do your hair' означает укладку или причёску, а не мытьё.",
+      "source": "collocation",
+      "register": "neutral",
+      "slot_pattern": "do your hair before the party",
+      "situation_tags": [
+        "collocation"
+      ],
+      "contrasts": [
+        "do your hair before the party"
+      ],
+      "source_layers": [
+        "collocation"
+      ]
+    },
+    {
+      "headword": "do damage",
+      "pos": "phrase",
+      "cefr_level": "A2",
+      "freq_rank": 2216,
+      "ipa": "/duː ˈdæmɪdʒ/",
+      "chunk_en": "do serious damage to",
+      "chunk_ru": "нанести серьёзный ущерб",
+      "cloze_sentence_en": "The storm ___ a lot of damage to the roof.",
+      "cloze_target": "did",
+      "sentence_ru": "Шторм нанёс большой ущерб крыше.",
+      "usage_tip_ru": "'Do damage' — устойчивое сочетание; не говорите 'make damage'.",
+      "source": "collocation",
+      "register": "neutral",
+      "slot_pattern": "do serious damage to",
+      "situation_tags": [
+        "collocation"
+      ],
+      "contrasts": [
+        "do serious damage to"
+      ],
+      "source_layers": [
+        "collocation"
+      ]
+    },
+    {
+      "headword": "do harm",
+      "pos": "phrase",
+      "cefr_level": "A2",
+      "freq_rank": 2232,
+      "ipa": "/duː hɑːrm/",
+      "chunk_en": "do more harm than good",
+      "chunk_ru": "принести больше вреда, чем пользы",
+      "cloze_sentence_en": "A little sun won't ___ you any harm.",
+      "cloze_target": "do",
+      "sentence_ru": "Немного солнца не принесёт тебе вреда.",
+      "usage_tip_ru": "Часто используется в отрицаниях: 'won't do any harm'.",
+      "source": "collocation",
+      "register": "neutral",
+      "slot_pattern": "do more harm than good",
+      "situation_tags": [
+        "collocation"
+      ],
+      "contrasts": [
+        "do more harm than good"
+      ],
+      "source_layers": [
+        "collocation"
+      ]
+    },
+    {
+      "headword": "do someone a favor",
+      "pos": "phrase",
+      "cefr_level": "A2",
+      "freq_rank": 1291,
+      "ipa": "/duː ˈsʌmwʌn ə ˈfeɪvər/",
+      "chunk_en": "do me a favor",
+      "chunk_ru": "сделай мне одолжение",
+      "cloze_sentence_en": "Could you ___ me a favor and close the window?",
+      "cloze_target": "do",
+      "sentence_ru": "Не мог бы ты сделать мне одолжение и закрыть окно?",
+      "usage_tip_ru": "В американском английском пишут 'favor', в британском — 'favour'.",
+      "source": "collocation",
+      "register": "neutral",
+      "slot_pattern": "do me a favor",
+      "situation_tags": [
+        "collocation"
+      ],
+      "contrasts": [
+        "do me a favor"
+      ],
+      "source_layers": [
+        "collocation"
+      ]
+    },
+    {
+      "headword": "do your best",
+      "pos": "phrase",
+      "cefr_level": "A2",
+      "freq_rank": 371,
+      "ipa": "/duː jɔːr best/",
+      "chunk_en": "do your best in the exam",
+      "chunk_ru": "выложиться на экзамене",
+      "cloze_sentence_en": "Don't worry about the result. Just ___ your best.",
+      "cloze_target": "do",
+      "sentence_ru": "Не переживай о результате. Просто выложись.",
+      "usage_tip_ru": "Синоним: 'try your hardest'. Используется для поощрения.",
+      "source": "collocation",
+      "register": "neutral",
+      "slot_pattern": "do your best in the exam",
+      "situation_tags": [
+        "collocation"
+      ],
+      "contrasts": [
+        "do your best in the exam"
+      ],
+      "source_layers": [
+        "collocation"
+      ]
+    },
+    {
+      "headword": "get a job",
+      "pos": "phrase",
+      "cefr_level": "A2",
+      "freq_rank": 356,
+      "ipa": "/ɡet ə dʒɒb/",
+      "chunk_en": "get a part-time job",
+      "chunk_ru": "устроиться на работу с частичной занятостью",
+      "cloze_sentence_en": "She ___ a job at a bank.",
+      "cloze_target": "got",
+      "sentence_ru": "Она устроилась на работу в банк.",
+      "usage_tip_ru": "'Get a job' означает найти работу; 'have a job' — иметь её.",
+      "source": "collocation",
+      "register": "neutral",
+      "slot_pattern": "get a part-time job",
+      "situation_tags": [
+        "collocation"
+      ],
+      "contrasts": [
+        "get a part-time job"
+      ],
+      "source_layers": [
+        "collocation"
+      ]
+    },
+    {
+      "headword": "get a present",
+      "pos": "phrase",
+      "cefr_level": "A2",
+      "freq_rank": 1098,
+      "ipa": "/ɡet ə ˈprezənt/",
+      "chunk_en": "get a present for your birthday",
+      "chunk_ru": "получить подарок на день рождения",
+      "cloze_sentence_en": "I ___ a lot of presents for my birthday.",
+      "cloze_target": "got",
+      "sentence_ru": "Я получил много подарков на день рождения.",
+      "usage_tip_ru": "'Get' здесь означает 'получить', а не 'купить'.",
+      "source": "collocation",
+      "register": "neutral",
+      "slot_pattern": "get a present for your birthday",
+      "situation_tags": [
+        "collocation"
+      ],
+      "contrasts": [
+        "get a present for your birthday"
+      ],
+      "source_layers": [
+        "collocation"
+      ]
+    },
+    {
+      "headword": "get a message",
+      "pos": "phrase",
+      "cefr_level": "A2",
+      "freq_rank": 1070,
+      "ipa": "/ɡet ə ˈmesɪdʒ/",
+      "chunk_en": "get a message from",
+      "chunk_ru": "получить сообщение от",
+      "cloze_sentence_en": "Did you ___ from Tom?",
+      "cloze_target": "get a message",
+      "sentence_ru": "Ты получил сообщение от Тома?",
+      "usage_tip_ru": "Используйте 'get' вместо 'receive' в разговорной речи.",
+      "source": "collocation",
+      "register": "neutral",
+      "slot_pattern": "get a message from",
+      "situation_tags": [
+        "collocation"
+      ],
+      "contrasts": [
+        "get a message from"
+      ],
+      "source_layers": [
+        "collocation"
+      ]
+    },
+    {
+      "headword": "get permission",
+      "pos": "phrase",
+      "cefr_level": "A2",
+      "freq_rank": 2465,
+      "ipa": "/ɡet pəˈmɪʃən/",
+      "chunk_en": "get permission to",
+      "chunk_ru": "получить разрешение на",
+      "cloze_sentence_en": "You need to ___ to film here.",
+      "cloze_target": "get permission",
+      "sentence_ru": "Тебе нужно получить разрешение, чтобы снимать здесь.",
+      "usage_tip_ru": "После 'permission' часто идёт 'to + инфинитив'.",
+      "source": "collocation",
+      "register": "neutral",
+      "slot_pattern": "get permission to",
+      "situation_tags": [
+        "collocation"
+      ],
+      "contrasts": [
+        "get permission to"
+      ],
+      "source_layers": [
+        "collocation"
+      ]
+    },
+    {
+      "headword": "get help",
+      "pos": "phrase",
+      "cefr_level": "A2",
+      "freq_rank": 208,
+      "ipa": "/ɡet help/",
+      "chunk_en": "get help from",
+      "chunk_ru": "получить помощь от",
+      "cloze_sentence_en": "If you feel ill, ___ immediately.",
+      "cloze_target": "get help",
+      "sentence_ru": "Если тебе плохо, немедленно обратись за помощью.",
+      "usage_tip_ru": "'Get help' означает 'обратиться за помощью', не 'помогать'.",
+      "source": "collocation",
+      "register": "neutral",
+      "slot_pattern": "get help from",
+      "situation_tags": [
+        "collocation"
+      ],
+      "contrasts": [
+        "get help from"
+      ],
+      "source_layers": [
+        "collocation"
+      ]
+    },
+    {
+      "headword": "get tired",
+      "pos": "phrase",
+      "cefr_level": "A2",
+      "freq_rank": 931,
+      "ipa": "/ɡet ˈtaɪərd/",
+      "chunk_en": "get tired of",
+      "chunk_ru": "устать от",
+      "cloze_sentence_en": "I ___ easily in the afternoon.",
+      "cloze_target": "get tired",
+      "sentence_ru": "Я быстро устаю во второй половине дня.",
+      "usage_tip_ru": "'Get tired of + doing' означает 'надоесть что-то делать'.",
+      "source": "collocation",
+      "register": "neutral",
+      "slot_pattern": "get tired of",
+      "situation_tags": [
+        "collocation"
+      ],
+      "contrasts": [
+        "get tired of"
+      ],
+      "source_layers": [
+        "collocation"
+      ]
+    },
+    {
+      "headword": "get ready",
+      "pos": "phrase",
+      "cefr_level": "A2",
+      "freq_rank": 418,
+      "ipa": "/ɡet ˈredi/",
+      "chunk_en": "get ready for",
+      "chunk_ru": "приготовиться к",
+      "cloze_sentence_en": "___, we're leaving in five minutes.",
+      "cloze_target": "get ready",
+      "sentence_ru": "Приготовься, мы уходим через пять минут.",
+      "usage_tip_ru": "Часто используется как команда: 'Get ready!' - 'Приготовься!'",
+      "source": "collocation",
+      "register": "neutral",
+      "slot_pattern": "get ready for",
+      "situation_tags": [
+        "collocation"
+      ],
+      "contrasts": [
+        "get ready for"
+      ],
+      "source_layers": [
+        "collocation"
+      ]
+    },
+    {
+      "headword": "get better",
+      "pos": "phrase",
+      "cefr_level": "A2",
+      "freq_rank": 221,
+      "ipa": "/ɡet ˈbetər/",
+      "chunk_en": "get better quickly",
+      "chunk_ru": "быстро поправиться",
+      "cloze_sentence_en": "I hope you ___ soon.",
+      "cloze_target": "get better",
+      "sentence_ru": "Надеюсь, ты скоро поправишься.",
+      "usage_tip_ru": "Используется для выздоровления или улучшения навыков.",
+      "source": "collocation",
+      "register": "neutral",
+      "slot_pattern": "get better quickly",
+      "situation_tags": [
+        "collocation"
+      ],
+      "contrasts": [
+        "get better quickly"
+      ],
+      "source_layers": [
+        "collocation"
+      ]
+    },
+    {
+      "headword": "get worse",
+      "pos": "phrase",
+      "cefr_level": "A2",
+      "freq_rank": 1038,
+      "ipa": "/ɡet wɜːrs/",
+      "chunk_en": "get worse every day",
+      "chunk_ru": "становиться хуже с каждым днём",
+      "cloze_sentence_en": "The weather is ___ every day.",
+      "cloze_target": "get worse",
+      "sentence_ru": "Погода становится хуже с каждым днём.",
+      "usage_tip_ru": "Антоним 'get better'; часто с 'every day'.",
+      "source": "collocation",
+      "register": "neutral",
+      "slot_pattern": "get worse every day",
+      "situation_tags": [
+        "collocation"
+      ],
+      "contrasts": [
+        "get worse every day"
+      ],
+      "source_layers": [
+        "collocation"
+      ]
+    },
+    {
+      "headword": "get home",
+      "pos": "phrase",
+      "cefr_level": "A2",
+      "freq_rank": 217,
+      "ipa": "/ɡet hoʊm/",
+      "chunk_en": "get home safely",
+      "chunk_ru": "добраться домой безопасно",
+      "cloze_sentence_en": "Call me when you ___ tonight.",
+      "cloze_target": "get home",
+      "sentence_ru": "Позвони мне, когда доберёшься домой сегодня вечером.",
+      "usage_tip_ru": "Без предлога 'to' перед 'home'.",
+      "source": "collocation",
+      "register": "neutral",
+      "slot_pattern": "get home safely",
+      "situation_tags": [
+        "collocation"
+      ],
+      "contrasts": [
+        "get home safely"
+      ],
+      "source_layers": [
+        "collocation"
+      ]
+    },
+    {
+      "headword": "get to work",
+      "pos": "phrase",
+      "cefr_level": "A2",
+      "freq_rank": 205,
+      "ipa": "/ɡet tə wɜːrk/",
+      "chunk_en": "get to work on time",
+      "chunk_ru": "добраться до работы вовремя",
+      "cloze_sentence_en": "I usually ___ by bus.",
+      "cloze_target": "get to work",
+      "sentence_ru": "Обычно я добираюсь до работы на автобусе.",
+      "usage_tip_ru": "С 'to' перед 'work', в отличие от 'home'.",
+      "source": "collocation",
+      "register": "neutral",
+      "slot_pattern": "get to work on time",
+      "situation_tags": [
+        "collocation"
+      ],
+      "contrasts": [
+        "get to work on time"
+      ],
+      "source_layers": [
+        "collocation"
+      ]
+    },
+    {
+      "headword": "get a taxi",
+      "pos": "phrase",
+      "cefr_level": "A2",
+      "freq_rank": 3729,
+      "ipa": "/ɡet ə ˈtæksi/",
+      "chunk_en": "get a taxi from the station",
+      "chunk_ru": "взять такси на вокзале",
+      "cloze_sentence_en": "Let's ___ to the airport.",
+      "cloze_target": "get a taxi",
+      "sentence_ru": "Давай возьмём такси до аэропорта.",
+      "usage_tip_ru": "Означает 'найти и сесть в такси'.",
+      "source": "collocation",
+      "register": "neutral",
+      "slot_pattern": "get a taxi from the station",
+      "situation_tags": [
+        "collocation"
+      ],
+      "contrasts": [
+        "get a taxi from the station"
+      ],
+      "source_layers": [
+        "collocation"
+      ]
+    },
+    {
+      "headword": "get the bus",
+      "pos": "phrase",
+      "cefr_level": "A2",
+      "freq_rank": 1278,
+      "ipa": "/ɡet ðə bʌs/",
+      "chunk_en": "get the bus to school",
+      "chunk_ru": "ехать на автобусе до школы",
+      "cloze_sentence_en": "I ___ to work every morning.",
+      "cloze_target": "get the bus",
+      "sentence_ru": "Я езжу на автобусе на работу каждое утро.",
+      "usage_tip_ru": "Синоним 'take the bus'.",
+      "source": "collocation",
+      "register": "neutral",
+      "slot_pattern": "get the bus to school",
+      "situation_tags": [
+        "collocation"
+      ],
+      "contrasts": [
+        "get the bus to school"
+      ],
+      "source_layers": [
+        "collocation"
+      ]
+    },
+    {
+      "headword": "give advice",
+      "pos": "phrase",
+      "cefr_level": "A2",
+      "freq_rank": 1686,
+      "ipa": "/ɡɪv ədˈvaɪs/",
+      "chunk_en": "give some good advice",
+      "chunk_ru": "дать хороший совет",
+      "cloze_sentence_en": "Can you ___ on my problem?",
+      "cloze_target": "give advice",
+      "sentence_ru": "Можешь дать совет по моей проблеме?",
+      "usage_tip_ru": "'Advice' неисчисляемое, не говорите 'an advice'.",
+      "source": "collocation",
+      "register": "neutral",
+      "slot_pattern": "give some good advice",
+      "situation_tags": [
+        "collocation"
+      ],
+      "contrasts": [
+        "give some good advice"
+      ],
+      "source_layers": [
+        "collocation"
+      ]
+    },
+    {
+      "headword": "give someone a hand",
+      "pos": "phrase",
+      "cefr_level": "A2",
+      "freq_rank": 499,
+      "ipa": "/ɡɪv ˈsʌmwʌn ə hænd/",
+      "chunk_en": "give me a hand with this",
+      "chunk_ru": "помоги мне с этим",
+      "cloze_sentence_en": "Could you ___ with these bags?",
+      "cloze_target": "give me a hand",
+      "sentence_ru": "Не мог бы ты помочь мне с этими сумками?",
+      "usage_tip_ru": "Идиома, означает 'помочь'.",
+      "source": "collocation",
+      "register": "neutral",
+      "slot_pattern": "give me a hand with this",
+      "situation_tags": [
+        "collocation"
+      ],
+      "contrasts": [
+        "give me a hand with this"
+      ],
+      "source_layers": [
+        "collocation"
+      ]
+    },
+    {
+      "headword": "give a lift",
+      "pos": "phrase",
+      "cefr_level": "A2",
+      "freq_rank": 2382,
+      "ipa": "/ɡɪv ə lɪft/",
+      "chunk_en": "give someone a lift home",
+      "chunk_ru": "подвезти кого-то домой",
+      "cloze_sentence_en": "I can ___ to the party.",
+      "cloze_target": "give you a lift",
+      "sentence_ru": "Я могу подвезти тебя до вечеринки.",
+      "usage_tip_ru": "Британский вариант; в США чаще 'give a ride'.",
+      "source": "collocation",
+      "register": "neutral",
+      "slot_pattern": "give someone a lift home",
+      "situation_tags": [
+        "collocation"
+      ],
+      "contrasts": [
+        "give someone a lift home"
+      ],
+      "source_layers": [
+        "collocation"
+      ]
+    },
+    {
+      "headword": "give an example",
+      "pos": "phrase",
+      "cefr_level": "A2",
+      "freq_rank": 2313,
+      "ipa": "/ɡɪv ən ɪɡˈzæmpəl/",
+      "chunk_en": "give an example of this",
+      "chunk_ru": "привести пример этого",
+      "cloze_sentence_en": "Please ___ of this rule.",
+      "cloze_target": "give an example",
+      "sentence_ru": "Пожалуйста, приведи пример этого правила.",
+      "usage_tip_ru": "Часто с 'of' + существительное.",
+      "source": "collocation",
+      "register": "neutral",
+      "slot_pattern": "give an example of this",
+      "situation_tags": [
+        "collocation"
+      ],
+      "contrasts": [
+        "give an example of this"
+      ],
+      "source_layers": [
+        "collocation"
+      ]
+    },
+    {
+      "headword": "give directions",
+      "pos": "phrase",
+      "cefr_level": "A2",
+      "freq_rank": 4353,
+      "ipa": "/ɡɪv dɪˈrɛkʃənz/",
+      "chunk_en": "give directions to the station",
+      "chunk_ru": "объяснить дорогу до станции",
+      "cloze_sentence_en": "Can you ___ to the nearest bank?",
+      "cloze_target": "give directions",
+      "sentence_ru": "Можешь объяснить дорогу до ближайшего банка?",
+      "usage_tip_ru": "Используется с предлогом 'to' для указания места.",
+      "source": "collocation",
+      "register": "neutral",
+      "slot_pattern": "give directions to the station",
+      "situation_tags": [
+        "collocation"
+      ],
+      "contrasts": [
+        "give directions to the station"
+      ],
+      "source_layers": [
+        "collocation"
+      ]
+    },
+    {
+      "headword": "give a hint",
+      "pos": "phrase",
+      "cefr_level": "A2",
+      "freq_rank": 4380,
+      "ipa": "/ɡɪv ə hɪnt/",
+      "chunk_en": "give a hint to the answer",
+      "chunk_ru": "дать подсказку к ответу",
+      "cloze_sentence_en": "I'll ___ if you are stuck.",
+      "cloze_target": "give a hint",
+      "sentence_ru": "Я дам подсказку, если ты застрянешь.",
+      "usage_tip_ru": "Часто используется с 'if' в условных предложениях.",
+      "source": "collocation",
+      "register": "neutral",
+      "slot_pattern": "give a hint to the answer",
+      "situation_tags": [
+        "collocation"
+      ],
+      "contrasts": [
+        "give a hint to the answer"
+      ],
+      "source_layers": [
+        "collocation"
+      ]
+    },
+    {
+      "headword": "give a speech",
+      "pos": "phrase",
+      "cefr_level": "A2",
+      "freq_rank": 2041,
+      "ipa": "/ɡɪv ə spiːtʃ/",
+      "chunk_en": "give a speech at the ceremony",
+      "chunk_ru": "произнести речь на церемонии",
+      "cloze_sentence_en": "She will ___ at the wedding.",
+      "cloze_target": "give a speech",
+      "sentence_ru": "Она произнесёт речь на свадьбе.",
+      "usage_tip_ru": "Обычно используется с 'at' для указания мероприятия.",
+      "source": "collocation",
+      "register": "neutral",
+      "slot_pattern": "give a speech at the ceremony",
+      "situation_tags": [
+        "collocation"
+      ],
+      "contrasts": [
+        "give a speech at the ceremony"
+      ],
+      "source_layers": [
+        "collocation"
+      ]
+    },
+    {
+      "headword": "give a presentation",
+      "pos": "phrase",
+      "cefr_level": "A2",
+      "freq_rank": 5253,
+      "ipa": "/ɡɪv ə ˌprɛzənˈteɪʃən/",
+      "chunk_en": "give a presentation on the project",
+      "chunk_ru": "провести презентацию по проекту",
+      "cloze_sentence_en": "We need to ___ to the class.",
+      "cloze_target": "give a presentation",
+      "sentence_ru": "Нам нужно провести презентацию для класса.",
+      "usage_tip_ru": "Используется с 'on' для темы презентации.",
+      "source": "collocation",
+      "register": "neutral",
+      "slot_pattern": "give a presentation on the project",
+      "situation_tags": [
+        "collocation"
+      ],
+      "contrasts": [
+        "give a presentation on the project"
+      ],
+      "source_layers": [
+        "collocation"
+      ]
+    },
+    {
+      "headword": "give a lecture",
+      "pos": "phrase",
+      "cefr_level": "A2",
+      "freq_rank": 4269,
+      "ipa": "/ɡɪv ə ˈlɛktʃər/",
+      "chunk_en": "give a lecture on history",
+      "chunk_ru": "прочитать лекцию по истории",
+      "cloze_sentence_en": "The professor will ___ on physics.",
+      "cloze_target": "give a lecture",
+      "sentence_ru": "Профессор прочитает лекцию по физике.",
+      "usage_tip_ru": "Часто используется с 'on' для темы лекции.",
+      "source": "collocation",
+      "register": "neutral",
+      "slot_pattern": "give a lecture on history",
+      "situation_tags": [
+        "collocation"
+      ],
+      "contrasts": [
+        "give a lecture on history"
+      ],
+      "source_layers": [
+        "collocation"
+      ]
+    },
+    {
+      "headword": "give an answer",
+      "pos": "phrase",
+      "cefr_level": "A2",
+      "freq_rank": 755,
+      "ipa": "/ɡɪv ən ˈænsər/",
+      "chunk_en": "give an answer to the question",
+      "chunk_ru": "дать ответ на вопрос",
+      "cloze_sentence_en": "Please ___ to my question.",
+      "cloze_target": "give an answer",
+      "sentence_ru": "Пожалуйста, дай ответ на мой вопрос.",
+      "usage_tip_ru": "Используется с 'to' для указания вопроса.",
+      "source": "collocation",
+      "register": "neutral",
+      "slot_pattern": "give an answer to the question",
+      "situation_tags": [
+        "collocation"
+      ],
+      "contrasts": [
+        "give an answer to the question"
+      ],
+      "source_layers": [
+        "collocation"
+      ]
+    },
+    {
+      "headword": "give your opinion",
+      "pos": "phrase",
+      "cefr_level": "A2",
+      "freq_rank": 1865,
+      "ipa": "/ɡɪv jɔːr əˈpɪnjən/",
+      "chunk_en": "give your opinion on the topic",
+      "chunk_ru": "высказать своё мнение по теме",
+      "cloze_sentence_en": "Please ___ on this matter.",
+      "cloze_target": "give your opinion",
+      "sentence_ru": "Пожалуйста, выскажи своё мнение по этому вопросу.",
+      "usage_tip_ru": "Используется с 'on' для темы.",
+      "source": "collocation",
+      "register": "neutral",
+      "slot_pattern": "give your opinion on the topic",
+      "situation_tags": [
+        "collocation"
+      ],
+      "contrasts": [
+        "give your opinion on the topic"
+      ],
+      "source_layers": [
+        "collocation"
+      ]
+    },
+    {
+      "headword": "give a reason",
+      "pos": "phrase",
+      "cefr_level": "A2",
+      "freq_rank": 670,
+      "ipa": "/ɡɪv ə ˈriːzən/",
+      "chunk_en": "give a reason for leaving",
+      "chunk_ru": "объяснить причину ухода",
+      "cloze_sentence_en": "She didn't ___ for her absence.",
+      "cloze_target": "give a reason",
+      "sentence_ru": "Она не объяснила причину своего отсутствия.",
+      "usage_tip_ru": "Используется с 'for' для указания причины.",
+      "source": "collocation",
+      "register": "neutral",
+      "slot_pattern": "give a reason for leaving",
+      "situation_tags": [
+        "collocation"
+      ],
+      "contrasts": [
+        "give a reason for leaving"
+      ],
+      "source_layers": [
+        "collocation"
+      ]
+    },
+    {
+      "headword": "give details",
+      "pos": "phrase",
+      "cefr_level": "A2",
+      "freq_rank": 2460,
+      "ipa": "/ɡɪv ˈdiːteɪlz/",
+      "chunk_en": "give details of",
+      "chunk_ru": "предоставить подробности о",
+      "cloze_sentence_en": "Please ___ of your experience.",
+      "cloze_target": "give details",
+      "sentence_ru": "Пожалуйста, предоставьте подробности о вашем опыте.",
+      "usage_tip_ru": "Используется с предлогом 'of' перед тем, о чём говорите.",
+      "source": "collocation",
+      "register": "neutral",
+      "slot_pattern": "give details of",
+      "situation_tags": [
+        "collocation"
+      ],
+      "contrasts": [
+        "give details of"
+      ],
+      "source_layers": [
+        "collocation"
+      ]
+    },
+    {
+      "headword": "give permission",
+      "pos": "phrase",
+      "cefr_level": "A2",
+      "freq_rank": 2466,
+      "ipa": "/ɡɪv pərˈmɪʃən/",
+      "chunk_en": "give permission for",
+      "chunk_ru": "дать разрешение на",
+      "cloze_sentence_en": "The school ___ for the trip.",
+      "cloze_target": "gave permission",
+      "sentence_ru": "Школа дала разрешение на поездку.",
+      "usage_tip_ru": "Часто используется с 'for' + существительное или 'to' + инфинитив.",
+      "source": "collocation",
+      "register": "neutral",
+      "slot_pattern": "give permission for",
+      "situation_tags": [
+        "collocation"
+      ],
+      "contrasts": [
+        "give permission for"
+      ],
+      "source_layers": [
+        "collocation"
+      ]
+    },
+    {
+      "headword": "give birth",
+      "pos": "phrase",
+      "cefr_level": "A2",
+      "freq_rank": 2506,
+      "ipa": "/ɡɪv bɜːrθ/",
+      "chunk_en": "give birth to",
+      "chunk_ru": "родить",
+      "cloze_sentence_en": "She ___ to twins.",
+      "cloze_target": "gave birth",
+      "sentence_ru": "Она родила двойню.",
+      "usage_tip_ru": "Форма прошедшего времени — 'gave birth'. После 'to' указывается ребёнок.",
+      "source": "collocation",
+      "register": "neutral",
+      "slot_pattern": "give birth to",
+      "situation_tags": [
+        "collocation"
+      ],
+      "contrasts": [
+        "give birth to"
+      ],
+      "source_layers": [
+        "collocation"
+      ]
+    },
+    {
+      "headword": "give someone a chance",
+      "pos": "phrase",
+      "cefr_level": "A2",
+      "freq_rank": 560,
+      "ipa": "/ɡɪv ˈsʌmwʌn ə tʃæns/",
+      "chunk_en": "give someone a chance",
+      "chunk_ru": "дать кому-то шанс",
+      "cloze_sentence_en": "___ — he's new.",
+      "cloze_target": "Give him a chance",
+      "sentence_ru": "Дай ему шанс — он новенький.",
+      "usage_tip_ru": "Местоимение (him, her, them) ставится между 'give' и 'a chance'.",
+      "source": "collocation",
+      "register": "neutral",
+      "slot_pattern": "give someone a chance",
+      "situation_tags": [
+        "collocation"
+      ],
+      "contrasts": [
+        "give someone a chance"
+      ],
+      "source_layers": [
+        "collocation"
+      ]
+    },
+    {
+      "headword": "give up hope",
+      "pos": "phrase",
+      "cefr_level": "A2",
+      "freq_rank": 465,
+      "ipa": "/ɡɪv ʌp hoʊp/",
+      "chunk_en": "give up hope",
+      "chunk_ru": "терять надежду",
+      "cloze_sentence_en": "Never ___ — things will get better.",
+      "cloze_target": "give up hope",
+      "sentence_ru": "Никогда не теряй надежду — всё наладится.",
+      "usage_tip_ru": "Обычно используется в отрицательных предложениях или с 'never'.",
+      "source": "collocation",
+      "register": "neutral",
+      "slot_pattern": "give up hope",
+      "situation_tags": [
+        "collocation"
+      ],
+      "contrasts": [
+        "give up hope"
+      ],
+      "source_layers": [
+        "collocation"
+      ]
+    },
+    {
+      "headword": "keep a promise",
+      "pos": "phrase",
+      "cefr_level": "A2",
+      "freq_rank": 835,
+      "ipa": "/kiːp ə ˈprɒmɪs/",
+      "chunk_en": "keep a promise",
+      "chunk_ru": "сдержать обещание",
+      "cloze_sentence_en": "He always keeps his ___.",
+      "cloze_target": "promises",
+      "sentence_ru": "Он всегда сдерживает свои обещания.",
+      "usage_tip_ru": "Антоним - break a promise (нарушить обещание).",
+      "source": "collocation",
+      "register": "neutral",
+      "slot_pattern": "keep a promise",
+      "situation_tags": [
+        "collocation"
+      ],
+      "contrasts": [
+        "keep a promise"
+      ],
+      "source_layers": [
+        "collocation"
+      ]
+    },
+    {
+      "headword": "keep a secret",
+      "pos": "phrase",
+      "cefr_level": "A2",
+      "freq_rank": 1014,
+      "ipa": "/kiːp ə ˈsiːkrət/",
+      "chunk_en": "keep a secret",
+      "chunk_ru": "хранить секрет",
+      "cloze_sentence_en": "Can you ___?",
+      "cloze_target": "keep a secret",
+      "sentence_ru": "Ты умеешь хранить секреты?",
+      "usage_tip_ru": "Используется с 'can' для вопроса о доверии.",
+      "source": "collocation",
+      "register": "neutral",
+      "slot_pattern": "keep a secret",
+      "situation_tags": [
+        "collocation"
+      ],
+      "contrasts": [
+        "keep a secret"
+      ],
+      "source_layers": [
+        "collocation"
+      ]
+    },
+    {
+      "headword": "keep your word",
+      "pos": "phrase",
+      "cefr_level": "A2",
+      "freq_rank": 582,
+      "ipa": "/kiːp jɔːr wɜːrd/",
+      "chunk_en": "keep your word",
+      "chunk_ru": "сдержать слово",
+      "cloze_sentence_en": "She ___ and paid me back.",
+      "cloze_target": "kept her word",
+      "sentence_ru": "Она сдержала слово и вернула мне деньги.",
+      "usage_tip_ru": "Форма прошедшего времени: kept one's word.",
+      "source": "collocation",
+      "register": "neutral",
+      "slot_pattern": "keep your word",
+      "situation_tags": [
+        "collocation"
+      ],
+      "contrasts": [
+        "keep your word"
+      ],
+      "source_layers": [
+        "collocation"
+      ]
+    },
+    {
+      "headword": "keep an appointment",
+      "pos": "phrase",
+      "cefr_level": "A2",
+      "freq_rank": 2277,
+      "ipa": "/kiːp ən əˈpɔɪntmənt/",
+      "chunk_en": "keep an appointment",
+      "chunk_ru": "прийти на встречу",
+      "cloze_sentence_en": "Please call us if you cannot ___ your appointment.",
+      "cloze_target": "keep",
+      "sentence_ru": "Пожалуйста, позвоните нам, если не можете прийти на встречу.",
+      "usage_tip_ru": "Часто используется с 'cannot' для отмены.",
+      "source": "collocation",
+      "register": "neutral",
+      "slot_pattern": "keep an appointment",
+      "situation_tags": [
+        "collocation"
+      ],
+      "contrasts": [
+        "keep an appointment"
+      ],
+      "source_layers": [
+        "collocation"
+      ]
+    },
+    {
+      "headword": "keep calm",
+      "pos": "phrase",
+      "cefr_level": "A2",
+      "freq_rank": 1456,
+      "ipa": "/kiːp kɑːm/",
+      "chunk_en": "keep calm",
+      "chunk_ru": "сохранять спокойствие",
+      "cloze_sentence_en": "___ and read the instructions.",
+      "cloze_target": "Keep calm",
+      "sentence_ru": "Сохраняйте спокойствие и прочитайте инструкции.",
+      "usage_tip_ru": "Популярная фраза 'Keep calm and carry on'.",
+      "source": "collocation",
+      "register": "neutral",
+      "slot_pattern": "keep calm",
+      "situation_tags": [
+        "collocation"
+      ],
+      "contrasts": [
+        "keep calm"
+      ],
+      "source_layers": [
+        "collocation"
+      ]
+    },
+    {
+      "headword": "keep quiet",
+      "pos": "phrase",
+      "cefr_level": "A2",
+      "freq_rank": 1091,
+      "ipa": "/kiːp ˈkwaɪət/",
+      "chunk_en": "keep quiet",
+      "chunk_ru": "молчать",
+      "cloze_sentence_en": "Please ___ during the exam.",
+      "cloze_target": "keep quiet",
+      "sentence_ru": "Пожалуйста, не разговаривайте во время экзамена.",
+      "usage_tip_ru": "Означает не только молчать, но и не шуметь.",
+      "source": "collocation",
+      "register": "neutral",
+      "slot_pattern": "keep quiet",
+      "situation_tags": [
+        "collocation"
+      ],
+      "contrasts": [
+        "keep quiet"
+      ],
+      "source_layers": [
+        "collocation"
+      ]
+    },
+    {
+      "headword": "keep warm",
+      "pos": "phrase",
+      "cefr_level": "A2",
+      "freq_rank": 1669,
+      "ipa": "/kiːp wɔːrm/",
+      "chunk_en": "keep warm",
+      "chunk_ru": "сохранять тепло",
+      "cloze_sentence_en": "Wear a hat to ___.",
+      "cloze_target": "keep warm",
+      "sentence_ru": "Надень шапку, чтобы не замёрзнуть.",
+      "usage_tip_ru": "Часто используется в советах о погоде.",
+      "source": "collocation",
+      "register": "neutral",
+      "slot_pattern": "keep warm",
+      "situation_tags": [
+        "collocation"
+      ],
+      "contrasts": [
+        "keep warm"
+      ],
+      "source_layers": [
+        "collocation"
+      ]
+    },
+    {
+      "headword": "keep fit",
+      "pos": "phrase",
+      "cefr_level": "A2",
+      "freq_rank": 1516,
+      "ipa": "/kiːp fɪt/",
+      "chunk_en": "keep fit",
+      "chunk_ru": "поддерживать форму",
+      "cloze_sentence_en": "I swim twice a week to ___.",
+      "cloze_target": "keep fit",
+      "sentence_ru": "Я плаваю два раза в неделю, чтобы поддерживать форму.",
+      "usage_tip_ru": "Синоним 'stay in shape'.",
+      "source": "collocation",
+      "register": "neutral",
+      "slot_pattern": "keep fit",
+      "situation_tags": [
+        "collocation"
+      ],
+      "contrasts": [
+        "keep fit"
+      ],
+      "source_layers": [
+        "collocation"
+      ]
+    },
+    {
+      "headword": "keep still",
+      "pos": "phrase",
+      "cefr_level": "A2",
+      "freq_rank": 278,
+      "ipa": "/kiːp stɪl/",
+      "chunk_en": "keep still",
+      "chunk_ru": "не двигаться",
+      "cloze_sentence_en": "___ while I take the photo.",
+      "cloze_target": "Keep still",
+      "sentence_ru": "Не двигайся, пока я фотографирую.",
+      "usage_tip_ru": "Используется, когда нужно, чтобы кто-то замер.",
+      "source": "collocation",
+      "register": "neutral",
+      "slot_pattern": "keep still",
+      "situation_tags": [
+        "collocation"
+      ],
+      "contrasts": [
+        "keep still"
+      ],
+      "source_layers": [
+        "collocation"
+      ]
+    },
+    {
+      "headword": "keep in touch",
+      "pos": "phrase",
+      "cefr_level": "A2",
+      "freq_rank": 806,
+      "ipa": "/kiːp ɪn tʌtʃ/",
+      "chunk_en": "keep in touch",
+      "chunk_ru": "оставаться на связи",
+      "cloze_sentence_en": "Let's ___ after the course.",
+      "cloze_target": "keep in touch",
+      "sentence_ru": "Давай оставаться на связи после курса.",
+      "usage_tip_ru": "Часто используется при прощании.",
+      "source": "collocation",
+      "register": "neutral",
+      "slot_pattern": "keep in touch",
+      "situation_tags": [
+        "collocation"
+      ],
+      "contrasts": [
+        "keep in touch"
+      ],
+      "source_layers": [
+        "collocation"
+      ]
+    },
+    {
+      "headword": "keep a diary",
+      "pos": "phrase",
+      "cefr_level": "A2",
+      "freq_rank": 5256,
+      "ipa": "/kiːp ə ˈdaɪəri/",
+      "chunk_en": "keep a diary",
+      "chunk_ru": "вести дневник",
+      "cloze_sentence_en": "I ___ when I lived abroad.",
+      "cloze_target": "kept a diary",
+      "sentence_ru": "Я вёл дневник, когда жил за границей.",
+      "usage_tip_ru": "Прошедшее время: kept a diary.",
+      "source": "collocation",
+      "register": "neutral",
+      "slot_pattern": "keep a diary",
+      "situation_tags": [
+        "collocation"
+      ],
+      "contrasts": [
+        "keep a diary"
+      ],
+      "source_layers": [
+        "collocation"
+      ]
+    },
+    {
+      "headword": "keep a record",
+      "pos": "phrase",
+      "cefr_level": "A2",
+      "freq_rank": 1115,
+      "ipa": "/kiːp ə ˈrekɔːd/",
+      "chunk_en": "keep a record of",
+      "chunk_ru": "вести запись о",
+      "cloze_sentence_en": "Please ___ of all your expenses.",
+      "cloze_target": "keep a record",
+      "sentence_ru": "Пожалуйста, ведите запись всех ваших расходов.",
+      "usage_tip_ru": "Используйте 'keep a record of' + существительное/герундий.",
+      "source": "collocation",
+      "register": "neutral",
+      "slot_pattern": "keep a record of",
+      "situation_tags": [
+        "collocation"
+      ],
+      "contrasts": [
+        "keep a record of"
+      ],
+      "source_layers": [
+        "collocation"
+      ]
+    },
+    {
+      "headword": "keep an eye on",
+      "pos": "phrase",
+      "cefr_level": "A2",
+      "freq_rank": 940,
+      "ipa": "/kiːp ən aɪ ɒn/",
+      "chunk_en": "keep an eye on",
+      "chunk_ru": "присматривать за",
+      "cloze_sentence_en": "Can you ___ my bag?",
+      "cloze_target": "keep an eye on",
+      "sentence_ru": "Можешь присмотреть за моей сумкой?",
+      "usage_tip_ru": "Часто используется в просьбах: 'Can you keep an eye on...?'",
+      "source": "collocation",
+      "register": "neutral",
+      "slot_pattern": "keep an eye on",
+      "situation_tags": [
+        "collocation"
+      ],
+      "contrasts": [
+        "keep an eye on"
+      ],
+      "source_layers": [
+        "collocation"
+      ]
+    },
+    {
+      "headword": "keep track of",
+      "pos": "phrase",
+      "cefr_level": "A2",
+      "freq_rank": 1556,
+      "ipa": "/kiːp træk ɒv/",
+      "chunk_en": "keep track of",
+      "chunk_ru": "отслеживать, следить за",
+      "cloze_sentence_en": "It's hard to ___ all my passwords.",
+      "cloze_target": "keep track of",
+      "sentence_ru": "Трудно отслеживать все мои пароли.",
+      "usage_tip_ru": "Означает 'быть в курсе', часто с 'of' + объект.",
+      "source": "collocation",
+      "register": "neutral",
+      "slot_pattern": "keep track of",
+      "situation_tags": [
+        "collocation"
+      ],
+      "contrasts": [
+        "keep track of"
+      ],
+      "source_layers": [
+        "collocation"
+      ]
+    },
+    {
+      "headword": "keep going",
+      "pos": "phrase",
+      "cefr_level": "A2",
+      "freq_rank": 277,
+      "ipa": "/kiːp ˈɡəʊɪŋ/",
+      "chunk_en": "keep going",
+      "chunk_ru": "продолжать, не сдаваться",
+      "cloze_sentence_en": "You're almost there. ___!",
+      "cloze_target": "keep going",
+      "sentence_ru": "Ты почти у цели. Продолжай!",
+      "usage_tip_ru": "Используется как ободрение, без дополнения.",
+      "source": "collocation",
+      "register": "neutral",
+      "slot_pattern": "keep going",
+      "situation_tags": [
+        "collocation"
+      ],
+      "contrasts": [
+        "keep going"
+      ],
+      "source_layers": [
+        "collocation"
+      ]
+    },
+    {
+      "headword": "keep trying",
+      "pos": "phrase",
+      "cefr_level": "A2",
+      "freq_rank": 338,
+      "ipa": "/kiːp ˈtraɪɪŋ/",
+      "chunk_en": "keep trying",
+      "chunk_ru": "продолжать пытаться",
+      "cloze_sentence_en": "If you fail, ___.",
+      "cloze_target": "keep trying",
+      "sentence_ru": "Если потерпишь неудачу, продолжай пытаться.",
+      "usage_tip_ru": "Синонимично 'keep going', но подчеркивает попытки.",
+      "source": "collocation",
+      "register": "neutral",
+      "slot_pattern": "keep trying",
+      "situation_tags": [
+        "collocation"
+      ],
+      "contrasts": [
+        "keep trying"
+      ],
+      "source_layers": [
+        "collocation"
+      ]
+    },
+    {
+      "headword": "keep the change",
+      "pos": "phrase",
+      "cefr_level": "A2",
+      "freq_rank": 577,
+      "ipa": "/kiːp ðə tʃeɪndʒ/",
+      "chunk_en": "keep the change",
+      "chunk_ru": "сдачи не надо",
+      "cloze_sentence_en": "Here's twenty dollars. ___.",
+      "cloze_target": "Keep the change",
+      "sentence_ru": "Вот двадцать долларов. Сдачи не надо.",
+      "usage_tip_ru": "Говорится продавцу, когда не нужно сдачу.",
+      "source": "collocation",
+      "register": "neutral",
+      "slot_pattern": "keep the change",
+      "situation_tags": [
+        "collocation"
+      ],
+      "contrasts": [
+        "keep the change"
+      ],
+      "source_layers": [
+        "collocation"
+      ]
+    },
+    {
+      "headword": "make a plan",
+      "pos": "phrase",
+      "cefr_level": "A2",
+      "freq_rank": 812,
+      "ipa": "/meɪk ə plæn/",
+      "chunk_en": "make a plan",
+      "chunk_ru": "составить план",
+      "cloze_sentence_en": "Let's ___ for our vacation tomorrow.",
+      "cloze_target": "make a plan",
+      "sentence_ru": "Давай составим план на наш отпуск завтра.",
+      "usage_tip_ru": "Глагол 'make' не переводится как 'делать' здесь; это устойчивое сочетание.",
+      "source": "collocation",
+      "register": "neutral",
+      "slot_pattern": "make a plan",
+      "situation_tags": [
+        "collocation"
+      ],
+      "contrasts": [
+        "make a plan"
+      ],
+      "source_layers": [
+        "collocation"
+      ]
+    },
+    {
+      "headword": "make a choice",
+      "pos": "phrase",
+      "cefr_level": "A2",
+      "freq_rank": 1021,
+      "ipa": "/meɪk ə tʃɔɪs/",
+      "chunk_en": "make a choice",
+      "chunk_ru": "сделать выбор",
+      "cloze_sentence_en": "You need to ___ between the two options.",
+      "cloze_target": "make a choice",
+      "sentence_ru": "Тебе нужно сделать выбор между двумя вариантами.",
+      "usage_tip_ru": "Синоним 'choose', но 'make a choice' звучит более формально.",
+      "source": "collocation",
+      "register": "neutral",
+      "slot_pattern": "make a choice",
+      "situation_tags": [
+        "collocation"
+      ],
+      "contrasts": [
+        "make a choice"
+      ],
+      "source_layers": [
+        "collocation"
+      ]
+    },
+    {
+      "headword": "make an appointment",
+      "pos": "phrase",
+      "cefr_level": "A2",
+      "freq_rank": 2276,
+      "ipa": "/meɪk ən əˈpɔɪntmənt/",
+      "chunk_en": "make an appointment",
+      "chunk_ru": "записаться на приём",
+      "cloze_sentence_en": "I need to ___ with the doctor for next week.",
+      "cloze_target": "make an appointment",
+      "sentence_ru": "Мне нужно записаться к врачу на следующую неделю.",
+      "usage_tip_ru": "Часто с 'with' (к кому) и 'for' (на время).",
+      "source": "collocation",
+      "register": "neutral",
+      "slot_pattern": "make an appointment",
+      "situation_tags": [
+        "collocation"
+      ],
+      "contrasts": [
+        "make an appointment"
+      ],
+      "source_layers": [
+        "collocation"
+      ]
+    },
+    {
+      "headword": "make arrangements",
+      "pos": "phrase",
+      "cefr_level": "A2",
+      "freq_rank": 4318,
+      "ipa": "/meɪk əˈreɪndʒmənts/",
+      "chunk_en": "make arrangements",
+      "chunk_ru": "организовать, договориться",
+      "cloze_sentence_en": "Have you ___ for the meeting yet?",
+      "cloze_target": "made arrangements",
+      "sentence_ru": "Ты уже договорился о встрече?",
+      "usage_tip_ru": "Всегда во множественном числе. Часто с 'for'.",
+      "source": "collocation",
+      "register": "neutral",
+      "slot_pattern": "make arrangements",
+      "situation_tags": [
+        "collocation"
+      ],
+      "contrasts": [
+        "make arrangements"
+      ],
+      "source_layers": [
+        "collocation"
+      ]
+    },
+    {
+      "headword": "make a phone call",
+      "pos": "phrase",
+      "cefr_level": "A2",
+      "freq_rank": 510,
+      "ipa": "/meɪk ə fəʊn kɔːl/",
+      "chunk_en": "make a quick phone call",
+      "chunk_ru": "сделать быстрый телефонный звонок",
+      "cloze_sentence_en": "I need to ___ before we leave.",
+      "cloze_target": "make a phone call",
+      "sentence_ru": "Мне нужно позвонить, прежде чем мы уйдём.",
+      "usage_tip_ru": "Используйте 'make a phone call', а не 'do a phone call'. Глагол 'make' часто используется с действиями, создающими результат.",
+      "source": "collocation",
+      "register": "neutral",
+      "slot_pattern": "make a quick phone call",
+      "situation_tags": [
+        "collocation"
+      ],
+      "contrasts": [
+        "make a quick phone call"
+      ],
+      "source_layers": [
+        "collocation"
+      ]
+    },
+    {
+      "headword": "make a complaint",
+      "pos": "phrase",
+      "cefr_level": "A2",
+      "freq_rank": 4288,
+      "ipa": "/meɪk ə kəmˈpleɪnt/",
+      "chunk_en": "make a formal complaint",
+      "chunk_ru": "подать официальную жалобу",
+      "cloze_sentence_en": "She decided to ___ about the noise.",
+      "cloze_target": "make a complaint",
+      "sentence_ru": "Она решила подать жалобу на шум.",
+      "usage_tip_ru": "'Make a complaint' — устойчивое выражение. Для официальных жалоб часто говорят 'file a complaint'.",
+      "source": "collocation",
+      "register": "neutral",
+      "slot_pattern": "make a formal complaint",
+      "situation_tags": [
+        "collocation"
+      ],
+      "contrasts": [
+        "make a formal complaint"
+      ],
+      "source_layers": [
+        "collocation"
+      ]
+    },
+    {
+      "headword": "make a suggestion",
+      "pos": "phrase",
+      "cefr_level": "A2",
+      "freq_rank": 4127,
+      "ipa": "/meɪk ə səˈdʒestʃən/",
+      "chunk_en": "make a helpful suggestion",
+      "chunk_ru": "внести полезное предложение",
+      "cloze_sentence_en": "Can I ___ about the project?",
+      "cloze_target": "make a suggestion",
+      "sentence_ru": "Могу я внести предложение по проекту?",
+      "usage_tip_ru": "Вежливо спрашивать разрешение: 'Can I make a suggestion?' — это стандартная фраза.",
+      "source": "collocation",
+      "register": "neutral",
+      "slot_pattern": "make a helpful suggestion",
+      "situation_tags": [
+        "collocation"
+      ],
+      "contrasts": [
+        "make a helpful suggestion"
+      ],
+      "source_layers": [
+        "collocation"
+      ]
+    },
+    {
+      "headword": "make a joke",
+      "pos": "phrase",
+      "cefr_level": "A2",
+      "freq_rank": 1266,
+      "ipa": "/meɪk ə dʒəʊk/",
+      "chunk_en": "make a silly joke",
+      "chunk_ru": "пошутить глупо",
+      "cloze_sentence_en": "He likes to ___ to lighten the mood.",
+      "cloze_target": "make a joke",
+      "sentence_ru": "Он любит шутить, чтобы разрядить обстановку.",
+      "usage_tip_ru": "'Make a joke' — распространённое выражение. 'Tell a joke' означает рассказывать анекдот.",
+      "source": "collocation",
+      "register": "neutral",
+      "slot_pattern": "make a silly joke",
+      "situation_tags": [
+        "collocation"
+      ],
+      "contrasts": [
+        "make a silly joke"
+      ],
+      "source_layers": [
+        "collocation"
+      ]
+    },
+    {
+      "headword": "make a promise",
+      "pos": "phrase",
+      "cefr_level": "A2",
+      "freq_rank": 834,
+      "ipa": "/meɪk ə ˈprɒmɪs/",
+      "chunk_en": "make a solemn promise",
+      "chunk_ru": "дать торжественное обещание",
+      "cloze_sentence_en": "Never ___ you can't keep.",
+      "cloze_target": "make a promise",
+      "sentence_ru": "Никогда не давай обещание, которое не можешь сдержать.",
+      "usage_tip_ru": "Обратите внимание: 'keep a promise' — сдержать обещание, 'break a promise' — нарушить.",
+      "source": "collocation",
+      "register": "neutral",
+      "slot_pattern": "make a solemn promise",
+      "situation_tags": [
+        "collocation"
+      ],
+      "contrasts": [
+        "make a solemn promise"
+      ],
+      "source_layers": [
+        "collocation"
+      ]
+    },
+    {
+      "headword": "make an excuse",
+      "pos": "phrase",
+      "cefr_level": "A2",
+      "freq_rank": 475,
+      "ipa": "/meɪk ən ɪkˈskjuːs/",
+      "chunk_en": "make a weak excuse",
+      "chunk_ru": "привести слабую отговорку",
+      "cloze_sentence_en": "Stop ___ and take responsibility.",
+      "cloze_target": "making excuses",
+      "sentence_ru": "Перестань оправдываться и возьми на себя ответственность.",
+      "usage_tip_ru": "Часто используется во множественном числе: 'make excuses'. Идиома: 'excuses are like...' — неформально.",
+      "source": "collocation",
+      "register": "neutral",
+      "slot_pattern": "make a weak excuse",
+      "situation_tags": [
+        "collocation"
+      ],
+      "contrasts": [
+        "make a weak excuse"
+      ],
+      "source_layers": [
+        "collocation"
+      ]
+    },
+    {
+      "headword": "make a mistake",
+      "pos": "phrase",
+      "cefr_level": "A2",
+      "freq_rank": 972,
+      "ipa": "/meɪk ə mɪˈsteɪk/",
+      "chunk_en": "make a common mistake",
+      "chunk_ru": "сделать распространённую ошибку",
+      "cloze_sentence_en": "It's okay to ___ when learning.",
+      "cloze_target": "make a mistake",
+      "sentence_ru": "Совершать ошибки при обучении — это нормально.",
+      "usage_tip_ru": "Не говорите 'do a mistake'. Правильно только 'make a mistake'.",
+      "source": "collocation",
+      "register": "neutral",
+      "slot_pattern": "make a common mistake",
+      "situation_tags": [
+        "collocation"
+      ],
+      "contrasts": [
+        "make a common mistake"
+      ],
+      "source_layers": [
+        "collocation"
+      ]
+    },
+    {
+      "headword": "make progress",
+      "pos": "phrase",
+      "cefr_level": "A2",
+      "freq_rank": 3040,
+      "ipa": "/meɪk ˈprəʊɡres/",
+      "chunk_en": "make steady progress",
+      "chunk_ru": "делать устойчивый прогресс",
+      "cloze_sentence_en": "She is ___ in her studies.",
+      "cloze_target": "making progress",
+      "sentence_ru": "Она добивается прогресса в учёбе.",
+      "usage_tip_ru": "'Progress' здесь неисчисляемое, поэтому без артикля 'a'. Глагол 'make' обязателен.",
+      "source": "collocation",
+      "register": "neutral",
+      "slot_pattern": "make steady progress",
+      "situation_tags": [
+        "collocation"
+      ],
+      "contrasts": [
+        "make steady progress"
+      ],
+      "source_layers": [
+        "collocation"
+      ]
+    },
+    {
+      "headword": "make a difference",
+      "pos": "phrase",
+      "cefr_level": "A2",
+      "freq_rank": 1173,
+      "ipa": "/meɪk ə ˈdɪfrəns/",
+      "chunk_en": "make a real difference",
+      "chunk_ru": "реально изменить ситуацию",
+      "cloze_sentence_en": "Volunteering can ___ in the community.",
+      "cloze_target": "make a difference",
+      "sentence_ru": "Волонтёрство может изменить жизнь сообщества.",
+      "usage_tip_ru": "Идиома: 'make a difference' — вносить вклад, влиять. Часто с 'big' или 'real'.",
+      "source": "collocation",
+      "register": "neutral",
+      "slot_pattern": "make a real difference",
+      "situation_tags": [
+        "collocation"
+      ],
+      "contrasts": [
+        "make a real difference"
+      ],
+      "source_layers": [
+        "collocation"
+      ]
+    },
+    {
+      "headword": "make an effort",
+      "pos": "phrase",
+      "cefr_level": "A2",
+      "freq_rank": 3087,
+      "ipa": "/meɪk ən ˈefət/",
+      "chunk_en": "make a conscious effort",
+      "chunk_ru": "приложить осознанное усилие",
+      "cloze_sentence_en": "Please ___ to be more polite.",
+      "cloze_target": "make an effort",
+      "sentence_ru": "Пожалуйста, приложите усилия, чтобы быть вежливее.",
+      "usage_tip_ru": "После 'make an effort' часто используется инфинитив: 'make an effort to do something'.",
+      "source": "collocation",
+      "register": "neutral",
+      "slot_pattern": "make a conscious effort",
+      "situation_tags": [
+        "collocation"
+      ],
+      "contrasts": [
+        "make a conscious effort"
+      ],
+      "source_layers": [
+        "collocation"
+      ]
+    },
+    {
+      "headword": "make a noise",
+      "pos": "phrase",
+      "cefr_level": "A2",
+      "freq_rank": 2107,
+      "ipa": "/meɪk ə nɔɪz/",
+      "chunk_en": "make a noise",
+      "chunk_ru": "шуметь, издавать звук",
+      "cloze_sentence_en": "Please don't ___ in the library.",
+      "cloze_target": "make a noise",
+      "sentence_ru": "Пожалуйста, не шумите в библиотеке.",
+      "usage_tip_ru": "Используется для описания создания любого звука, часто нежелательного.",
+      "source": "collocation",
+      "register": "neutral",
+      "slot_pattern": "make a noise",
+      "situation_tags": [
+        "collocation"
+      ],
+      "contrasts": [
+        "make a noise"
+      ],
+      "source_layers": [
+        "collocation"
+      ]
+    },
+    {
+      "headword": "make money",
+      "pos": "phrase",
+      "cefr_level": "A2",
+      "freq_rank": 253,
+      "ipa": "/meɪk ˈmʌni/",
+      "chunk_en": "make money",
+      "chunk_ru": "зарабатывать деньги",
+      "cloze_sentence_en": "He wants to ___ by starting a business.",
+      "cloze_target": "make money",
+      "sentence_ru": "Он хочет зарабатывать деньги, открыв бизнес.",
+      "usage_tip_ru": "Часто используется в контексте бизнеса или работы.",
+      "source": "collocation",
+      "register": "neutral",
+      "slot_pattern": "make money",
+      "situation_tags": [
+        "collocation"
+      ],
+      "contrasts": [
+        "make money"
+      ],
+      "source_layers": [
+        "collocation"
+      ]
+    },
+    {
+      "headword": "make a profit",
+      "pos": "phrase",
+      "cefr_level": "A2",
+      "freq_rank": 4257,
+      "ipa": "/meɪk ə ˈprɒfɪt/",
+      "chunk_en": "make a profit",
+      "chunk_ru": "получить прибыль",
+      "cloze_sentence_en": "The company managed to ___ this year.",
+      "cloze_target": "make a profit",
+      "sentence_ru": "Компании удалось получить прибыль в этом году.",
+      "usage_tip_ru": "Означает, что доходы превышают расходы.",
+      "source": "collocation",
+      "register": "neutral",
+      "slot_pattern": "make a profit",
+      "situation_tags": [
+        "collocation"
+      ],
+      "contrasts": [
+        "make a profit"
+      ],
+      "source_layers": [
+        "collocation"
+      ]
+    },
+    {
+      "headword": "make breakfast",
+      "pos": "phrase",
+      "cefr_level": "A2",
+      "freq_rank": 1447,
+      "ipa": "/meɪk ˈbrekfəst/",
+      "chunk_en": "make breakfast",
+      "chunk_ru": "готовить завтрак",
+      "cloze_sentence_en": "I usually ___ for my family on Sundays.",
+      "cloze_target": "make breakfast",
+      "sentence_ru": "Я обычно готовлю завтрак для своей семьи по воскресеньям.",
+      "usage_tip_ru": "Глагол 'make' используется для приготовления еды.",
+      "source": "collocation",
+      "register": "neutral",
+      "slot_pattern": "make breakfast",
+      "situation_tags": [
+        "collocation"
+      ],
+      "contrasts": [
+        "make breakfast"
+      ],
+      "source_layers": [
+        "collocation"
+      ]
+    },
+    {
+      "headword": "make a cake",
+      "pos": "phrase",
+      "cefr_level": "A2",
+      "freq_rank": 1824,
+      "ipa": "/meɪk ə keɪk/",
+      "chunk_en": "make a cake",
+      "chunk_ru": "испечь торт",
+      "cloze_sentence_en": "Let's ___ for the party tonight.",
+      "cloze_target": "make a cake",
+      "sentence_ru": "Давай испечём торт для вечеринки сегодня вечером.",
+      "usage_tip_ru": "Обычно подразумевает выпечку, но может быть и без духовки.",
+      "source": "collocation",
+      "register": "neutral",
+      "slot_pattern": "make a cake",
+      "situation_tags": [
+        "collocation"
+      ],
+      "contrasts": [
+        "make a cake"
+      ],
+      "source_layers": [
+        "collocation"
+      ]
+    },
+    {
+      "headword": "make coffee",
+      "pos": "phrase",
+      "cefr_level": "A2",
+      "freq_rank": 859,
+      "ipa": "/meɪk ˈkɒfi/",
+      "chunk_en": "make coffee",
+      "chunk_ru": "приготовить кофе",
+      "cloze_sentence_en": "Can you ___ for the guests?",
+      "cloze_target": "make coffee",
+      "sentence_ru": "Можешь приготовить кофе для гостей?",
+      "usage_tip_ru": "Используется для любого способа приготовления кофе.",
+      "source": "collocation",
+      "register": "neutral",
+      "slot_pattern": "make coffee",
+      "situation_tags": [
+        "collocation"
+      ],
+      "contrasts": [
+        "make coffee"
+      ],
+      "source_layers": [
+        "collocation"
+      ]
+    },
+    {
+      "headword": "make the bed",
+      "pos": "phrase",
+      "cefr_level": "A2",
+      "freq_rank": 686,
+      "ipa": "/meɪk ðə bed/",
+      "chunk_en": "make the bed",
+      "chunk_ru": "заправлять кровать",
+      "cloze_sentence_en": "Remember to ___ before school.",
+      "cloze_target": "make the bed",
+      "sentence_ru": "Не забудь заправить кровать перед школой.",
+      "usage_tip_ru": "Означает привести постель в порядок после сна.",
+      "source": "collocation",
+      "register": "neutral",
+      "slot_pattern": "make the bed",
+      "situation_tags": [
+        "collocation"
+      ],
+      "contrasts": [
+        "make the bed"
+      ],
+      "source_layers": [
+        "collocation"
+      ]
+    },
+    {
+      "headword": "make friends",
+      "pos": "phrase",
+      "cefr_level": "A2",
+      "freq_rank": 471,
+      "ipa": "/meɪk frendz/",
+      "chunk_en": "make friends",
+      "chunk_ru": "заводить друзей",
+      "cloze_sentence_en": "It's important to ___ at a new school.",
+      "cloze_target": "make friends",
+      "sentence_ru": "Важно заводить друзей в новой школе.",
+      "usage_tip_ru": "Обычно используется с предлогом 'with' для указания, с кем.",
+      "source": "collocation",
+      "register": "neutral",
+      "slot_pattern": "make friends",
+      "situation_tags": [
+        "collocation"
+      ],
+      "contrasts": [
+        "make friends"
+      ],
+      "source_layers": [
+        "collocation"
+      ]
+    },
+    {
+      "headword": "earn money",
+      "pos": "phrase",
+      "cefr_level": "A2",
+      "freq_rank": 3663,
+      "ipa": "/ɜːn ˈmʌni/",
+      "chunk_en": "earn money",
+      "chunk_ru": "зарабатывать деньги (за работу)",
+      "cloze_sentence_en": "She works hard to ___ for her studies.",
+      "cloze_target": "earn money",
+      "sentence_ru": "Она усердно работает, чтобы зарабатывать деньги на учёбу.",
+      "usage_tip_ru": "Подчёркивает получение денег в обмен на труд.",
+      "source": "collocation",
+      "register": "neutral",
+      "slot_pattern": "earn money",
+      "situation_tags": [
+        "collocation"
+      ],
+      "contrasts": [
+        "earn money"
+      ],
+      "source_layers": [
+        "collocation"
+      ]
+    },
+    {
+      "headword": "win money",
+      "pos": "phrase",
+      "cefr_level": "A2",
+      "freq_rank": 852,
+      "ipa": "/wɪn ˈmʌni/",
+      "chunk_en": "win money",
+      "chunk_ru": "выиграть деньги",
+      "cloze_sentence_en": "He was lucky to ___ in the lottery.",
+      "cloze_target": "win money",
+      "sentence_ru": "Ему повезло выиграть деньги в лотерею.",
+      "usage_tip_ru": "Используется, когда деньги получены в игре или соревновании.",
+      "source": "collocation",
+      "register": "neutral",
+      "slot_pattern": "win money",
+      "situation_tags": [
+        "collocation"
+      ],
+      "contrasts": [
+        "win money"
+      ],
+      "source_layers": [
+        "collocation"
+      ]
+    },
+    {
+      "headword": "waste money",
+      "pos": "phrase",
+      "cefr_level": "A2",
+      "freq_rank": 1598,
+      "ipa": "/weɪst ˈmʌni/",
+      "chunk_en": "waste money on junk",
+      "chunk_ru": "тратить деньги впустую на ерунду",
+      "cloze_sentence_en": "Don't ___ on things you don't need.",
+      "cloze_target": "waste money",
+      "sentence_ru": "Не трать деньги впустую на вещи, которые тебе не нужны.",
+      "usage_tip_ru": "'Waste money' имеет негативный оттенок; используйте 'on' для указания предмета трат.",
+      "source": "collocation",
+      "register": "neutral",
+      "slot_pattern": "waste money on junk",
+      "situation_tags": [
+        "collocation"
+      ],
+      "contrasts": [
+        "waste money on junk"
+      ],
+      "source_layers": [
+        "collocation"
+      ]
+    },
+    {
+      "headword": "withdraw money",
+      "pos": "phrase",
+      "cefr_level": "A2",
+      "freq_rank": 5216,
+      "ipa": "/wɪðˈdrɔː ˈmʌni/",
+      "chunk_en": "withdraw money from an ATM",
+      "chunk_ru": "снять деньги в банкомате",
+      "cloze_sentence_en": "I need to ___ from the machine.",
+      "cloze_target": "withdraw money",
+      "sentence_ru": "Мне нужно снять деньги из банкомата.",
+      "usage_tip_ru": "Глагол withdraw требует дополнение money, часто с предлогом from.",
+      "source": "collocation",
+      "register": "neutral",
+      "slot_pattern": "withdraw money from an ATM",
+      "situation_tags": [
+        "collocation"
+      ],
+      "contrasts": [
+        "withdraw money from an ATM"
+      ],
+      "source_layers": [
+        "collocation"
+      ]
+    },
+    {
+      "headword": "pocket money",
+      "pos": "phrase",
+      "cefr_level": "A2",
+      "freq_rank": 2084,
+      "ipa": "/ˈpɒkɪt ˈmʌni/",
+      "chunk_en": "get pocket money",
+      "chunk_ru": "получать карманные деньги",
+      "cloze_sentence_en": "How much ___ do you get?",
+      "cloze_target": "pocket money",
+      "sentence_ru": "Сколько карманных денег ты получаешь?",
+      "usage_tip_ru": "Используется в единственном числе, неисчисляемое.",
+      "source": "collocation",
+      "register": "neutral",
+      "slot_pattern": "get pocket money",
+      "situation_tags": [
+        "collocation"
+      ],
+      "contrasts": [
+        "get pocket money"
+      ],
+      "source_layers": [
+        "collocation"
+      ]
+    },
+    {
+      "headword": "public money",
+      "pos": "phrase",
+      "cefr_level": "A2",
+      "freq_rank": 1341,
+      "ipa": "/ˈpʌblɪk ˈmʌni/",
+      "chunk_en": "spend public money",
+      "chunk_ru": "тратить государственные деньги",
+      "cloze_sentence_en": "The new bridge was built with ___.",
+      "cloze_target": "public money",
+      "sentence_ru": "Новый мост был построен на государственные деньги.",
+      "usage_tip_ru": "Означает деньги налогоплательщиков, часто в новостях.",
+      "source": "collocation",
+      "register": "neutral",
+      "slot_pattern": "spend public money",
+      "situation_tags": [
+        "collocation"
+      ],
+      "contrasts": [
+        "spend public money"
+      ],
+      "source_layers": [
+        "collocation"
+      ]
+    },
+    {
+      "headword": "easy money",
+      "pos": "phrase",
+      "cefr_level": "A2",
+      "freq_rank": 616,
+      "ipa": "/ˈiːzi ˈmʌni/",
+      "chunk_en": "make easy money",
+      "chunk_ru": "легко заработать деньги",
+      "cloze_sentence_en": "Selling old books online is ___.",
+      "cloze_target": "easy money",
+      "sentence_ru": "Продажа старых книг онлайн — это лёгкие деньги.",
+      "usage_tip_ru": "Часто с глаголом make, имеет оттенок лёгкости.",
+      "source": "collocation",
+      "register": "neutral",
+      "slot_pattern": "make easy money",
+      "situation_tags": [
+        "collocation"
+      ],
+      "contrasts": [
+        "make easy money"
+      ],
+      "source_layers": [
+        "collocation"
+      ]
+    },
+    {
+      "headword": "money problems",
+      "pos": "phrase",
+      "cefr_level": "A2",
+      "freq_rank": 1215,
+      "ipa": "/ˈmʌni ˈprɒbləmz/",
+      "chunk_en": "have money problems",
+      "chunk_ru": "иметь финансовые проблемы",
+      "cloze_sentence_en": "They had ___ after he lost his job.",
+      "cloze_target": "money problems",
+      "sentence_ru": "У них были финансовые проблемы после того, как он потерял работу.",
+      "usage_tip_ru": "Используется во множественном числе, синоним financial difficulties.",
+      "source": "collocation",
+      "register": "neutral",
+      "slot_pattern": "have money problems",
+      "situation_tags": [
+        "collocation"
+      ],
+      "contrasts": [
+        "have money problems"
+      ],
+      "source_layers": [
+        "collocation"
+      ]
+    },
+    {
+      "headword": "take a break",
+      "pos": "phrase",
+      "cefr_level": "A2",
+      "freq_rank": 647,
+      "ipa": "/teɪk ə breɪk/",
+      "chunk_en": "take a short break",
+      "chunk_ru": "сделать короткий перерыв",
+      "cloze_sentence_en": "Let's ___ from work.",
+      "cloze_target": "take a break",
+      "sentence_ru": "Давай сделаем перерыв в работе.",
+      "usage_tip_ru": "Означает временно прекратить работу для отдыха; часто используется с прилагательными, например 'short'.",
+      "source": "collocation",
+      "register": "neutral",
+      "slot_pattern": "take a short break",
+      "situation_tags": [
+        "collocation"
+      ],
+      "contrasts": [
+        "take a short break"
+      ],
+      "source_layers": [
+        "collocation"
+      ]
+    },
+    {
+      "headword": "take a shower",
+      "pos": "phrase",
+      "cefr_level": "A2",
+      "freq_rank": 1908,
+      "ipa": "/teɪk ə ˈʃaʊər/",
+      "chunk_en": "take a hot shower",
+      "chunk_ru": "принять горячий душ",
+      "cloze_sentence_en": "I usually ___ in the morning.",
+      "cloze_target": "take a shower",
+      "sentence_ru": "Я обычно принимаю душ утром.",
+      "usage_tip_ru": "В британском английском чаще говорят 'have a shower', в американском — 'take a shower'.",
+      "source": "collocation",
+      "register": "neutral",
+      "slot_pattern": "take a hot shower",
+      "situation_tags": [
+        "collocation"
+      ],
+      "contrasts": [
+        "take a hot shower"
+      ],
+      "source_layers": [
+        "collocation"
+      ]
+    },
+    {
+      "headword": "take a look",
+      "pos": "phrase",
+      "cefr_level": "A2",
+      "freq_rank": 167,
+      "ipa": "/teɪk ə lʊk/",
+      "chunk_en": "take a quick look",
+      "chunk_ru": "быстро взглянуть",
+      "cloze_sentence_en": "Can you ___ at my essay?",
+      "cloze_target": "take a look",
+      "sentence_ru": "Можешь взглянуть на моё эссе?",
+      "usage_tip_ru": "Часто используется с 'at' для указания объекта; означает быстро осмотреть что-то.",
+      "source": "collocation",
+      "register": "neutral",
+      "slot_pattern": "take a quick look",
+      "situation_tags": [
+        "collocation"
+      ],
+      "contrasts": [
+        "take a quick look"
+      ],
+      "source_layers": [
+        "collocation"
+      ]
+    },
+    {
+      "headword": "take a seat",
+      "pos": "phrase",
+      "cefr_level": "A2",
+      "freq_rank": 1202,
+      "ipa": "/teɪk ə siːt/",
+      "chunk_en": "please take a seat",
+      "chunk_ru": "пожалуйста, садитесь",
+      "cloze_sentence_en": "Please ___ and wait.",
+      "cloze_target": "take a seat",
+      "sentence_ru": "Пожалуйста, садитесь и подождите.",
+      "usage_tip_ru": "Вежливая просьба сесть; часто используется в официальных ситуациях, например, у врача.",
+      "source": "collocation",
+      "register": "neutral",
+      "slot_pattern": "please take a seat",
+      "situation_tags": [
+        "collocation"
+      ],
+      "contrasts": [
+        "please take a seat"
+      ],
+      "source_layers": [
+        "collocation"
+      ]
+    },
+    {
+      "headword": "take a nap",
+      "pos": "phrase",
+      "cefr_level": "A2",
+      "freq_rank": 4119,
+      "ipa": "/teɪk ə næp/",
+      "chunk_en": "take a short nap",
+      "chunk_ru": "вздремнуть ненадолго",
+      "cloze_sentence_en": "I took a ___ after lunch.",
+      "cloze_target": "nap",
+      "sentence_ru": "Я вздремнул после обеда.",
+      "usage_tip_ru": "Означает короткий сон днём; обычно длится 20-30 минут.",
+      "source": "collocation",
+      "register": "neutral",
+      "slot_pattern": "take a short nap",
+      "situation_tags": [
+        "collocation"
+      ],
+      "contrasts": [
+        "take a short nap"
+      ],
+      "source_layers": [
+        "collocation"
+      ]
+    },
+    {
+      "headword": "take a walk",
+      "pos": "phrase",
+      "cefr_level": "A2",
+      "freq_rank": 643,
+      "ipa": "/teɪk ə wɔːk/",
+      "chunk_en": "take a walk in the park",
+      "chunk_ru": "прогуляться в парке",
+      "cloze_sentence_en": "We took a ___ along the beach.",
+      "cloze_target": "walk",
+      "sentence_ru": "Мы прогулялись вдоль пляжа.",
+      "usage_tip_ru": "Синоним 'go for a walk'; часто используется с предлогом 'along' или 'in'.",
+      "source": "collocation",
+      "register": "neutral",
+      "slot_pattern": "take a walk in the park",
+      "situation_tags": [
+        "collocation"
+      ],
+      "contrasts": [
+        "take a walk in the park"
+      ],
+      "source_layers": [
+        "collocation"
+      ]
+    },
+    {
+      "headword": "take an exam",
+      "pos": "phrase",
+      "cefr_level": "A2",
+      "freq_rank": 4200,
+      "ipa": "/teɪk ən ɪɡˈzæm/",
+      "chunk_en": "take a final exam",
+      "chunk_ru": "сдавать выпускной экзамен",
+      "cloze_sentence_en": "I'm taking my driving ___ next week.",
+      "cloze_target": "exam",
+      "sentence_ru": "Я сдаю экзамен по вождению на следующей неделе.",
+      "usage_tip_ru": "Означает проходить экзамен; в британском английском также говорят 'sit an exam'.",
+      "source": "collocation",
+      "register": "neutral",
+      "slot_pattern": "take a final exam",
+      "situation_tags": [
+        "collocation"
+      ],
+      "contrasts": [
+        "take a final exam"
+      ],
+      "source_layers": [
+        "collocation"
+      ]
+    },
+    {
+      "headword": "take notes",
+      "pos": "phrase",
+      "cefr_level": "A2",
+      "freq_rank": 2728,
+      "ipa": "/teɪk noʊts/",
+      "chunk_en": "take detailed notes",
+      "chunk_ru": "делать подробные записи",
+      "cloze_sentence_en": "Please ___ during the lecture.",
+      "cloze_target": "take notes",
+      "sentence_ru": "Пожалуйста, делайте записи во время лекции.",
+      "usage_tip_ru": "Означает записывать важную информацию; часто используется в учебном контексте.",
+      "source": "collocation",
+      "register": "neutral",
+      "slot_pattern": "take detailed notes",
+      "situation_tags": [
+        "collocation"
+      ],
+      "contrasts": [
+        "take detailed notes"
+      ],
+      "source_layers": [
+        "collocation"
+      ]
+    },
+    {
+      "headword": "take a course",
+      "pos": "phrase",
+      "cefr_level": "A2",
+      "freq_rank": 304,
+      "ipa": "/teɪk ə kɔːrs/",
+      "chunk_en": "take an online course",
+      "chunk_ru": "пройти онлайн-курс",
+      "cloze_sentence_en": "She took a ___ in photography.",
+      "cloze_target": "course",
+      "sentence_ru": "Она прошла курс по фотографии.",
+      "usage_tip_ru": "Означает изучать курс; часто используется с 'in' для указания темы.",
+      "source": "collocation",
+      "register": "neutral",
+      "slot_pattern": "take an online course",
+      "situation_tags": [
+        "collocation"
+      ],
+      "contrasts": [
+        "take an online course"
+      ],
+      "source_layers": [
+        "collocation"
+      ]
+    },
+    {
+      "headword": "take a class",
+      "pos": "phrase",
+      "cefr_level": "A2",
+      "freq_rank": 928,
+      "ipa": "/teɪk ə klɑːs/",
+      "chunk_en": "take a class",
+      "chunk_ru": "посещать занятия",
+      "cloze_sentence_en": "I want to ___ in the evening.",
+      "cloze_target": "take a class",
+      "sentence_ru": "Я хочу посещать занятия вечером.",
+      "usage_tip_ru": "Используйте 'take a class' для обозначения посещения курса или урока.",
+      "source": "collocation",
+      "register": "neutral",
+      "slot_pattern": "take a class",
+      "situation_tags": [
+        "collocation"
+      ],
+      "contrasts": [
+        "take a class"
+      ],
+      "source_layers": [
+        "collocation"
+      ]
+    },
+    {
+      "headword": "take time",
+      "pos": "phrase",
+      "cefr_level": "A2",
+      "freq_rank": 116,
+      "ipa": "/teɪk taɪm/",
+      "chunk_en": "take time",
+      "chunk_ru": "занимать время",
+      "cloze_sentence_en": "Learning a new skill will ___ and effort.",
+      "cloze_target": "take time",
+      "sentence_ru": "Изучение нового навыка займёт время и усилия.",
+      "usage_tip_ru": "Означает 'требовать времени', часто с 'it takes'.",
+      "source": "collocation",
+      "register": "neutral",
+      "slot_pattern": "take time",
+      "situation_tags": [
+        "collocation"
+      ],
+      "contrasts": [
+        "take time"
+      ],
+      "source_layers": [
+        "collocation"
+      ]
+    },
+    {
+      "headword": "take a bus",
+      "pos": "phrase",
+      "cefr_level": "A2",
+      "freq_rank": 1279,
+      "ipa": "/teɪk ə bʌs/",
+      "chunk_en": "take a bus",
+      "chunk_ru": "ехать на автобусе",
+      "cloze_sentence_en": "We can ___ to the museum.",
+      "cloze_target": "take a bus",
+      "sentence_ru": "Мы можем поехать на автобусе в музей.",
+      "usage_tip_ru": "Используйте 'take' с транспортом: take a bus, take a train.",
+      "source": "collocation",
+      "register": "neutral",
+      "slot_pattern": "take a bus",
+      "situation_tags": [
+        "collocation"
+      ],
+      "contrasts": [
+        "take a bus"
+      ],
+      "source_layers": [
+        "collocation"
+      ]
+    },
+    {
+      "headword": "take a taxi",
+      "pos": "phrase",
+      "cefr_level": "A2",
+      "freq_rank": 3730,
+      "ipa": "/teɪk ə ˈtæksi/",
+      "chunk_en": "take a taxi",
+      "chunk_ru": "ехать на такси",
+      "cloze_sentence_en": "It's raining, so let's ___ home.",
+      "cloze_target": "take a taxi",
+      "sentence_ru": "Идёт дождь, так что давай поедем домой на такси.",
+      "usage_tip_ru": "Аналогично 'take a bus', но для такси.",
+      "source": "collocation",
+      "register": "neutral",
+      "slot_pattern": "take a taxi",
+      "situation_tags": [
+        "collocation"
+      ],
+      "contrasts": [
+        "take a taxi"
+      ],
+      "source_layers": [
+        "collocation"
+      ]
+    },
+    {
+      "headword": "take a photo",
+      "pos": "phrase",
+      "cefr_level": "A2",
+      "freq_rank": 2855,
+      "ipa": "/teɪk ə ˈfəʊtəʊ/",
+      "chunk_en": "take a photo",
+      "chunk_ru": "сфотографировать",
+      "cloze_sentence_en": "Could you ___ of our family?",
+      "cloze_target": "take a photo",
+      "sentence_ru": "Не могли бы вы сфотографировать нашу семью?",
+      "usage_tip_ru": "В английском 'take a photo', а не 'make a photo'.",
+      "source": "collocation",
+      "register": "neutral",
+      "slot_pattern": "take a photo",
+      "situation_tags": [
+        "collocation"
+      ],
+      "contrasts": [
+        "take a photo"
+      ],
+      "source_layers": [
+        "collocation"
+      ]
+    },
+    {
+      "headword": "take advice",
+      "pos": "phrase",
+      "cefr_level": "A2",
+      "freq_rank": 1685,
+      "ipa": "/teɪk ədˈvaɪs/",
+      "chunk_en": "take advice",
+      "chunk_ru": "последовать совету",
+      "cloze_sentence_en": "You should ___ from your teacher.",
+      "cloze_target": "take advice",
+      "sentence_ru": "Тебе следует последовать совету учителя.",
+      "usage_tip_ru": "Означает 'принять совет', не 'брать' буквально.",
+      "source": "collocation",
+      "register": "neutral",
+      "slot_pattern": "take advice",
+      "situation_tags": [
+        "collocation"
+      ],
+      "contrasts": [
+        "take advice"
+      ],
+      "source_layers": [
+        "collocation"
+      ]
+    },
+    {
+      "headword": "take a risk",
+      "pos": "phrase",
+      "cefr_level": "A2",
+      "freq_rank": 1671,
+      "ipa": "/teɪk ə rɪsk/",
+      "chunk_en": "take a risk",
+      "chunk_ru": "рискнуть",
+      "cloze_sentence_en": "Don't ___ with your money.",
+      "cloze_target": "take a risk",
+      "sentence_ru": "Не рискуй своими деньгами.",
+      "usage_tip_ru": "Означает 'пойти на риск'.",
+      "source": "collocation",
+      "register": "neutral",
+      "slot_pattern": "take a risk",
+      "situation_tags": [
+        "collocation"
+      ],
+      "contrasts": [
+        "take a risk"
+      ],
+      "source_layers": [
+        "collocation"
+      ]
+    },
+    {
+      "headword": "take part",
+      "pos": "phrase",
+      "cefr_level": "A2",
+      "freq_rank": 522,
+      "ipa": "/teɪk pɑːt/",
+      "chunk_en": "take part",
+      "chunk_ru": "принимать участие",
+      "cloze_sentence_en": "Many students ___ in the contest.",
+      "cloze_target": "take part",
+      "sentence_ru": "Многие студенты принимают участие в конкурсе.",
+      "usage_tip_ru": "Часто с 'in': take part in something.",
+      "source": "collocation",
+      "register": "neutral",
+      "slot_pattern": "take part",
+      "situation_tags": [
+        "collocation"
+      ],
+      "contrasts": [
+        "take part"
+      ],
+      "source_layers": [
+        "collocation"
+      ]
+    },
+    {
+      "headword": "take care",
+      "pos": "phrase",
+      "cefr_level": "A2",
+      "freq_rank": 308,
+      "ipa": "/teɪk keər/",
+      "chunk_en": "take care",
+      "chunk_ru": "беречь себя; заботиться",
+      "cloze_sentence_en": "Please ___ when you cross the street.",
+      "cloze_target": "take care",
+      "sentence_ru": "Пожалуйста, будь осторожен, когда переходишь улицу.",
+      "usage_tip_ru": "Может означать 'будь осторожен' или 'заботиться о ком-то'.",
+      "source": "collocation",
+      "register": "neutral",
+      "slot_pattern": "take care",
+      "situation_tags": [
+        "collocation"
+      ],
+      "contrasts": [
+        "take care"
+      ],
+      "source_layers": [
+        "collocation"
+      ]
+    },
+    {
+      "headword": "take place",
+      "pos": "phrase",
+      "cefr_level": "A2",
+      "freq_rank": 258,
+      "ipa": "/teɪk pleɪs/",
+      "chunk_en": "take place",
+      "chunk_ru": "происходить, состояться",
+      "cloze_sentence_en": "The concert will ___ next week.",
+      "cloze_target": "take place",
+      "sentence_ru": "Концерт состоится на следующей неделе.",
+      "usage_tip_ru": "Формальный синоним 'happen'.",
+      "source": "collocation",
+      "register": "neutral",
+      "slot_pattern": "take place",
+      "situation_tags": [
+        "collocation"
+      ],
+      "contrasts": [
+        "take place"
+      ],
+      "source_layers": [
+        "collocation"
+      ]
+    },
+    {
+      "headword": "waste time",
+      "pos": "phrase",
+      "cefr_level": "A2",
+      "freq_rank": 1597,
+      "ipa": "/weɪst taɪm/",
+      "chunk_en": "waste time on",
+      "chunk_ru": "тратить время на",
+      "cloze_sentence_en": "Don't ___ on social media.",
+      "cloze_target": "waste time",
+      "sentence_ru": "Не трать время на соцсети.",
+      "usage_tip_ru": "Используйте с 'on' + существительное/герундий.",
+      "source": "collocation",
+      "register": "neutral",
+      "slot_pattern": "waste time on",
+      "situation_tags": [
+        "collocation"
+      ],
+      "contrasts": [
+        "waste time on"
+      ],
+      "source_layers": [
+        "collocation"
+      ]
+    },
+    {
+      "headword": "kill time",
+      "pos": "phrase",
+      "cefr_level": "A2",
+      "freq_rank": 351,
+      "ipa": "/kɪl taɪm/",
+      "chunk_en": "kill time in",
+      "chunk_ru": "убить время в",
+      "cloze_sentence_en": "We ___ in a café before the train.",
+      "cloze_target": "killed time",
+      "sentence_ru": "Мы убивали время в кафе перед поездом.",
+      "usage_tip_ru": "Означает 'занять время ожидания', не негативно.",
+      "source": "collocation",
+      "register": "neutral",
+      "slot_pattern": "kill time in",
+      "situation_tags": [
+        "collocation"
+      ],
+      "contrasts": [
+        "kill time in"
+      ],
+      "source_layers": [
+        "collocation"
+      ]
+    },
+    {
+      "headword": "find time",
+      "pos": "phrase",
+      "cefr_level": "A2",
+      "freq_rank": 202,
+      "ipa": "/faɪnd taɪm/",
+      "chunk_en": "find time to",
+      "chunk_ru": "найти время на",
+      "cloze_sentence_en": "I can't ___ to exercise.",
+      "cloze_target": "find time",
+      "sentence_ru": "Я не могу найти время на спорт.",
+      "usage_tip_ru": "Часто с 'can't' или 'manage to'.",
+      "source": "collocation",
+      "register": "neutral",
+      "slot_pattern": "find time to",
+      "situation_tags": [
+        "collocation"
+      ],
+      "contrasts": [
+        "find time to"
+      ],
+      "source_layers": [
+        "collocation"
+      ]
+    },
+    {
+      "headword": "have time",
+      "pos": "phrase",
+      "cefr_level": "A2",
+      "freq_rank": 87,
+      "ipa": "/hæv taɪm/",
+      "chunk_en": "have time for",
+      "chunk_ru": "иметь время на",
+      "cloze_sentence_en": "Do you ___ for a coffee?",
+      "cloze_target": "have time",
+      "sentence_ru": "У тебя есть время на кофе?",
+      "usage_tip_ru": "В вопросах часто 'Do you have time for...?'",
+      "source": "collocation",
+      "register": "neutral",
+      "slot_pattern": "have time for",
+      "situation_tags": [
+        "collocation"
+      ],
+      "contrasts": [
+        "have time for"
+      ],
+      "source_layers": [
+        "collocation"
+      ]
+    },
+    {
+      "headword": "run out of time",
+      "pos": "phrase",
+      "cefr_level": "A2",
+      "freq_rank": 456,
+      "ipa": "/rʌn aʊt əv taɪm/",
+      "chunk_en": "run out of time",
+      "chunk_ru": "выйти из времени",
+      "cloze_sentence_en": "We ___ before the last question.",
+      "cloze_target": "ran out of time",
+      "sentence_ru": "У нас вышло время до последнего вопроса.",
+      "usage_tip_ru": "Прошедшее время: 'ran out of time'.",
+      "source": "collocation",
+      "register": "neutral",
+      "slot_pattern": "run out of time",
+      "situation_tags": [
+        "collocation"
+      ],
+      "contrasts": [
+        "run out of time"
+      ],
+      "source_layers": [
+        "collocation"
+      ]
+    },
+    {
+      "headword": "free time",
+      "pos": "phrase",
+      "cefr_level": "A2",
+      "freq_rank": 741,
+      "ipa": "/friː taɪm/",
+      "chunk_en": "in your free time",
+      "chunk_ru": "в свободное время",
+      "cloze_sentence_en": "What do you do in your ___?",
+      "cloze_target": "free time",
+      "sentence_ru": "Что ты делаешь в свободное время?",
+      "usage_tip_ru": "Используйте с 'in'.",
+      "source": "collocation",
+      "register": "neutral",
+      "slot_pattern": "in your free time",
+      "situation_tags": [
+        "collocation"
+      ],
+      "contrasts": [
+        "in your free time"
+      ],
+      "source_layers": [
+        "collocation"
+      ]
+    },
+    {
+      "headword": "spare time",
+      "pos": "phrase",
+      "cefr_level": "A2",
+      "freq_rank": 2560,
+      "ipa": "/speər taɪm/",
+      "chunk_en": "in her spare time",
+      "chunk_ru": "в её свободное время",
+      "cloze_sentence_en": "She paints in her ___.",
+      "cloze_target": "spare time",
+      "sentence_ru": "Она рисует в свободное время.",
+      "usage_tip_ru": "Синоним 'free time', но чуть более формально.",
+      "source": "collocation",
+      "register": "neutral",
+      "slot_pattern": "in her spare time",
+      "situation_tags": [
+        "collocation"
+      ],
+      "contrasts": [
+        "in her spare time"
+      ],
+      "source_layers": [
+        "collocation"
+      ]
+    },
+    {
+      "headword": "full time",
+      "pos": "phrase",
+      "cefr_level": "A2",
+      "freq_rank": 769,
+      "ipa": "/fʊl taɪm/",
+      "chunk_en": "work full time",
+      "chunk_ru": "работать полный день",
+      "cloze_sentence_en": "He works ___ at the hospital.",
+      "cloze_target": "full time",
+      "sentence_ru": "Он работает полный день в больнице.",
+      "usage_tip_ru": "Пишется раздельно, как наречие.",
+      "source": "collocation",
+      "register": "neutral",
+      "slot_pattern": "work full time",
+      "situation_tags": [
+        "collocation"
+      ],
+      "contrasts": [
+        "work full time"
+      ],
+      "source_layers": [
+        "collocation"
+      ]
+    },
+    {
+      "headword": "part time",
+      "pos": "phrase",
+      "cefr_level": "A2",
+      "freq_rank": 521,
+      "ipa": "/pɑːt taɪm/",
+      "chunk_en": "work part time",
+      "chunk_ru": "работать неполный день",
+      "cloze_sentence_en": "I work ___ while I study.",
+      "cloze_target": "part time",
+      "sentence_ru": "Я работаю неполный день, пока учусь.",
+      "usage_tip_ru": "Противоположно 'full time'.",
+      "source": "collocation",
+      "register": "neutral",
+      "slot_pattern": "work part time",
+      "situation_tags": [
+        "collocation"
+      ],
+      "contrasts": [
+        "work part time"
+      ],
+      "source_layers": [
+        "collocation"
+      ]
+    },
+    {
+      "headword": "good time",
+      "pos": "phrase",
+      "cefr_level": "A2",
+      "freq_rank": 91,
+      "ipa": "/ɡʊd taɪm/",
+      "chunk_en": "have a good time",
+      "chunk_ru": "хорошо провести время",
+      "cloze_sentence_en": "We had a really ___.",
+      "cloze_target": "good time",
+      "sentence_ru": "Мы отлично провели время.",
+      "usage_tip_ru": "Обычно с 'have a'.",
+      "source": "collocation",
+      "register": "neutral",
+      "slot_pattern": "have a good time",
+      "situation_tags": [
+        "collocation"
+      ],
+      "contrasts": [
+        "have a good time"
+      ],
+      "source_layers": [
+        "collocation"
+      ]
+    },
+    {
+      "headword": "on time",
+      "pos": "phrase",
+      "cefr_level": "A2",
+      "freq_rank": 86,
+      "ipa": "/ɒn taɪm/",
+      "chunk_en": "arrive on time",
+      "chunk_ru": "прибыть вовремя",
+      "cloze_sentence_en": "The train arrived ___ for the meeting.",
+      "cloze_target": "on time",
+      "sentence_ru": "Поезд прибыл вовремя на встречу.",
+      "usage_tip_ru": "Используется для точного времени по расписанию, без опозданий.",
+      "source": "collocation",
+      "register": "neutral",
+      "slot_pattern": "arrive on time",
+      "situation_tags": [
+        "collocation"
+      ],
+      "contrasts": [
+        "arrive on time"
+      ],
+      "source_layers": [
+        "collocation"
+      ]
+    },
+    {
+      "headword": "in time",
+      "pos": "phrase",
+      "cefr_level": "A2",
+      "freq_rank": 85,
+      "ipa": "/ɪn taɪm/",
+      "chunk_en": "just in time",
+      "chunk_ru": "как раз вовремя",
+      "cloze_sentence_en": "We got there just ___ for dinner.",
+      "cloze_target": "in time",
+      "sentence_ru": "Мы добрались туда как раз к ужину.",
+      "usage_tip_ru": "Означает 'достаточно рано', часто с 'just' для усиления.",
+      "source": "collocation",
+      "register": "neutral",
+      "slot_pattern": "just in time",
+      "situation_tags": [
+        "collocation"
+      ],
+      "contrasts": [
+        "just in time"
+      ],
+      "source_layers": [
+        "collocation"
+      ]
+    },
+    {
+      "headword": "at the same time",
+      "pos": "phrase",
+      "cefr_level": "A2",
+      "freq_rank": 378,
+      "ipa": "/æt ðə seɪm taɪm/",
+      "chunk_en": "talk and eat at the same time",
+      "chunk_ru": "говорить и есть одновременно",
+      "cloze_sentence_en": "Don't talk and eat ___ .",
+      "cloze_target": "at the same time",
+      "sentence_ru": "Не разговаривай и ешь одновременно.",
+      "usage_tip_ru": "Означает 'одновременно', часто с глаголами действий.",
+      "source": "collocation",
+      "register": "neutral",
+      "slot_pattern": "talk and eat at the same time",
+      "situation_tags": [
+        "collocation"
+      ],
+      "contrasts": [
+        "talk and eat at the same time"
+      ],
+      "source_layers": [
+        "collocation"
+      ]
+    },
+    {
+      "headword": "for the first time",
+      "pos": "phrase",
+      "cefr_level": "A2",
+      "freq_rank": 232,
+      "ipa": "/fɔː ðə fɜːst taɪm/",
+      "chunk_en": "see snow for the first time",
+      "chunk_ru": "увидеть снег впервые",
+      "cloze_sentence_en": "I saw snow ___ last year.",
+      "cloze_target": "for the first time",
+      "sentence_ru": "Я увидел снег впервые в прошлом году.",
+      "usage_tip_ru": "Указывает на первый опыт, часто с глаголами восприятия.",
+      "source": "collocation",
+      "register": "neutral",
+      "slot_pattern": "see snow for the first time",
+      "situation_tags": [
+        "collocation"
+      ],
+      "contrasts": [
+        "see snow for the first time"
+      ],
+      "source_layers": [
+        "collocation"
+      ]
+    },
+    {
+      "headword": "time zone",
+      "pos": "phrase",
+      "cefr_level": "A2",
+      "freq_rank": 3399,
+      "ipa": "/taɪm zəʊn/",
+      "chunk_en": "different time zones",
+      "chunk_ru": "разные часовые пояса",
+      "cloze_sentence_en": "London and Madrid are in different ___ .",
+      "cloze_target": "time zones",
+      "sentence_ru": "Лондон и Мадрид находятся в разных часовых поясах.",
+      "usage_tip_ru": "Множественное число 'zones' часто используется при сравнении.",
+      "source": "collocation",
+      "register": "neutral",
+      "slot_pattern": "different time zones",
+      "situation_tags": [
+        "collocation"
+      ],
+      "contrasts": [
+        "different time zones"
+      ],
+      "source_layers": [
+        "collocation"
+      ]
+    }
+  ]
+}

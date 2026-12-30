@@ -1,0 +1,2022 @@
+{
+  "type": "unit",
+  "order_idx": 49,
+  "cefr_level": "B1",
+  "slug": "phrasal-b1-vol-049",
+  "title": "PHRASAL B1 · Volume 49",
+  "grammar_topic": "PHRASAL vocabulary · B1",
+  "grammar_micro_note": "Отработка высокочастотной лексики в коротких контекстах и повторение по FSRS.",
+  "story_text": "Practice these high-frequency English words in short, clear everyday sentences. Read each example aloud and notice how the target word works in context.",
+  "story_translation": "Отработайте эти частотные английские слова в коротких и понятных предложениях. Читайте примеры вслух и обращайте внимание на употребление целевого слова в контексте.",
+  "sparring_prompt_seed": {
+    "scenario_title": "Vocabulary in everyday speech",
+    "ai_role": "friendly English coach",
+    "user_goal_ru": "Составь короткие предложения с новыми словами и обсуди их.",
+    "opening_line_en": "Let's practice a few new words together.",
+    "opening_line_ru": "Давай потренируем несколько новых слов вместе.",
+    "forbidden_grammar": [],
+    "max_words_per_sentence": 12
+  },
+  "lexicon_items": [
+    {
+      "headword": "add up",
+      "pos": "phrasal_verb",
+      "cefr_level": "B1",
+      "freq_rank": 2417,
+      "ipa": "/æd ʌp/",
+      "chunk_en": "add up the numbers",
+      "chunk_ru": "сложить числа",
+      "cloze_sentence_en": "Can you ___ these numbers for me?",
+      "cloze_target": "add up",
+      "sentence_ru": "Можешь сложить эти числа для меня?",
+      "usage_tip_ru": "Используется с числами или суммами; также означает 'сходиться' (о фактах).",
+      "source": "phrasal",
+      "register": "neutral",
+      "slot_pattern": "add up the numbers",
+      "situation_tags": [
+        "phrasal"
+      ],
+      "contrasts": [
+        "add up the numbers"
+      ],
+      "source_layers": [
+        "phrasal"
+      ]
+    },
+    {
+      "headword": "ask out",
+      "pos": "phrasal_verb",
+      "cefr_level": "B1",
+      "freq_rank": 330,
+      "ipa": "/ɑːsk aʊt/",
+      "chunk_en": "ask someone out on a date",
+      "chunk_ru": "пригласить кого-то на свидание",
+      "cloze_sentence_en": "He finally ___ her out to dinner.",
+      "cloze_target": "asked",
+      "sentence_ru": "Он наконец пригласил её на ужин.",
+      "usage_tip_ru": "Фразовый глагол, требует дополнение (кого-то).",
+      "source": "phrasal",
+      "register": "neutral",
+      "slot_pattern": "ask someone out on a date",
+      "situation_tags": [
+        "phrasal"
+      ],
+      "contrasts": [
+        "ask someone out on a date"
+      ],
+      "source_layers": [
+        "phrasal"
+      ]
+    },
+    {
+      "headword": "back up",
+      "pos": "phrasal_verb",
+      "cefr_level": "B1",
+      "freq_rank": 79,
+      "ipa": "/bæk ʌp/",
+      "chunk_en": "back up your files",
+      "chunk_ru": "сделать резервную копию файлов",
+      "cloze_sentence_en": "Always ___ your files before updating.",
+      "cloze_target": "back up",
+      "sentence_ru": "Всегда делай резервную копию файлов перед обновлением.",
+      "usage_tip_ru": "В значении 'поддерживать' тоже используется.",
+      "source": "phrasal",
+      "register": "neutral",
+      "slot_pattern": "back up your files",
+      "situation_tags": [
+        "phrasal"
+      ],
+      "contrasts": [
+        "back up your files"
+      ],
+      "source_layers": [
+        "phrasal"
+      ]
+    },
+    {
+      "headword": "blow up",
+      "pos": "phrasal_verb",
+      "cefr_level": "B1",
+      "freq_rank": 1076,
+      "ipa": "/bloʊ ʌp/",
+      "chunk_en": "blow up the bridge",
+      "chunk_ru": "взорвать мост",
+      "cloze_sentence_en": "The soldiers ___ the old bridge in the war.",
+      "cloze_target": "blew up",
+      "sentence_ru": "Солдаты взорвали старый мост во время войны.",
+      "usage_tip_ru": "Также означает 'увеличить' (фото) или 'разозлиться'.",
+      "source": "phrasal",
+      "register": "neutral",
+      "slot_pattern": "blow up the bridge",
+      "situation_tags": [
+        "phrasal"
+      ],
+      "contrasts": [
+        "blow up the bridge"
+      ],
+      "source_layers": [
+        "phrasal"
+      ]
+    },
+    {
+      "headword": "break into",
+      "pos": "phrasal_verb",
+      "cefr_level": "B1",
+      "freq_rank": 651,
+      "ipa": "/breɪk ˈɪntuː/",
+      "chunk_en": "break into a house",
+      "chunk_ru": "вломиться в дом",
+      "cloze_sentence_en": "Someone ___ our car last night.",
+      "cloze_target": "broke into",
+      "sentence_ru": "Кто-то вломился в нашу машину прошлой ночью.",
+      "usage_tip_ru": "Требует объект (место).",
+      "source": "phrasal",
+      "register": "neutral",
+      "slot_pattern": "break into a house",
+      "situation_tags": [
+        "phrasal"
+      ],
+      "contrasts": [
+        "break into a house"
+      ],
+      "source_layers": [
+        "phrasal"
+      ]
+    },
+    {
+      "headword": "break up",
+      "pos": "phrasal_verb",
+      "cefr_level": "B1",
+      "freq_rank": 649,
+      "ipa": "/breɪk ʌp/",
+      "chunk_en": "break up with someone",
+      "chunk_ru": "расстаться с кем-то",
+      "cloze_sentence_en": "They ___ after five years together.",
+      "cloze_target": "broke up",
+      "sentence_ru": "Они расстались после пяти лет вместе.",
+      "usage_tip_ru": "Можно использовать с 'with' для указания партнёра.",
+      "source": "phrasal",
+      "register": "neutral",
+      "slot_pattern": "break up with someone",
+      "situation_tags": [
+        "phrasal"
+      ],
+      "contrasts": [
+        "break up with someone"
+      ],
+      "source_layers": [
+        "phrasal"
+      ]
+    },
+    {
+      "headword": "bring back",
+      "pos": "phrasal_verb",
+      "cefr_level": "B1",
+      "freq_rank": 504,
+      "ipa": "/brɪŋ bæk/",
+      "chunk_en": "bring back the books",
+      "chunk_ru": "вернуть книги",
+      "cloze_sentence_en": "Please ___ the books by Friday.",
+      "cloze_target": "bring back",
+      "sentence_ru": "Пожалуйста, верни книги к пятнице.",
+      "usage_tip_ru": "Означает 'вернуть' что-то или 'вызвать воспоминания'.",
+      "source": "phrasal",
+      "register": "neutral",
+      "slot_pattern": "bring back the books",
+      "situation_tags": [
+        "phrasal"
+      ],
+      "contrasts": [
+        "bring back the books"
+      ],
+      "source_layers": [
+        "phrasal"
+      ]
+    },
+    {
+      "headword": "bump into",
+      "pos": "phrasal_verb",
+      "cefr_level": "B1",
+      "freq_rank": 4182,
+      "ipa": "/bʌmp ˈɪntuː/",
+      "chunk_en": "bump into an old friend",
+      "chunk_ru": "случайно встретить старого друга",
+      "cloze_sentence_en": "I ___ an old friend at the airport.",
+      "cloze_target": "bumped into",
+      "sentence_ru": "Я случайно встретил старого друга в аэропорту.",
+      "usage_tip_ru": "Неформальное выражение для случайной встречи.",
+      "source": "phrasal",
+      "register": "neutral",
+      "slot_pattern": "bump into an old friend",
+      "situation_tags": [
+        "phrasal"
+      ],
+      "contrasts": [
+        "bump into an old friend"
+      ],
+      "source_layers": [
+        "phrasal"
+      ]
+    },
+    {
+      "headword": "come along",
+      "pos": "phrasal_verb",
+      "cefr_level": "B1",
+      "freq_rank": 712,
+      "ipa": "/kʌm əˈlɒŋ/",
+      "chunk_en": "come along with us",
+      "chunk_ru": "пойти с нами",
+      "cloze_sentence_en": "We're going to the park, ___ with us.",
+      "cloze_target": "come along",
+      "sentence_ru": "Мы идём в парк, пойдём с нами.",
+      "usage_tip_ru": "Используется для приглашения присоединиться.",
+      "source": "phrasal",
+      "register": "neutral",
+      "slot_pattern": "come along with us",
+      "situation_tags": [
+        "phrasal"
+      ],
+      "contrasts": [
+        "come along with us"
+      ],
+      "source_layers": [
+        "phrasal"
+      ]
+    },
+    {
+      "headword": "count on",
+      "pos": "phrasal_verb",
+      "cefr_level": "B1",
+      "freq_rank": 1272,
+      "ipa": "/kaʊnt ɒn/",
+      "chunk_en": "count on someone",
+      "chunk_ru": "рассчитывать на кого-то",
+      "cloze_sentence_en": "You can always ___ me.",
+      "cloze_target": "count on",
+      "sentence_ru": "Ты всегда можешь рассчитывать на меня.",
+      "usage_tip_ru": "Синоним 'rely on'. Часто используется с 'always' и 'can'.",
+      "source": "phrasal",
+      "register": "neutral",
+      "slot_pattern": "count on someone",
+      "situation_tags": [
+        "phrasal"
+      ],
+      "contrasts": [
+        "count on someone"
+      ],
+      "source_layers": [
+        "phrasal"
+      ]
+    },
+    {
+      "headword": "cut down",
+      "pos": "phrasal_verb",
+      "cefr_level": "B1",
+      "freq_rank": 697,
+      "ipa": "/kʌt daʊn/",
+      "chunk_en": "cut down a tree",
+      "chunk_ru": "срубить дерево",
+      "cloze_sentence_en": "They ___ the old oak tree.",
+      "cloze_target": "cut down",
+      "sentence_ru": "Они срубили старый дуб.",
+      "usage_tip_ru": "Означает свалить дерево. Не путать с 'cut down on' (сократить).",
+      "source": "phrasal",
+      "register": "neutral",
+      "slot_pattern": "cut down a tree",
+      "situation_tags": [
+        "phrasal"
+      ],
+      "contrasts": [
+        "cut down a tree"
+      ],
+      "source_layers": [
+        "phrasal"
+      ]
+    },
+    {
+      "headword": "cut off",
+      "pos": "phrasal_verb",
+      "cefr_level": "B1",
+      "freq_rank": 698,
+      "ipa": "/kʌt ɒf/",
+      "chunk_en": "cut off the electricity",
+      "chunk_ru": "отключить электричество",
+      "cloze_sentence_en": "They ___ our electricity because we didn't pay.",
+      "cloze_target": "cut off",
+      "sentence_ru": "Они отключили нам электричество, потому что мы не заплатили.",
+      "usage_tip_ru": "Означает прекратить подачу. Также может быть 'cut someone off' (прервать).",
+      "source": "phrasal",
+      "register": "neutral",
+      "slot_pattern": "cut off the electricity",
+      "situation_tags": [
+        "phrasal"
+      ],
+      "contrasts": [
+        "cut off the electricity"
+      ],
+      "source_layers": [
+        "phrasal"
+      ]
+    },
+    {
+      "headword": "cut out",
+      "pos": "phrasal_verb",
+      "cefr_level": "B1",
+      "freq_rank": 695,
+      "ipa": "/kʌt aʊt/",
+      "chunk_en": "cut out a picture",
+      "chunk_ru": "вырезать картинку",
+      "cloze_sentence_en": "She ___ a picture from the magazine.",
+      "cloze_target": "cut out",
+      "sentence_ru": "Она вырезала картинку из журнала.",
+      "usage_tip_ru": "Означает вырезать ножницами. Можно разделять: 'cut it out'.",
+      "source": "phrasal",
+      "register": "neutral",
+      "slot_pattern": "cut out a picture",
+      "situation_tags": [
+        "phrasal"
+      ],
+      "contrasts": [
+        "cut out a picture"
+      ],
+      "source_layers": [
+        "phrasal"
+      ]
+    },
+    {
+      "headword": "deal with",
+      "pos": "phrasal_verb",
+      "cefr_level": "B1",
+      "freq_rank": 527,
+      "ipa": "/diːl wɪð/",
+      "chunk_en": "deal with a problem",
+      "chunk_ru": "решать проблему",
+      "cloze_sentence_en": "I'll ___ the emails this afternoon.",
+      "cloze_target": "deal with",
+      "sentence_ru": "Я займусь электронными письмами сегодня днём.",
+      "usage_tip_ru": "Означает заниматься, решать. Не путать с 'deal' (сделка).",
+      "source": "phrasal",
+      "register": "neutral",
+      "slot_pattern": "deal with a problem",
+      "situation_tags": [
+        "phrasal"
+      ],
+      "contrasts": [
+        "deal with a problem"
+      ],
+      "source_layers": [
+        "phrasal"
+      ]
+    },
+    {
+      "headword": "do up",
+      "pos": "phrasal_verb",
+      "cefr_level": "B1",
+      "freq_rank": 46,
+      "ipa": "/duː ʌp/",
+      "chunk_en": "do up your coat",
+      "chunk_ru": "застегнуть пальто",
+      "cloze_sentence_en": "___ your coat. It's cold.",
+      "cloze_target": "Do up",
+      "sentence_ru": "Застегни пальто. Холодно.",
+      "usage_tip_ru": "Означает застегнуть одежду. Также может означать 'ремонтировать' (do up a house).",
+      "source": "phrasal",
+      "register": "neutral",
+      "slot_pattern": "do up your coat",
+      "situation_tags": [
+        "phrasal"
+      ],
+      "contrasts": [
+        "do up your coat"
+      ],
+      "source_layers": [
+        "phrasal"
+      ]
+    },
+    {
+      "headword": "fit in",
+      "pos": "phrasal_verb",
+      "cefr_level": "B1",
+      "freq_rank": 1515,
+      "ipa": "/fɪt ɪn/",
+      "chunk_en": "fit in with the group",
+      "chunk_ru": "влиться в коллектив",
+      "cloze_sentence_en": "I didn't ___ at my new school.",
+      "cloze_target": "fit in",
+      "sentence_ru": "Я не вписался в новой школе.",
+      "usage_tip_ru": "Означает чувствовать себя своим. Часто с отрицанием.",
+      "source": "phrasal",
+      "register": "neutral",
+      "slot_pattern": "fit in with the group",
+      "situation_tags": [
+        "phrasal"
+      ],
+      "contrasts": [
+        "fit in with the group"
+      ],
+      "source_layers": [
+        "phrasal"
+      ]
+    },
+    {
+      "headword": "get along",
+      "pos": "phrasal_verb",
+      "cefr_level": "B1",
+      "freq_rank": 711,
+      "ipa": "/ɡet əˈlɒŋ/",
+      "chunk_en": "get along with someone",
+      "chunk_ru": "ладить с кем-то",
+      "cloze_sentence_en": "Do you ___ with your neighbors?",
+      "cloze_target": "get along",
+      "sentence_ru": "Ты ладишь со своими соседями?",
+      "usage_tip_ru": "Требует предлога with перед объектом: get along with.",
+      "source": "phrasal",
+      "register": "neutral",
+      "slot_pattern": "get along with someone",
+      "situation_tags": [
+        "phrasal"
+      ],
+      "contrasts": [
+        "get along with someone"
+      ],
+      "source_layers": [
+        "phrasal"
+      ]
+    },
+    {
+      "headword": "get around",
+      "pos": "phrasal_verb",
+      "cefr_level": "B1",
+      "freq_rank": 225,
+      "ipa": "/ɡet əˈraʊnd/",
+      "chunk_en": "get around the city",
+      "chunk_ru": "передвигаться по городу",
+      "cloze_sentence_en": "How do you ___ the city?",
+      "cloze_target": "get around",
+      "sentence_ru": "Как ты передвигаешься по городу?",
+      "usage_tip_ru": "Означает перемещаться. Может также значить 'обходить правила'.",
+      "source": "phrasal",
+      "register": "neutral",
+      "slot_pattern": "get around the city",
+      "situation_tags": [
+        "phrasal"
+      ],
+      "contrasts": [
+        "get around the city"
+      ],
+      "source_layers": [
+        "phrasal"
+      ]
+    },
+    {
+      "headword": "get by",
+      "pos": "phrasal_verb",
+      "cefr_level": "B1",
+      "freq_rank": 155,
+      "ipa": "/ɡet baɪ/",
+      "chunk_en": "get by on",
+      "chunk_ru": "обходиться на",
+      "cloze_sentence_en": "We ___ on one salary.",
+      "cloze_target": "get by",
+      "sentence_ru": "Мы обходимся одной зарплатой.",
+      "usage_tip_ru": "Означает выживать с трудом. Часто с on + ресурс.",
+      "source": "phrasal",
+      "register": "neutral",
+      "slot_pattern": "get by on",
+      "situation_tags": [
+        "phrasal"
+      ],
+      "contrasts": [
+        "get by on"
+      ],
+      "source_layers": [
+        "phrasal"
+      ]
+    },
+    {
+      "headword": "get over",
+      "pos": "phrasal_verb",
+      "cefr_level": "B1",
+      "freq_rank": 147,
+      "ipa": "/ɡet ˈoʊvər/",
+      "chunk_en": "get over the flu",
+      "chunk_ru": "оправиться от гриппа",
+      "cloze_sentence_en": "It took me two weeks to ___ the flu.",
+      "cloze_target": "get over",
+      "sentence_ru": "Мне потребовалось две недели, чтобы оправиться от гриппа.",
+      "usage_tip_ru": "Означает 'преодолеть' болезнь или эмоциональную трудность.",
+      "source": "phrasal",
+      "register": "neutral",
+      "slot_pattern": "get over the flu",
+      "situation_tags": [
+        "phrasal"
+      ],
+      "contrasts": [
+        "get over the flu"
+      ],
+      "source_layers": [
+        "phrasal"
+      ]
+    },
+    {
+      "headword": "get rid of",
+      "pos": "phrasal_verb",
+      "cefr_level": "B1",
+      "freq_rank": 1443,
+      "ipa": "/ɡet rɪd əv/",
+      "chunk_en": "get rid of old boxes",
+      "chunk_ru": "избавиться от старых коробок",
+      "cloze_sentence_en": "We need to ___ all these old boxes.",
+      "cloze_target": "get rid of",
+      "sentence_ru": "Нам нужно избавиться от всех этих старых коробок.",
+      "usage_tip_ru": "Всегда с 'of' перед объектом.",
+      "source": "phrasal",
+      "register": "neutral",
+      "slot_pattern": "get rid of old boxes",
+      "situation_tags": [
+        "phrasal"
+      ],
+      "contrasts": [
+        "get rid of old boxes"
+      ],
+      "source_layers": [
+        "phrasal"
+      ]
+    },
+    {
+      "headword": "get through",
+      "pos": "phrasal_verb",
+      "cefr_level": "B1",
+      "freq_rank": 284,
+      "ipa": "/ɡet θruː/",
+      "chunk_en": "get through the week",
+      "chunk_ru": "пережить неделю",
+      "cloze_sentence_en": "I don't know how I ___ that week.",
+      "cloze_target": "got through",
+      "sentence_ru": "Не знаю, как я пережил ту неделю.",
+      "usage_tip_ru": "Означает 'справиться' с трудным периодом или задачей.",
+      "source": "phrasal",
+      "register": "neutral",
+      "slot_pattern": "get through the week",
+      "situation_tags": [
+        "phrasal"
+      ],
+      "contrasts": [
+        "get through the week"
+      ],
+      "source_layers": [
+        "phrasal"
+      ]
+    },
+    {
+      "headword": "get together",
+      "pos": "phrasal_verb",
+      "cefr_level": "B1",
+      "freq_rank": 384,
+      "ipa": "/ɡet təˈɡeðər/",
+      "chunk_en": "get together for coffee",
+      "chunk_ru": "встретиться за кофе",
+      "cloze_sentence_en": "Let's ___ for coffee next week.",
+      "cloze_target": "get together",
+      "sentence_ru": "Давай встретимся за кофе на следующей неделе.",
+      "usage_tip_ru": "Используется для неформальных социальных встреч.",
+      "source": "phrasal",
+      "register": "neutral",
+      "slot_pattern": "get together for coffee",
+      "situation_tags": [
+        "phrasal"
+      ],
+      "contrasts": [
+        "get together for coffee"
+      ],
+      "source_layers": [
+        "phrasal"
+      ]
+    },
+    {
+      "headword": "give away",
+      "pos": "phrasal_verb",
+      "cefr_level": "B1",
+      "freq_rank": 230,
+      "ipa": "/ɡɪv əˈweɪ/",
+      "chunk_en": "give away old furniture",
+      "chunk_ru": "отдать старую мебель",
+      "cloze_sentence_en": "We ___ all our old furniture.",
+      "cloze_target": "gave away",
+      "sentence_ru": "Мы отдали всю нашу старую мебель.",
+      "usage_tip_ru": "Означает 'отдать бесплатно'.",
+      "source": "phrasal",
+      "register": "neutral",
+      "slot_pattern": "give away old furniture",
+      "situation_tags": [
+        "phrasal"
+      ],
+      "contrasts": [
+        "give away old furniture"
+      ],
+      "source_layers": [
+        "phrasal"
+      ]
+    },
+    {
+      "headword": "give in",
+      "pos": "phrasal_verb",
+      "cefr_level": "B1",
+      "freq_rank": 186,
+      "ipa": "/ɡɪv ɪn/",
+      "chunk_en": "finally give in",
+      "chunk_ru": "наконец сдаться",
+      "cloze_sentence_en": "The kids kept asking, and I finally ___.",
+      "cloze_target": "gave in",
+      "sentence_ru": "Дети продолжали просить, и я наконец сдался.",
+      "usage_tip_ru": "Означает 'уступить' после сопротивления.",
+      "source": "phrasal",
+      "register": "neutral",
+      "slot_pattern": "finally give in",
+      "situation_tags": [
+        "phrasal"
+      ],
+      "contrasts": [
+        "finally give in"
+      ],
+      "source_layers": [
+        "phrasal"
+      ]
+    },
+    {
+      "headword": "go ahead",
+      "pos": "phrasal_verb",
+      "cefr_level": "B1",
+      "freq_rank": 656,
+      "ipa": "/ɡoʊ əˈhed/",
+      "chunk_en": "go ahead and sit",
+      "chunk_ru": "проходи и садись",
+      "cloze_sentence_en": "\"Can I sit here?\" \"Sure, ___.\"",
+      "cloze_target": "go ahead",
+      "sentence_ru": "\"Можно мне сесть здесь?\" \"Конечно, проходи.\"",
+      "usage_tip_ru": "Используется для разрешения начать действие.",
+      "source": "phrasal",
+      "register": "neutral",
+      "slot_pattern": "go ahead and sit",
+      "situation_tags": [
+        "phrasal"
+      ],
+      "contrasts": [
+        "go ahead and sit"
+      ],
+      "source_layers": [
+        "phrasal"
+      ]
+    },
+    {
+      "headword": "go off",
+      "pos": "phrasal_verb",
+      "cefr_level": "B1",
+      "freq_rank": 159,
+      "ipa": "/ɡəʊ ɒf/",
+      "chunk_en": "go off loudly",
+      "chunk_ru": "громко сработать",
+      "cloze_sentence_en": "My alarm went ___ at six.",
+      "cloze_target": "off",
+      "sentence_ru": "Мой будильник сработал в шесть.",
+      "usage_tip_ru": "Означает внезапный звук, например, будильника или бомбы.",
+      "source": "phrasal",
+      "register": "neutral",
+      "slot_pattern": "go off loudly",
+      "situation_tags": [
+        "phrasal"
+      ],
+      "contrasts": [
+        "go off loudly"
+      ],
+      "source_layers": [
+        "phrasal"
+      ]
+    },
+    {
+      "headword": "go on",
+      "pos": "phrasal_verb",
+      "cefr_level": "B1",
+      "freq_rank": 53,
+      "ipa": "/ɡəʊ ɒn/",
+      "chunk_en": "go on talking",
+      "chunk_ru": "продолжать говорить",
+      "cloze_sentence_en": "Please go ___ with your story.",
+      "cloze_target": "on",
+      "sentence_ru": "Пожалуйста, продолжай свой рассказ.",
+      "usage_tip_ru": "Означает продолжение действия или речи.",
+      "source": "phrasal",
+      "register": "neutral",
+      "slot_pattern": "go on talking",
+      "situation_tags": [
+        "phrasal"
+      ],
+      "contrasts": [
+        "go on talking"
+      ],
+      "source_layers": [
+        "phrasal"
+      ]
+    },
+    {
+      "headword": "go over",
+      "pos": "phrasal_verb",
+      "cefr_level": "B1",
+      "freq_rank": 148,
+      "ipa": "/ɡəʊ ˈəʊvə/",
+      "chunk_en": "go over the plan",
+      "chunk_ru": "просмотреть план",
+      "cloze_sentence_en": "Let's go ___ the plan again.",
+      "cloze_target": "over",
+      "sentence_ru": "Давай ещё раз просмотрим план.",
+      "usage_tip_ru": "Означает тщательную проверку или повторение.",
+      "source": "phrasal",
+      "register": "neutral",
+      "slot_pattern": "go over the plan",
+      "situation_tags": [
+        "phrasal"
+      ],
+      "contrasts": [
+        "go over the plan"
+      ],
+      "source_layers": [
+        "phrasal"
+      ]
+    },
+    {
+      "headword": "go through",
+      "pos": "phrasal_verb",
+      "cefr_level": "B1",
+      "freq_rank": 285,
+      "ipa": "/ɡəʊ θruː/",
+      "chunk_en": "go through a hard time",
+      "chunk_ru": "переживать трудное время",
+      "cloze_sentence_en": "She is going ___ a difficult period.",
+      "cloze_target": "through",
+      "sentence_ru": "Она переживает трудный период.",
+      "usage_tip_ru": "Означает переживание трудностей или опыта.",
+      "source": "phrasal",
+      "register": "neutral",
+      "slot_pattern": "go through a hard time",
+      "situation_tags": [
+        "phrasal"
+      ],
+      "contrasts": [
+        "go through a hard time"
+      ],
+      "source_layers": [
+        "phrasal"
+      ]
+    },
+    {
+      "headword": "go with",
+      "pos": "phrasal_verb",
+      "cefr_level": "B1",
+      "freq_rank": 54,
+      "ipa": "/ɡəʊ wɪð/",
+      "chunk_en": "go with the shirt",
+      "chunk_ru": "подходить к рубашке",
+      "cloze_sentence_en": "Does this tie go ___ my shirt?",
+      "cloze_target": "with",
+      "sentence_ru": "Этот галстук подходит к моей рубашке?",
+      "usage_tip_ru": "Означает сочетание или гармонию, например, в одежде.",
+      "source": "phrasal",
+      "register": "neutral",
+      "slot_pattern": "go with the shirt",
+      "situation_tags": [
+        "phrasal"
+      ],
+      "contrasts": [
+        "go with the shirt"
+      ],
+      "source_layers": [
+        "phrasal"
+      ]
+    },
+    {
+      "headword": "hang out",
+      "pos": "phrasal_verb",
+      "cefr_level": "B1",
+      "freq_rank": 999,
+      "ipa": "/hæŋ aʊt/",
+      "chunk_en": "hang out with friends",
+      "chunk_ru": "тусоваться с друзьями",
+      "cloze_sentence_en": "We usually ___ at the mall.",
+      "cloze_target": "hang out",
+      "sentence_ru": "Мы обычно тусуемся в торговом центре.",
+      "usage_tip_ru": "Неформальное выражение, означает проводить время в расслабленной обстановке.",
+      "source": "phrasal",
+      "register": "neutral",
+      "slot_pattern": "hang out with friends",
+      "situation_tags": [
+        "phrasal"
+      ],
+      "contrasts": [
+        "hang out with friends"
+      ],
+      "source_layers": [
+        "phrasal"
+      ]
+    },
+    {
+      "headword": "hang up",
+      "pos": "phrasal_verb",
+      "cefr_level": "B1",
+      "freq_rank": 1000,
+      "ipa": "/hæŋ ʌp/",
+      "chunk_en": "hang up the phone",
+      "chunk_ru": "повесить трубку",
+      "cloze_sentence_en": "Don't ___! I need to tell you something.",
+      "cloze_target": "hang up",
+      "sentence_ru": "Не вешай трубку! Мне нужно тебе кое-что сказать.",
+      "usage_tip_ru": "Используется для завершения телефонного разговора.",
+      "source": "phrasal",
+      "register": "neutral",
+      "slot_pattern": "hang up the phone",
+      "situation_tags": [
+        "phrasal"
+      ],
+      "contrasts": [
+        "hang up the phone"
+      ],
+      "source_layers": [
+        "phrasal"
+      ]
+    },
+    {
+      "headword": "keep up",
+      "pos": "phrasal_verb",
+      "cefr_level": "B1",
+      "freq_rank": 276,
+      "ipa": "/kiːp ʌp/",
+      "chunk_en": "keep up with the class",
+      "chunk_ru": "не отставать от класса",
+      "cloze_sentence_en": "Slow down! I can't ___ with you.",
+      "cloze_target": "keep up",
+      "sentence_ru": "Помедленнее! Я не поспеваю за тобой.",
+      "usage_tip_ru": "Используется с 'with' для указания, с кем/чем не отстаёте.",
+      "source": "phrasal",
+      "register": "neutral",
+      "slot_pattern": "keep up with the class",
+      "situation_tags": [
+        "phrasal"
+      ],
+      "contrasts": [
+        "keep up with the class"
+      ],
+      "source_layers": [
+        "phrasal"
+      ]
+    },
+    {
+      "headword": "kick out",
+      "pos": "phrasal_verb",
+      "cefr_level": "B1",
+      "freq_rank": 1382,
+      "ipa": "/kɪk aʊt/",
+      "chunk_en": "kick out of school",
+      "chunk_ru": "выгнать из школы",
+      "cloze_sentence_en": "He was ___ of school for fighting.",
+      "cloze_target": "kicked out",
+      "sentence_ru": "Его выгнали из школы за драку.",
+      "usage_tip_ru": "Часто в пассиве: be kicked out of + место.",
+      "source": "phrasal",
+      "register": "neutral",
+      "slot_pattern": "kick out of school",
+      "situation_tags": [
+        "phrasal"
+      ],
+      "contrasts": [
+        "kick out of school"
+      ],
+      "source_layers": [
+        "phrasal"
+      ]
+    },
+    {
+      "headword": "knock down",
+      "pos": "phrasal_verb",
+      "cefr_level": "B1",
+      "freq_rank": 1732,
+      "ipa": "/nɒk daʊn/",
+      "chunk_en": "knock down a building",
+      "chunk_ru": "снести здание",
+      "cloze_sentence_en": "They ___ the old cinema last year.",
+      "cloze_target": "knocked down",
+      "sentence_ru": "Они снесли старый кинотеатр в прошлом году.",
+      "usage_tip_ru": "Синоним 'demolish'; часто о зданиях.",
+      "source": "phrasal",
+      "register": "neutral",
+      "slot_pattern": "knock down a building",
+      "situation_tags": [
+        "phrasal"
+      ],
+      "contrasts": [
+        "knock down a building"
+      ],
+      "source_layers": [
+        "phrasal"
+      ]
+    },
+    {
+      "headword": "leave out",
+      "pos": "phrasal_verb",
+      "cefr_level": "B1",
+      "freq_rank": 310,
+      "ipa": "/liːv aʊt/",
+      "chunk_en": "leave out a detail",
+      "chunk_ru": "пропустить деталь",
+      "cloze_sentence_en": "You ___ the most important detail.",
+      "cloze_target": "left out",
+      "sentence_ru": "Ты пропустил самую важную деталь.",
+      "usage_tip_ru": "Означает 'не включить'; часто о информации.",
+      "source": "phrasal",
+      "register": "neutral",
+      "slot_pattern": "leave out a detail",
+      "situation_tags": [
+        "phrasal"
+      ],
+      "contrasts": [
+        "leave out a detail"
+      ],
+      "source_layers": [
+        "phrasal"
+      ]
+    },
+    {
+      "headword": "let down",
+      "pos": "phrasal_verb",
+      "cefr_level": "B1",
+      "freq_rank": 134,
+      "ipa": "/let daʊn/",
+      "chunk_en": "let someone down",
+      "chunk_ru": "подвести кого-то",
+      "cloze_sentence_en": "Please don't ___ me down again.",
+      "cloze_target": "let",
+      "sentence_ru": "Пожалуйста, не подведи меня снова.",
+      "usage_tip_ru": "Часто с 'down' после объекта: let me down.",
+      "source": "phrasal",
+      "register": "neutral",
+      "slot_pattern": "let someone down",
+      "situation_tags": [
+        "phrasal"
+      ],
+      "contrasts": [
+        "let someone down"
+      ],
+      "source_layers": [
+        "phrasal"
+      ]
+    },
+    {
+      "headword": "line up",
+      "pos": "phrasal_verb",
+      "cefr_level": "B1",
+      "freq_rank": 654,
+      "ipa": "/laɪn ʌp/",
+      "chunk_en": "line up for tickets",
+      "chunk_ru": "стоять в очереди за билетами",
+      "cloze_sentence_en": "We ___ for an hour to buy tickets.",
+      "cloze_target": "lined up",
+      "sentence_ru": "Мы простояли в очереди час, чтобы купить билеты.",
+      "usage_tip_ru": "Означает 'выстроиться в очередь'.",
+      "source": "phrasal",
+      "register": "neutral",
+      "slot_pattern": "line up for tickets",
+      "situation_tags": [
+        "phrasal"
+      ],
+      "contrasts": [
+        "line up for tickets"
+      ],
+      "source_layers": [
+        "phrasal"
+      ]
+    },
+    {
+      "headword": "look back",
+      "pos": "phrasal_verb",
+      "cefr_level": "B1",
+      "freq_rank": 168,
+      "ipa": "/lʊk bæk/",
+      "chunk_en": "look back on the past",
+      "chunk_ru": "оглядываться на прошлое",
+      "cloze_sentence_en": "When I ___, I see many happy moments.",
+      "cloze_target": "look back",
+      "sentence_ru": "Когда я оглядываюсь назад, я вижу много счастливых моментов.",
+      "usage_tip_ru": "Часто используется с 'on' + существительное (например, 'look back on my childhood').",
+      "source": "phrasal",
+      "register": "neutral",
+      "slot_pattern": "look back on the past",
+      "situation_tags": [
+        "phrasal"
+      ],
+      "contrasts": [
+        "look back on the past"
+      ],
+      "source_layers": [
+        "phrasal"
+      ]
+    },
+    {
+      "headword": "look out",
+      "pos": "phrasal_verb",
+      "cefr_level": "B1",
+      "freq_rank": 165,
+      "ipa": "/lʊk aʊt/",
+      "chunk_en": "look out for danger",
+      "chunk_ru": "остерегаться опасности",
+      "cloze_sentence_en": "___! The floor is wet.",
+      "cloze_target": "Look out",
+      "sentence_ru": "Осторожно! Пол мокрый.",
+      "usage_tip_ru": "Как восклицание означает 'Берегись!'. С 'for' — 'следить за' (например, 'look out for cars').",
+      "source": "phrasal",
+      "register": "neutral",
+      "slot_pattern": "look out for danger",
+      "situation_tags": [
+        "phrasal"
+      ],
+      "contrasts": [
+        "look out for danger"
+      ],
+      "source_layers": [
+        "phrasal"
+      ]
+    },
+    {
+      "headword": "make up",
+      "pos": "phrasal_verb",
+      "cefr_level": "B1",
+      "freq_rank": 141,
+      "ipa": "/meɪk ʌp/",
+      "chunk_en": "make up an excuse",
+      "chunk_ru": "придумать оправдание",
+      "cloze_sentence_en": "He ___ an excuse for being late.",
+      "cloze_target": "made up",
+      "sentence_ru": "Он придумал оправдание за опоздание.",
+      "usage_tip_ru": "Означает 'выдумать', не путать с 'make up' (косметика).",
+      "source": "phrasal",
+      "register": "neutral",
+      "slot_pattern": "make up an excuse",
+      "situation_tags": [
+        "phrasal"
+      ],
+      "contrasts": [
+        "make up an excuse"
+      ],
+      "source_layers": [
+        "phrasal"
+      ]
+    },
+    {
+      "headword": "mess up",
+      "pos": "phrasal_verb",
+      "cefr_level": "B1",
+      "freq_rank": 1217,
+      "ipa": "/mes ʌp/",
+      "chunk_en": "mess up something",
+      "chunk_ru": "испортить что-то",
+      "cloze_sentence_en": "I ___ the exam.",
+      "cloze_target": "messed up",
+      "sentence_ru": "Я завалил экзамен.",
+      "usage_tip_ru": "Разговорное, означает 'испортить' или 'ошибиться'.",
+      "source": "phrasal",
+      "register": "neutral",
+      "slot_pattern": "mess up something",
+      "situation_tags": [
+        "phrasal"
+      ],
+      "contrasts": [
+        "mess up something"
+      ],
+      "source_layers": [
+        "phrasal"
+      ]
+    },
+    {
+      "headword": "miss out",
+      "pos": "phrasal_verb",
+      "cefr_level": "B1",
+      "freq_rank": 449,
+      "ipa": "/mɪs aʊt/",
+      "chunk_en": "miss out on",
+      "chunk_ru": "упустить возможность",
+      "cloze_sentence_en": "Come to the party! You don't want to ___.",
+      "cloze_target": "miss out",
+      "sentence_ru": "Приходи на вечеринку! Ты не хочешь упустить возможность.",
+      "usage_tip_ru": "Часто с 'on' + существительное.",
+      "source": "phrasal",
+      "register": "neutral",
+      "slot_pattern": "miss out on",
+      "situation_tags": [
+        "phrasal"
+      ],
+      "contrasts": [
+        "miss out on"
+      ],
+      "source_layers": [
+        "phrasal"
+      ]
+    },
+    {
+      "headword": "mix up",
+      "pos": "phrasal_verb",
+      "cefr_level": "B1",
+      "freq_rank": 3727,
+      "ipa": "/mɪks ʌp/",
+      "chunk_en": "mix up A and B",
+      "chunk_ru": "перепутать A и B",
+      "cloze_sentence_en": "I always ___ the twins.",
+      "cloze_target": "mix up",
+      "sentence_ru": "Я всегда путаю близнецов.",
+      "usage_tip_ru": "Означает 'перепутать', часто с 'with'.",
+      "source": "phrasal",
+      "register": "neutral",
+      "slot_pattern": "mix up A and B",
+      "situation_tags": [
+        "phrasal"
+      ],
+      "contrasts": [
+        "mix up A and B"
+      ],
+      "source_layers": [
+        "phrasal"
+      ]
+    },
+    {
+      "headword": "move on",
+      "pos": "phrasal_verb",
+      "cefr_level": "B1",
+      "freq_rank": 442,
+      "ipa": "/muːv ɒn/",
+      "chunk_en": "move on to",
+      "chunk_ru": "перейти к",
+      "cloze_sentence_en": "Let's ___ to the next topic.",
+      "cloze_target": "move on",
+      "sentence_ru": "Давай перейдём к следующей теме.",
+      "usage_tip_ru": "Часто с 'to' + тема/место.",
+      "source": "phrasal",
+      "register": "neutral",
+      "slot_pattern": "move on to",
+      "situation_tags": [
+        "phrasal"
+      ],
+      "contrasts": [
+        "move on to"
+      ],
+      "source_layers": [
+        "phrasal"
+      ]
+    },
+    {
+      "headword": "pass on",
+      "pos": "phrasal_verb",
+      "cefr_level": "B1",
+      "freq_rank": 1043,
+      "ipa": "/pɑːs ɒn/",
+      "chunk_en": "pass on a message",
+      "chunk_ru": "передать сообщение",
+      "cloze_sentence_en": "Can you ___ a message to Tom?",
+      "cloze_target": "pass on",
+      "sentence_ru": "Можешь передать сообщение Тому?",
+      "usage_tip_ru": "Означает передачу информации или предмета другому человеку.",
+      "source": "phrasal",
+      "register": "neutral",
+      "slot_pattern": "pass on a message",
+      "situation_tags": [
+        "phrasal"
+      ],
+      "contrasts": [
+        "pass on a message"
+      ],
+      "source_layers": [
+        "phrasal"
+      ]
+    },
+    {
+      "headword": "pass out",
+      "pos": "phrasal_verb",
+      "cefr_level": "B1",
+      "freq_rank": 1044,
+      "ipa": "/pɑːs aʊt/",
+      "chunk_en": "pass out from heat",
+      "chunk_ru": "потерять сознание от жары",
+      "cloze_sentence_en": "It was so hot that he ___.",
+      "cloze_target": "passed out",
+      "sentence_ru": "Было так жарко, что он потерял сознание.",
+      "usage_tip_ru": "Синоним 'faint', используется в разговорной речи.",
+      "source": "phrasal",
+      "register": "neutral",
+      "slot_pattern": "pass out from heat",
+      "situation_tags": [
+        "phrasal"
+      ],
+      "contrasts": [
+        "pass out from heat"
+      ],
+      "source_layers": [
+        "phrasal"
+      ]
+    },
+    {
+      "headword": "pay back",
+      "pos": "phrasal_verb",
+      "cefr_level": "B1",
+      "freq_rank": 556,
+      "ipa": "/peɪ bæk/",
+      "chunk_en": "pay back the loan",
+      "chunk_ru": "вернуть долг",
+      "cloze_sentence_en": "I'll ___ you on Friday.",
+      "cloze_target": "pay back",
+      "sentence_ru": "Я верну тебе деньги в пятницу.",
+      "usage_tip_ru": "Означает возврат денег, которые занял.",
+      "source": "phrasal",
+      "register": "neutral",
+      "slot_pattern": "pay back the loan",
+      "situation_tags": [
+        "phrasal"
+      ],
+      "contrasts": [
+        "pay back the loan"
+      ],
+      "source_layers": [
+        "phrasal"
+      ]
+    },
+    {
+      "headword": "point out",
+      "pos": "phrasal_verb",
+      "cefr_level": "B1",
+      "freq_rank": 591,
+      "ipa": "/pɔɪnt aʊt/",
+      "chunk_en": "point out a mistake",
+      "chunk_ru": "указать на ошибку",
+      "cloze_sentence_en": "She ___ a mistake in my report.",
+      "cloze_target": "pointed out",
+      "sentence_ru": "Она указала на ошибку в моём отчёте.",
+      "usage_tip_ru": "Используется, когда обращаешь внимание на что-то незамеченное.",
+      "source": "phrasal",
+      "register": "neutral",
+      "slot_pattern": "point out a mistake",
+      "situation_tags": [
+        "phrasal"
+      ],
+      "contrasts": [
+        "point out a mistake"
+      ],
+      "source_layers": [
+        "phrasal"
+      ]
+    },
+    {
+      "headword": "pull out",
+      "pos": "phrasal_verb",
+      "cefr_level": "B1",
+      "freq_rank": 960,
+      "ipa": "/pʊl aʊt/",
+      "chunk_en": "pull out a tooth",
+      "chunk_ru": "вырвать зуб",
+      "cloze_sentence_en": "The dentist ___ two of my teeth.",
+      "cloze_target": "pulled out",
+      "sentence_ru": "Стоматолог вырвал мне два зуба.",
+      "usage_tip_ru": "Означает извлечение чего-то наружу с усилием.",
+      "source": "phrasal",
+      "register": "neutral",
+      "slot_pattern": "pull out a tooth",
+      "situation_tags": [
+        "phrasal"
+      ],
+      "contrasts": [
+        "pull out a tooth"
+      ],
+      "source_layers": [
+        "phrasal"
+      ]
+    },
+    {
+      "headword": "pull over",
+      "pos": "phrasal_verb",
+      "cefr_level": "B1",
+      "freq_rank": 961,
+      "ipa": "/pʊl ˈəʊvə/",
+      "chunk_en": "pull over to the side",
+      "chunk_ru": "съехать на обочину",
+      "cloze_sentence_en": "The police told us to ___.",
+      "cloze_target": "pull over",
+      "sentence_ru": "Полиция велела нам съехать на обочину.",
+      "usage_tip_ru": "Используется только для транспортных средств.",
+      "source": "phrasal",
+      "register": "neutral",
+      "slot_pattern": "pull over to the side",
+      "situation_tags": [
+        "phrasal"
+      ],
+      "contrasts": [
+        "pull over to the side"
+      ],
+      "source_layers": [
+        "phrasal"
+      ]
+    },
+    {
+      "headword": "put down",
+      "pos": "phrasal_verb",
+      "cefr_level": "B1",
+      "freq_rank": 241,
+      "ipa": "/pʊt daʊn/",
+      "chunk_en": "put down the knife",
+      "chunk_ru": "положить нож",
+      "cloze_sentence_en": "___ that knife!",
+      "cloze_target": "Put down",
+      "sentence_ru": "Положи этот нож!",
+      "usage_tip_ru": "Означает положить что-то на поверхность.",
+      "source": "phrasal",
+      "register": "neutral",
+      "slot_pattern": "put down the knife",
+      "situation_tags": [
+        "phrasal"
+      ],
+      "contrasts": [
+        "put down the knife"
+      ],
+      "source_layers": [
+        "phrasal"
+      ]
+    },
+    {
+      "headword": "put out",
+      "pos": "phrasal_verb",
+      "cefr_level": "B1",
+      "freq_rank": 240,
+      "ipa": "/pʊt aʊt/",
+      "chunk_en": "put out the fire",
+      "chunk_ru": "потушить огонь",
+      "cloze_sentence_en": "Firefighters were ___ the fire all night.",
+      "cloze_target": "putting out",
+      "sentence_ru": "Пожарные тушили огонь всю ночь.",
+      "usage_tip_ru": "Используется для огня, сигарет, свечей. Также может означать 'выключить свет'.",
+      "source": "phrasal",
+      "register": "neutral",
+      "slot_pattern": "put out the fire",
+      "situation_tags": [
+        "phrasal"
+      ],
+      "contrasts": [
+        "put out the fire"
+      ],
+      "source_layers": [
+        "phrasal"
+      ]
+    },
+    {
+      "headword": "put together",
+      "pos": "phrasal_verb",
+      "cefr_level": "B1",
+      "freq_rank": 386,
+      "ipa": "/pʊt təˈɡeðə/",
+      "chunk_en": "put together a bookcase",
+      "chunk_ru": "собрать книжный шкаф",
+      "cloze_sentence_en": "It took me three hours to ___ the bookcase.",
+      "cloze_target": "put together",
+      "sentence_ru": "Мне потребовалось три часа, чтобы собрать книжный шкаф.",
+      "usage_tip_ru": "Означает 'собирать' из частей (мебель, пазл, план).",
+      "source": "phrasal",
+      "register": "neutral",
+      "slot_pattern": "put together a bookcase",
+      "situation_tags": [
+        "phrasal"
+      ],
+      "contrasts": [
+        "put together a bookcase"
+      ],
+      "source_layers": [
+        "phrasal"
+      ]
+    },
+    {
+      "headword": "put up with",
+      "pos": "phrasal_verb",
+      "cefr_level": "B1",
+      "freq_rank": 238,
+      "ipa": "/pʊt ʌp wɪð/",
+      "chunk_en": "put up with noise",
+      "chunk_ru": "мириться с шумом",
+      "cloze_sentence_en": "I can't ___ this noise any longer.",
+      "cloze_target": "put up with",
+      "sentence_ru": "Я больше не могу мириться с этим шумом.",
+      "usage_tip_ru": "Означает 'терпеть, мириться' с чем-то неприятным. Часто в отрицательных предложениях.",
+      "source": "phrasal",
+      "register": "neutral",
+      "slot_pattern": "put up with noise",
+      "situation_tags": [
+        "phrasal"
+      ],
+      "contrasts": [
+        "put up with noise"
+      ],
+      "source_layers": [
+        "phrasal"
+      ]
+    },
+    {
+      "headword": "run into",
+      "pos": "phrasal_verb",
+      "cefr_level": "B1",
+      "freq_rank": 461,
+      "ipa": "/rʌn ˈɪntuː/",
+      "chunk_en": "run into an old friend",
+      "chunk_ru": "случайно встретить старого друга",
+      "cloze_sentence_en": "I ___ my old teacher at the supermarket.",
+      "cloze_target": "ran into",
+      "sentence_ru": "Я случайно встретил своего старого учителя в супермаркете.",
+      "usage_tip_ru": "Означает 'случайно встретить' кого-то. Также может означать 'врезаться'.",
+      "source": "phrasal",
+      "register": "neutral",
+      "slot_pattern": "run into an old friend",
+      "situation_tags": [
+        "phrasal"
+      ],
+      "contrasts": [
+        "run into an old friend"
+      ],
+      "source_layers": [
+        "phrasal"
+      ]
+    },
+    {
+      "headword": "run over",
+      "pos": "phrasal_verb",
+      "cefr_level": "B1",
+      "freq_rank": 460,
+      "ipa": "/rʌn ˈəʊvə/",
+      "chunk_en": "get run over by a car",
+      "chunk_ru": "попасть под машину",
+      "cloze_sentence_en": "Be careful, or you'll get ___ by a car.",
+      "cloze_target": "run over",
+      "sentence_ru": "Будь осторожен, иначе попадёшь под машину.",
+      "usage_tip_ru": "Означает 'переехать' (транспортом). Часто в пассивном залоге: get run over.",
+      "source": "phrasal",
+      "register": "neutral",
+      "slot_pattern": "get run over by a car",
+      "situation_tags": [
+        "phrasal"
+      ],
+      "contrasts": [
+        "get run over by a car"
+      ],
+      "source_layers": [
+        "phrasal"
+      ]
+    },
+    {
+      "headword": "set off",
+      "pos": "phrasal_verb",
+      "cefr_level": "B1",
+      "freq_rank": 619,
+      "ipa": "/set ɒf/",
+      "chunk_en": "set off early in the morning",
+      "chunk_ru": "отправиться рано утром",
+      "cloze_sentence_en": "We ___ early to avoid the traffic.",
+      "cloze_target": "set off",
+      "sentence_ru": "Мы отправились рано, чтобы избежать пробок.",
+      "usage_tip_ru": "Синоним 'start out'. Не путать с 'set up' (устанавливать).",
+      "source": "phrasal",
+      "register": "neutral",
+      "slot_pattern": "set off early in the morning",
+      "situation_tags": [
+        "phrasal"
+      ],
+      "contrasts": [
+        "set off early in the morning"
+      ],
+      "source_layers": [
+        "phrasal"
+      ]
+    },
+    {
+      "headword": "settle down",
+      "pos": "phrasal_verb",
+      "cefr_level": "B1",
+      "freq_rank": 2004,
+      "ipa": "/ˈsetl daʊn/",
+      "chunk_en": "settle down and start a family",
+      "chunk_ru": "осесть и завести семью",
+      "cloze_sentence_en": "They want to ___ and have kids.",
+      "cloze_target": "settle down",
+      "sentence_ru": "Они хотят остепениться и завести детей.",
+      "usage_tip_ru": "Также может означать 'успокоиться' (о ребёнке).",
+      "source": "phrasal",
+      "register": "neutral",
+      "slot_pattern": "settle down and start a family",
+      "situation_tags": [
+        "phrasal"
+      ],
+      "contrasts": [
+        "settle down and start a family"
+      ],
+      "source_layers": [
+        "phrasal"
+      ]
+    },
+    {
+      "headword": "shop around",
+      "pos": "phrasal_verb",
+      "cefr_level": "B1",
+      "freq_rank": 1614,
+      "ipa": "/ʃɒp əˈraʊnd/",
+      "chunk_en": "shop around for the best price",
+      "chunk_ru": "поискать лучшую цену",
+      "cloze_sentence_en": "It pays to ___ for insurance.",
+      "cloze_target": "shop around",
+      "sentence_ru": "Стоит поискать разные варианты страховки.",
+      "usage_tip_ru": "Обычно используется с 'for' + то, что ищете.",
+      "source": "phrasal",
+      "register": "neutral",
+      "slot_pattern": "shop around for the best price",
+      "situation_tags": [
+        "phrasal"
+      ],
+      "contrasts": [
+        "shop around for the best price"
+      ],
+      "source_layers": [
+        "phrasal"
+      ]
+    },
+    {
+      "headword": "sleep in",
+      "pos": "phrasal_verb",
+      "cefr_level": "B1",
+      "freq_rank": 606,
+      "ipa": "/sliːp ɪn/",
+      "chunk_en": "sleep in on weekends",
+      "chunk_ru": "поспать подольше по выходным",
+      "cloze_sentence_en": "I love to ___ on Sundays.",
+      "cloze_target": "sleep in",
+      "sentence_ru": "Я люблю поспать подольше по воскресеньям.",
+      "usage_tip_ru": "Используется без объекта, означает 'проснуться позже обычного'.",
+      "source": "phrasal",
+      "register": "neutral",
+      "slot_pattern": "sleep in on weekends",
+      "situation_tags": [
+        "phrasal"
+      ],
+      "contrasts": [
+        "sleep in on weekends"
+      ],
+      "source_layers": [
+        "phrasal"
+      ]
+    },
+    {
+      "headword": "speak up",
+      "pos": "phrasal_verb",
+      "cefr_level": "B1",
+      "freq_rank": 721,
+      "ipa": "/spiːk ʌp/",
+      "chunk_en": "speak up please",
+      "chunk_ru": "говорите громче, пожалуйста",
+      "cloze_sentence_en": "Could you ___? I can't hear you.",
+      "cloze_target": "speak up",
+      "sentence_ru": "Не могли бы вы говорить громче? Я вас не слышу.",
+      "usage_tip_ru": "Означает 'говорить громче', часто используется в просьбах.",
+      "source": "phrasal",
+      "register": "neutral",
+      "slot_pattern": "speak up please",
+      "situation_tags": [
+        "phrasal"
+      ],
+      "contrasts": [
+        "speak up please"
+      ],
+      "source_layers": [
+        "phrasal"
+      ]
+    },
+    {
+      "headword": "speed up",
+      "pos": "phrasal_verb",
+      "cefr_level": "B1",
+      "freq_rank": 2036,
+      "ipa": "/spiːd ʌp/",
+      "chunk_en": "speed up the process",
+      "chunk_ru": "ускорить процесс",
+      "cloze_sentence_en": "The car began to ___ on the highway.",
+      "cloze_target": "speed up",
+      "sentence_ru": "Машина начала ускоряться на шоссе.",
+      "usage_tip_ru": "Противоположно 'slow down', может использоваться с объектом (speed up something).",
+      "source": "phrasal",
+      "register": "neutral",
+      "slot_pattern": "speed up the process",
+      "situation_tags": [
+        "phrasal"
+      ],
+      "contrasts": [
+        "speed up the process"
+      ],
+      "source_layers": [
+        "phrasal"
+      ]
+    },
+    {
+      "headword": "split up",
+      "pos": "phrasal_verb",
+      "cefr_level": "B1",
+      "freq_rank": 2066,
+      "ipa": "/splɪt ʌp/",
+      "chunk_en": "split up with someone",
+      "chunk_ru": "расстаться с кем-то",
+      "cloze_sentence_en": "They decided to ___ after ten years.",
+      "cloze_target": "split up",
+      "sentence_ru": "Они решили расстаться после десяти лет.",
+      "usage_tip_ru": "Означает 'разойтись, прекратить отношения', часто используется с 'with'.",
+      "source": "phrasal",
+      "register": "neutral",
+      "slot_pattern": "split up with someone",
+      "situation_tags": [
+        "phrasal"
+      ],
+      "contrasts": [
+        "split up with someone"
+      ],
+      "source_layers": [
+        "phrasal"
+      ]
+    },
+    {
+      "headword": "stand out",
+      "pos": "phrasal_verb",
+      "cefr_level": "B1",
+      "freq_rank": 701,
+      "ipa": "/stænd aʊt/",
+      "chunk_en": "stand out from the crowd",
+      "chunk_ru": "выделяться из толпы",
+      "cloze_sentence_en": "Her bright dress made her ___ in the crowd.",
+      "cloze_target": "stand out",
+      "sentence_ru": "Её яркое платье заставляло её выделяться в толпе.",
+      "usage_tip_ru": "Означает 'быть заметным, выделяться', часто с 'from'.",
+      "source": "phrasal",
+      "register": "neutral",
+      "slot_pattern": "stand out from the crowd",
+      "situation_tags": [
+        "phrasal"
+      ],
+      "contrasts": [
+        "stand out from the crowd"
+      ],
+      "source_layers": [
+        "phrasal"
+      ]
+    },
+    {
+      "headword": "stick to",
+      "pos": "phrasal_verb",
+      "cefr_level": "B1",
+      "freq_rank": 1152,
+      "ipa": "/stɪk tuː/",
+      "chunk_en": "stick to the plan",
+      "chunk_ru": "придерживаться плана",
+      "cloze_sentence_en": "We must ___ the original plan.",
+      "cloze_target": "stick to",
+      "sentence_ru": "Мы должны придерживаться первоначального плана.",
+      "usage_tip_ru": "Означает 'не отклоняться от чего-то', требует объект.",
+      "source": "phrasal",
+      "register": "neutral",
+      "slot_pattern": "stick to the plan",
+      "situation_tags": [
+        "phrasal"
+      ],
+      "contrasts": [
+        "stick to the plan"
+      ],
+      "source_layers": [
+        "phrasal"
+      ]
+    },
+    {
+      "headword": "take after",
+      "pos": "phrasal_verb",
+      "cefr_level": "B1",
+      "freq_rank": 280,
+      "ipa": "/teɪk ˈɑːftər/",
+      "chunk_en": "take after one's father",
+      "chunk_ru": "быть похожим на отца",
+      "cloze_sentence_en": "She ___ her mother in many ways.",
+      "cloze_target": "takes after",
+      "sentence_ru": "Она во многом похожа на свою мать.",
+      "usage_tip_ru": "Не путайте с 'look like' — 'take after' подразумевает сходство характера или поведения.",
+      "source": "phrasal",
+      "register": "neutral",
+      "slot_pattern": "take after one's father",
+      "situation_tags": [
+        "phrasal"
+      ],
+      "contrasts": [
+        "take after one's father"
+      ],
+      "source_layers": [
+        "phrasal"
+      ]
+    },
+    {
+      "headword": "take apart",
+      "pos": "phrasal_verb",
+      "cefr_level": "B1",
+      "freq_rank": 1763,
+      "ipa": "/teɪk əˈpɑːt/",
+      "chunk_en": "take apart a machine",
+      "chunk_ru": "разобрать машину",
+      "cloze_sentence_en": "He ___ the old radio to fix it.",
+      "cloze_target": "took apart",
+      "sentence_ru": "Он разобрал старый радиоприёмник, чтобы починить его.",
+      "usage_tip_ru": "Обычно используется с объектом, который можно разобрать на части.",
+      "source": "phrasal",
+      "register": "neutral",
+      "slot_pattern": "take apart a machine",
+      "situation_tags": [
+        "phrasal"
+      ],
+      "contrasts": [
+        "take apart a machine"
+      ],
+      "source_layers": [
+        "phrasal"
+      ]
+    },
+    {
+      "headword": "take back",
+      "pos": "phrasal_verb",
+      "cefr_level": "B1",
+      "freq_rank": 115,
+      "ipa": "/teɪk bæk/",
+      "chunk_en": "take back a faulty item",
+      "chunk_ru": "вернуть бракованный товар",
+      "cloze_sentence_en": "The shoes were too small, so I ___ them back.",
+      "cloze_target": "took",
+      "sentence_ru": "Туфли были слишком малы, поэтому я вернул их.",
+      "usage_tip_ru": "Часто используется с 'to the shop/store' — вернуть в магазин.",
+      "source": "phrasal",
+      "register": "neutral",
+      "slot_pattern": "take back a faulty item",
+      "situation_tags": [
+        "phrasal"
+      ],
+      "contrasts": [
+        "take back a faulty item"
+      ],
+      "source_layers": [
+        "phrasal"
+      ]
+    },
+    {
+      "headword": "take up",
+      "pos": "phrasal_verb",
+      "cefr_level": "B1",
+      "freq_rank": 114,
+      "ipa": "/teɪk ʌp/",
+      "chunk_en": "take up a hobby",
+      "chunk_ru": "начать заниматься хобби",
+      "cloze_sentence_en": "I ___ yoga last year.",
+      "cloze_target": "took up",
+      "sentence_ru": "Я начал заниматься йогой в прошлом году.",
+      "usage_tip_ru": "Также означает 'занимать место' (take up space) — контекст важен.",
+      "source": "phrasal",
+      "register": "neutral",
+      "slot_pattern": "take up a hobby",
+      "situation_tags": [
+        "phrasal"
+      ],
+      "contrasts": [
+        "take up a hobby"
+      ],
+      "source_layers": [
+        "phrasal"
+      ]
+    },
+    {
+      "headword": "try out",
+      "pos": "phrasal_verb",
+      "cefr_level": "B1",
+      "freq_rank": 366,
+      "ipa": "/traɪ aʊt/",
+      "chunk_en": "try out a new recipe",
+      "chunk_ru": "попробовать новый рецепт",
+      "cloze_sentence_en": "I want to ___ the new restaurant.",
+      "cloze_target": "try out",
+      "sentence_ru": "Я хочу попробовать новый ресторан.",
+      "usage_tip_ru": "Используйте 'try out' для тестирования чего-либо, часто с 'on' (try it on).",
+      "source": "phrasal",
+      "register": "neutral",
+      "slot_pattern": "try out a new recipe",
+      "situation_tags": [
+        "phrasal"
+      ],
+      "contrasts": [
+        "try out a new recipe"
+      ],
+      "source_layers": [
+        "phrasal"
+      ]
+    },
+    {
+      "headword": "turn around",
+      "pos": "phrasal_verb",
+      "cefr_level": "B1",
+      "freq_rank": 543,
+      "ipa": "/tɜːrn əˈraʊnd/",
+      "chunk_en": "turn around quickly",
+      "chunk_ru": "быстро обернуться",
+      "cloze_sentence_en": "___ and look at me.",
+      "cloze_target": "Turn around",
+      "sentence_ru": "Обернись и посмотри на меня.",
+      "usage_tip_ru": "Может быть разделяемым: turn it around.",
+      "source": "phrasal",
+      "register": "neutral",
+      "slot_pattern": "turn around quickly",
+      "situation_tags": [
+        "phrasal"
+      ],
+      "contrasts": [
+        "turn around quickly"
+      ],
+      "source_layers": [
+        "phrasal"
+      ]
+    },
+    {
+      "headword": "turn down",
+      "pos": "phrasal_verb",
+      "cefr_level": "B1",
+      "freq_rank": 540,
+      "ipa": "/tɜːrn daʊn/",
+      "chunk_en": "turn down the volume",
+      "chunk_ru": "убавить громкость",
+      "cloze_sentence_en": "Please ___ the TV. I'm on the phone.",
+      "cloze_target": "turn down",
+      "sentence_ru": "Пожалуйста, убавь телевизор. Я говорю по телефону.",
+      "usage_tip_ru": "Также означает 'отказать' (turn down an offer).",
+      "source": "phrasal",
+      "register": "neutral",
+      "slot_pattern": "turn down the volume",
+      "situation_tags": [
+        "phrasal"
+      ],
+      "contrasts": [
+        "turn down the volume"
+      ],
+      "source_layers": [
+        "phrasal"
+      ]
+    },
+    {
+      "headword": "turn into",
+      "pos": "phrasal_verb",
+      "cefr_level": "B1",
+      "freq_rank": 542,
+      "ipa": "/tɜːrn ˈɪntuː/",
+      "chunk_en": "turn into a butterfly",
+      "chunk_ru": "превратиться в бабочку",
+      "cloze_sentence_en": "The caterpillar ___ a butterfly.",
+      "cloze_target": "turned into",
+      "sentence_ru": "Гусеница превратилась в бабочку.",
+      "usage_tip_ru": "Не разделяется: turn into something.",
+      "source": "phrasal",
+      "register": "neutral",
+      "slot_pattern": "turn into a butterfly",
+      "situation_tags": [
+        "phrasal"
+      ],
+      "contrasts": [
+        "turn into a butterfly"
+      ],
+      "source_layers": [
+        "phrasal"
+      ]
+    },
+    {
+      "headword": "turn up",
+      "pos": "phrasal_verb",
+      "cefr_level": "B1",
+      "freq_rank": 539,
+      "ipa": "/tɜːrn ʌp/",
+      "chunk_en": "turn up the music",
+      "chunk_ru": "сделать музыку громче",
+      "cloze_sentence_en": "Can you ___ the music? I love this song.",
+      "cloze_target": "turn up",
+      "sentence_ru": "Можешь сделать музыку громче? Мне нравится эта песня.",
+      "usage_tip_ru": "Также означает 'появиться' (turn up at a party).",
+      "source": "phrasal",
+      "register": "neutral",
+      "slot_pattern": "turn up the music",
+      "situation_tags": [
+        "phrasal"
+      ],
+      "contrasts": [
+        "turn up the music"
+      ],
+      "source_layers": [
+        "phrasal"
+      ]
+    },
+    {
+      "headword": "use up",
+      "pos": "phrasal_verb",
+      "cefr_level": "B1",
+      "freq_rank": 430,
+      "ipa": "/juːz ʌp/",
+      "chunk_en": "use up all the milk",
+      "chunk_ru": "израсходовать всё молоко",
+      "cloze_sentence_en": "We've ___ all the milk.",
+      "cloze_target": "used up",
+      "sentence_ru": "Мы израсходовали всё молоко.",
+      "usage_tip_ru": "Разделяемое: use it up.",
+      "source": "phrasal",
+      "register": "neutral",
+      "slot_pattern": "use up all the milk",
+      "situation_tags": [
+        "phrasal"
+      ],
+      "contrasts": [
+        "use up all the milk"
+      ],
+      "source_layers": [
+        "phrasal"
+      ]
+    },
+    {
+      "headword": "warm up",
+      "pos": "phrasal_verb",
+      "cefr_level": "B1",
+      "freq_rank": 1668,
+      "ipa": "/wɔːm ʌp/",
+      "chunk_en": "warm up before exercise",
+      "chunk_ru": "размяться перед тренировкой",
+      "cloze_sentence_en": "Always ___ before you run.",
+      "cloze_target": "warm up",
+      "sentence_ru": "Всегда разминайся перед бегом.",
+      "usage_tip_ru": "Используется с 'before' для указания времени.",
+      "source": "phrasal",
+      "register": "neutral",
+      "slot_pattern": "warm up before exercise",
+      "situation_tags": [
+        "phrasal"
+      ],
+      "contrasts": [
+        "warm up before exercise"
+      ],
+      "source_layers": [
+        "phrasal"
+      ]
+    },
+    {
+      "headword": "wash up",
+      "pos": "phrasal_verb",
+      "cefr_level": "B1",
+      "freq_rank": 2090,
+      "ipa": "/wɒʃ ʌp/",
+      "chunk_en": "wash up after dinner",
+      "chunk_ru": "мыть посуду после ужина",
+      "cloze_sentence_en": "I'll cook if you ___ after dinner.",
+      "cloze_target": "wash up",
+      "sentence_ru": "Я приготовлю, если ты помоешь посуду после ужина.",
+      "usage_tip_ru": "В британском английском означает мытьё посуды, в американском — мытьё рук/лица.",
+      "source": "phrasal",
+      "register": "neutral",
+      "slot_pattern": "wash up after dinner",
+      "situation_tags": [
+        "phrasal"
+      ],
+      "contrasts": [
+        "wash up after dinner"
+      ],
+      "source_layers": [
+        "phrasal"
+      ]
+    },
+    {
+      "headword": "wear out",
+      "pos": "phrasal_verb",
+      "cefr_level": "B1",
+      "freq_rank": 955,
+      "ipa": "/weər aʊt/",
+      "chunk_en": "wear out shoes quickly",
+      "chunk_ru": "быстро изнашивать обувь",
+      "cloze_sentence_en": "I ___ my sneakers in six months.",
+      "cloze_target": "wore out",
+      "sentence_ru": "Я износил свои кроссовки за шесть месяцев.",
+      "usage_tip_ru": "Прошедшая форма — 'wore out'.",
+      "source": "phrasal",
+      "register": "neutral",
+      "slot_pattern": "wear out shoes quickly",
+      "situation_tags": [
+        "phrasal"
+      ],
+      "contrasts": [
+        "wear out shoes quickly"
+      ],
+      "source_layers": [
+        "phrasal"
+      ]
+    }
+  ]
+}

@@ -1,0 +1,247 @@
+{
+  "type": "unit",
+  "order_idx": 62,
+  "cefr_level": "B1",
+  "slug": "slang-b1-vol-062",
+  "title": "Slang US B1 · Volume 62",
+  "grammar_topic": "Slang US vocabulary · B1",
+  "grammar_micro_note": "Отработка высокочастотной лексики в коротких контекстах и повторение по FSRS.",
+  "story_text": "Practice these high-frequency English words in short, clear everyday sentences. Read each example aloud and notice how the target word works in context.",
+  "story_translation": "Отработайте эти частотные английские слова в коротких и понятных предложениях. Читайте примеры вслух и обращайте внимание на употребление целевого слова в контексте.",
+  "sparring_prompt_seed": {
+    "scenario_title": "Vocabulary in everyday speech",
+    "ai_role": "friendly English coach",
+    "user_goal_ru": "Составь короткие предложения с новыми словами и обсуди их.",
+    "opening_line_en": "Let's practice a few new words together.",
+    "opening_line_ru": "Давай потренируем несколько новых слов вместе.",
+    "forbidden_grammar": [],
+    "max_words_per_sentence": 12
+  },
+  "lexicon_items": [
+    {
+      "headword": "vibe",
+      "pos": "slang",
+      "cefr_level": "B1",
+      "freq_rank": 5290,
+      "ipa": "/vaɪb/",
+      "chunk_en": "good vibe",
+      "chunk_ru": "хорошая атмосфера",
+      "cloze_sentence_en": "This place has a really good ___ .",
+      "cloze_target": "vibe",
+      "sentence_ru": "У этого места действительно хорошая атмосфера.",
+      "usage_tip_ru": "Используется для описания общего настроения или ощущения от места, человека или ситуации.",
+      "source": "subtlex",
+      "register": "slang",
+      "slot_pattern": "good vibe",
+      "situation_tags": [
+        "subtlex"
+      ],
+      "contrasts": [
+        "good vibe"
+      ],
+      "source_layers": [
+        "subtlex"
+      ]
+    },
+    {
+      "headword": "zone out",
+      "pos": "slang",
+      "cefr_level": "B1",
+      "freq_rank": 3398,
+      "ipa": "/zoʊn aʊt/",
+      "chunk_en": "zone out during class",
+      "chunk_ru": "отключиться на уроке",
+      "cloze_sentence_en": "I tend to ___ during long lectures.",
+      "cloze_target": "zone out",
+      "sentence_ru": "Я склонен отключаться во время длинных лекций.",
+      "usage_tip_ru": "Означает 'перестать обращать внимание', 'витать в облаках'.",
+      "source": "subtlex",
+      "register": "slang",
+      "slot_pattern": "zone out during class",
+      "situation_tags": [
+        "subtlex"
+      ],
+      "contrasts": [
+        "zone out during class"
+      ],
+      "source_layers": [
+        "subtlex"
+      ]
+    },
+    {
+      "headword": "you nailed it",
+      "pos": "slang",
+      "cefr_level": "B1",
+      "freq_rank": 5238,
+      "ipa": "/ju neɪld ɪt/",
+      "chunk_en": "you nailed it perfectly",
+      "chunk_ru": "ты сделал это идеально",
+      "cloze_sentence_en": "Great job, ___ !",
+      "cloze_target": "you nailed it",
+      "sentence_ru": "Отличная работа, ты справился!",
+      "usage_tip_ru": "Используется для похвалы, когда кто-то сделал что-то очень хорошо.",
+      "source": "subtlex",
+      "register": "slang",
+      "slot_pattern": "you nailed it perfectly",
+      "situation_tags": [
+        "subtlex"
+      ],
+      "contrasts": [
+        "you nailed it perfectly"
+      ],
+      "source_layers": [
+        "subtlex"
+      ]
+    },
+    {
+      "headword": "flex",
+      "pos": "slang",
+      "cefr_level": "B1",
+      "freq_rank": 5291,
+      "ipa": "/fleks/",
+      "chunk_en": "flex your muscles",
+      "chunk_ru": "хвастаться своими мышцами",
+      "cloze_sentence_en": "He likes to ___ his new car.",
+      "cloze_target": "flex",
+      "sentence_ru": "Он любит хвастаться своей новой машиной.",
+      "usage_tip_ru": "В сленге означает 'хвастаться' или 'выпендриваться'.",
+      "source": "subtlex",
+      "register": "slang",
+      "slot_pattern": "flex your muscles",
+      "situation_tags": [
+        "subtlex"
+      ],
+      "contrasts": [
+        "flex your muscles"
+      ],
+      "source_layers": [
+        "subtlex"
+      ]
+    },
+    {
+      "headword": "ghost",
+      "pos": "slang",
+      "cefr_level": "B1",
+      "freq_rank": 2372,
+      "ipa": "/ɡoʊst/",
+      "chunk_en": "ghost someone",
+      "chunk_ru": "игнорировать кого-то (исчезнуть)",
+      "cloze_sentence_en": "She decided to ___ him after the date.",
+      "cloze_target": "ghost",
+      "sentence_ru": "Она решила исчезнуть после свидания.",
+      "usage_tip_ru": "Означает внезапно прекратить общение с кем-то без объяснений.",
+      "source": "subtlex",
+      "register": "slang",
+      "slot_pattern": "ghost someone",
+      "situation_tags": [
+        "subtlex"
+      ],
+      "contrasts": [
+        "ghost someone"
+      ],
+      "source_layers": [
+        "subtlex"
+      ]
+    },
+    {
+      "headword": "salty",
+      "pos": "slang",
+      "cefr_level": "B1",
+      "freq_rank": 5292,
+      "ipa": "/ˈsɔːlti/",
+      "chunk_en": "feel salty",
+      "chunk_ru": "обижаться",
+      "cloze_sentence_en": "Why are you so ___ about losing?",
+      "cloze_target": "salty",
+      "sentence_ru": "Почему ты так обижаешься из-за проигрыша?",
+      "usage_tip_ru": "Означает 'обиженный' или 'раздражённый', часто из-за мелочей.",
+      "source": "subtlex",
+      "register": "slang",
+      "slot_pattern": "feel salty",
+      "situation_tags": [
+        "subtlex"
+      ],
+      "contrasts": [
+        "feel salty"
+      ],
+      "source_layers": [
+        "subtlex"
+      ]
+    },
+    {
+      "headword": "cringe",
+      "pos": "slang",
+      "cefr_level": "B1",
+      "freq_rank": 5293,
+      "ipa": "/krɪndʒ/",
+      "chunk_en": "so cringe",
+      "chunk_ru": "так неловко",
+      "cloze_sentence_en": "That video is so ___ to watch.",
+      "cloze_target": "cringe",
+      "sentence_ru": "Это видео так неловко смотреть.",
+      "usage_tip_ru": "Описывает что-то вызывающее чувство стыда или неловкости.",
+      "source": "subtlex",
+      "register": "slang",
+      "slot_pattern": "so cringe",
+      "situation_tags": [
+        "subtlex"
+      ],
+      "contrasts": [
+        "so cringe"
+      ],
+      "source_layers": [
+        "subtlex"
+      ]
+    },
+    {
+      "headword": "sus",
+      "pos": "slang",
+      "cefr_level": "B1",
+      "freq_rank": 5294,
+      "ipa": "/sʌs/",
+      "chunk_en": "looks sus",
+      "chunk_ru": "выглядит подозрительно",
+      "cloze_sentence_en": "His behavior seems a bit ___ .",
+      "cloze_target": "sus",
+      "sentence_ru": "Его поведение кажется немного подозрительным.",
+      "usage_tip_ru": "Сокращение от 'suspicious' (подозрительный). Часто используется в играх.",
+      "source": "subtlex",
+      "register": "slang",
+      "slot_pattern": "looks sus",
+      "situation_tags": [
+        "subtlex"
+      ],
+      "contrasts": [
+        "looks sus"
+      ],
+      "source_layers": [
+        "subtlex"
+      ]
+    },
+    {
+      "headword": "no cap",
+      "pos": "slang",
+      "cefr_level": "B1",
+      "freq_rank": 3926,
+      "ipa": "/noʊ kæp/",
+      "chunk_en": "no cap, really",
+      "chunk_ru": "без шуток, правда",
+      "cloze_sentence_en": "I'm telling you, ___ , it's true.",
+      "cloze_target": "no cap",
+      "sentence_ru": "Я тебе говорю, без шуток, это правда.",
+      "usage_tip_ru": "Означает 'без преувеличений', 'честно'. Противоположность 'cap' (ложь).",
+      "source": "subtlex",
+      "register": "slang",
+      "slot_pattern": "no cap, really",
+      "situation_tags": [
+        "subtlex"
+      ],
+      "contrasts": [
+        "no cap, really"
+      ],
+      "source_layers": [
+        "subtlex"
+      ]
+    }
+  ]
+}

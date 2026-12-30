@@ -1,0 +1,897 @@
+{
+  "type": "unit",
+  "order_idx": 57,
+  "cefr_level": "B1",
+  "slug": "subtlex-b1-vol-057",
+  "title": "SUBTLEX B1 · Volume 57",
+  "grammar_topic": "SUBTLEX vocabulary · B1",
+  "grammar_micro_note": "Отработка высокочастотной лексики в коротких контекстах и повторение по FSRS.",
+  "story_text": "Practice these high-frequency English words in short, clear everyday sentences. Read each example aloud and notice how the target word works in context.",
+  "story_translation": "Отработайте эти частотные английские слова в коротких и понятных предложениях. Читайте примеры вслух и обращайте внимание на употребление целевого слова в контексте.",
+  "sparring_prompt_seed": {
+    "scenario_title": "Vocabulary in everyday speech",
+    "ai_role": "friendly English coach",
+    "user_goal_ru": "Составь короткие предложения с новыми словами и обсуди их.",
+    "opening_line_en": "Let's practice a few new words together.",
+    "opening_line_ru": "Давай потренируем несколько новых слов вместе.",
+    "forbidden_grammar": [],
+    "max_words_per_sentence": 12
+  },
+  "lexicon_items": [
+    {
+      "headword": "bummed",
+      "pos": "slang",
+      "cefr_level": "B1",
+      "freq_rank": 5286,
+      "ipa": "/bʌmd/",
+      "chunk_en": "bummed out",
+      "chunk_ru": "расстроен, подавлен",
+      "cloze_sentence_en": "She was ___ out about missing the concert.",
+      "cloze_target": "bummed",
+      "sentence_ru": "Она была расстроена из-за пропущенного концерта.",
+      "usage_tip_ru": "Часто с 'out'; означает разочарование или грусть.",
+      "source": "subtlex",
+      "register": "slang",
+      "slot_pattern": "bummed out",
+      "situation_tags": [
+        "subtlex"
+      ],
+      "contrasts": [
+        "bummed out"
+      ],
+      "source_layers": [
+        "subtlex"
+      ]
+    },
+    {
+      "headword": "bummer",
+      "pos": "slang",
+      "cefr_level": "B1",
+      "freq_rank": 5287,
+      "ipa": "/ˈbʌmər/",
+      "chunk_en": "what a bummer",
+      "chunk_ru": "какая досада",
+      "cloze_sentence_en": "It's a real ___ that you can't come.",
+      "cloze_target": "bummer",
+      "sentence_ru": "Очень жаль, что ты не можешь прийти.",
+      "usage_tip_ru": "Неформальное выражение разочарования, часто используется в восклицаниях.",
+      "source": "subtlex",
+      "register": "slang",
+      "slot_pattern": "what a bummer",
+      "situation_tags": [
+        "subtlex"
+      ],
+      "contrasts": [
+        "what a bummer"
+      ],
+      "source_layers": [
+        "subtlex"
+      ]
+    },
+    {
+      "headword": "cheesy",
+      "pos": "slang",
+      "cefr_level": "B1",
+      "freq_rank": 5288,
+      "ipa": "/ˈtʃiːzi/",
+      "chunk_en": "cheesy movie",
+      "chunk_ru": "безвкусный фильм",
+      "cloze_sentence_en": "That romantic comedy was too ___ for me.",
+      "cloze_target": "cheesy",
+      "sentence_ru": "Эта романтическая комедия была слишком безвкусной для меня.",
+      "usage_tip_ru": "Означает 'дешёвый', 'сентиментальный' или 'неискренний', часто о фильмах или речах.",
+      "source": "subtlex",
+      "register": "slang",
+      "slot_pattern": "cheesy movie",
+      "situation_tags": [
+        "subtlex"
+      ],
+      "contrasts": [
+        "cheesy movie"
+      ],
+      "source_layers": [
+        "subtlex"
+      ]
+    },
+    {
+      "headword": "freak out",
+      "pos": "slang",
+      "cefr_level": "B1",
+      "freq_rank": 2105,
+      "ipa": "/friːk aʊt/",
+      "chunk_en": "freak out about",
+      "chunk_ru": "паниковать из-за",
+      "cloze_sentence_en": "Don't ___ about the test; you'll be fine.",
+      "cloze_target": "freak out",
+      "sentence_ru": "Не паникуй из-за теста; всё будет хорошо.",
+      "usage_tip_ru": "Фразовый глагол, означает 'сильно испугаться' или 'потерять самообладание'.",
+      "source": "subtlex",
+      "register": "slang",
+      "slot_pattern": "freak out about",
+      "situation_tags": [
+        "subtlex"
+      ],
+      "contrasts": [
+        "freak out about"
+      ],
+      "source_layers": [
+        "subtlex"
+      ]
+    },
+    {
+      "headword": "hang in there",
+      "pos": "slang",
+      "cefr_level": "B1",
+      "freq_rank": 998,
+      "ipa": "/hæŋ ɪn ðer/",
+      "chunk_en": "hang in there",
+      "chunk_ru": "держись",
+      "cloze_sentence_en": "I know it's tough, but ___; things will get better.",
+      "cloze_target": "hang in there",
+      "sentence_ru": "Я знаю, что это тяжело, но держись; всё наладится.",
+      "usage_tip_ru": "Идиома для поддержки кого-то в трудной ситуации.",
+      "source": "subtlex",
+      "register": "slang",
+      "slot_pattern": "hang in there",
+      "situation_tags": [
+        "subtlex"
+      ],
+      "contrasts": [
+        "hang in there"
+      ],
+      "source_layers": [
+        "subtlex"
+      ]
+    },
+    {
+      "headword": "hit the road",
+      "pos": "slang",
+      "cefr_level": "B1",
+      "freq_rank": 993,
+      "ipa": "/hɪt ðə roʊd/",
+      "chunk_en": "hit the road",
+      "chunk_ru": "отправиться в путь",
+      "cloze_sentence_en": "We should ___ early to avoid traffic.",
+      "cloze_target": "hit the road",
+      "sentence_ru": "Нам стоит отправиться в путь пораньше, чтобы избежать пробок.",
+      "usage_tip_ru": "Идиома, означающая 'начать поездку' или 'уйти'.",
+      "source": "subtlex",
+      "register": "slang",
+      "slot_pattern": "hit the road",
+      "situation_tags": [
+        "subtlex"
+      ],
+      "contrasts": [
+        "hit the road"
+      ],
+      "source_layers": [
+        "subtlex"
+      ]
+    },
+    {
+      "headword": "hit up",
+      "pos": "slang",
+      "cefr_level": "B1",
+      "freq_rank": 547,
+      "ipa": "/hɪt ʌp/",
+      "chunk_en": "hit up a friend",
+      "chunk_ru": "связаться с другом",
+      "cloze_sentence_en": "I'll ___ you later to discuss the plan.",
+      "cloze_target": "hit up",
+      "sentence_ru": "Я свяжусь с тобой позже, чтобы обсудить план.",
+      "usage_tip_ru": "Фразовый глагол, означает 'связаться с кем-то' или 'обратиться'.",
+      "source": "subtlex",
+      "register": "slang",
+      "slot_pattern": "hit up a friend",
+      "situation_tags": [
+        "subtlex"
+      ],
+      "contrasts": [
+        "hit up a friend"
+      ],
+      "source_layers": [
+        "subtlex"
+      ]
+    },
+    {
+      "headword": "hyped",
+      "pos": "slang",
+      "cefr_level": "B1",
+      "freq_rank": 5289,
+      "ipa": "/haɪpt/",
+      "chunk_en": "get hyped",
+      "chunk_ru": "завестись, взволноваться",
+      "cloze_sentence_en": "Everyone was ___ about the concert next week.",
+      "cloze_target": "hyped",
+      "sentence_ru": "Все были в восторге от концерта на следующей неделе.",
+      "usage_tip_ru": "Означает 'очень взволнованный' или 'разгорячённый', часто о событиях.",
+      "source": "subtlex",
+      "register": "slang",
+      "slot_pattern": "get hyped",
+      "situation_tags": [
+        "subtlex"
+      ],
+      "contrasts": [
+        "get hyped"
+      ],
+      "source_layers": [
+        "subtlex"
+      ]
+    },
+    {
+      "headword": "kick back",
+      "pos": "slang",
+      "cefr_level": "B1",
+      "freq_rank": 1383,
+      "ipa": "/kɪk bæk/",
+      "chunk_en": "kick back and relax",
+      "chunk_ru": "расслабиться и отдохнуть",
+      "cloze_sentence_en": "After work, I like to ___ and watch TV.",
+      "cloze_target": "kick back",
+      "sentence_ru": "После работы я люблю расслабиться и посмотреть телевизор.",
+      "usage_tip_ru": "Фразовый глагол, означает 'отдыхать, ничего не делать'. Часто используется с 'and relax'.",
+      "source": "subtlex",
+      "register": "slang",
+      "slot_pattern": "kick back and relax",
+      "situation_tags": [
+        "subtlex"
+      ],
+      "contrasts": [
+        "kick back and relax"
+      ],
+      "source_layers": [
+        "subtlex"
+      ]
+    },
+    {
+      "headword": "knock it off",
+      "pos": "slang",
+      "cefr_level": "B1",
+      "freq_rank": 1731,
+      "ipa": "/nɒk ɪt ɒf/",
+      "chunk_en": "knock it off now",
+      "chunk_ru": "прекрати сейчас же",
+      "cloze_sentence_en": "___ with the noise, I'm trying to sleep.",
+      "cloze_target": "Knock it off",
+      "sentence_ru": "Прекрати шум, я пытаюсь спать.",
+      "usage_tip_ru": "Команда 'прекрати', 'хватит'. Грубовато, используется в неформальной речи.",
+      "source": "subtlex",
+      "register": "slang",
+      "slot_pattern": "knock it off now",
+      "situation_tags": [
+        "subtlex"
+      ],
+      "contrasts": [
+        "knock it off now"
+      ],
+      "source_layers": [
+        "subtlex"
+      ]
+    },
+    {
+      "headword": "laid-back",
+      "pos": "slang",
+      "cefr_level": "B1",
+      "freq_rank": 2336,
+      "ipa": "/ˌleɪd ˈbæk/",
+      "chunk_en": "a laid-back attitude",
+      "chunk_ru": "расслабленное отношение",
+      "cloze_sentence_en": "My boss is very ___ and doesn't stress us out.",
+      "cloze_target": "laid-back",
+      "sentence_ru": "Мой начальник очень расслабленный и не напрягает нас.",
+      "usage_tip_ru": "Описывает человека или атмосферу как спокойную, без стресса. Пишется через дефис.",
+      "source": "subtlex",
+      "register": "slang",
+      "slot_pattern": "a laid-back attitude",
+      "situation_tags": [
+        "subtlex"
+      ],
+      "contrasts": [
+        "a laid-back attitude"
+      ],
+      "source_layers": [
+        "subtlex"
+      ]
+    },
+    {
+      "headword": "lame",
+      "pos": "slang",
+      "cefr_level": "B1",
+      "freq_rank": 4262,
+      "ipa": "/leɪm/",
+      "chunk_en": "that's lame",
+      "chunk_ru": "это отстой",
+      "cloze_sentence_en": "The party was so ___ that we left early.",
+      "cloze_target": "lame",
+      "sentence_ru": "Вечеринка была такой отстойной, что мы ушли рано.",
+      "usage_tip_ru": "Сленг, означает 'скучный, плохой, неудачный'. Не путать с 'lame' = хромой (буквально).",
+      "source": "subtlex",
+      "register": "slang",
+      "slot_pattern": "that's lame",
+      "situation_tags": [
+        "subtlex"
+      ],
+      "contrasts": [
+        "that's lame"
+      ],
+      "source_layers": [
+        "subtlex"
+      ]
+    },
+    {
+      "headword": "low-key",
+      "pos": "slang",
+      "cefr_level": "B1",
+      "freq_rank": 1536,
+      "ipa": "/ˌləʊ ˈkiː/",
+      "chunk_en": "low-key excited",
+      "chunk_ru": "слегка взволнован",
+      "cloze_sentence_en": "I'm ___ hoping she comes to the party.",
+      "cloze_target": "low-key",
+      "sentence_ru": "Я втайне надеюсь, что она придёт на вечеринку.",
+      "usage_tip_ru": "Означает 'слегка, втайне, не слишком явно'. Часто перед прилагательным или глаголом.",
+      "source": "subtlex",
+      "register": "slang",
+      "slot_pattern": "low-key excited",
+      "situation_tags": [
+        "subtlex"
+      ],
+      "contrasts": [
+        "low-key excited"
+      ],
+      "source_layers": [
+        "subtlex"
+      ]
+    },
+    {
+      "headword": "mess around",
+      "pos": "slang",
+      "cefr_level": "B1",
+      "freq_rank": 1218,
+      "ipa": "/mes əˈraʊnd/",
+      "chunk_en": "mess around with friends",
+      "chunk_ru": "дурачиться с друзьями",
+      "cloze_sentence_en": "Stop ___ and do your homework.",
+      "cloze_target": "messing around",
+      "sentence_ru": "Хватит дурачиться и делай домашнее задание.",
+      "usage_tip_ru": "Означает 'бездельничать, дурачиться, проводить время без цели'. Также может значить 'изменять' в отношениях.",
+      "source": "subtlex",
+      "register": "slang",
+      "slot_pattern": "mess around with friends",
+      "situation_tags": [
+        "subtlex"
+      ],
+      "contrasts": [
+        "mess around with friends"
+      ],
+      "source_layers": [
+        "subtlex"
+      ]
+    },
+    {
+      "headword": "my bad",
+      "pos": "slang",
+      "cefr_level": "B1",
+      "freq_rank": 289,
+      "ipa": "/maɪ bæd/",
+      "chunk_en": "my bad, sorry",
+      "chunk_ru": "моя вина, извини",
+      "cloze_sentence_en": "I forgot to call you — ___!",
+      "cloze_target": "my bad",
+      "sentence_ru": "Я забыл тебе позвонить — моя вина!",
+      "usage_tip_ru": "Неформальное извинение, признание ошибки. Используется в разговорной речи, не в официальной.",
+      "source": "subtlex",
+      "register": "slang",
+      "slot_pattern": "my bad, sorry",
+      "situation_tags": [
+        "subtlex"
+      ],
+      "contrasts": [
+        "my bad, sorry"
+      ],
+      "source_layers": [
+        "subtlex"
+      ]
+    },
+    {
+      "headword": "no big deal",
+      "pos": "slang",
+      "cefr_level": "B1",
+      "freq_rank": 528,
+      "ipa": "/nəʊ bɪɡ diːl/",
+      "chunk_en": "it's no big deal",
+      "chunk_ru": "это не проблема",
+      "cloze_sentence_en": "Don't worry about the mistake, it's ___.",
+      "cloze_target": "no big deal",
+      "sentence_ru": "Не переживай об ошибке, это не проблема.",
+      "usage_tip_ru": "Означает 'ничего страшного, пустяки'. Часто используется, чтобы успокоить кого-то.",
+      "source": "subtlex",
+      "register": "slang",
+      "slot_pattern": "it's no big deal",
+      "situation_tags": [
+        "subtlex"
+      ],
+      "contrasts": [
+        "it's no big deal"
+      ],
+      "source_layers": [
+        "subtlex"
+      ]
+    },
+    {
+      "headword": "no sweat",
+      "pos": "slang",
+      "cefr_level": "B1",
+      "freq_rank": 2968,
+      "ipa": "/nəʊ swet/",
+      "chunk_en": "no sweat at all",
+      "chunk_ru": "без проблем вообще",
+      "cloze_sentence_en": "Can you help me move this? — Sure, ___.",
+      "cloze_target": "no sweat",
+      "sentence_ru": "Можешь помочь мне переставить это? — Конечно, без проблем.",
+      "usage_tip_ru": "Означает 'легко, без усилий'. Ответ на просьбу, показывающий, что это не трудно.",
+      "source": "subtlex",
+      "register": "slang",
+      "slot_pattern": "no sweat at all",
+      "situation_tags": [
+        "subtlex"
+      ],
+      "contrasts": [
+        "no sweat at all"
+      ],
+      "source_layers": [
+        "subtlex"
+      ]
+    },
+    {
+      "headword": "out of nowhere",
+      "pos": "slang",
+      "cefr_level": "B1",
+      "freq_rank": 2101,
+      "ipa": "/aʊt əv ˈnəʊweə/",
+      "chunk_en": "appeared out of nowhere",
+      "chunk_ru": "появился из ниоткуда",
+      "cloze_sentence_en": "A dog ran ___ and scared me.",
+      "cloze_target": "out of nowhere",
+      "sentence_ru": "Собака выскочила из ниоткуда и напугала меня.",
+      "usage_tip_ru": "Означает 'внезапно, неожиданно, без предупреждения'. Часто о событиях или появлении.",
+      "source": "subtlex",
+      "register": "slang",
+      "slot_pattern": "appeared out of nowhere",
+      "situation_tags": [
+        "subtlex"
+      ],
+      "contrasts": [
+        "appeared out of nowhere"
+      ],
+      "source_layers": [
+        "subtlex"
+      ]
+    },
+    {
+      "headword": "pop in",
+      "pos": "slang",
+      "cefr_level": "B1",
+      "freq_rank": 2052,
+      "ipa": "/pɒp ɪn/",
+      "chunk_en": "pop in for a visit",
+      "chunk_ru": "заскочить в гости",
+      "cloze_sentence_en": "I'll ___ to see you later.",
+      "cloze_target": "pop in",
+      "sentence_ru": "Я заскочу к тебе позже.",
+      "usage_tip_ru": "Неформально, означает быстрый визит без предупреждения.",
+      "source": "subtlex",
+      "register": "slang",
+      "slot_pattern": "pop in for a visit",
+      "situation_tags": [
+        "subtlex"
+      ],
+      "contrasts": [
+        "pop in for a visit"
+      ],
+      "source_layers": [
+        "subtlex"
+      ]
+    },
+    {
+      "headword": "pull an all-nighter",
+      "pos": "slang",
+      "cefr_level": "B1",
+      "freq_rank": 5276,
+      "ipa": "/pʊl ən ɔːl ˈnaɪtər/",
+      "chunk_en": "pull an all-nighter before the exam",
+      "chunk_ru": "не спать всю ночь перед экзаменом",
+      "cloze_sentence_en": "She had to ___ to finish her essay.",
+      "cloze_target": "pull an all-nighter",
+      "sentence_ru": "Ей пришлось не спать всю ночь, чтобы закончить эссе.",
+      "usage_tip_ru": "Используется, когда кто-то работает или учится всю ночь.",
+      "source": "subtlex",
+      "register": "slang",
+      "slot_pattern": "pull an all-nighter before the exam",
+      "situation_tags": [
+        "subtlex"
+      ],
+      "contrasts": [
+        "pull an all-nighter before the exam"
+      ],
+      "source_layers": [
+        "subtlex"
+      ]
+    },
+    {
+      "headword": "rip off",
+      "pos": "slang",
+      "cefr_level": "B1",
+      "freq_rank": 3404,
+      "ipa": "/rɪp ɒf/",
+      "chunk_en": "rip off a customer",
+      "chunk_ru": "обмануть покупателя",
+      "cloze_sentence_en": "That store tried to ___ tourists with high prices.",
+      "cloze_target": "rip off",
+      "sentence_ru": "Этот магазин пытался обмануть туристов высокими ценами.",
+      "usage_tip_ru": "Означает обман или завышенную цену; также может быть существительным 'a rip-off'.",
+      "source": "subtlex",
+      "register": "slang",
+      "slot_pattern": "rip off a customer",
+      "situation_tags": [
+        "subtlex"
+      ],
+      "contrasts": [
+        "rip off a customer"
+      ],
+      "source_layers": [
+        "subtlex"
+      ]
+    },
+    {
+      "headword": "screw up",
+      "pos": "slang",
+      "cefr_level": "B1",
+      "freq_rank": 2551,
+      "ipa": "/skruː ʌp/",
+      "chunk_en": "screw up a project",
+      "chunk_ru": "испортить проект",
+      "cloze_sentence_en": "Don't ___ this important meeting.",
+      "cloze_target": "screw up",
+      "sentence_ru": "Не испорти эту важную встречу.",
+      "usage_tip_ru": "Грубоватое, но распространённое; означает сделать ошибку или испортить что-то.",
+      "source": "subtlex",
+      "register": "slang",
+      "slot_pattern": "screw up a project",
+      "situation_tags": [
+        "subtlex"
+      ],
+      "contrasts": [
+        "screw up a project"
+      ],
+      "source_layers": [
+        "subtlex"
+      ]
+    },
+    {
+      "headword": "sleep on it",
+      "pos": "slang",
+      "cefr_level": "B1",
+      "freq_rank": 605,
+      "ipa": "/sliːp ɒn ɪt/",
+      "chunk_en": "sleep on it and decide",
+      "chunk_ru": "переспать с этим и решить",
+      "cloze_sentence_en": "I'll ___ and give you an answer tomorrow.",
+      "cloze_target": "sleep on it",
+      "sentence_ru": "Я пересплю с этим и дам тебе ответ завтра.",
+      "usage_tip_ru": "Означает отложить решение до следующего дня, чтобы обдумать.",
+      "source": "subtlex",
+      "register": "slang",
+      "slot_pattern": "sleep on it and decide",
+      "situation_tags": [
+        "subtlex"
+      ],
+      "contrasts": [
+        "sleep on it and decide"
+      ],
+      "source_layers": [
+        "subtlex"
+      ]
+    },
+    {
+      "headword": "spill the beans",
+      "pos": "slang",
+      "cefr_level": "B1",
+      "freq_rank": 5242,
+      "ipa": "/spɪl ðə biːnz/",
+      "chunk_en": "spill the beans about the surprise",
+      "chunk_ru": "разболтать секрет о сюрпризе",
+      "cloze_sentence_en": "Come on, ___ about the party!",
+      "cloze_target": "spill the beans",
+      "sentence_ru": "Давай, расскажи секрет о вечеринке!",
+      "usage_tip_ru": "Идиома, означающая раскрыть секрет или признаться.",
+      "source": "subtlex",
+      "register": "slang",
+      "slot_pattern": "spill the beans about the surprise",
+      "situation_tags": [
+        "subtlex"
+      ],
+      "contrasts": [
+        "spill the beans about the surprise"
+      ],
+      "source_layers": [
+        "subtlex"
+      ]
+    },
+    {
+      "headword": "stick around",
+      "pos": "slang",
+      "cefr_level": "B1",
+      "freq_rank": 1153,
+      "ipa": "/stɪk əˈraʊnd/",
+      "chunk_en": "stick around for a while",
+      "chunk_ru": "остаться ненадолго",
+      "cloze_sentence_en": "___, the show will start soon.",
+      "cloze_target": "Stick around",
+      "sentence_ru": "Останься, шоу скоро начнётся.",
+      "usage_tip_ru": "Означает остаться в месте или ждать; неформально.",
+      "source": "subtlex",
+      "register": "slang",
+      "slot_pattern": "stick around for a while",
+      "situation_tags": [
+        "subtlex"
+      ],
+      "contrasts": [
+        "stick around for a while"
+      ],
+      "source_layers": [
+        "subtlex"
+      ]
+    },
+    {
+      "headword": "lit",
+      "pos": "slang",
+      "cefr_level": "B1",
+      "freq_rank": 4384,
+      "ipa": "/lɪt/",
+      "chunk_en": "the party was lit",
+      "chunk_ru": "вечеринка была огонь",
+      "cloze_sentence_en": "The concert last night was absolutely ___.",
+      "cloze_target": "lit",
+      "sentence_ru": "Концерт прошлой ночью был просто огонь.",
+      "usage_tip_ru": "Используется для описания чего-то захватывающего или веселого, особенно вечеринок.",
+      "source": "subtlex",
+      "register": "slang",
+      "slot_pattern": "the party was lit",
+      "situation_tags": [
+        "subtlex"
+      ],
+      "contrasts": [
+        "the party was lit"
+      ],
+      "source_layers": [
+        "subtlex"
+      ]
+    },
+    {
+      "headword": "goat",
+      "pos": "slang",
+      "cefr_level": "B1",
+      "freq_rank": 4337,
+      "ipa": "/ɡoʊt/",
+      "chunk_en": "the GOAT of basketball",
+      "chunk_ru": "величайший в баскетболе",
+      "cloze_sentence_en": "Many fans consider Michael Jordan the ___.",
+      "cloze_target": "GOAT",
+      "sentence_ru": "Многие фанаты считают Майкла Джордана величайшим всех времен.",
+      "usage_tip_ru": "GOAT — аббревиатура 'Greatest Of All Time', пишется заглавными буквами.",
+      "source": "subtlex",
+      "register": "slang",
+      "slot_pattern": "the GOAT of basketball",
+      "situation_tags": [
+        "subtlex"
+      ],
+      "contrasts": [
+        "the GOAT of basketball"
+      ],
+      "source_layers": [
+        "subtlex"
+      ]
+    },
+    {
+      "headword": "vibe check",
+      "pos": "slang",
+      "cefr_level": "B1",
+      "freq_rank": 5220,
+      "ipa": "/vaɪb tʃɛk/",
+      "chunk_en": "do a vibe check",
+      "chunk_ru": "проверить атмосферу/настроение",
+      "cloze_sentence_en": "Let's do a ___ before we enter the room.",
+      "cloze_target": "vibe check",
+      "sentence_ru": "Давай проверим атмосферу, прежде чем войти в комнату.",
+      "usage_tip_ru": "Означает оценить общее настроение или энергию ситуации.",
+      "source": "subtlex",
+      "register": "slang",
+      "slot_pattern": "do a vibe check",
+      "situation_tags": [
+        "subtlex"
+      ],
+      "contrasts": [
+        "do a vibe check"
+      ],
+      "source_layers": [
+        "subtlex"
+      ]
+    },
+    {
+      "headword": "hits different",
+      "pos": "slang",
+      "cefr_level": "B1",
+      "freq_rank": 3105,
+      "ipa": "/hɪts ˈdɪfərənt/",
+      "chunk_en": "this song hits different",
+      "chunk_ru": "эта песня звучит по-особенному",
+      "cloze_sentence_en": "Listening to this song at night just ___.",
+      "cloze_target": "hits different",
+      "sentence_ru": "Слушать эту песню ночью — это совсем другое ощущение.",
+      "usage_tip_ru": "Говорится, когда что-то ощущается особенно сильно или иначе, чем обычно.",
+      "source": "subtlex",
+      "register": "slang",
+      "slot_pattern": "this song hits different",
+      "situation_tags": [
+        "subtlex"
+      ],
+      "contrasts": [
+        "this song hits different"
+      ],
+      "source_layers": [
+        "subtlex"
+      ]
+    },
+    {
+      "headword": "clout",
+      "pos": "slang",
+      "cefr_level": "B1",
+      "freq_rank": 5295,
+      "ipa": "/klaʊt/",
+      "chunk_en": "chase clout",
+      "chunk_ru": "гнаться за популярностью",
+      "cloze_sentence_en": "He only posts on social media to chase ___.",
+      "cloze_target": "clout",
+      "sentence_ru": "Он публикует в соцсетях только ради популярности.",
+      "usage_tip_ru": "Означает влияние или известность, особенно в интернете.",
+      "source": "subtlex",
+      "register": "slang",
+      "slot_pattern": "chase clout",
+      "situation_tags": [
+        "subtlex"
+      ],
+      "contrasts": [
+        "chase clout"
+      ],
+      "source_layers": [
+        "subtlex"
+      ]
+    },
+    {
+      "headword": "spill the tea",
+      "pos": "slang",
+      "cefr_level": "B1",
+      "freq_rank": 5243,
+      "ipa": "/spɪl ðə tiː/",
+      "chunk_en": "spill the tea about",
+      "chunk_ru": "выложить все сплетни о",
+      "cloze_sentence_en": "Come on, ___ about your date last night.",
+      "cloze_target": "spill the tea",
+      "sentence_ru": "Давай, выкладывай все подробности о твоём свидании вчера вечером.",
+      "usage_tip_ru": "Фраза означает 'рассказать все секреты или сплетни'.",
+      "source": "subtlex",
+      "register": "slang",
+      "slot_pattern": "spill the tea about",
+      "situation_tags": [
+        "subtlex"
+      ],
+      "contrasts": [
+        "spill the tea about"
+      ],
+      "source_layers": [
+        "subtlex"
+      ]
+    },
+    {
+      "headword": "mid",
+      "pos": "slang",
+      "cefr_level": "B1",
+      "freq_rank": 5296,
+      "ipa": "/mɪd/",
+      "chunk_en": "the movie was mid",
+      "chunk_ru": "фильм был так себе",
+      "cloze_sentence_en": "The pizza was ___ — not great, not terrible.",
+      "cloze_target": "mid",
+      "sentence_ru": "Пицца была так себе — не отличная, не ужасная.",
+      "usage_tip_ru": "Сленг для 'средний, посредственный'. Часто используется в оценке еды, фильмов, музыки.",
+      "source": "subtlex",
+      "register": "slang",
+      "slot_pattern": "the movie was mid",
+      "situation_tags": [
+        "subtlex"
+      ],
+      "contrasts": [
+        "the movie was mid"
+      ],
+      "source_layers": [
+        "subtlex"
+      ]
+    },
+    {
+      "headword": "rizz",
+      "pos": "slang",
+      "cefr_level": "B1",
+      "freq_rank": 5297,
+      "ipa": "/rɪz/",
+      "chunk_en": "he has rizz",
+      "chunk_ru": "у него есть харизма/обаяние",
+      "cloze_sentence_en": "He's got so much ___ that everyone wants to talk to him.",
+      "cloze_target": "rizz",
+      "sentence_ru": "У него столько харизмы, что все хотят с ним поговорить.",
+      "usage_tip_ru": "Сокращение от 'charisma'. Означает способность флиртовать или привлекать внимание.",
+      "source": "subtlex",
+      "register": "slang",
+      "slot_pattern": "he has rizz",
+      "situation_tags": [
+        "subtlex"
+      ],
+      "contrasts": [
+        "he has rizz"
+      ],
+      "source_layers": [
+        "subtlex"
+      ]
+    },
+    {
+      "headword": "simp",
+      "pos": "slang",
+      "cefr_level": "B1",
+      "freq_rank": 5298,
+      "ipa": "/sɪmp/",
+      "chunk_en": "stop being a simp",
+      "chunk_ru": "хватит быть подкаблучником",
+      "cloze_sentence_en": "He's such a ___ — he buys her everything she wants.",
+      "cloze_target": "simp",
+      "sentence_ru": "Он такой подкаблучник — покупает ей всё, что она хочет.",
+      "usage_tip_ru": "Уничижительное слово для человека, который слишком угождает другому, часто в романтическом контексте.",
+      "source": "subtlex",
+      "register": "slang",
+      "slot_pattern": "stop being a simp",
+      "situation_tags": [
+        "subtlex"
+      ],
+      "contrasts": [
+        "stop being a simp"
+      ],
+      "source_layers": [
+        "subtlex"
+      ]
+    },
+    {
+      "headword": "ghosted",
+      "pos": "slang",
+      "cefr_level": "B1",
+      "freq_rank": 5299,
+      "ipa": "/ɡoʊstɪd/",
+      "chunk_en": "she ghosted me",
+      "chunk_ru": "она исчезла/перестала отвечать",
+      "cloze_sentence_en": "After two dates, she ___ me and never replied again.",
+      "cloze_target": "ghosted",
+      "sentence_ru": "После двух свиданий она исчезла и больше не отвечала.",
+      "usage_tip_ru": "Прошедшее время от 'ghost' — внезапно прекратить общение без объяснений.",
+      "source": "subtlex",
+      "register": "slang",
+      "slot_pattern": "she ghosted me",
+      "situation_tags": [
+        "subtlex"
+      ],
+      "contrasts": [
+        "she ghosted me"
+      ],
+      "source_layers": [
+        "subtlex"
+      ]
+    }
+  ]
+}

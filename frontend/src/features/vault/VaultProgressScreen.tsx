@@ -17,6 +17,8 @@ interface VaultProgressScreenProps {
   onPlayAudio: (audioUrl: string | null, fallbackText: string, voice?: string) => void;
 }
 
+const PAGE_SIZE = 50;
+
 export function VaultProgressScreen({
   currentVoice,
   onSelectVoice,
@@ -24,16 +26,20 @@ export function VaultProgressScreen({
 }: VaultProgressScreenProps) {
   const [overview, setOverview] = useState<VaultOverviewResponse | null>(null);
   const [lexicon, setLexicon] = useState<VaultLexiconRow[]>([]);
+  const [lexiconTotal, setLexiconTotal] = useState(0);
+  const [loadingMore, setLoadingMore] = useState(false);
   const [search, setSearch] = useState("");
   const [debouncedSearch, setDebouncedSearch] = useState("");
   const [statusFilter, setStatusFilter] = useState("all");
   const [sectionFilter, setSectionFilter] = useState<LexiconSectionFilter>("all");
+  const [cefrFilter, setCefrFilter] = useState("ALL");
   const [settingsOpen, setSettingsOpen] = useState(false);
   const [optMsg, setOptMsg] = useState<string | null>(null);
   const [optimizing, setOptimizing] = useState(false);
 
   const overviewAbortRef = useRef<AbortController | null>(null);
   const lexiconAbortRef = useRef<AbortController | null>(null);
+  const lexiconRequestIdRef = useRef(0);
 
   useEffect(() => {
     const timer = window.setTimeout(() => setDebouncedSearch(search), 260);
@@ -54,20 +60,41 @@ export function VaultProgressScreen({
     }
   }, []);
 
-  const loadLexicon = useCallback(async () => {
-    lexiconAbortRef.current?.abort();
-    const controller = new AbortController();
-    lexiconAbortRef.current = controller;
-    const qs = new URLSearchParams({ search: debouncedSearch, status: statusFilter });
-    try {
-      const data = await apiGet<VaultLexiconResponse>(`/api/v1/vault/lexicon?${qs.toString()}`, {
-        signal: controller.signal,
+  const loadLexicon = useCallback(
+    async (offset = 0, append = false) => {
+      const requestId = ++lexiconRequestIdRef.current;
+      lexiconAbortRef.current?.abort();
+      const controller = new AbortController();
+      lexiconAbortRef.current = controller;
+      const qs = new URLSearchParams({
+        search: debouncedSearch,
+        status: statusFilter,
+        cefr: cefrFilter,
+        unit_type: sectionFilter,
+        limit: String(PAGE_SIZE),
+        offset: String(offset),
       });
-      setLexicon(data.items);
-    } catch (err: unknown) {
-      if (err instanceof DOMException && err.name === "AbortError") return;
-    }
-  }, [debouncedSearch, statusFilter]);
+      if (append) setLoadingMore(true);
+      if (!append) {
+        setLoadingMore(false);
+        setLexicon([]);
+        setLexiconTotal(0);
+      }
+      try {
+        const data = await apiGet<VaultLexiconResponse>(`/api/v1/vault/lexicon?${qs.toString()}`, {
+          signal: controller.signal,
+        });
+        if (requestId !== lexiconRequestIdRef.current) return;
+        setLexiconTotal(data.total);
+        setLexicon((prev) => (append ? [...prev, ...data.items] : data.items));
+      } catch (err: unknown) {
+        if (err instanceof DOMException && err.name === "AbortError") return;
+      } finally {
+        if (requestId === lexiconRequestIdRef.current) setLoadingMore(false);
+      }
+    },
+    [debouncedSearch, statusFilter, cefrFilter, sectionFilter],
+  );
 
   useEffect(() => {
     void loadOverview();
@@ -75,7 +102,7 @@ export function VaultProgressScreen({
   }, [loadOverview]);
 
   useEffect(() => {
-    void loadLexicon();
+    void loadLexicon(0, false);
     return () => lexiconAbortRef.current?.abort();
   }, [loadLexicon]);
 
@@ -86,7 +113,7 @@ export function VaultProgressScreen({
         `/api/v1/vault/leeches/${lexiconItemId}/rewrite`
       );
       setOptMsg(res.detail);
-      await loadLexicon();
+      await loadLexicon(0, false);
     } catch (err: unknown) {
       setOptMsg(
         err instanceof Error
@@ -166,11 +193,17 @@ export function VaultProgressScreen({
 
         <VaultLexiconList
           items={lexicon}
+          totalCount={lexiconTotal}
+          hasMore={lexicon.length < lexiconTotal}
+          loadingMore={loadingMore}
+          onLoadMore={() => void loadLexicon(lexicon.length, true)}
           search={search}
           statusFilter={statusFilter}
-          sectionFilter={sectionFilter}
-          onSectionChange={setSectionFilter}
-          onSearchChange={setSearch}
+        sectionFilter={sectionFilter}
+        onSectionChange={setSectionFilter}
+        cefrFilter={cefrFilter}
+        onCefrChange={setCefrFilter}
+        onSearchChange={setSearch}
           onStatusChange={setStatusFilter}
           onPlayAudio={(url, txt) => onPlayAudio(url, txt)}
           onRewriteLeech={(id) => void handleRewriteLeech(id)}

@@ -1,0 +1,356 @@
+{
+  "type": "unit",
+  "order_idx": 15,
+  "cefr_level": "A1",
+  "slug": "a0-unit-01-alphabet-phonics",
+  "title": "A1 · Алфавит, правила чтения и базовые звуки",
+  "grammar_topic": "Алфавит, открытый/закрытый слог и диграфы th, sh, ch, ph",
+  "grammar_micro_note": "В английском написание не всегда совпадает со звучанием. Начни с четырёх главных сочетаний: th (/θ/ или /ð/), sh (/ʃ/), ch (/tʃ/), ph (/f/). Немая 'e' в конце часто меняет гласную: cap → cape.",
+  "story_text": "Hi! My name is Max. Can you spell that, please? Yes, M-A-X. I read three short words every day: ship, cheese, and phone. In the word make, the letter e at the end is silent. It helps the letter a say its name. English spelling looks strange at first, but simple rules make reading easy.",
+  "story_translation": "Привет! Меня зовут Макс. Можете продиктовать по буквам? Да, M-A-X. Я читаю три коротких слова каждый день: корабль, сыр и телефон. В слове make буква e в конце немая. Она помогает букве a звучать как в алфавите. Поначалу английское правописание кажется странным, но простые правила упрощают чтение.",
+  "sparring_prompt_seed": {
+    "scenario_title": "Spell Your Name",
+    "ai_role": "Patient English tutor helping a complete beginner",
+    "user_goal_ru": "Назови своё имя по буквам и прочитай вслух 3 коротких слова.",
+    "opening_line_en": "Hi! How do you spell your name?",
+    "opening_line_ru": "Привет! Как пишется твоё имя по буквам?",
+    "forbidden_grammar": [
+      "Present Perfect",
+      "Conditionals",
+      "Passive Voice"
+    ],
+    "max_words_per_sentence": 7
+  },
+  "lexicon_items": [
+    {
+      "headword": "spell",
+      "pos": "verb",
+      "cefr_level": "A1",
+      "freq_rank": 2064,
+      "ipa": "/spel/",
+      "chunk_en": "spell your name",
+      "chunk_ru": "произнести имя по буквам",
+      "cloze_sentence_en": "Could you ___ , please?",
+      "cloze_target": "spell your name",
+      "sentence_ru": "Не могли бы вы произнести имя по буквам?",
+      "usage_tip_ru": "Ключевая фраза при регистрации, звонке или знакомстве.",
+      "source": "ngsl_s",
+      "register": "neutral",
+      "slot_pattern": "spell + [noun]",
+      "situation_tags": [
+        "A0",
+        "база",
+        "знакомство"
+      ],
+      "contrasts": [
+        "say — сказать целиком"
+      ],
+      "source_layers": [
+        "ngsl_s",
+        "ngsl"
+      ]
+    },
+    {
+      "headword": "letter",
+      "pos": "noun",
+      "cefr_level": "A1",
+      "freq_rank": 1149,
+      "ipa": "/ˈletər/",
+      "chunk_en": "the first letter",
+      "chunk_ru": "первая буква",
+      "cloze_sentence_en": "What is ___ of your name?",
+      "cloze_target": "the first letter",
+      "sentence_ru": "Какая первая буква твоего имени?",
+      "usage_tip_ru": "Letter = и 'буква', и 'письмо' (по контексту).",
+      "source": "ngsl",
+      "register": "neutral",
+      "slot_pattern": "the + first + letter",
+      "situation_tags": [
+        "A0",
+        "чтение",
+        "алфавит"
+      ],
+      "contrasts": [
+        "word — целое слово"
+      ],
+      "source_layers": [
+        "ngsl",
+        "subtlex"
+      ]
+    },
+    {
+      "headword": "vowel",
+      "pos": "noun",
+      "cefr_level": "A1",
+      "freq_rank": 5320,
+      "ipa": "/ˈvaʊəl/",
+      "chunk_en": "a short vowel",
+      "chunk_ru": "краткий гласный звук",
+      "cloze_sentence_en": "The word 'cat' has ___ sound.",
+      "cloze_target": "a short vowel",
+      "sentence_ru": "В слове 'cat' краткий гласный звук.",
+      "usage_tip_ru": "В английском 5 букв гласных (a, e, i, o, u), но звуков гораздо больше.",
+      "source": "ngsl",
+      "register": "neutral",
+      "slot_pattern": "short/long + vowel",
+      "situation_tags": [
+        "A0",
+        "фонетика"
+      ],
+      "contrasts": [
+        "consonant — согласный"
+      ],
+      "source_layers": [
+        "ngsl"
+      ]
+    },
+    {
+      "headword": "consonant",
+      "pos": "noun",
+      "cefr_level": "A1",
+      "freq_rank": 5310,
+      "ipa": "/ˈkɒnsənənt/",
+      "chunk_en": "a voiced consonant",
+      "chunk_ru": "звонкий согласный",
+      "cloze_sentence_en": "'B' is ___ sound in English.",
+      "cloze_target": "a voiced consonant",
+      "sentence_ru": "'B' — звонкий согласный звук в английском.",
+      "usage_tip_ru": "Звонкие согласные в конце слов в английском не оглушаются (bag ≠ back).",
+      "source": "ngsl",
+      "register": "neutral",
+      "slot_pattern": "voiced/voiceless + consonant",
+      "situation_tags": [
+        "A0",
+        "фонетика"
+      ],
+      "contrasts": [
+        "vowel — гласный"
+      ],
+      "source_layers": [
+        "ngsl"
+      ]
+    },
+    {
+      "headword": "silent",
+      "pos": "adj",
+      "cefr_level": "A1",
+      "freq_rank": 3172,
+      "ipa": "/ˈsaɪlənt/",
+      "chunk_en": "a silent letter",
+      "chunk_ru": "немая буква",
+      "cloze_sentence_en": "The 'k' in 'know' is ___ .",
+      "cloze_target": "a silent letter",
+      "sentence_ru": "Буква 'k' в слове 'know' не читается.",
+      "usage_tip_ru": "Частые немые буквы: k (know), w (write), e в конце (make).",
+      "source": "ngsl",
+      "register": "neutral",
+      "slot_pattern": "silent + [letter]",
+      "situation_tags": [
+        "A0",
+        "чтение"
+      ],
+      "contrasts": [
+        "loud — громкий"
+      ],
+      "source_layers": [
+        "ngsl",
+        "subtlex"
+      ]
+    },
+    {
+      "headword": "three",
+      "pos": "num",
+      "cefr_level": "A1",
+      "freq_rank": 331,
+      "ipa": "/θriː/",
+      "chunk_en": "three things (th /θ/)",
+      "chunk_ru": "три вещи (глухой th)",
+      "cloze_sentence_en": "I need ___ from the shop.",
+      "cloze_target": "three things",
+      "sentence_ru": "Мне нужны три вещи из магазина.",
+      "usage_tip_ru": "Глухой th /θ/: кончик языка слегка между зубами, без звука 'с' или 'ф'.",
+      "source": "ngsl",
+      "register": "neutral",
+      "slot_pattern": "three + [plural noun]",
+      "situation_tags": [
+        "A0",
+        "фонетика",
+        "числа"
+      ],
+      "contrasts": [
+        "tree — дерево (без th)"
+      ],
+      "source_layers": [
+        "ngsl",
+        "subtlex"
+      ]
+    },
+    {
+      "headword": "this",
+      "pos": "det",
+      "cefr_level": "A1",
+      "freq_rank": 18,
+      "ipa": "/ðɪs/",
+      "chunk_en": "this one (th /ð/)",
+      "chunk_ru": "вот этот (звонкий th)",
+      "cloze_sentence_en": "I like ___ very much.",
+      "cloze_target": "this one",
+      "sentence_ru": "Мне очень нравится вот этот.",
+      "usage_tip_ru": "Звонкий th /ð/: как /θ/, но с голосом (не превращай в русское 'з').",
+      "source": "ngsl_s",
+      "register": "neutral",
+      "slot_pattern": "this + [singular noun]",
+      "situation_tags": [
+        "A0",
+        "фонетика",
+        "база"
+      ],
+      "contrasts": [
+        "that — тот (далеко)"
+      ],
+      "source_layers": [
+        "ngsl_s",
+        "ngsl"
+      ]
+    },
+    {
+      "headword": "ship",
+      "pos": "noun",
+      "cefr_level": "A1",
+      "freq_rank": 1023,
+      "ipa": "/ʃɪp/",
+      "chunk_en": "a big ship (sh /ʃ/)",
+      "chunk_ru": "большой корабль (диграф sh)",
+      "cloze_sentence_en": "We can see ___ on the water.",
+      "cloze_target": "a big ship",
+      "sentence_ru": "Мы видим большой корабль на воде.",
+      "usage_tip_ru": "Сочетание sh всегда читается как мягкое 'ш' /ʃ/.",
+      "source": "ngsl",
+      "register": "neutral",
+      "slot_pattern": "sh -> /ʃ/",
+      "situation_tags": [
+        "A0",
+        "чтение",
+        "фонетика"
+      ],
+      "contrasts": [
+        "sheep — овца (долгий /iː/)"
+      ],
+      "source_layers": [
+        "ngsl"
+      ]
+    },
+    {
+      "headword": "cheese",
+      "pos": "noun",
+      "cefr_level": "A1",
+      "freq_rank": 2114,
+      "ipa": "/tʃiːz/",
+      "chunk_en": "fresh cheese (ch /tʃ/)",
+      "chunk_ru": "свежий сыр (диграф ch)",
+      "cloze_sentence_en": "There is ___ in the fridge.",
+      "cloze_target": "fresh cheese",
+      "sentence_ru": "В холодильнике есть свежий сыр.",
+      "usage_tip_ru": "Диграф ch читается как /tʃ/, а ee даёт долгий /iː/.",
+      "source": "ngsl",
+      "register": "neutral",
+      "slot_pattern": "ch -> /tʃ/, ee -> /iː/",
+      "situation_tags": [
+        "A0",
+        "чтение",
+        "еда"
+      ],
+      "contrasts": [
+        "she's — она есть"
+      ],
+      "source_layers": [
+        "ngsl",
+        "subtlex"
+      ]
+    },
+    {
+      "headword": "phone",
+      "pos": "noun",
+      "cefr_level": "A1",
+      "freq_rank": 509,
+      "ipa": "/foʊn/",
+      "chunk_en": "on my phone (ph /f/)",
+      "chunk_ru": "на моём телефоне (диграф ph)",
+      "cloze_sentence_en": "The map is ___ right now.",
+      "cloze_target": "on my phone",
+      "sentence_ru": "Карта сейчас у меня в телефоне.",
+      "usage_tip_ru": "Сочетание ph читается как /f/: phone, photo, phrase.",
+      "source": "ngsl_s",
+      "register": "neutral",
+      "slot_pattern": "ph -> /f/",
+      "situation_tags": [
+        "A0",
+        "чтение",
+        "база"
+      ],
+      "contrasts": [
+        "call — позвонить"
+      ],
+      "source_layers": [
+        "ngsl_s",
+        "subtlex"
+      ]
+    },
+    {
+      "headword": "read",
+      "pos": "verb",
+      "cefr_level": "A1",
+      "freq_rank": 597,
+      "ipa": "/riːd/",
+      "chunk_en": "read out loud",
+      "chunk_ru": "читать вслух",
+      "cloze_sentence_en": "Please ___ this short line.",
+      "cloze_target": "read out loud",
+      "sentence_ru": "Пожалуйста, прочитай эту короткую строку вслух.",
+      "usage_tip_ru": "Чтение вслух тренирует связку глаз → рот → слух.",
+      "source": "ngsl",
+      "register": "neutral",
+      "slot_pattern": "read + out loud",
+      "situation_tags": [
+        "A0",
+        "чтение",
+        "практика"
+      ],
+      "contrasts": [
+        "read (past) — /red/"
+      ],
+      "source_layers": [
+        "ngsl",
+        "subtlex"
+      ]
+    },
+    {
+      "headword": "sound",
+      "pos": "noun",
+      "cefr_level": "A1",
+      "freq_rank": 836,
+      "ipa": "/saʊnd/",
+      "chunk_en": "the right sound",
+      "chunk_ru": "правильный звук",
+      "cloze_sentence_en": "Listen and copy ___ carefully.",
+      "cloze_target": "the right sound",
+      "sentence_ru": "Слушай и внимательно повторяй правильный звук.",
+      "usage_tip_ru": "Внимание: 'sound' может быть и существительным 'звук', и глаголом 'звучать'.",
+      "source": "ngsl_s",
+      "register": "neutral",
+      "slot_pattern": "the + right + sound",
+      "situation_tags": [
+        "A0",
+        "фонетика",
+        "shadowing"
+      ],
+      "contrasts": [
+        "noise — шум"
+      ],
+      "source_layers": [
+        "ngsl_s",
+        "ngsl"
+      ]
+    }
+  ]
+}

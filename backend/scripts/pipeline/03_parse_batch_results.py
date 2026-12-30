@@ -8,7 +8,7 @@ from typing import Any, Literal
 
 from pydantic import BaseModel, Field, ValidationError, field_validator
 
-ALLOWED_CEFR = Literal["A1", "A2", "B1", "B2", "C1", "C2"]
+ALLOWED_CEFR = Literal["A0", "A1", "A2", "B1", "B2", "C1", "C2"]
 _FENCE_RE = re.compile(r"^```(?:json)?\s*(.*?)\s*```$", re.DOTALL | re.IGNORECASE)
 
 

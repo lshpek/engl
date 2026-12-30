@@ -1,6 +1,7 @@
 import type { CourseLevel, CourseOverview, CourseVideo } from "../../shared/types/courses";
 import { CourseGoalCard } from "./CourseGoalCard";
 import { PlanHeroCard } from "./PlanHeroCard";
+import { Roadmap365Card } from "./Roadmap365Card";
 import { StageList } from "./StageList";
 
 interface PlanTabProps {
@@ -32,6 +33,8 @@ export function PlanTab({ overview, onOpenVideo, onOpenStage, onOpenVideosTab }:
         targetLevel={overview.target_level}
         onOpenStage={onOpenStage}
       />
+
+      <Roadmap365Card currentLevel={overview.current_level} />
 
       {currentStage && (
         <section className="space-y-3">

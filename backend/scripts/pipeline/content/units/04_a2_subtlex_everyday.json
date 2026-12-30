@@ -1,4 +1,5 @@
 {
+  "type": "unit",
   "order_idx": 7,
   "cefr_level": "A2",
   "slug": "a2-subtlex-everyday",
@@ -13,19 +14,293 @@
     "user_goal_ru": "Расскажи, как прошёл день, используя пять частотных разговорных слов и естественные паузы.",
     "opening_line_en": "Hey, what's that stuff you've got there?",
     "opening_line_ru": "Привет, что это за вещи у тебя там?",
-    "forbidden_grammar": ["Passive Voice", "Future Perfect"],
+    "forbidden_grammar": [
+      "Passive Voice",
+      "Future Perfect"
+    ],
     "max_words_per_sentence": 10
   },
   "lexicon_items": [
-    {"headword": "stuff", "pos": "noun", "cefr_level": "A2", "ipa": "/stʌf/", "chunk_en": "stuff (uncountable)", "chunk_ru": "вещи, всякое такое (разг.)", "cloze_sentence_en": "I've got too much ___ to do before Friday.", "cloze_target": "stuff", "sentence_ru": "У меня слишком много всего навалено до пятницы.", "usage_tip_ru": "Stuff = вещи, дела или материал; неисчисляемое. В формальной речи — things, materials, items.", "source": "subtlex", "register": "spoken", "slot_pattern": "uncountable noun / much stuff", "situation_tags": ["повседневность", "работа"], "contrasts": ["things — нейтрально", "material — формально"], "source_layers": ["subtlex", "ngsl_s"]},
-    {"headword": "guy", "pos": "noun", "cefr_level": "A2", "ipa": "/ɡaɪ/", "chunk_en": "guy / guys", "chunk_ru": "парень; ребята (разг.)", "cloze_sentence_en": "Hey ___, is this seat taken?", "cloze_target": "guys", "sentence_ru": "Ребята, это место занято?", "usage_tip_ru": "Guy = парень или мужчина; guys — обращение к группе. Очень часто в США; британцы чаще скажут bloke или chaps.", "source": "subtlex", "register": "spoken", "slot_pattern": "a guy / you guys / hey guys", "situation_tags": ["друзья", "обращение"], "contrasts": ["man — нейтрально", "bloke — британское разговорное"], "source_layers": ["subtlex", "ngsl_s"]},
-    {"headword": "pretty", "pos": "adverb", "cefr_level": "A2", "ipa": "/ˈprɪti/", "chunk_en": "pretty + adjective", "chunk_ru": "довольно, вполне (разг.)", "cloze_sentence_en": "The film was ___ good, actually.", "cloze_target": "pretty", "sentence_ru": "Фильм был, вообще-то, довольно хороший.", "usage_tip_ru": "Pretty = quite или fairly. Pretty good — чаще положительная оценка. Не путайте с прилагательным pretty — «симпатичная».", "source": "subtlex", "register": "spoken", "slot_pattern": "pretty + adjective", "situation_tags": ["мнения", "оценка"], "contrasts": ["quite — британское «вполне», американское «очень»", "fairly — нейтральнее"], "source_layers": ["subtlex", "ngsl_s"]},
-    {"headword": "guess", "pos": "verb", "cefr_level": "A2", "ipa": "/ɡes/", "chunk_en": "I guess (that) + clause", "chunk_ru": "наверное, думаю; догадываться", "cloze_sentence_en": "It's late — I ___ we should head home.", "cloze_target": "guess", "sentence_ru": "Поздно — наверное, нам пора домой.", "usage_tip_ru": "I guess = I suppose (американское, разговорное). Guess = угадать; I guess so / I guess not — краткие ответы.", "source": "subtlex", "register": "spoken", "slot_pattern": "I guess (that) + clause", "situation_tags": ["мнения", "предположения"], "contrasts": ["suppose — чуть формальнее", "think — нейтрально"], "source_layers": ["subtlex", "ngsl_s"]},
-    {"headword": "maybe", "pos": "adverb", "cefr_level": "A2", "ipa": "/ˈmeɪbi/", "chunk_en": "maybe + clause/adjective", "chunk_ru": "может быть, возможно", "cloze_sentence_en": "___ we can take the earlier train.", "cloze_target": "Maybe", "sentence_ru": "Может быть, мы можем поехать более ранним поездом?", "usage_tip_ru": "Maybe смягчает предложение или предположение. May be (два слова) = might be. В ответе на просьбу лучше perhaps или sure.", "source": "subtlex", "register": "neutral", "slot_pattern": "Maybe + clause", "situation_tags": ["планы", "предположения"], "contrasts": ["perhaps — формальнее", "may be — глагол may + be"], "source_layers": ["subtlex", "ngsl", "ngsl_s"]},
-    {"headword": "probably", "pos": "adverb", "cefr_level": "A2", "ipa": "/ˈprɑːbəbli/", "chunk_en": "probably + verb/adjective", "chunk_ru": "вероятно, скорее всего", "cloze_sentence_en": "She's ___ already left; the lights are off.", "cloze_target": "probably", "sentence_ru": "Она, вероятно, уже ушла — свет выключен.", "usage_tip_ru": "Probably — высокая вероятность, выше чем maybe. В речи часто звучит как prolly, но не пишите так в официальных текстах.", "source": "subtlex", "register": "neutral", "slot_pattern": "subject + probably + verb", "situation_tags": ["прогнозы", "мнение"], "contrasts": ["possibly — ниже уверенность", "likely — более письменное и формальное"], "source_layers": ["subtlex", "ngsl"]},
-    {"headword": "anyway", "pos": "adverb", "cefr_level": "A2", "ipa": "/ˈeniweɪ/", "chunk_en": "anyway (discourse marker)", "chunk_ru": "в любом случае; кстати; ладно", "cloze_sentence_en": "It's too expensive. ___, we don't really need it.", "cloze_target": "Anyway", "sentence_ru": "Это слишком дорого. В любом случае нам это не очень нужно.", "usage_tip_ru": "Anyway возвращает к теме, закрывает её («ладно») или вводит новую («кстати»). В формальном тексте — in any case / regardless.", "source": "subtlex", "register": "spoken", "slot_pattern": "Anyway, + clause", "situation_tags": ["дискурс", "переход"], "contrasts": ["by the way — новая тема, кстати", "in any case — формальнее"], "source_layers": ["subtlex", "ngsl_s"]},
-    {"headword": "a lot of", "pos": "phrase", "cefr_level": "A2", "ipa": "/ə ˈlɑːt əv/", "chunk_en": "a lot of + uncountable/countable plural", "chunk_ru": "много", "cloze_sentence_en": "There were ___ people at the station this morning.", "cloze_target": "a lot of", "sentence_ru": "Этим утром на станции было много людей.", "usage_tip_ru": "A lot of — нейтрально-разговорное; lots of — разговорнее. В формальном тексте — many (countable) или much (uncountable).", "source": "subtlex", "register": "neutral", "slot_pattern": "a lot of + noun", "situation_tags": ["количество", "повседневность"], "contrasts": ["many/much — формальнее", "plenty of — достаточно или много"], "source_layers": ["subtlex", "ngsl"]},
-    {"headword": "thing", "pos": "noun", "cefr_level": "A2", "ipa": "/θɪŋ/", "chunk_en": "thing / the thing is…", "chunk_ru": "вещь, дело, обстоятельство", "cloze_sentence_en": "The best ___ about the new office is the natural light.", "cloze_target": "thing", "sentence_ru": "Лучшее в новом офисе — естественный свет.", "usage_tip_ru": "Thing — очень общее слово. The thing is… — дело в том, что…; things — дела или ситуация. В письме лучше aspect или factor.", "source": "subtlex", "register": "neutral", "slot_pattern": "a/the + thing (+ about/of)", "situation_tags": ["предметы", "мнение"], "contrasts": ["stuff — ещё разговорнее, неисчисляемое", "matter — вопрос или дело (формальнее)"], "source_layers": ["subtlex", "ngsl"]},
-    {"headword": "happen", "pos": "verb", "cefr_level": "A2", "ipa": "/ˈhæpən/", "chunk_en": "happen (to) + noun", "chunk_ru": "случаться, происходить", "cloze_sentence_en": "What ___ to the parcel I sent last week?", "cloze_target": "happened", "sentence_ru": "Что случилось с посылкой, которую я отправила на прошлой неделе?", "usage_tip_ru": "Happen = происходить. В Present Perfect не ставится to be: What has happened? Happen to do — случайно сделать.", "source": "subtlex", "register": "neutral", "slot_pattern": "what happened / happen to + noun", "situation_tags": ["события", "вопросы"], "contrasts": ["occur — формальнее, особенно о событиях", "take place — запланированное событие"], "source_layers": ["subtlex", "ngsl_s"]}
+    {
+      "headword": "stuff",
+      "pos": "noun",
+      "cefr_level": "A2",
+      "freq_rank": 447,
+      "ipa": "/stʌf/",
+      "chunk_en": "stuff (uncountable)",
+      "chunk_ru": "вещи, всякое такое (разг.)",
+      "cloze_sentence_en": "I've got too much ___ to do before Friday.",
+      "cloze_target": "stuff",
+      "sentence_ru": "У меня слишком много всего навалено до пятницы.",
+      "usage_tip_ru": "Stuff = вещи, дела или материал; неисчисляемое. В формальной речи — things, materials, items.",
+      "source": "subtlex",
+      "register": "spoken",
+      "slot_pattern": "uncountable noun / much stuff",
+      "situation_tags": [
+        "повседневность",
+        "работа"
+      ],
+      "contrasts": [
+        "things — нейтрально",
+        "material — формально"
+      ],
+      "source_layers": [
+        "subtlex",
+        "ngsl_s"
+      ]
+    },
+    {
+      "headword": "guy",
+      "pos": "noun",
+      "cefr_level": "A2",
+      "freq_rank": 219,
+      "ipa": "/ɡaɪ/",
+      "chunk_en": "guy / guys",
+      "chunk_ru": "парень; ребята (разг.)",
+      "cloze_sentence_en": "Hey ___, is this seat taken?",
+      "cloze_target": "guys",
+      "sentence_ru": "Ребята, это место занято?",
+      "usage_tip_ru": "Guy = парень или мужчина; guys — обращение к группе. Очень часто в США; британцы чаще скажут bloke или chaps.",
+      "source": "subtlex",
+      "register": "spoken",
+      "slot_pattern": "a guy / you guys / hey guys",
+      "situation_tags": [
+        "друзья",
+        "обращение"
+      ],
+      "contrasts": [
+        "man — нейтрально",
+        "bloke — британское разговорное"
+      ],
+      "source_layers": [
+        "subtlex",
+        "ngsl_s"
+      ]
+    },
+    {
+      "headword": "pretty",
+      "pos": "adverb",
+      "cefr_level": "A2",
+      "freq_rank": 399,
+      "ipa": "/ˈprɪti/",
+      "chunk_en": "pretty + adjective",
+      "chunk_ru": "довольно, вполне (разг.)",
+      "cloze_sentence_en": "The film was ___ good, actually.",
+      "cloze_target": "pretty",
+      "sentence_ru": "Фильм был, вообще-то, довольно хороший.",
+      "usage_tip_ru": "Pretty = quite или fairly. Pretty good — чаще положительная оценка. Не путайте с прилагательным pretty — «симпатичная».",
+      "source": "subtlex",
+      "register": "spoken",
+      "slot_pattern": "pretty + adjective",
+      "situation_tags": [
+        "мнения",
+        "оценка"
+      ],
+      "contrasts": [
+        "quite — британское «вполне», американское «очень»",
+        "fairly — нейтральнее"
+      ],
+      "source_layers": [
+        "subtlex",
+        "ngsl_s"
+      ]
+    },
+    {
+      "headword": "guess",
+      "pos": "verb",
+      "cefr_level": "A2",
+      "freq_rank": 358,
+      "ipa": "/ɡes/",
+      "chunk_en": "I guess (that) + clause",
+      "chunk_ru": "наверное, думаю; догадываться",
+      "cloze_sentence_en": "It's late — I ___ we should head home.",
+      "cloze_target": "guess",
+      "sentence_ru": "Поздно — наверное, нам пора домой.",
+      "usage_tip_ru": "I guess = I suppose (американское, разговорное). Guess = угадать; I guess so / I guess not — краткие ответы.",
+      "source": "subtlex",
+      "register": "spoken",
+      "slot_pattern": "I guess (that) + clause",
+      "situation_tags": [
+        "мнения",
+        "предположения"
+      ],
+      "contrasts": [
+        "suppose — чуть формальнее",
+        "think — нейтрально"
+      ],
+      "source_layers": [
+        "subtlex",
+        "ngsl_s"
+      ]
+    },
+    {
+      "headword": "maybe",
+      "pos": "adverb",
+      "cefr_level": "A2",
+      "freq_rank": 273,
+      "ipa": "/ˈmeɪbi/",
+      "chunk_en": "maybe + clause/adjective",
+      "chunk_ru": "может быть, возможно",
+      "cloze_sentence_en": "___ we can take the earlier train.",
+      "cloze_target": "Maybe",
+      "sentence_ru": "Может быть, мы можем поехать более ранним поездом?",
+      "usage_tip_ru": "Maybe смягчает предложение или предположение. May be (два слова) = might be. В ответе на просьбу лучше perhaps или sure.",
+      "source": "subtlex",
+      "register": "neutral",
+      "slot_pattern": "Maybe + clause",
+      "situation_tags": [
+        "планы",
+        "предположения"
+      ],
+      "contrasts": [
+        "perhaps — формальнее",
+        "may be — глагол may + be"
+      ],
+      "source_layers": [
+        "subtlex",
+        "ngsl",
+        "ngsl_s"
+      ]
+    },
+    {
+      "headword": "probably",
+      "pos": "adverb",
+      "cefr_level": "A2",
+      "freq_rank": 566,
+      "ipa": "/ˈprɑːbəbli/",
+      "chunk_en": "probably + verb/adjective",
+      "chunk_ru": "вероятно, скорее всего",
+      "cloze_sentence_en": "She's ___ already left; the lights are off.",
+      "cloze_target": "probably",
+      "sentence_ru": "Она, вероятно, уже ушла — свет выключен.",
+      "usage_tip_ru": "Probably — высокая вероятность, выше чем maybe. В речи часто звучит как prolly, но не пишите так в официальных текстах.",
+      "source": "subtlex",
+      "register": "neutral",
+      "slot_pattern": "subject + probably + verb",
+      "situation_tags": [
+        "прогнозы",
+        "мнение"
+      ],
+      "contrasts": [
+        "possibly — ниже уверенность",
+        "likely — более письменное и формальное"
+      ],
+      "source_layers": [
+        "subtlex",
+        "ngsl"
+      ]
+    },
+    {
+      "headword": "anyway",
+      "pos": "adverb",
+      "cefr_level": "A2",
+      "freq_rank": 757,
+      "ipa": "/ˈeniweɪ/",
+      "chunk_en": "anyway (discourse marker)",
+      "chunk_ru": "в любом случае; кстати; ладно",
+      "cloze_sentence_en": "It's too expensive. ___, we don't really need it.",
+      "cloze_target": "Anyway",
+      "sentence_ru": "Это слишком дорого. В любом случае нам это не очень нужно.",
+      "usage_tip_ru": "Anyway возвращает к теме, закрывает её («ладно») или вводит новую («кстати»). В формальном тексте — in any case / regardless.",
+      "source": "subtlex",
+      "register": "spoken",
+      "slot_pattern": "Anyway, + clause",
+      "situation_tags": [
+        "дискурс",
+        "переход"
+      ],
+      "contrasts": [
+        "by the way — новая тема, кстати",
+        "in any case — формальнее"
+      ],
+      "source_layers": [
+        "subtlex",
+        "ngsl_s"
+      ]
+    },
+    {
+      "headword": "a lot of",
+      "pos": "phrase",
+      "cefr_level": "A2",
+      "freq_rank": 271,
+      "ipa": "/ə ˈlɑːt əv/",
+      "chunk_en": "a lot of + uncountable/countable plural",
+      "chunk_ru": "много",
+      "cloze_sentence_en": "There were ___ people at the station this morning.",
+      "cloze_target": "a lot of",
+      "sentence_ru": "Этим утром на станции было много людей.",
+      "usage_tip_ru": "A lot of — нейтрально-разговорное; lots of — разговорнее. В формальном тексте — many (countable) или much (uncountable).",
+      "source": "subtlex",
+      "register": "neutral",
+      "slot_pattern": "a lot of + noun",
+      "situation_tags": [
+        "количество",
+        "повседневность"
+      ],
+      "contrasts": [
+        "many/much — формальнее",
+        "plenty of — достаточно или много"
+      ],
+      "source_layers": [
+        "subtlex",
+        "ngsl"
+      ]
+    },
+    {
+      "headword": "thing",
+      "pos": "noun",
+      "cefr_level": "A2",
+      "freq_rank": 172,
+      "ipa": "/θɪŋ/",
+      "chunk_en": "thing / the thing is…",
+      "chunk_ru": "вещь, дело, обстоятельство",
+      "cloze_sentence_en": "The best ___ about the new office is the natural light.",
+      "cloze_target": "thing",
+      "sentence_ru": "Лучшее в новом офисе — естественный свет.",
+      "usage_tip_ru": "Thing — очень общее слово. The thing is… — дело в том, что…; things — дела или ситуация. В письме лучше aspect или factor.",
+      "source": "subtlex",
+      "register": "neutral",
+      "slot_pattern": "a/the + thing (+ about/of)",
+      "situation_tags": [
+        "предметы",
+        "мнение"
+      ],
+      "contrasts": [
+        "stuff — ещё разговорнее, неисчисляемое",
+        "matter — вопрос или дело (формальнее)"
+      ],
+      "source_layers": [
+        "subtlex",
+        "ngsl"
+      ]
+    },
+    {
+      "headword": "happen",
+      "pos": "verb",
+      "cefr_level": "A2",
+      "freq_rank": 512,
+      "ipa": "/ˈhæpən/",
+      "chunk_en": "happen (to) + noun",
+      "chunk_ru": "случаться, происходить",
+      "cloze_sentence_en": "What ___ to the parcel I sent last week?",
+      "cloze_target": "happened",
+      "sentence_ru": "Что случилось с посылкой, которую я отправила на прошлой неделе?",
+      "usage_tip_ru": "Happen = происходить. В Present Perfect не ставится to be: What has happened? Happen to do — случайно сделать.",
+      "source": "subtlex",
+      "register": "neutral",
+      "slot_pattern": "what happened / happen to + noun",
+      "situation_tags": [
+        "события",
+        "вопросы"
+      ],
+      "contrasts": [
+        "occur — формальнее, особенно о событиях",
+        "take place — запланированное событие"
+      ],
+      "source_layers": [
+        "subtlex",
+        "ngsl_s"
+      ]
+    }
   ]
 }

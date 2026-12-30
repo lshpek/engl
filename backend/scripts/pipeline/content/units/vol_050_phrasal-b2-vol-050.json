@@ -1,0 +1,472 @@
+{
+  "type": "unit",
+  "order_idx": 50,
+  "cefr_level": "B2",
+  "slug": "phrasal-b2-vol-050",
+  "title": "PHRASAL B2 · Volume 50",
+  "grammar_topic": "PHRASAL vocabulary · B2",
+  "grammar_micro_note": "Отработка высокочастотной лексики в коротких контекстах и повторение по FSRS.",
+  "story_text": "Practice these high-frequency English words in short, clear everyday sentences. Read each example aloud and notice how the target word works in context.",
+  "story_translation": "Отработайте эти частотные английские слова в коротких и понятных предложениях. Читайте примеры вслух и обращайте внимание на употребление целевого слова в контексте.",
+  "sparring_prompt_seed": {
+    "scenario_title": "Vocabulary in everyday speech",
+    "ai_role": "friendly English coach",
+    "user_goal_ru": "Составь короткие предложения с новыми словами и обсуди их.",
+    "opening_line_en": "Let's practice a few new words together.",
+    "opening_line_ru": "Давай потренируем несколько новых слов вместе.",
+    "forbidden_grammar": [],
+    "max_words_per_sentence": 12
+  },
+  "lexicon_items": [
+    {
+      "headword": "break out",
+      "pos": "phrasal_verb",
+      "cefr_level": "B2",
+      "freq_rank": 648,
+      "ipa": "/breɪk aʊt/",
+      "chunk_en": "a fire breaks out",
+      "chunk_ru": "вспыхивает пожар",
+      "cloze_sentence_en": "A fire ___ in the kitchen last night.",
+      "cloze_target": "broke out",
+      "sentence_ru": "Прошлой ночью на кухне вспыхнул пожар.",
+      "usage_tip_ru": "Обычно о негативных событиях: война, болезнь, пожар.",
+      "source": "phrasal",
+      "register": "neutral",
+      "slot_pattern": "a fire breaks out",
+      "situation_tags": [
+        "phrasal"
+      ],
+      "contrasts": [
+        "a fire breaks out"
+      ],
+      "source_layers": [
+        "phrasal"
+      ]
+    },
+    {
+      "headword": "cut back",
+      "pos": "phrasal_verb",
+      "cefr_level": "B2",
+      "freq_rank": 696,
+      "ipa": "/kʌt bæk/",
+      "chunk_en": "cut back on spending",
+      "chunk_ru": "сократить расходы",
+      "cloze_sentence_en": "We need to ___ on spending.",
+      "cloze_target": "cut back",
+      "sentence_ru": "Нам нужно сократить расходы.",
+      "usage_tip_ru": "Часто с 'on' + существительное. Означает уменьшить количество.",
+      "source": "phrasal",
+      "register": "neutral",
+      "slot_pattern": "cut back on spending",
+      "situation_tags": [
+        "phrasal"
+      ],
+      "contrasts": [
+        "cut back on spending"
+      ],
+      "source_layers": [
+        "phrasal"
+      ]
+    },
+    {
+      "headword": "go without",
+      "pos": "phrasal_verb",
+      "cefr_level": "B2",
+      "freq_rank": 428,
+      "ipa": "/ɡəʊ wɪˈðaʊt/",
+      "chunk_en": "go without food",
+      "chunk_ru": "обходиться без еды",
+      "cloze_sentence_en": "We had to ___ food for two days.",
+      "cloze_target": "go without",
+      "sentence_ru": "Нам пришлось обходиться без еды два дня.",
+      "usage_tip_ru": "Используется, когда говорим о том, что у вас нет чего-то необходимого или желаемого.",
+      "source": "phrasal",
+      "register": "neutral",
+      "slot_pattern": "go without food",
+      "situation_tags": [
+        "phrasal"
+      ],
+      "contrasts": [
+        "go without food"
+      ],
+      "source_layers": [
+        "phrasal"
+      ]
+    },
+    {
+      "headword": "lay off",
+      "pos": "phrasal_verb",
+      "cefr_level": "B2",
+      "freq_rank": 1734,
+      "ipa": "/leɪ ɒf/",
+      "chunk_en": "lay off workers",
+      "chunk_ru": "уволить работников (сократить)",
+      "cloze_sentence_en": "The factory ___ 200 workers last month.",
+      "cloze_target": "laid off",
+      "sentence_ru": "Фабрика уволила 200 рабочих в прошлом месяце.",
+      "usage_tip_ru": "Означает сокращение из-за экономии, не за проступок.",
+      "source": "phrasal",
+      "register": "neutral",
+      "slot_pattern": "lay off workers",
+      "situation_tags": [
+        "phrasal"
+      ],
+      "contrasts": [
+        "lay off workers"
+      ],
+      "source_layers": [
+        "phrasal"
+      ]
+    },
+    {
+      "headword": "live up to",
+      "pos": "phrasal_verb",
+      "cefr_level": "B2",
+      "freq_rank": 414,
+      "ipa": "/lɪv ʌp tuː/",
+      "chunk_en": "live up to expectations",
+      "chunk_ru": "соответствовать ожиданиям",
+      "cloze_sentence_en": "The film didn't ___ to the hype.",
+      "cloze_target": "live up",
+      "sentence_ru": "Фильм не оправдал ажиотажа.",
+      "usage_tip_ru": "Всегда с 'to' + существительное (expectations, promise).",
+      "source": "phrasal",
+      "register": "neutral",
+      "slot_pattern": "live up to expectations",
+      "situation_tags": [
+        "phrasal"
+      ],
+      "contrasts": [
+        "live up to expectations"
+      ],
+      "source_layers": [
+        "phrasal"
+      ]
+    },
+    {
+      "headword": "look into",
+      "pos": "phrasal_verb",
+      "cefr_level": "B2",
+      "freq_rank": 194,
+      "ipa": "/lʊk ˈɪntuː/",
+      "chunk_en": "look into the matter",
+      "chunk_ru": "расследовать дело",
+      "cloze_sentence_en": "The manager will ___ the complaint tomorrow.",
+      "cloze_target": "look into",
+      "sentence_ru": "Менеджер рассмотрит жалобу завтра.",
+      "usage_tip_ru": "Означает 'расследовать' или 'изучить', часто в официальном контексте.",
+      "source": "phrasal",
+      "register": "neutral",
+      "slot_pattern": "look into the matter",
+      "situation_tags": [
+        "phrasal"
+      ],
+      "contrasts": [
+        "look into the matter"
+      ],
+      "source_layers": [
+        "phrasal"
+      ]
+    },
+    {
+      "headword": "look up to",
+      "pos": "phrasal_verb",
+      "cefr_level": "B2",
+      "freq_rank": 164,
+      "ipa": "/lʊk ʌp tuː/",
+      "chunk_en": "look up to someone",
+      "chunk_ru": "уважать кого-то, восхищаться кем-то",
+      "cloze_sentence_en": "I've always ___ my older sister.",
+      "cloze_target": "looked up to",
+      "sentence_ru": "Я всегда восхищался своей старшей сестрой.",
+      "usage_tip_ru": "Используется с дополнением (кого-то), часто в перфектных временах.",
+      "source": "phrasal",
+      "register": "neutral",
+      "slot_pattern": "look up to someone",
+      "situation_tags": [
+        "phrasal"
+      ],
+      "contrasts": [
+        "look up to someone"
+      ],
+      "source_layers": [
+        "phrasal"
+      ]
+    },
+    {
+      "headword": "make out",
+      "pos": "phrasal_verb",
+      "cefr_level": "B2",
+      "freq_rank": 140,
+      "ipa": "/meɪk aʊt/",
+      "chunk_en": "make out what",
+      "chunk_ru": "разобрать, что",
+      "cloze_sentence_en": "I can't ___ what he's saying.",
+      "cloze_target": "make out",
+      "sentence_ru": "Я не могу разобрать, что он говорит.",
+      "usage_tip_ru": "Часто с отрицанием или вопросом, означает 'различить'.",
+      "source": "phrasal",
+      "register": "neutral",
+      "slot_pattern": "make out what",
+      "situation_tags": [
+        "phrasal"
+      ],
+      "contrasts": [
+        "make out what"
+      ],
+      "source_layers": [
+        "phrasal"
+      ]
+    },
+    {
+      "headword": "make up for",
+      "pos": "phrasal_verb",
+      "cefr_level": "B2",
+      "freq_rank": 139,
+      "ipa": "/meɪk ʌp fɔːr/",
+      "chunk_en": "make up for something",
+      "chunk_ru": "компенсировать что-то",
+      "cloze_sentence_en": "I'll ___ missing your birthday.",
+      "cloze_target": "make up for",
+      "sentence_ru": "Я компенсирую пропуск твоего дня рождения.",
+      "usage_tip_ru": "Требует дополнения после 'for'.",
+      "source": "phrasal",
+      "register": "neutral",
+      "slot_pattern": "make up for something",
+      "situation_tags": [
+        "phrasal"
+      ],
+      "contrasts": [
+        "make up for something"
+      ],
+      "source_layers": [
+        "phrasal"
+      ]
+    },
+    {
+      "headword": "pass away",
+      "pos": "phrasal_verb",
+      "cefr_level": "B2",
+      "freq_rank": 1045,
+      "ipa": "/pɑːs əˈweɪ/",
+      "chunk_en": "pass away peacefully",
+      "chunk_ru": "мирно уйти из жизни",
+      "cloze_sentence_en": "Her grandfather ___ last year.",
+      "cloze_target": "passed away",
+      "sentence_ru": "Её дедушка ушёл из жизни в прошлом году.",
+      "usage_tip_ru": "Вежливая замена слова 'die', используется в формальной речи.",
+      "source": "phrasal",
+      "register": "neutral",
+      "slot_pattern": "pass away peacefully",
+      "situation_tags": [
+        "phrasal"
+      ],
+      "contrasts": [
+        "pass away peacefully"
+      ],
+      "source_layers": [
+        "phrasal"
+      ]
+    },
+    {
+      "headword": "pick on",
+      "pos": "phrasal_verb",
+      "cefr_level": "B2",
+      "freq_rank": 726,
+      "ipa": "/pɪk ɒn/",
+      "chunk_en": "pick on someone",
+      "chunk_ru": "придираться к кому-то",
+      "cloze_sentence_en": "The older kids ___ him at school.",
+      "cloze_target": "picked on",
+      "sentence_ru": "Старшие дети придирались к нему в школе.",
+      "usage_tip_ru": "Имеет негативный оттенок, означает несправедливое обращение.",
+      "source": "phrasal",
+      "register": "neutral",
+      "slot_pattern": "pick on someone",
+      "situation_tags": [
+        "phrasal"
+      ],
+      "contrasts": [
+        "pick on someone"
+      ],
+      "source_layers": [
+        "phrasal"
+      ]
+    },
+    {
+      "headword": "put forward",
+      "pos": "phrasal_verb",
+      "cefr_level": "B2",
+      "freq_rank": 1346,
+      "ipa": "/pʊt ˈfɔːwəd/",
+      "chunk_en": "put forward a proposal",
+      "chunk_ru": "выдвинуть предложение",
+      "cloze_sentence_en": "She ___ a new proposal at the meeting.",
+      "cloze_target": "put forward",
+      "sentence_ru": "Она выдвинула новое предложение на собрании.",
+      "usage_tip_ru": "Используется с идеями, планами, предложениями; часто в формальном контексте.",
+      "source": "phrasal",
+      "register": "neutral",
+      "slot_pattern": "put forward a proposal",
+      "situation_tags": [
+        "phrasal"
+      ],
+      "contrasts": [
+        "put forward a proposal"
+      ],
+      "source_layers": [
+        "phrasal"
+      ]
+    },
+    {
+      "headword": "run through",
+      "pos": "phrasal_verb",
+      "cefr_level": "B2",
+      "freq_rank": 463,
+      "ipa": "/rʌn θruː/",
+      "chunk_en": "run through the plan",
+      "chunk_ru": "быстро просмотреть план",
+      "cloze_sentence_en": "Let's ___ the plan one more time.",
+      "cloze_target": "run through",
+      "sentence_ru": "Давай ещё раз быстро просмотрим план.",
+      "usage_tip_ru": "Означает 'быстро пройтись' по чему-то (плану, сценарию) для практики или проверки.",
+      "source": "phrasal",
+      "register": "neutral",
+      "slot_pattern": "run through the plan",
+      "situation_tags": [
+        "phrasal"
+      ],
+      "contrasts": [
+        "run through the plan"
+      ],
+      "source_layers": [
+        "phrasal"
+      ]
+    },
+    {
+      "headword": "shut down",
+      "pos": "phrasal_verb",
+      "cefr_level": "B2",
+      "freq_rank": 790,
+      "ipa": "/ʃʌt daʊn/",
+      "chunk_en": "shut down a factory permanently",
+      "chunk_ru": "навсегда закрыть завод",
+      "cloze_sentence_en": "The factory ___ last year.",
+      "cloze_target": "shut down",
+      "sentence_ru": "Завод закрылся в прошлом году.",
+      "usage_tip_ru": "Также используется для компьютера: 'shut down the computer'.",
+      "source": "phrasal",
+      "register": "neutral",
+      "slot_pattern": "shut down a factory permanently",
+      "situation_tags": [
+        "phrasal"
+      ],
+      "contrasts": [
+        "shut down a factory permanently"
+      ],
+      "source_layers": [
+        "phrasal"
+      ]
+    },
+    {
+      "headword": "take in",
+      "pos": "phrasal_verb",
+      "cefr_level": "B2",
+      "freq_rank": 112,
+      "ipa": "/teɪk ɪn/",
+      "chunk_en": "take in new information",
+      "chunk_ru": "усваивать новую информацию",
+      "cloze_sentence_en": "It was too much information to ___ in.",
+      "cloze_target": "take",
+      "sentence_ru": "Это было слишком много информации, чтобы её усвоить.",
+      "usage_tip_ru": "Также может означать 'обмануть' (be taken in by) — будьте внимательны к контексту.",
+      "source": "phrasal",
+      "register": "neutral",
+      "slot_pattern": "take in new information",
+      "situation_tags": [
+        "phrasal"
+      ],
+      "contrasts": [
+        "take in new information"
+      ],
+      "source_layers": [
+        "phrasal"
+      ]
+    },
+    {
+      "headword": "take over",
+      "pos": "phrasal_verb",
+      "cefr_level": "B2",
+      "freq_rank": 150,
+      "ipa": "/teɪk ˈəʊvər/",
+      "chunk_en": "take over a company",
+      "chunk_ru": "взять компанию под контроль",
+      "cloze_sentence_en": "When the owner retired, his daughter ___ the business over.",
+      "cloze_target": "took",
+      "sentence_ru": "Когда владелец вышел на пенсию, его дочь взяла бизнес под контроль.",
+      "usage_tip_ru": "Часто используется в бизнес-контексте: поглощение компании.",
+      "source": "phrasal",
+      "register": "neutral",
+      "slot_pattern": "take over a company",
+      "situation_tags": [
+        "phrasal"
+      ],
+      "contrasts": [
+        "take over a company"
+      ],
+      "source_layers": [
+        "phrasal"
+      ]
+    },
+    {
+      "headword": "walk out",
+      "pos": "phrasal_verb",
+      "cefr_level": "B2",
+      "freq_rank": 644,
+      "ipa": "/wɔːk aʊt/",
+      "chunk_en": "walk out of the meeting",
+      "chunk_ru": "выйти из собрания",
+      "cloze_sentence_en": "He got angry and ___ of the meeting.",
+      "cloze_target": "walked out",
+      "sentence_ru": "Он разозлился и вышел из собрания.",
+      "usage_tip_ru": "Часто с 'of' + место.",
+      "source": "phrasal",
+      "register": "neutral",
+      "slot_pattern": "walk out of the meeting",
+      "situation_tags": [
+        "phrasal"
+      ],
+      "contrasts": [
+        "walk out of the meeting"
+      ],
+      "source_layers": [
+        "phrasal"
+      ]
+    },
+    {
+      "headword": "wipe out",
+      "pos": "phrasal_verb",
+      "cefr_level": "B2",
+      "freq_rank": 3999,
+      "ipa": "/waɪp aʊt/",
+      "chunk_en": "wipe out a village",
+      "chunk_ru": "стереть с лица земли деревню",
+      "cloze_sentence_en": "The flood ___ the whole village.",
+      "cloze_target": "wiped out",
+      "sentence_ru": "Наводнение уничтожило всю деревню.",
+      "usage_tip_ru": "Означает полное уничтожение, часто о катастрофах.",
+      "source": "phrasal",
+      "register": "neutral",
+      "slot_pattern": "wipe out a village",
+      "situation_tags": [
+        "phrasal"
+      ],
+      "contrasts": [
+        "wipe out a village"
+      ],
+      "source_layers": [
+        "phrasal"
+      ]
+    }
+  ]
+}

@@ -66,6 +66,8 @@ async def read_vault_lexicon(
     cefr: str | None = Query(default=None),
     status: str = Query(default="all"),
     unit_type: str = Query(default="all"),
+    limit: int = Query(default=50, ge=1, le=200),
+    offset: int = Query(default=0, ge=0),
     db: AsyncSession = Depends(get_db),
 ) -> VaultLexiconResponse:
     return await vault_service.get_vault_lexicon(
@@ -74,6 +76,8 @@ async def read_vault_lexicon(
         cefr=cefr,
         status_filter=status,
         unit_type=unit_type,
+        limit=limit,
+        offset=offset,
     )
 
 

@@ -113,7 +113,7 @@ async def test_overview_is_personalized_and_progress_is_idempotent(tmp_path: Pat
     assert overview.active_unit.slug == "a1-unit-01-morning-coffee"
     assert [stage.level for stage in overview.stages] == ["A1", "A2", "B1", "B2"]
     assert [stage.state for stage in overview.stages] == ["current", "next", "next", "next"]
-    assert [len(stage.units) for stage in overview.stages] == [3, 3, 5, 2]
+    assert [len(stage.units) for stage in overview.stages] == [17, 14, 20, 11]
     assert overview.stats.videos_total == len(overview.videos) == 43
     assert overview.stats.videos_watched == 0
     assert overview.recommendations

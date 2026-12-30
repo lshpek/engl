@@ -1,0 +1,350 @@
+{
+  "type": "unit",
+  "order_idx": 16,
+  "cefr_level": "A1",
+  "slug": "a0-unit-02-greetings-survival",
+  "title": "A1 · Первые фразы выживания и знакомство",
+  "grammar_topic": "Местоимения I/you/he/she, глагол to be (am/is/are)",
+  "grammar_micro_note": "В русском можно сказать 'Я студент' без глагола, в английском глагол обязателен: I am a student, He is here, We are ready. В устной речи почти всегда сокращают: I'm, he's, we're.",
+  "story_text": "Hello! My name is Alex. I am from Kaluga. Nice to meet you! Excuse me, I am new here. Sorry, I do not understand. Could you repeat that, please? Please speak slowly. Thank you so much! No problem. See you tomorrow!",
+  "story_translation": "Привет! Меня зовут Алекс. Я из Калуги. Приятно познакомиться! Извините, я здесь новичок. Простите, я не понимаю. Не могли бы вы повторить? Говорите, пожалуйста, медленно. Большое спасибо! Не за что. Увидимся завтра!",
+  "sparring_prompt_seed": {
+    "scenario_title": "First Hello",
+    "ai_role": "Friendly classmate meeting you for the first time",
+    "user_goal_ru": "Поздоровайся, назови имя и попроси говорить медленнее.",
+    "opening_line_en": "Hey! I'm Sam. What's your name?",
+    "opening_line_ru": "Привет! Я Сэм. Как тебя зовут?",
+    "forbidden_grammar": [
+      "Present Perfect",
+      "Conditionals",
+      "Passive Voice"
+    ],
+    "max_words_per_sentence": 7
+  },
+  "lexicon_items": [
+    {
+      "headword": "hello",
+      "pos": "interj",
+      "cefr_level": "A1",
+      "freq_rank": 286,
+      "ipa": "/həˈloʊ/",
+      "chunk_en": "hello there",
+      "chunk_ru": "привет / здравствуйте",
+      "cloze_sentence_en": "___ , how are you today?",
+      "cloze_target": "Hello there",
+      "sentence_ru": "Привет, как ты сегодня?",
+      "usage_tip_ru": "Универсальное приветствие для любой ситуации.",
+      "source": "ngsl_s",
+      "register": "neutral",
+      "slot_pattern": "hello + [name/there]",
+      "situation_tags": [
+        "A0",
+        "приветствие"
+      ],
+      "contrasts": [
+        "hi — более неформально"
+      ],
+      "source_layers": [
+        "ngsl_s",
+        "subtlex"
+      ]
+    },
+    {
+      "headword": "goodbye",
+      "pos": "interj",
+      "cefr_level": "A1",
+      "freq_rank": 1228,
+      "ipa": "/ˌɡʊdˈbaɪ/",
+      "chunk_en": "say goodbye",
+      "chunk_ru": "попрощаться",
+      "cloze_sentence_en": "It is late, time to ___ .",
+      "cloze_target": "say goodbye",
+      "sentence_ru": "Уже поздно, пора прощаться.",
+      "usage_tip_ru": "В обычной речи чаще говорят 'bye' или 'see you'.",
+      "source": "ngsl_s",
+      "register": "neutral",
+      "slot_pattern": "say + goodbye",
+      "situation_tags": [
+        "A0",
+        "прощание"
+      ],
+      "contrasts": [
+        "see you — увидимся"
+      ],
+      "source_layers": [
+        "ngsl_s",
+        "subtlex"
+      ]
+    },
+    {
+      "headword": "please",
+      "pos": "adv",
+      "cefr_level": "A1",
+      "freq_rank": 254,
+      "ipa": "/pliːz/",
+      "chunk_en": "yes, please",
+      "chunk_ru": "да, пожалуйста",
+      "cloze_sentence_en": "More water? — ___ .",
+      "cloze_target": "Yes, please",
+      "sentence_ru": "Ещё воды? — Да, пожалуйста.",
+      "usage_tip_ru": "Всегда добавляй 'please' к просьбам, чтобы звучать вежливо.",
+      "source": "ngsl_s",
+      "register": "neutral",
+      "slot_pattern": "[request] + please",
+      "situation_tags": [
+        "A0",
+        "вежливость"
+      ],
+      "contrasts": [
+        "here you are — вот, держите"
+      ],
+      "source_layers": [
+        "ngsl_s",
+        "subtlex"
+      ]
+    },
+    {
+      "headword": "thank",
+      "pos": "verb",
+      "cefr_level": "A1",
+      "freq_rank": 189,
+      "ipa": "/θæŋk/",
+      "chunk_en": "thank you so much",
+      "chunk_ru": "большое спасибо",
+      "cloze_sentence_en": "___ for your help today.",
+      "cloze_target": "Thank you so much",
+      "sentence_ru": "Большое спасибо за помощь сегодня.",
+      "usage_tip_ru": "Обязательно тренируй глухой звук /θ/ в начале 'thank'.",
+      "source": "ngsl_s",
+      "register": "neutral",
+      "slot_pattern": "thank you + for + [noun]",
+      "situation_tags": [
+        "A0",
+        "вежливость"
+      ],
+      "contrasts": [
+        "thanks — неформально"
+      ],
+      "source_layers": [
+        "ngsl_s",
+        "subtlex"
+      ]
+    },
+    {
+      "headword": "sorry",
+      "pos": "adj",
+      "cefr_level": "A1",
+      "freq_rank": 190,
+      "ipa": "/ˈsɒri/",
+      "chunk_en": "I'm so sorry",
+      "chunk_ru": "мне очень жаль / извини",
+      "cloze_sentence_en": "___ , I am late again.",
+      "cloze_target": "I'm so sorry",
+      "sentence_ru": "Извини, я снова опоздал.",
+      "usage_tip_ru": "Используется и для извинения, и для сочувствия.",
+      "source": "ngsl_s",
+      "register": "spoken",
+      "slot_pattern": "I'm (so) sorry + [clause]",
+      "situation_tags": [
+        "A0",
+        "вежливость"
+      ],
+      "contrasts": [
+        "excuse me — привлечь внимание"
+      ],
+      "source_layers": [
+        "ngsl_s",
+        "subtlex"
+      ]
+    },
+    {
+      "headword": "name",
+      "pos": "noun",
+      "cefr_level": "A1",
+      "freq_rank": 251,
+      "ipa": "/neɪm/",
+      "chunk_en": "my name is",
+      "chunk_ru": "меня зовут",
+      "cloze_sentence_en": "Hello, ___ Alex.",
+      "cloze_target": "my name is",
+      "sentence_ru": "Привет, меня зовут Алекс.",
+      "usage_tip_ru": "В разговоре чаще звучит сокращённо: 'My name's...' или 'I'm...'.",
+      "source": "ngsl_s",
+      "register": "neutral",
+      "slot_pattern": "my name is + [name]",
+      "situation_tags": [
+        "A0",
+        "знакомство"
+      ],
+      "contrasts": [
+        "I'm [name] — короче и живее"
+      ],
+      "source_layers": [
+        "ngsl_s",
+        "ngsl"
+      ]
+    },
+    {
+      "headword": "meet",
+      "pos": "verb",
+      "cefr_level": "A1",
+      "freq_rank": 415,
+      "ipa": "/miːt/",
+      "chunk_en": "nice to meet you",
+      "chunk_ru": "приятно познакомиться",
+      "cloze_sentence_en": "Alex, ___ !",
+      "cloze_target": "nice to meet you",
+      "sentence_ru": "Алекс, приятно познакомиться!",
+      "usage_tip_ru": "Ответ на эту фразу: 'Nice to meet you too!'",
+      "source": "ngsl_s",
+      "register": "neutral",
+      "slot_pattern": "nice to meet + [person]",
+      "situation_tags": [
+        "A0",
+        "знакомство"
+      ],
+      "contrasts": [
+        "see — видеть (не первое знакомство)"
+      ],
+      "source_layers": [
+        "ngsl_s",
+        "subtlex"
+      ]
+    },
+    {
+      "headword": "understand",
+      "pos": "verb",
+      "cefr_level": "A1",
+      "freq_rank": 317,
+      "ipa": "/ˌʌndərˈstænd/",
+      "chunk_en": "I don't understand",
+      "chunk_ru": "я не понимаю",
+      "cloze_sentence_en": "Sorry, ___ this word.",
+      "cloze_target": "I don't understand",
+      "sentence_ru": "Прости, я не понимаю этого слова.",
+      "usage_tip_ru": "Фраза-спасатель: лучше сказать сразу, чем кивать наугад.",
+      "source": "ngsl_s",
+      "register": "neutral",
+      "slot_pattern": "I don't understand + [noun]",
+      "situation_tags": [
+        "A0",
+        "база",
+        "диалог"
+      ],
+      "contrasts": [
+        "know — знать факт"
+      ],
+      "source_layers": [
+        "ngsl_s",
+        "ngsl"
+      ]
+    },
+    {
+      "headword": "repeat",
+      "pos": "verb",
+      "cefr_level": "A1",
+      "freq_rank": 2739,
+      "ipa": "/rɪˈpiːt/",
+      "chunk_en": "please repeat that",
+      "chunk_ru": "повторите это, пожалуйста",
+      "cloze_sentence_en": "I missed it, ___ .",
+      "cloze_target": "please repeat that",
+      "sentence_ru": "Я прослушал, повторите, пожалуйста.",
+      "usage_tip_ru": "Более мягкий вариант для A2+: 'Could you say that again?'",
+      "source": "ngsl",
+      "register": "neutral",
+      "slot_pattern": "please repeat + [that/it]",
+      "situation_tags": [
+        "A0",
+        "диалог"
+      ],
+      "contrasts": [
+        "say again — разговорнее"
+      ],
+      "source_layers": [
+        "ngsl"
+      ]
+    },
+    {
+      "headword": "slowly",
+      "pos": "adv",
+      "cefr_level": "A1",
+      "freq_rank": 3081,
+      "ipa": "/ˈsloʊli/",
+      "chunk_en": "speak more slowly",
+      "chunk_ru": "говорите медленнее",
+      "cloze_sentence_en": "Could you ___ , please?",
+      "cloze_target": "speak more slowly",
+      "sentence_ru": "Не могли бы вы говорить медленнее?",
+      "usage_tip_ru": "Очень полезная просьба для первых живых диалогов.",
+      "source": "ngsl_s",
+      "register": "neutral",
+      "slot_pattern": "speak + (more) slowly",
+      "situation_tags": [
+        "A0",
+        "диалог"
+      ],
+      "contrasts": [
+        "fast — быстро"
+      ],
+      "source_layers": [
+        "ngsl_s",
+        "ngsl"
+      ]
+    },
+    {
+      "headword": "help",
+      "pos": "verb",
+      "cefr_level": "A1",
+      "freq_rank": 207,
+      "ipa": "/help/",
+      "chunk_en": "can you help me",
+      "chunk_ru": "можете мне помочь?",
+      "cloze_sentence_en": "Excuse me, ___ ?",
+      "cloze_target": "can you help me",
+      "sentence_ru": "Извините, вы можете мне помочь?",
+      "usage_tip_ru": "Работает везде: в магазине, на вокзале, на учёбе.",
+      "source": "ngsl_s",
+      "register": "neutral",
+      "slot_pattern": "can you help + [person]?",
+      "situation_tags": [
+        "A0",
+        "выживание"
+      ],
+      "contrasts": [
+        "need help — нужна помощь"
+      ],
+      "source_layers": [
+        "ngsl_s",
+        "subtlex"
+      ]
+    },
+    {
+      "headword": "yes",
+      "pos": "adv",
+      "cefr_level": "A1",
+      "freq_rank": 96,
+      "ipa": "/jes/",
+      "chunk_en": "yes, of course",
+      "chunk_ru": "да, конечно",
+      "cloze_sentence_en": "Is this seat free? — ___ .",
+      "cloze_target": "Yes, of course",
+      "sentence_ru": "Это место свободно? — Да, конечно.",
+      "usage_tip_ru": "Короткий и тёплый ответ вместо сухого 'yes'.",
+      "source": "ngsl_s",
+      "register": "neutral",
+      "slot_pattern": "yes, + of course",
+      "situation_tags": [
+        "A0",
+        "диалог"
+      ],
+      "contrasts": [
+        "no, sorry — вежливый отказ"
+      ],
+      "source_layers": [
+        "ngsl_s",
+        "subtlex"
+      ]
+    }
+  ]
+}

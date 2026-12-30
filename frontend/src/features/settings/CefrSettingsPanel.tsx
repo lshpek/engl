@@ -2,8 +2,8 @@ import { useEffect, useState } from "react";
 import { apiRequest, isQueuedResponse } from "../../shared/api/client";
 import { useWebPush } from "../../shared/hooks/useWebPush";
 
-type CefrLevel = "A1" | "A2" | "B1" | "B2" | "C1";
-const CEFR_LEVELS: readonly CefrLevel[] = ["A1", "A2", "B1", "B2", "C1"];
+type CefrLevel = "A1" | "A2" | "B1" | "B2";
+const CEFR_LEVELS: readonly CefrLevel[] = ["A1", "A2", "B1", "B2"];
 
 interface ProfileSettings {
   cefr_level: CefrLevel;
@@ -70,12 +70,13 @@ export function CefrSettingsPanel({ vapidPublicKey }: { vapidPublicKey?: string 
         </p>
       </div>
 
-      <div className="grid grid-cols-5 gap-1.5">
+      <div className="grid grid-cols-4 gap-1.5">
         {CEFR_LEVELS.map((level) => {
           const active = settings?.cefr_level === level;
           return (
             <button
               key={level}
+            title={level}
               type="button"
               disabled={saving}
               onClick={() => void updateSettings({ cefr_level: level })}

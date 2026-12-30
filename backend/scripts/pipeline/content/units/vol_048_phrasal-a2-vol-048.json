@@ -1,0 +1,1147 @@
+{
+  "type": "unit",
+  "order_idx": 48,
+  "cefr_level": "A2",
+  "slug": "phrasal-a2-vol-048",
+  "title": "PHRASAL A2 · Volume 48",
+  "grammar_topic": "PHRASAL vocabulary · A2",
+  "grammar_micro_note": "Отработка высокочастотной лексики в коротких контекстах и повторение по FSRS.",
+  "story_text": "Practice these high-frequency English words in short, clear everyday sentences. Read each example aloud and notice how the target word works in context.",
+  "story_translation": "Отработайте эти частотные английские слова в коротких и понятных предложениях. Читайте примеры вслух и обращайте внимание на употребление целевого слова в контексте.",
+  "sparring_prompt_seed": {
+    "scenario_title": "Vocabulary in everyday speech",
+    "ai_role": "friendly English coach",
+    "user_goal_ru": "Составь короткие предложения с новыми словами и обсуди их.",
+    "opening_line_en": "Let's practice a few new words together.",
+    "opening_line_ru": "Давай потренируем несколько новых слов вместе.",
+    "forbidden_grammar": [],
+    "max_words_per_sentence": 12
+  },
+  "lexicon_items": [
+    {
+      "headword": "clean up",
+      "pos": "phrasal_verb",
+      "cefr_level": "A2",
+      "freq_rank": 926,
+      "ipa": "/kliːn ʌp/",
+      "chunk_en": "clean up the mess",
+      "chunk_ru": "убрать беспорядок",
+      "cloze_sentence_en": "Please ___ the mess before dinner.",
+      "cloze_target": "clean up",
+      "sentence_ru": "Пожалуйста, убери беспорядок перед ужином.",
+      "usage_tip_ru": "Фразовый глагол, разделяемый: clean the mess up тоже верно.",
+      "source": "phrasal",
+      "register": "neutral",
+      "slot_pattern": "clean up the mess",
+      "situation_tags": [
+        "phrasal"
+      ],
+      "contrasts": [
+        "clean up the mess"
+      ],
+      "source_layers": [
+        "phrasal"
+      ]
+    },
+    {
+      "headword": "come back",
+      "pos": "phrasal_verb",
+      "cefr_level": "A2",
+      "freq_rank": 105,
+      "ipa": "/kʌm bæk/",
+      "chunk_en": "come back home",
+      "chunk_ru": "вернуться домой",
+      "cloze_sentence_en": "Please ___ home before midnight.",
+      "cloze_target": "come back",
+      "sentence_ru": "Пожалуйста, вернись домой до полуночи.",
+      "usage_tip_ru": "Означает 'возвращаться', часто с 'to' или 'home'.",
+      "source": "phrasal",
+      "register": "neutral",
+      "slot_pattern": "come back home",
+      "situation_tags": [
+        "phrasal"
+      ],
+      "contrasts": [
+        "come back home"
+      ],
+      "source_layers": [
+        "phrasal"
+      ]
+    },
+    {
+      "headword": "come on",
+      "pos": "phrasal_verb",
+      "cefr_level": "A2",
+      "freq_rank": 104,
+      "ipa": "/kʌm ɒn/",
+      "chunk_en": "come on, hurry up",
+      "chunk_ru": "давай, поторопись",
+      "cloze_sentence_en": "___, we're going to be late!",
+      "cloze_target": "Come on",
+      "sentence_ru": "Давай, мы опоздаем!",
+      "usage_tip_ru": "Восклицание для побуждения или нетерпения.",
+      "source": "phrasal",
+      "register": "neutral",
+      "slot_pattern": "come on, hurry up",
+      "situation_tags": [
+        "phrasal"
+      ],
+      "contrasts": [
+        "come on, hurry up"
+      ],
+      "source_layers": [
+        "phrasal"
+      ]
+    },
+    {
+      "headword": "come over",
+      "pos": "phrasal_verb",
+      "cefr_level": "A2",
+      "freq_rank": 149,
+      "ipa": "/kʌm ˈəʊvə/",
+      "chunk_en": "come over for dinner",
+      "chunk_ru": "прийти на ужин",
+      "cloze_sentence_en": "Do you want to ___ for dinner tonight?",
+      "cloze_target": "come over",
+      "sentence_ru": "Хочешь прийти к нам на ужин сегодня вечером?",
+      "usage_tip_ru": "Означает 'прийти в гости', обычно к кому-то домой.",
+      "source": "phrasal",
+      "register": "neutral",
+      "slot_pattern": "come over for dinner",
+      "situation_tags": [
+        "phrasal"
+      ],
+      "contrasts": [
+        "come over for dinner"
+      ],
+      "source_layers": [
+        "phrasal"
+      ]
+    },
+    {
+      "headword": "cross out",
+      "pos": "phrasal_verb",
+      "cefr_level": "A2",
+      "freq_rank": 1891,
+      "ipa": "/krɒs aʊt/",
+      "chunk_en": "cross out a word",
+      "chunk_ru": "зачеркнуть слово",
+      "cloze_sentence_en": "___ the wrong answer.",
+      "cloze_target": "Cross out",
+      "sentence_ru": "Зачеркните неправильный ответ.",
+      "usage_tip_ru": "Означает зачеркнуть линией. Можно разделять: 'cross it out'.",
+      "source": "phrasal",
+      "register": "neutral",
+      "slot_pattern": "cross out a word",
+      "situation_tags": [
+        "phrasal"
+      ],
+      "contrasts": [
+        "cross out a word"
+      ],
+      "source_layers": [
+        "phrasal"
+      ]
+    },
+    {
+      "headword": "drop by",
+      "pos": "phrasal_verb",
+      "cefr_level": "A2",
+      "freq_rank": 1010,
+      "ipa": "/drɒp baɪ/",
+      "chunk_en": "drop by anytime",
+      "chunk_ru": "заходи в любое время",
+      "cloze_sentence_en": "___ any time.",
+      "cloze_target": "Drop by",
+      "sentence_ru": "Заходи в любое время.",
+      "usage_tip_ru": "Означает короткий незапланированный визит.",
+      "source": "phrasal",
+      "register": "neutral",
+      "slot_pattern": "drop by anytime",
+      "situation_tags": [
+        "phrasal"
+      ],
+      "contrasts": [
+        "drop by anytime"
+      ],
+      "source_layers": [
+        "phrasal"
+      ]
+    },
+    {
+      "headword": "drop off",
+      "pos": "phrasal_verb",
+      "cefr_level": "A2",
+      "freq_rank": 1011,
+      "ipa": "/drɒp ɒf/",
+      "chunk_en": "drop off the kids",
+      "chunk_ru": "отвезти детей",
+      "cloze_sentence_en": "I ___ the kids at school at eight.",
+      "cloze_target": "drop off",
+      "sentence_ru": "Я отвожу детей в школу в восемь.",
+      "usage_tip_ru": "Означает доставить кого-то/что-то и оставить там.",
+      "source": "phrasal",
+      "register": "neutral",
+      "slot_pattern": "drop off the kids",
+      "situation_tags": [
+        "phrasal"
+      ],
+      "contrasts": [
+        "drop off the kids"
+      ],
+      "source_layers": [
+        "phrasal"
+      ]
+    },
+    {
+      "headword": "eat out",
+      "pos": "phrasal_verb",
+      "cefr_level": "A2",
+      "freq_rank": 575,
+      "ipa": "/iːt aʊt/",
+      "chunk_en": "eat out once a week",
+      "chunk_ru": "есть вне дома раз в неделю",
+      "cloze_sentence_en": "We ___ once a week.",
+      "cloze_target": "eat out",
+      "sentence_ru": "Мы едим вне дома раз в неделю.",
+      "usage_tip_ru": "Означает приём пищи в ресторане, а не дома.",
+      "source": "phrasal",
+      "register": "neutral",
+      "slot_pattern": "eat out once a week",
+      "situation_tags": [
+        "phrasal"
+      ],
+      "contrasts": [
+        "eat out once a week"
+      ],
+      "source_layers": [
+        "phrasal"
+      ]
+    },
+    {
+      "headword": "fill in",
+      "pos": "phrasal_verb",
+      "cefr_level": "A2",
+      "freq_rank": 1985,
+      "ipa": "/fɪl ɪn/",
+      "chunk_en": "fill in a form",
+      "chunk_ru": "заполнить форму",
+      "cloze_sentence_en": "Please ___ this form.",
+      "cloze_target": "fill in",
+      "sentence_ru": "Пожалуйста, заполните эту форму.",
+      "usage_tip_ru": "Британский вариант; в американском используют 'fill out'.",
+      "source": "phrasal",
+      "register": "neutral",
+      "slot_pattern": "fill in a form",
+      "situation_tags": [
+        "phrasal"
+      ],
+      "contrasts": [
+        "fill in a form"
+      ],
+      "source_layers": [
+        "phrasal"
+      ]
+    },
+    {
+      "headword": "fill out",
+      "pos": "phrasal_verb",
+      "cefr_level": "A2",
+      "freq_rank": 1986,
+      "ipa": "/fɪl aʊt/",
+      "chunk_en": "fill out an application",
+      "chunk_ru": "заполнить заявление",
+      "cloze_sentence_en": "You need to ___ an application form.",
+      "cloze_target": "fill out",
+      "sentence_ru": "Вам нужно заполнить бланк заявления.",
+      "usage_tip_ru": "Американский вариант; в британском используют 'fill in'.",
+      "source": "phrasal",
+      "register": "neutral",
+      "slot_pattern": "fill out an application",
+      "situation_tags": [
+        "phrasal"
+      ],
+      "contrasts": [
+        "fill out an application"
+      ],
+      "source_layers": [
+        "phrasal"
+      ]
+    },
+    {
+      "headword": "fill up",
+      "pos": "phrasal_verb",
+      "cefr_level": "A2",
+      "freq_rank": 1987,
+      "ipa": "/fɪl ʌp/",
+      "chunk_en": "fill up the tank",
+      "chunk_ru": "заполнить бак",
+      "cloze_sentence_en": "Please ___ the tank with gas.",
+      "cloze_target": "fill up",
+      "sentence_ru": "Пожалуйста, заполните бак бензином.",
+      "usage_tip_ru": "Используется с объектом: fill up something. Часто о топливе или жидкости.",
+      "source": "phrasal",
+      "register": "neutral",
+      "slot_pattern": "fill up the tank",
+      "situation_tags": [
+        "phrasal"
+      ],
+      "contrasts": [
+        "fill up the tank"
+      ],
+      "source_layers": [
+        "phrasal"
+      ]
+    },
+    {
+      "headword": "get back",
+      "pos": "phrasal_verb",
+      "cefr_level": "A2",
+      "freq_rank": 78,
+      "ipa": "/ɡet bæk/",
+      "chunk_en": "get back from",
+      "chunk_ru": "вернуться из",
+      "cloze_sentence_en": "When did you ___ from your vacation?",
+      "cloze_target": "get back",
+      "sentence_ru": "Когда ты вернулся из отпуска?",
+      "usage_tip_ru": "Означает возвращение. Часто с from + место.",
+      "source": "phrasal",
+      "register": "neutral",
+      "slot_pattern": "get back from",
+      "situation_tags": [
+        "phrasal"
+      ],
+      "contrasts": [
+        "get back from"
+      ],
+      "source_layers": [
+        "phrasal"
+      ]
+    },
+    {
+      "headword": "get in",
+      "pos": "phrasal_verb",
+      "cefr_level": "A2",
+      "freq_rank": 41,
+      "ipa": "/ɡet ɪn/",
+      "chunk_en": "get in the car",
+      "chunk_ru": "сесть в машину",
+      "cloze_sentence_en": "___! We're late.",
+      "cloze_target": "Get in",
+      "sentence_ru": "Садись! Мы опаздываем.",
+      "usage_tip_ru": "Используется для входа в машину или такси, но не в автобус.",
+      "source": "phrasal",
+      "register": "neutral",
+      "slot_pattern": "get in the car",
+      "situation_tags": [
+        "phrasal"
+      ],
+      "contrasts": [
+        "get in the car"
+      ],
+      "source_layers": [
+        "phrasal"
+      ]
+    },
+    {
+      "headword": "get off",
+      "pos": "phrasal_verb",
+      "cefr_level": "A2",
+      "freq_rank": 158,
+      "ipa": "/ɡet ɒf/",
+      "chunk_en": "get off the bus",
+      "chunk_ru": "выйти из автобуса",
+      "cloze_sentence_en": "___ the bus at the third stop.",
+      "cloze_target": "Get off",
+      "sentence_ru": "Выйди из автобуса на третьей остановке.",
+      "usage_tip_ru": "Используется для выхода из общественного транспорта.",
+      "source": "phrasal",
+      "register": "neutral",
+      "slot_pattern": "get off the bus",
+      "situation_tags": [
+        "phrasal"
+      ],
+      "contrasts": [
+        "get off the bus"
+      ],
+      "source_layers": [
+        "phrasal"
+      ]
+    },
+    {
+      "headword": "get out",
+      "pos": "phrasal_verb",
+      "cefr_level": "A2",
+      "freq_rank": 42,
+      "ipa": "/ɡet aʊt/",
+      "chunk_en": "get out of the car",
+      "chunk_ru": "выйти из машины",
+      "cloze_sentence_en": "Please ___ of the car carefully.",
+      "cloze_target": "get out",
+      "sentence_ru": "Пожалуйста, выходи из машины осторожно.",
+      "usage_tip_ru": "Используйте 'get out of' для транспорта, зданий и комнат.",
+      "source": "phrasal",
+      "register": "neutral",
+      "slot_pattern": "get out of the car",
+      "situation_tags": [
+        "phrasal"
+      ],
+      "contrasts": [
+        "get out of the car"
+      ],
+      "source_layers": [
+        "phrasal"
+      ]
+    },
+    {
+      "headword": "give back",
+      "pos": "phrasal_verb",
+      "cefr_level": "A2",
+      "freq_rank": 188,
+      "ipa": "/ɡɪv bæk/",
+      "chunk_en": "give back my pen",
+      "chunk_ru": "вернуть мою ручку",
+      "cloze_sentence_en": "Can you ___ my pen, please?",
+      "cloze_target": "give back",
+      "sentence_ru": "Можешь вернуть мою ручку, пожалуйста?",
+      "usage_tip_ru": "Означает 'вернуть' владельцу.",
+      "source": "phrasal",
+      "register": "neutral",
+      "slot_pattern": "give back my pen",
+      "situation_tags": [
+        "phrasal"
+      ],
+      "contrasts": [
+        "give back my pen"
+      ],
+      "source_layers": [
+        "phrasal"
+      ]
+    },
+    {
+      "headword": "go back",
+      "pos": "phrasal_verb",
+      "cefr_level": "A2",
+      "freq_rank": 80,
+      "ipa": "/ɡəʊ bæk/",
+      "chunk_en": "go back home",
+      "chunk_ru": "вернуться домой",
+      "cloze_sentence_en": "I want to ___ home soon.",
+      "cloze_target": "go back",
+      "sentence_ru": "Я хочу скоро вернуться домой.",
+      "usage_tip_ru": "Означает возвращение в место, где ты был.",
+      "source": "phrasal",
+      "register": "neutral",
+      "slot_pattern": "go back home",
+      "situation_tags": [
+        "phrasal"
+      ],
+      "contrasts": [
+        "go back home"
+      ],
+      "source_layers": [
+        "phrasal"
+      ]
+    },
+    {
+      "headword": "go down",
+      "pos": "phrasal_verb",
+      "cefr_level": "A2",
+      "freq_rank": 122,
+      "ipa": "/ɡəʊ daʊn/",
+      "chunk_en": "go down in price",
+      "chunk_ru": "снизиться в цене",
+      "cloze_sentence_en": "Prices went ___ last month.",
+      "cloze_target": "down",
+      "sentence_ru": "Цены снизились в прошлом месяце.",
+      "usage_tip_ru": "Часто используется для цен, температур и уровней.",
+      "source": "phrasal",
+      "register": "neutral",
+      "slot_pattern": "go down in price",
+      "situation_tags": [
+        "phrasal"
+      ],
+      "contrasts": [
+        "go down in price"
+      ],
+      "source_layers": [
+        "phrasal"
+      ]
+    },
+    {
+      "headword": "go out",
+      "pos": "phrasal_verb",
+      "cefr_level": "A2",
+      "freq_rank": 55,
+      "ipa": "/ɡəʊ aʊt/",
+      "chunk_en": "go out tonight",
+      "chunk_ru": "пойти куда-нибудь сегодня вечером",
+      "cloze_sentence_en": "Are you going ___ tonight?",
+      "cloze_target": "out",
+      "sentence_ru": "Ты пойдёшь куда-нибудь сегодня вечером?",
+      "usage_tip_ru": "Означает выход из дома для развлечения.",
+      "source": "phrasal",
+      "register": "neutral",
+      "slot_pattern": "go out tonight",
+      "situation_tags": [
+        "phrasal"
+      ],
+      "contrasts": [
+        "go out tonight"
+      ],
+      "source_layers": [
+        "phrasal"
+      ]
+    },
+    {
+      "headword": "go up",
+      "pos": "phrasal_verb",
+      "cefr_level": "A2",
+      "freq_rank": 56,
+      "ipa": "/ɡəʊ ʌp/",
+      "chunk_en": "go up in price",
+      "chunk_ru": "подняться в цене",
+      "cloze_sentence_en": "The price has gone ___ again.",
+      "cloze_target": "up",
+      "sentence_ru": "Цена снова поднялась.",
+      "usage_tip_ru": "Означает увеличение, например, цен или уровня.",
+      "source": "phrasal",
+      "register": "neutral",
+      "slot_pattern": "go up in price",
+      "situation_tags": [
+        "phrasal"
+      ],
+      "contrasts": [
+        "go up in price"
+      ],
+      "source_layers": [
+        "phrasal"
+      ]
+    },
+    {
+      "headword": "hand in",
+      "pos": "phrasal_verb",
+      "cefr_level": "A2",
+      "freq_rank": 498,
+      "ipa": "/hænd ɪn/",
+      "chunk_en": "hand in your homework",
+      "chunk_ru": "сдать домашнее задание",
+      "cloze_sentence_en": "Please ___ your essays by Friday.",
+      "cloze_target": "hand in",
+      "sentence_ru": "Пожалуйста, сдайте свои эссе к пятнице.",
+      "usage_tip_ru": "Используется для сдачи работ или документов учителю или начальнику.",
+      "source": "phrasal",
+      "register": "neutral",
+      "slot_pattern": "hand in your homework",
+      "situation_tags": [
+        "phrasal"
+      ],
+      "contrasts": [
+        "hand in your homework"
+      ],
+      "source_layers": [
+        "phrasal"
+      ]
+    },
+    {
+      "headword": "hurry up",
+      "pos": "phrasal_verb",
+      "cefr_level": "A2",
+      "freq_rank": 1047,
+      "ipa": "/ˈhʌri ʌp/",
+      "chunk_en": "hurry up or we'll miss it",
+      "chunk_ru": "поторопись, иначе мы опоздаем",
+      "cloze_sentence_en": "___! The train leaves in five minutes.",
+      "cloze_target": "Hurry up",
+      "sentence_ru": "Поторопись! Поезд отправляется через пять минут.",
+      "usage_tip_ru": "Повелительное наклонение, используется, чтобы поторопить кого-то.",
+      "source": "phrasal",
+      "register": "neutral",
+      "slot_pattern": "hurry up or we'll miss it",
+      "situation_tags": [
+        "phrasal"
+      ],
+      "contrasts": [
+        "hurry up or we'll miss it"
+      ],
+      "source_layers": [
+        "phrasal"
+      ]
+    },
+    {
+      "headword": "join in",
+      "pos": "phrasal_verb",
+      "cefr_level": "A2",
+      "freq_rank": 1233,
+      "ipa": "/dʒɔɪn ɪn/",
+      "chunk_en": "join in the game",
+      "chunk_ru": "присоединиться к игре",
+      "cloze_sentence_en": "Can I ___ the game?",
+      "cloze_target": "join in",
+      "sentence_ru": "Можно мне присоединиться к игре?",
+      "usage_tip_ru": "Означает участие в деятельности вместе с другими.",
+      "source": "phrasal",
+      "register": "neutral",
+      "slot_pattern": "join in the game",
+      "situation_tags": [
+        "phrasal"
+      ],
+      "contrasts": [
+        "join in the game"
+      ],
+      "source_layers": [
+        "phrasal"
+      ]
+    },
+    {
+      "headword": "let in",
+      "pos": "phrasal_verb",
+      "cefr_level": "A2",
+      "freq_rank": 133,
+      "ipa": "/let ɪn/",
+      "chunk_en": "let the cat in",
+      "chunk_ru": "впустить кота",
+      "cloze_sentence_en": "Don't ___ the cat in!",
+      "cloze_target": "let",
+      "sentence_ru": "Не впускай кота!",
+      "usage_tip_ru": "Объект ставится между 'let' и 'in'.",
+      "source": "phrasal",
+      "register": "neutral",
+      "slot_pattern": "let the cat in",
+      "situation_tags": [
+        "phrasal"
+      ],
+      "contrasts": [
+        "let the cat in"
+      ],
+      "source_layers": [
+        "phrasal"
+      ]
+    },
+    {
+      "headword": "lie down",
+      "pos": "phrasal_verb",
+      "cefr_level": "A2",
+      "freq_rank": 917,
+      "ipa": "/laɪ daʊn/",
+      "chunk_en": "lie down on the bed",
+      "chunk_ru": "лечь на кровать",
+      "cloze_sentence_en": "I'm tired. I'm going to ___ down.",
+      "cloze_target": "lie",
+      "sentence_ru": "Я устал. Я пойду прилягу.",
+      "usage_tip_ru": "Не путать с 'lay' (класть); 'lie' непереходный.",
+      "source": "phrasal",
+      "register": "neutral",
+      "slot_pattern": "lie down on the bed",
+      "situation_tags": [
+        "phrasal"
+      ],
+      "contrasts": [
+        "lie down on the bed"
+      ],
+      "source_layers": [
+        "phrasal"
+      ]
+    },
+    {
+      "headword": "log in",
+      "pos": "phrasal_verb",
+      "cefr_level": "A2",
+      "freq_rank": 4217,
+      "ipa": "/lɒɡ ɪn/",
+      "chunk_en": "log in to your account",
+      "chunk_ru": "войти в свой аккаунт",
+      "cloze_sentence_en": "Please ___ to your account to continue.",
+      "cloze_target": "log in",
+      "sentence_ru": "Пожалуйста, войдите в свой аккаунт, чтобы продолжить.",
+      "usage_tip_ru": "Используйте 'log in' с предлогом 'to' перед объектом (например, 'log in to the site').",
+      "source": "phrasal",
+      "register": "neutral",
+      "slot_pattern": "log in to your account",
+      "situation_tags": [
+        "phrasal"
+      ],
+      "contrasts": [
+        "log in to your account"
+      ],
+      "source_layers": [
+        "phrasal"
+      ]
+    },
+    {
+      "headword": "log out",
+      "pos": "phrasal_verb",
+      "cefr_level": "A2",
+      "freq_rank": 4218,
+      "ipa": "/lɒɡ aʊt/",
+      "chunk_en": "log out of the system",
+      "chunk_ru": "выйти из системы",
+      "cloze_sentence_en": "Always ___ of the system when you leave.",
+      "cloze_target": "log out",
+      "sentence_ru": "Всегда выходите из системы, когда уходите.",
+      "usage_tip_ru": "После 'log out' используйте 'of' перед объектом (например, 'log out of the app').",
+      "source": "phrasal",
+      "register": "neutral",
+      "slot_pattern": "log out of the system",
+      "situation_tags": [
+        "phrasal"
+      ],
+      "contrasts": [
+        "log out of the system"
+      ],
+      "source_layers": [
+        "phrasal"
+      ]
+    },
+    {
+      "headword": "look forward to",
+      "pos": "phrasal_verb",
+      "cefr_level": "A2",
+      "freq_rank": 1345,
+      "ipa": "/lʊk ˈfɔːwəd tuː/",
+      "chunk_en": "look forward to the trip",
+      "chunk_ru": "с нетерпением ждать поездку",
+      "cloze_sentence_en": "I ___ the trip next month.",
+      "cloze_target": "look forward to",
+      "sentence_ru": "Я с нетерпением жду поездку в следующем месяце.",
+      "usage_tip_ru": "После 'to' используйте существительное или герундий (-ing), не инфинитив.",
+      "source": "phrasal",
+      "register": "neutral",
+      "slot_pattern": "look forward to the trip",
+      "situation_tags": [
+        "phrasal"
+      ],
+      "contrasts": [
+        "look forward to the trip"
+      ],
+      "source_layers": [
+        "phrasal"
+      ]
+    },
+    {
+      "headword": "move in",
+      "pos": "phrasal_verb",
+      "cefr_level": "A2",
+      "freq_rank": 441,
+      "ipa": "/muːv ɪn/",
+      "chunk_en": "move in together",
+      "chunk_ru": "съехаться",
+      "cloze_sentence_en": "We ___ last weekend.",
+      "cloze_target": "moved in",
+      "sentence_ru": "Мы переехали на прошлых выходных.",
+      "usage_tip_ru": "Означает 'въехать в новое жильё'.",
+      "source": "phrasal",
+      "register": "neutral",
+      "slot_pattern": "move in together",
+      "situation_tags": [
+        "phrasal"
+      ],
+      "contrasts": [
+        "move in together"
+      ],
+      "source_layers": [
+        "phrasal"
+      ]
+    },
+    {
+      "headword": "move out",
+      "pos": "phrasal_verb",
+      "cefr_level": "A2",
+      "freq_rank": 443,
+      "ipa": "/muːv aʊt/",
+      "chunk_en": "move out of",
+      "chunk_ru": "съехать из",
+      "cloze_sentence_en": "I ___ of my parents' house at 20.",
+      "cloze_target": "moved out",
+      "sentence_ru": "Я съехал из дома родителей в 20 лет.",
+      "usage_tip_ru": "Противоположно 'move in', часто с 'of'.",
+      "source": "phrasal",
+      "register": "neutral",
+      "slot_pattern": "move out of",
+      "situation_tags": [
+        "phrasal"
+      ],
+      "contrasts": [
+        "move out of"
+      ],
+      "source_layers": [
+        "phrasal"
+      ]
+    },
+    {
+      "headword": "put away",
+      "pos": "phrasal_verb",
+      "cefr_level": "A2",
+      "freq_rank": 243,
+      "ipa": "/pʊt əˈweɪ/",
+      "chunk_en": "put away toys",
+      "chunk_ru": "убрать игрушки",
+      "cloze_sentence_en": "___ your toys, please.",
+      "cloze_target": "Put away",
+      "sentence_ru": "Убери свои игрушки, пожалуйста.",
+      "usage_tip_ru": "Означает убрать вещи на своё место.",
+      "source": "phrasal",
+      "register": "neutral",
+      "slot_pattern": "put away toys",
+      "situation_tags": [
+        "phrasal"
+      ],
+      "contrasts": [
+        "put away toys"
+      ],
+      "source_layers": [
+        "phrasal"
+      ]
+    },
+    {
+      "headword": "run away",
+      "pos": "phrasal_verb",
+      "cefr_level": "A2",
+      "freq_rank": 462,
+      "ipa": "/rʌn əˈweɪ/",
+      "chunk_en": "run away from home",
+      "chunk_ru": "убежать из дома",
+      "cloze_sentence_en": "The dog ___ when it heard the fireworks.",
+      "cloze_target": "ran away",
+      "sentence_ru": "Собака убежала, когда услышала фейерверки.",
+      "usage_tip_ru": "Означает 'убегать' (быстро и часто тайно). Может использоваться в переносном смысле.",
+      "source": "phrasal",
+      "register": "neutral",
+      "slot_pattern": "run away from home",
+      "situation_tags": [
+        "phrasal"
+      ],
+      "contrasts": [
+        "run away from home"
+      ],
+      "source_layers": [
+        "phrasal"
+      ]
+    },
+    {
+      "headword": "save up",
+      "pos": "phrasal_verb",
+      "cefr_level": "A2",
+      "freq_rank": 840,
+      "ipa": "/seɪv ʌp/",
+      "chunk_en": "save up for a laptop",
+      "chunk_ru": "копить на ноутбук",
+      "cloze_sentence_en": "I'm ___ for a new laptop.",
+      "cloze_target": "saving up",
+      "sentence_ru": "Я коплю на новый ноутбук.",
+      "usage_tip_ru": "Означает 'копить деньги' на конкретную цель. Часто с for + цель.",
+      "source": "phrasal",
+      "register": "neutral",
+      "slot_pattern": "save up for a laptop",
+      "situation_tags": [
+        "phrasal"
+      ],
+      "contrasts": [
+        "save up for a laptop"
+      ],
+      "source_layers": [
+        "phrasal"
+      ]
+    },
+    {
+      "headword": "slow down",
+      "pos": "phrasal_verb",
+      "cefr_level": "A2",
+      "freq_rank": 1491,
+      "ipa": "/sloʊ daʊn/",
+      "chunk_en": "slow down a bit",
+      "chunk_ru": "немного замедлиться",
+      "cloze_sentence_en": "Please ___ when you drive in the rain.",
+      "cloze_target": "slow down",
+      "sentence_ru": "Пожалуйста, сбавь скорость, когда едешь под дождём.",
+      "usage_tip_ru": "Часто используется как команда, чтобы попросить кого-то ехать или делать что-то медленнее.",
+      "source": "phrasal",
+      "register": "neutral",
+      "slot_pattern": "slow down a bit",
+      "situation_tags": [
+        "phrasal"
+      ],
+      "contrasts": [
+        "slow down a bit"
+      ],
+      "source_layers": [
+        "phrasal"
+      ]
+    },
+    {
+      "headword": "stop by",
+      "pos": "phrasal_verb",
+      "cefr_level": "A2",
+      "freq_rank": 334,
+      "ipa": "/stɒp baɪ/",
+      "chunk_en": "stop by the store",
+      "chunk_ru": "зайти в магазин по пути",
+      "cloze_sentence_en": "Can you ___ the store on your way home?",
+      "cloze_target": "stop by",
+      "sentence_ru": "Можешь зайти в магазин по пути домой?",
+      "usage_tip_ru": "Означает 'ненадолго зайти куда-то', часто с 'by + место'.",
+      "source": "phrasal",
+      "register": "neutral",
+      "slot_pattern": "stop by the store",
+      "situation_tags": [
+        "phrasal"
+      ],
+      "contrasts": [
+        "stop by the store"
+      ],
+      "source_layers": [
+        "phrasal"
+      ]
+    },
+    {
+      "headword": "switch off",
+      "pos": "phrasal_verb",
+      "cefr_level": "A2",
+      "freq_rank": 2687,
+      "ipa": "/swɪtʃ ɒf/",
+      "chunk_en": "switch off the light",
+      "chunk_ru": "выключить свет",
+      "cloze_sentence_en": "Please ___ your phones during the movie.",
+      "cloze_target": "switch off",
+      "sentence_ru": "Пожалуйста, выключите телефоны во время фильма.",
+      "usage_tip_ru": "Используйте 'switch off' для электрических устройств и света; для кранов и воды — 'turn off'.",
+      "source": "phrasal",
+      "register": "neutral",
+      "slot_pattern": "switch off the light",
+      "situation_tags": [
+        "phrasal"
+      ],
+      "contrasts": [
+        "switch off the light"
+      ],
+      "source_layers": [
+        "phrasal"
+      ]
+    },
+    {
+      "headword": "switch on",
+      "pos": "phrasal_verb",
+      "cefr_level": "A2",
+      "freq_rank": 2686,
+      "ipa": "/swɪtʃ ɒn/",
+      "chunk_en": "switch on the TV",
+      "chunk_ru": "включить телевизор",
+      "cloze_sentence_en": "Can you ___ the light, please?",
+      "cloze_target": "switch on",
+      "sentence_ru": "Можешь включить свет, пожалуйста?",
+      "usage_tip_ru": "Синоним 'turn on', но 'switch on' чаще для кнопок и переключателей.",
+      "source": "phrasal",
+      "register": "neutral",
+      "slot_pattern": "switch on the TV",
+      "situation_tags": [
+        "phrasal"
+      ],
+      "contrasts": [
+        "switch on the TV"
+      ],
+      "source_layers": [
+        "phrasal"
+      ]
+    },
+    {
+      "headword": "take care of",
+      "pos": "phrasal_verb",
+      "cefr_level": "A2",
+      "freq_rank": 307,
+      "ipa": "/teɪk keər əv/",
+      "chunk_en": "take care of a pet",
+      "chunk_ru": "заботиться о питомце",
+      "cloze_sentence_en": "Who ___ your dog when you travel?",
+      "cloze_target": "takes care of",
+      "sentence_ru": "Кто заботится о вашей собаке, когда вы путешествуете?",
+      "usage_tip_ru": "Не путайте с 'take care' (будь осторожен) — здесь нужен предлог 'of'.",
+      "source": "phrasal",
+      "register": "neutral",
+      "slot_pattern": "take care of a pet",
+      "situation_tags": [
+        "phrasal"
+      ],
+      "contrasts": [
+        "take care of a pet"
+      ],
+      "source_layers": [
+        "phrasal"
+      ]
+    },
+    {
+      "headword": "take out",
+      "pos": "phrasal_verb",
+      "cefr_level": "A2",
+      "freq_rank": 113,
+      "ipa": "/teɪk aʊt/",
+      "chunk_en": "take out a phone",
+      "chunk_ru": "достать телефон",
+      "cloze_sentence_en": "She ___ her phone and called a taxi.",
+      "cloze_target": "took out",
+      "sentence_ru": "Она достала телефон и вызвала такси.",
+      "usage_tip_ru": "Также означает 'выносить мусор' (take out the trash) и 'брать еду на вынос'.",
+      "source": "phrasal",
+      "register": "neutral",
+      "slot_pattern": "take out a phone",
+      "situation_tags": [
+        "phrasal"
+      ],
+      "contrasts": [
+        "take out a phone"
+      ],
+      "source_layers": [
+        "phrasal"
+      ]
+    },
+    {
+      "headword": "throw away",
+      "pos": "phrasal_verb",
+      "cefr_level": "A2",
+      "freq_rank": 945,
+      "ipa": "/θrəʊ əˈweɪ/",
+      "chunk_en": "throw away the trash",
+      "chunk_ru": "выбросить мусор",
+      "cloze_sentence_en": "Don't ___ that box, I need it.",
+      "cloze_target": "throw away",
+      "sentence_ru": "Не выбрасывай эту коробку, она мне нужна.",
+      "usage_tip_ru": "Можно разделять: 'throw it away'.",
+      "source": "phrasal",
+      "register": "neutral",
+      "slot_pattern": "throw away the trash",
+      "situation_tags": [
+        "phrasal"
+      ],
+      "contrasts": [
+        "throw away the trash"
+      ],
+      "source_layers": [
+        "phrasal"
+      ]
+    },
+    {
+      "headword": "tidy up",
+      "pos": "phrasal_verb",
+      "cefr_level": "A2",
+      "freq_rank": 5210,
+      "ipa": "/ˈtaɪdi ʌp/",
+      "chunk_en": "tidy up your room",
+      "chunk_ru": "прибрать свою комнату",
+      "cloze_sentence_en": "___ your room before dinner.",
+      "cloze_target": "Tidy up",
+      "sentence_ru": "Прибери свою комнату перед ужином.",
+      "usage_tip_ru": "Часто используется с 'room', 'house'.",
+      "source": "phrasal",
+      "register": "neutral",
+      "slot_pattern": "tidy up your room",
+      "situation_tags": [
+        "phrasal"
+      ],
+      "contrasts": [
+        "tidy up your room"
+      ],
+      "source_layers": [
+        "phrasal"
+      ]
+    },
+    {
+      "headword": "try on",
+      "pos": "phrasal_verb",
+      "cefr_level": "A2",
+      "freq_rank": 365,
+      "ipa": "/traɪ ɒn/",
+      "chunk_en": "try on clothes",
+      "chunk_ru": "примерять одежду",
+      "cloze_sentence_en": "Can I ___ these jeans?",
+      "cloze_target": "try on",
+      "sentence_ru": "Можно мне примерить эти джинсы?",
+      "usage_tip_ru": "Используется для одежды/обуви.",
+      "source": "phrasal",
+      "register": "neutral",
+      "slot_pattern": "try on clothes",
+      "situation_tags": [
+        "phrasal"
+      ],
+      "contrasts": [
+        "try on clothes"
+      ],
+      "source_layers": [
+        "phrasal"
+      ]
+    },
+    {
+      "headword": "watch out",
+      "pos": "phrasal_verb",
+      "cefr_level": "A2",
+      "freq_rank": 599,
+      "ipa": "/wɒtʃ aʊt/",
+      "chunk_en": "watch out for danger",
+      "chunk_ru": "остерегаться опасности",
+      "cloze_sentence_en": "___! The floor is wet.",
+      "cloze_target": "Watch out",
+      "sentence_ru": "Осторожно! Пол мокрый.",
+      "usage_tip_ru": "Часто используется как восклицание для предупреждения.",
+      "source": "phrasal",
+      "register": "neutral",
+      "slot_pattern": "watch out for danger",
+      "situation_tags": [
+        "phrasal"
+      ],
+      "contrasts": [
+        "watch out for danger"
+      ],
+      "source_layers": [
+        "phrasal"
+      ]
+    },
+    {
+      "headword": "write down",
+      "pos": "phrasal_verb",
+      "cefr_level": "A2",
+      "freq_rank": 902,
+      "ipa": "/raɪt daʊn/",
+      "chunk_en": "write down a password",
+      "chunk_ru": "записать пароль",
+      "cloze_sentence_en": "___ your password somewhere safe.",
+      "cloze_target": "Write down",
+      "sentence_ru": "Запиши свой пароль в надёжное место.",
+      "usage_tip_ru": "Означает записать на бумаге, чтобы не забыть.",
+      "source": "phrasal",
+      "register": "neutral",
+      "slot_pattern": "write down a password",
+      "situation_tags": [
+        "phrasal"
+      ],
+      "contrasts": [
+        "write down a password"
+      ],
+      "source_layers": [
+        "phrasal"
+      ]
+    },
+    {
+      "headword": "zip up",
+      "pos": "phrasal_verb",
+      "cefr_level": "A2",
+      "freq_rank": 5213,
+      "ipa": "/zɪp ʌp/",
+      "chunk_en": "zip up your jacket",
+      "chunk_ru": "застегни куртку на молнию",
+      "cloze_sentence_en": "___ your jacket before going out.",
+      "cloze_target": "Zip up",
+      "sentence_ru": "Застегни куртку перед выходом.",
+      "usage_tip_ru": "Используется только для застёгивания молнии.",
+      "source": "phrasal",
+      "register": "neutral",
+      "slot_pattern": "zip up your jacket",
+      "situation_tags": [
+        "phrasal"
+      ],
+      "contrasts": [
+        "zip up your jacket"
+      ],
+      "source_layers": [
+        "phrasal"
+      ]
+    }
+  ]
+}

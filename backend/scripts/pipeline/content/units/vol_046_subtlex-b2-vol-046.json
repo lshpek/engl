@@ -1,0 +1,2172 @@
+{
+  "type": "unit",
+  "order_idx": 46,
+  "cefr_level": "B2",
+  "slug": "subtlex-b2-vol-046",
+  "title": "SUBTLEX B2 · Volume 46",
+  "grammar_topic": "SUBTLEX vocabulary · B2",
+  "grammar_micro_note": "Отработка высокочастотной лексики в коротких контекстах и повторение по FSRS.",
+  "story_text": "Practice these high-frequency English words in short, clear everyday sentences. Read each example aloud and notice how the target word works in context.",
+  "story_translation": "Отработайте эти частотные английские слова в коротких и понятных предложениях. Читайте примеры вслух и обращайте внимание на употребление целевого слова в контексте.",
+  "sparring_prompt_seed": {
+    "scenario_title": "Vocabulary in everyday speech",
+    "ai_role": "friendly English coach",
+    "user_goal_ru": "Составь короткие предложения с новыми словами и обсуди их.",
+    "opening_line_en": "Let's practice a few new words together.",
+    "opening_line_ru": "Давай потренируем несколько новых слов вместе.",
+    "forbidden_grammar": [],
+    "max_words_per_sentence": 12
+  },
+  "lexicon_items": [
+    {
+      "headword": "admiral",
+      "pos": "noun",
+      "cefr_level": "B2",
+      "freq_rank": 3956,
+      "ipa": "/ˈædmərəl/",
+      "chunk_en": "naval admiral",
+      "chunk_ru": "морской адмирал",
+      "cloze_sentence_en": "The ___ gave orders to the fleet.",
+      "cloze_target": "admiral",
+      "sentence_ru": "Адмирал отдал приказы флоту.",
+      "usage_tip_ru": "Высокий военно-морской чин; также используется как титул.",
+      "source": "subtlex",
+      "register": "neutral",
+      "slot_pattern": "naval admiral",
+      "situation_tags": [
+        "subtlex"
+      ],
+      "contrasts": [
+        "naval admiral"
+      ],
+      "source_layers": [
+        "subtlex"
+      ]
+    },
+    {
+      "headword": "dessert",
+      "pos": "noun",
+      "cefr_level": "B2",
+      "freq_rank": 3957,
+      "ipa": "/dɪˈzɜːrt/",
+      "chunk_en": "sweet dessert",
+      "chunk_ru": "сладкий десерт",
+      "cloze_sentence_en": "We had chocolate cake for ___ after dinner.",
+      "cloze_target": "dessert",
+      "sentence_ru": "На десерт после ужина у нас был шоколадный торт.",
+      "usage_tip_ru": "Не путать с 'desert' (пустыня) — ударение разное.",
+      "source": "subtlex",
+      "register": "neutral",
+      "slot_pattern": "sweet dessert",
+      "situation_tags": [
+        "subtlex"
+      ],
+      "contrasts": [
+        "sweet dessert"
+      ],
+      "source_layers": [
+        "subtlex"
+      ]
+    },
+    {
+      "headword": "drives",
+      "pos": "verb",
+      "cefr_level": "B2",
+      "freq_rank": 3958,
+      "ipa": "/draɪvz/",
+      "chunk_en": "drives a car",
+      "chunk_ru": "водит машину",
+      "cloze_sentence_en": "She ___ to work every morning.",
+      "cloze_target": "drives",
+      "sentence_ru": "Она ездит на работу каждое утро.",
+      "usage_tip_ru": "Третье лицо единственного числа от 'drive'.",
+      "source": "subtlex",
+      "register": "neutral",
+      "slot_pattern": "drives a car",
+      "situation_tags": [
+        "subtlex"
+      ],
+      "contrasts": [
+        "drives a car"
+      ],
+      "source_layers": [
+        "subtlex"
+      ]
+    },
+    {
+      "headword": "escort",
+      "pos": "verb",
+      "cefr_level": "B2",
+      "freq_rank": 3959,
+      "ipa": "/ɪˈskɔːrt/",
+      "chunk_en": "escort someone home",
+      "chunk_ru": "проводить кого-то домой",
+      "cloze_sentence_en": "The guard will ___ you to the exit.",
+      "cloze_target": "escort",
+      "sentence_ru": "Охранник проводит вас к выходу.",
+      "usage_tip_ru": "Как существительное — 'эскорт', но чаще глагол 'сопровождать'.",
+      "source": "subtlex",
+      "register": "neutral",
+      "slot_pattern": "escort someone home",
+      "situation_tags": [
+        "subtlex"
+      ],
+      "contrasts": [
+        "escort someone home"
+      ],
+      "source_layers": [
+        "subtlex"
+      ]
+    },
+    {
+      "headword": "humans",
+      "pos": "noun",
+      "cefr_level": "B2",
+      "freq_rank": 3960,
+      "ipa": "/ˈhjuːmənz/",
+      "chunk_en": "all humans",
+      "chunk_ru": "все люди",
+      "cloze_sentence_en": "Robots are designed to help ___ in daily tasks.",
+      "cloze_target": "humans",
+      "sentence_ru": "Роботы созданы, чтобы помогать людям в повседневных задачах.",
+      "usage_tip_ru": "Множественное число от 'human'; часто используется в научном контексте.",
+      "source": "subtlex",
+      "register": "neutral",
+      "slot_pattern": "all humans",
+      "situation_tags": [
+        "subtlex"
+      ],
+      "contrasts": [
+        "all humans"
+      ],
+      "source_layers": [
+        "subtlex"
+      ]
+    },
+    {
+      "headword": "iike",
+      "pos": "noun",
+      "cefr_level": "B2",
+      "freq_rank": 3961,
+      "ipa": "/laɪk/",
+      "chunk_en": "iike is a typo",
+      "chunk_ru": "iike — это опечатка",
+      "cloze_sentence_en": "The word ___ is likely a misspelling of 'like'.",
+      "cloze_target": "iike",
+      "sentence_ru": "Слово iike, вероятно, опечатка от 'like'.",
+      "usage_tip_ru": "Опечатка; обычно имеется в виду 'like' (нравиться/как).",
+      "source": "subtlex",
+      "register": "neutral",
+      "slot_pattern": "iike is a typo",
+      "situation_tags": [
+        "subtlex"
+      ],
+      "contrasts": [
+        "iike is a typo"
+      ],
+      "source_layers": [
+        "subtlex"
+      ]
+    },
+    {
+      "headword": "machines",
+      "pos": "noun",
+      "cefr_level": "B2",
+      "freq_rank": 3962,
+      "ipa": "/məˈʃiːnz/",
+      "chunk_en": "operate machines",
+      "chunk_ru": "управлять машинами",
+      "cloze_sentence_en": "Workers must be trained to operate these ___ safely.",
+      "cloze_target": "machines",
+      "sentence_ru": "Рабочие должны быть обучены безопасно управлять этими машинами.",
+      "usage_tip_ru": "Используется во множественном числе; часто с глаголами 'operate', 'run', 'fix'.",
+      "source": "subtlex",
+      "register": "neutral",
+      "slot_pattern": "operate machines",
+      "situation_tags": [
+        "subtlex"
+      ],
+      "contrasts": [
+        "operate machines"
+      ],
+      "source_layers": [
+        "subtlex"
+      ]
+    },
+    {
+      "headword": "homes",
+      "pos": "noun",
+      "cefr_level": "B2",
+      "freq_rank": 3963,
+      "ipa": "/hoʊmz/",
+      "chunk_en": "build homes",
+      "chunk_ru": "строить дома",
+      "cloze_sentence_en": "The company plans to build new ___ in the suburbs.",
+      "cloze_target": "homes",
+      "sentence_ru": "Компания планирует построить новые дома в пригороде.",
+      "usage_tip_ru": "Множественное число от 'home'; часто с 'build', 'buy', 'sell'.",
+      "source": "subtlex",
+      "register": "neutral",
+      "slot_pattern": "build homes",
+      "situation_tags": [
+        "subtlex"
+      ],
+      "contrasts": [
+        "build homes"
+      ],
+      "source_layers": [
+        "subtlex"
+      ]
+    },
+    {
+      "headword": "wreck",
+      "pos": "verb",
+      "cefr_level": "B2",
+      "freq_rank": 3967,
+      "ipa": "/rek/",
+      "chunk_en": "wreck a car",
+      "chunk_ru": "разбить машину",
+      "cloze_sentence_en": "He managed to ___ his father's car in one day.",
+      "cloze_target": "wreck",
+      "sentence_ru": "Ему удалось разбить машину отца за один день.",
+      "usage_tip_ru": "Глагол означает 'разрушить, разбить'; также существительное 'обломки'.",
+      "source": "subtlex",
+      "register": "neutral",
+      "slot_pattern": "wreck a car",
+      "situation_tags": [
+        "subtlex"
+      ],
+      "contrasts": [
+        "wreck a car"
+      ],
+      "source_layers": [
+        "subtlex"
+      ]
+    },
+    {
+      "headword": "liver",
+      "pos": "noun",
+      "cefr_level": "B2",
+      "freq_rank": 3969,
+      "ipa": "/ˈlɪvər/",
+      "chunk_en": "liver disease",
+      "chunk_ru": "болезнь печени",
+      "cloze_sentence_en": "Excessive drinking can lead to serious ___ disease.",
+      "cloze_target": "liver",
+      "sentence_ru": "Чрезмерное употребление алкоголя может привести к серьёзным заболеваниям печени.",
+      "usage_tip_ru": "Орган тела; не путать с 'live' (жить).",
+      "source": "subtlex",
+      "register": "neutral",
+      "slot_pattern": "liver disease",
+      "situation_tags": [
+        "subtlex"
+      ],
+      "contrasts": [
+        "liver disease"
+      ],
+      "source_layers": [
+        "subtlex"
+      ]
+    },
+    {
+      "headword": "lad",
+      "pos": "noun",
+      "cefr_level": "B2",
+      "freq_rank": 3971,
+      "ipa": "/læd/",
+      "chunk_en": "a young lad",
+      "chunk_ru": "молодой парень",
+      "cloze_sentence_en": "That young ___ helped me carry the bags.",
+      "cloze_target": "lad",
+      "sentence_ru": "Тот молодой парень помог мне донести сумки.",
+      "usage_tip_ru": "Неформальное слово для 'парень, юноша', часто в британском английском.",
+      "source": "subtlex",
+      "register": "neutral",
+      "slot_pattern": "a young lad",
+      "situation_tags": [
+        "subtlex"
+      ],
+      "contrasts": [
+        "a young lad"
+      ],
+      "source_layers": [
+        "subtlex"
+      ]
+    },
+    {
+      "headword": "interests",
+      "pos": "noun",
+      "cefr_level": "B2",
+      "freq_rank": 3972,
+      "ipa": "/ˈɪntrəsts/",
+      "chunk_en": "personal interests",
+      "chunk_ru": "личные интересы",
+      "cloze_sentence_en": "She has many personal ___ outside of work.",
+      "cloze_target": "interests",
+      "sentence_ru": "У неё много личных интересов помимо работы.",
+      "usage_tip_ru": "Множественное число от 'interest'; также означает 'проценты' в финансах.",
+      "source": "subtlex",
+      "register": "neutral",
+      "slot_pattern": "personal interests",
+      "situation_tags": [
+        "subtlex"
+      ],
+      "contrasts": [
+        "personal interests"
+      ],
+      "source_layers": [
+        "subtlex"
+      ]
+    },
+    {
+      "headword": "lawrence",
+      "pos": "noun",
+      "cefr_level": "B2",
+      "freq_rank": 3973,
+      "ipa": "/ˈlɔːrəns/",
+      "chunk_en": "Lawrence of Arabia",
+      "chunk_ru": "Лоуренс Аравийский",
+      "cloze_sentence_en": "___ of Arabia is a famous historical figure.",
+      "cloze_target": "Lawrence",
+      "sentence_ru": "Лоуренс Аравийский — известная историческая личность.",
+      "usage_tip_ru": "Имя собственное; пишется с заглавной буквы.",
+      "source": "subtlex",
+      "register": "neutral",
+      "slot_pattern": "Lawrence of Arabia",
+      "situation_tags": [
+        "subtlex"
+      ],
+      "contrasts": [
+        "Lawrence of Arabia"
+      ],
+      "source_layers": [
+        "subtlex"
+      ]
+    },
+    {
+      "headword": "lt",
+      "pos": "abbreviation",
+      "cefr_level": "B2",
+      "freq_rank": 3974,
+      "ipa": "/ˌelˈtiː/",
+      "chunk_en": "Lt. Smith",
+      "chunk_ru": "лейтенант Смит",
+      "cloze_sentence_en": "___ Smith gave the order to advance.",
+      "cloze_target": "Lt.",
+      "sentence_ru": "Лейтенант Смит отдал приказ наступать.",
+      "usage_tip_ru": "Сокращение от 'Lieutenant' (лейтенант); обычно с точкой.",
+      "source": "subtlex",
+      "register": "neutral",
+      "slot_pattern": "Lt. Smith",
+      "situation_tags": [
+        "subtlex"
+      ],
+      "contrasts": [
+        "Lt. Smith"
+      ],
+      "source_layers": [
+        "subtlex"
+      ]
+    },
+    {
+      "headword": "mud",
+      "pos": "noun",
+      "cefr_level": "B2",
+      "freq_rank": 3975,
+      "ipa": "/mʌd/",
+      "chunk_en": "stuck in the mud",
+      "chunk_ru": "застрять в грязи",
+      "cloze_sentence_en": "The car got stuck in the ___ after the rain.",
+      "cloze_target": "mud",
+      "sentence_ru": "Машина застряла в грязи после дождя.",
+      "usage_tip_ru": "Неисчисляемое существительное; 'mud' — грязь, слякоть.",
+      "source": "subtlex",
+      "register": "neutral",
+      "slot_pattern": "stuck in the mud",
+      "situation_tags": [
+        "subtlex"
+      ],
+      "contrasts": [
+        "stuck in the mud"
+      ],
+      "source_layers": [
+        "subtlex"
+      ]
+    },
+    {
+      "headword": "claims",
+      "pos": "noun",
+      "cefr_level": "B2",
+      "freq_rank": 3976,
+      "ipa": "/kleɪmz/",
+      "chunk_en": "make claims",
+      "chunk_ru": "предъявлять претензии",
+      "cloze_sentence_en": "The company made false ___ about its products.",
+      "cloze_target": "claims",
+      "sentence_ru": "Компания предъявила ложные претензии о своей продукции.",
+      "usage_tip_ru": "Множественное число от 'claim'; также глагол 'утверждать'.",
+      "source": "subtlex",
+      "register": "neutral",
+      "slot_pattern": "make claims",
+      "situation_tags": [
+        "subtlex"
+      ],
+      "contrasts": [
+        "make claims"
+      ],
+      "source_layers": [
+        "subtlex"
+      ]
+    },
+    {
+      "headword": "lsn",
+      "pos": "other",
+      "cefr_level": "B2",
+      "freq_rank": 3977,
+      "ipa": "/ˌel es ˈen/",
+      "chunk_en": "lsn (abbreviation for lesson)",
+      "chunk_ru": "урок (сокращение)",
+      "cloze_sentence_en": "Please read the next ___ before class.",
+      "cloze_target": "lsn",
+      "sentence_ru": "Пожалуйста, прочитайте следующий урок перед занятием.",
+      "usage_tip_ru": "Это нестандартное сокращение, обычно пишется 'lesson'.",
+      "source": "subtlex",
+      "register": "neutral",
+      "slot_pattern": "lsn (abbreviation for lesson)",
+      "situation_tags": [
+        "subtlex"
+      ],
+      "contrasts": [
+        "lsn (abbreviation for lesson)"
+      ],
+      "source_layers": [
+        "subtlex"
+      ]
+    },
+    {
+      "headword": "tragedy",
+      "pos": "noun",
+      "cefr_level": "B2",
+      "freq_rank": 3980,
+      "ipa": "/ˈtrædʒədi/",
+      "chunk_en": "a personal tragedy",
+      "chunk_ru": "личная трагедия",
+      "cloze_sentence_en": "The play ended in a terrible ___ for the hero.",
+      "cloze_target": "tragedy",
+      "sentence_ru": "Пьеса закончилась ужасной трагедией для героя.",
+      "usage_tip_ru": "Используется для серьёзных несчастий, не для мелких проблем.",
+      "source": "subtlex",
+      "register": "neutral",
+      "slot_pattern": "a personal tragedy",
+      "situation_tags": [
+        "subtlex"
+      ],
+      "contrasts": [
+        "a personal tragedy"
+      ],
+      "source_layers": [
+        "subtlex"
+      ]
+    },
+    {
+      "headword": "gal",
+      "pos": "noun",
+      "cefr_level": "B2",
+      "freq_rank": 3981,
+      "ipa": "/ɡæl/",
+      "chunk_en": "a nice gal",
+      "chunk_ru": "милая девушка",
+      "cloze_sentence_en": "She's a smart ___ who works hard.",
+      "cloze_target": "gal",
+      "sentence_ru": "Она умная девушка, которая много работает.",
+      "usage_tip_ru": "Неформальное сокращение от 'girl', часто в разговорной речи.",
+      "source": "subtlex",
+      "register": "neutral",
+      "slot_pattern": "a nice gal",
+      "situation_tags": [
+        "subtlex"
+      ],
+      "contrasts": [
+        "a nice gal"
+      ],
+      "source_layers": [
+        "subtlex"
+      ]
+    },
+    {
+      "headword": "manny",
+      "pos": "noun",
+      "cefr_level": "B2",
+      "freq_rank": 3982,
+      "ipa": "/ˈmæni/",
+      "chunk_en": "a male nanny called manny",
+      "chunk_ru": "няня-мужчина по имени Мэнни",
+      "cloze_sentence_en": "They hired a ___ to look after the kids.",
+      "cloze_target": "manny",
+      "sentence_ru": "Они наняли няню-мужчину, чтобы присматривать за детьми.",
+      "usage_tip_ru": "Это имя собственное, но также сленг для мужчины-няни.",
+      "source": "subtlex",
+      "register": "neutral",
+      "slot_pattern": "a male nanny called manny",
+      "situation_tags": [
+        "subtlex"
+      ],
+      "contrasts": [
+        "a male nanny called manny"
+      ],
+      "source_layers": [
+        "subtlex"
+      ]
+    },
+    {
+      "headword": "skip",
+      "pos": "verb",
+      "cefr_level": "B2",
+      "freq_rank": 3984,
+      "ipa": "/skɪp/",
+      "chunk_en": "skip a class",
+      "chunk_ru": "прогулять занятие",
+      "cloze_sentence_en": "I decided to ___ the meeting today.",
+      "cloze_target": "skip",
+      "sentence_ru": "Я решил пропустить сегодняшнюю встречу.",
+      "usage_tip_ru": "Означает 'пропустить' или 'перепрыгнуть', часто неформально.",
+      "source": "subtlex",
+      "register": "neutral",
+      "slot_pattern": "skip a class",
+      "situation_tags": [
+        "subtlex"
+      ],
+      "contrasts": [
+        "skip a class"
+      ],
+      "source_layers": [
+        "subtlex"
+      ]
+    },
+    {
+      "headword": "lndians",
+      "pos": "noun",
+      "cefr_level": "B2",
+      "freq_rank": 3987,
+      "ipa": "/ˈɪndiənz/",
+      "chunk_en": "the lndians team",
+      "chunk_ru": "команда индейцев (опечатка)",
+      "cloze_sentence_en": "The ___ won the baseball game last night.",
+      "cloze_target": "lndians",
+      "sentence_ru": "Индейцы выиграли бейсбольный матч прошлой ночью.",
+      "usage_tip_ru": "Опечатка от 'Indians', обычно пишется с заглавной I.",
+      "source": "subtlex",
+      "register": "neutral",
+      "slot_pattern": "the lndians team",
+      "situation_tags": [
+        "subtlex"
+      ],
+      "contrasts": [
+        "the lndians team"
+      ],
+      "source_layers": [
+        "subtlex"
+      ]
+    },
+    {
+      "headword": "keith",
+      "pos": "noun",
+      "cefr_level": "B2",
+      "freq_rank": 3988,
+      "ipa": "/kiːθ/",
+      "chunk_en": "my friend Keith",
+      "chunk_ru": "мой друг Кит",
+      "cloze_sentence_en": "___ called me yesterday about the party.",
+      "cloze_target": "Keith",
+      "sentence_ru": "Кит позвонил мне вчера насчёт вечеринки.",
+      "usage_tip_ru": "Имя собственное, всегда с заглавной буквы.",
+      "source": "subtlex",
+      "register": "neutral",
+      "slot_pattern": "my friend Keith",
+      "situation_tags": [
+        "subtlex"
+      ],
+      "contrasts": [
+        "my friend Keith"
+      ],
+      "source_layers": [
+        "subtlex"
+      ]
+    },
+    {
+      "headword": "bottles",
+      "pos": "noun",
+      "cefr_level": "B2",
+      "freq_rank": 3991,
+      "ipa": "/ˈbɒtəlz/",
+      "chunk_en": "empty bottles",
+      "chunk_ru": "пустые бутылки",
+      "cloze_sentence_en": "Please recycle the plastic ___ after the picnic.",
+      "cloze_target": "bottles",
+      "sentence_ru": "Пожалуйста, переработайте пластиковые бутылки после пикника.",
+      "usage_tip_ru": "Множественное число от 'bottle', часто с 'water' или 'glass'.",
+      "source": "subtlex",
+      "register": "neutral",
+      "slot_pattern": "empty bottles",
+      "situation_tags": [
+        "subtlex"
+      ],
+      "contrasts": [
+        "empty bottles"
+      ],
+      "source_layers": [
+        "subtlex"
+      ]
+    },
+    {
+      "headword": "hip",
+      "pos": "noun",
+      "cefr_level": "B2",
+      "freq_rank": 3992,
+      "ipa": "/hɪp/",
+      "chunk_en": "hip pain",
+      "chunk_ru": "боль в бедре",
+      "cloze_sentence_en": "He felt a sharp pain in his left ___ after running.",
+      "cloze_target": "hip",
+      "sentence_ru": "Он почувствовал резкую боль в левом бедре после бега.",
+      "usage_tip_ru": "Также может означать 'модный', но здесь анатомия.",
+      "source": "subtlex",
+      "register": "neutral",
+      "slot_pattern": "hip pain",
+      "situation_tags": [
+        "subtlex"
+      ],
+      "contrasts": [
+        "hip pain"
+      ],
+      "source_layers": [
+        "subtlex"
+      ]
+    },
+    {
+      "headword": "knocking",
+      "pos": "verb",
+      "cefr_level": "B2",
+      "freq_rank": 3994,
+      "ipa": "/ˈnɒkɪŋ/",
+      "chunk_en": "knocking on the door",
+      "chunk_ru": "стучать в дверь",
+      "cloze_sentence_en": "Someone is ___ at the front door right now.",
+      "cloze_target": "knocking",
+      "sentence_ru": "Кто-то сейчас стучит во входную дверь.",
+      "usage_tip_ru": "Герундий от 'knock', часто с 'on' или 'at'.",
+      "source": "subtlex",
+      "register": "neutral",
+      "slot_pattern": "knocking on the door",
+      "situation_tags": [
+        "subtlex"
+      ],
+      "contrasts": [
+        "knocking on the door"
+      ],
+      "source_layers": [
+        "subtlex"
+      ]
+    },
+    {
+      "headword": "cave",
+      "pos": "noun",
+      "cefr_level": "B2",
+      "freq_rank": 3995,
+      "ipa": "/keɪv/",
+      "chunk_en": "deep cave",
+      "chunk_ru": "глубокая пещера",
+      "cloze_sentence_en": "They explored the deep ___ with flashlights.",
+      "cloze_target": "cave",
+      "sentence_ru": "Они исследовали глубокую пещеру с фонариками.",
+      "usage_tip_ru": "Используйте 'cave' для естественного углубления в скале или под землёй.",
+      "source": "subtlex",
+      "register": "neutral",
+      "slot_pattern": "deep cave",
+      "situation_tags": [
+        "subtlex"
+      ],
+      "contrasts": [
+        "deep cave"
+      ],
+      "source_layers": [
+        "subtlex"
+      ]
+    },
+    {
+      "headword": "screams",
+      "pos": "noun",
+      "cefr_level": "B2",
+      "freq_rank": 3996,
+      "ipa": "/skriːmz/",
+      "chunk_en": "loud screams",
+      "chunk_ru": "громкие крики",
+      "cloze_sentence_en": "We heard loud ___ coming from the basement.",
+      "cloze_target": "screams",
+      "sentence_ru": "Мы услышали громкие крики, доносящиеся из подвала.",
+      "usage_tip_ru": "Множественное число 'screams' часто используется для описания панических или испуганных криков.",
+      "source": "subtlex",
+      "register": "neutral",
+      "slot_pattern": "loud screams",
+      "situation_tags": [
+        "subtlex"
+      ],
+      "contrasts": [
+        "loud screams"
+      ],
+      "source_layers": [
+        "subtlex"
+      ]
+    },
+    {
+      "headword": "bonnie",
+      "pos": "noun",
+      "cefr_level": "B2",
+      "freq_rank": 3998,
+      "ipa": "/ˈbɒni/",
+      "chunk_en": "Bonnie and Clyde",
+      "chunk_ru": "Бонни и Клайд",
+      "cloze_sentence_en": "The movie about ___ and Clyde was a classic.",
+      "cloze_target": "Bonnie",
+      "sentence_ru": "Фильм о Бонни и Клайде был классикой.",
+      "usage_tip_ru": "Это имя собственное, обычно пишется с заглавной буквы.",
+      "source": "subtlex",
+      "register": "neutral",
+      "slot_pattern": "Bonnie and Clyde",
+      "situation_tags": [
+        "subtlex"
+      ],
+      "contrasts": [
+        "Bonnie and Clyde"
+      ],
+      "source_layers": [
+        "subtlex"
+      ]
+    },
+    {
+      "headword": "coward",
+      "pos": "noun",
+      "cefr_level": "B2",
+      "freq_rank": 4000,
+      "ipa": "/ˈkaʊərd/",
+      "chunk_en": "call him a coward",
+      "chunk_ru": "называть его трусом",
+      "cloze_sentence_en": "Don't call him a ___ just because he's scared.",
+      "cloze_target": "coward",
+      "sentence_ru": "Не называй его трусом только потому, что он боится.",
+      "usage_tip_ru": "Используется как оскорбление, означает отсутствие храбрости.",
+      "source": "subtlex",
+      "register": "neutral",
+      "slot_pattern": "call him a coward",
+      "situation_tags": [
+        "subtlex"
+      ],
+      "contrasts": [
+        "call him a coward"
+      ],
+      "source_layers": [
+        "subtlex"
+      ]
+    },
+    {
+      "headword": "jill",
+      "pos": "noun",
+      "cefr_level": "B2",
+      "freq_rank": 4001,
+      "ipa": "/dʒɪl/",
+      "chunk_en": "Jill and Jack",
+      "chunk_ru": "Джилл и Джек",
+      "cloze_sentence_en": "___ and Jack went up the hill.",
+      "cloze_target": "Jill",
+      "sentence_ru": "Джилл и Джек поднялись на холм.",
+      "usage_tip_ru": "Имя собственное, часто используется в детских стишках.",
+      "source": "subtlex",
+      "register": "neutral",
+      "slot_pattern": "Jill and Jack",
+      "situation_tags": [
+        "subtlex"
+      ],
+      "contrasts": [
+        "Jill and Jack"
+      ],
+      "source_layers": [
+        "subtlex"
+      ]
+    },
+    {
+      "headword": "traveling",
+      "pos": "verb",
+      "cefr_level": "B2",
+      "freq_rank": 4002,
+      "ipa": "/ˈtrævəlɪŋ/",
+      "chunk_en": "traveling abroad",
+      "chunk_ru": "путешествовать за границей",
+      "cloze_sentence_en": "She loves ___ abroad during the summer.",
+      "cloze_target": "traveling",
+      "sentence_ru": "Она любит путешествовать за границей летом.",
+      "usage_tip_ru": "Американское написание с одной 'l'; британское - 'travelling'.",
+      "source": "subtlex",
+      "register": "neutral",
+      "slot_pattern": "traveling abroad",
+      "situation_tags": [
+        "subtlex"
+      ],
+      "contrasts": [
+        "traveling abroad"
+      ],
+      "source_layers": [
+        "subtlex"
+      ]
+    },
+    {
+      "headword": "grabbed",
+      "pos": "verb",
+      "cefr_level": "B2",
+      "freq_rank": 4005,
+      "ipa": "/ɡræbd/",
+      "chunk_en": "grabbed my arm",
+      "chunk_ru": "схватил меня за руку",
+      "cloze_sentence_en": "He suddenly ___ my arm and pulled me back.",
+      "cloze_target": "grabbed",
+      "sentence_ru": "Он внезапно схватил меня за руку и оттащил назад.",
+      "usage_tip_ru": "Прошедшая форма 'grab', означает резкое хватание.",
+      "source": "subtlex",
+      "register": "neutral",
+      "slot_pattern": "grabbed my arm",
+      "situation_tags": [
+        "subtlex"
+      ],
+      "contrasts": [
+        "grabbed my arm"
+      ],
+      "source_layers": [
+        "subtlex"
+      ]
+    },
+    {
+      "headword": "roz",
+      "pos": "noun",
+      "cefr_level": "B2",
+      "freq_rank": 4006,
+      "ipa": "/rɒz/",
+      "chunk_en": "Roz's idea",
+      "chunk_ru": "идея Роз",
+      "cloze_sentence_en": "___'s idea was to start a new project.",
+      "cloze_target": "Roz",
+      "sentence_ru": "Идея Роз заключалась в том, чтобы начать новый проект.",
+      "usage_tip_ru": "Имя собственное, сокращение от Розалинда или Роза.",
+      "source": "subtlex",
+      "register": "neutral",
+      "slot_pattern": "Roz's idea",
+      "situation_tags": [
+        "subtlex"
+      ],
+      "contrasts": [
+        "Roz's idea"
+      ],
+      "source_layers": [
+        "subtlex"
+      ]
+    },
+    {
+      "headword": "tyler",
+      "pos": "noun",
+      "cefr_level": "B2",
+      "freq_rank": 4007,
+      "ipa": "/ˈtaɪlər/",
+      "chunk_en": "Tyler's car",
+      "chunk_ru": "машина Тайлера",
+      "cloze_sentence_en": "___'s car broke down on the highway.",
+      "cloze_target": "Tyler",
+      "sentence_ru": "Машина Тайлера сломалась на шоссе.",
+      "usage_tip_ru": "Имя собственное, часто мужское.",
+      "source": "subtlex",
+      "register": "neutral",
+      "slot_pattern": "Tyler's car",
+      "situation_tags": [
+        "subtlex"
+      ],
+      "contrasts": [
+        "Tyler's car"
+      ],
+      "source_layers": [
+        "subtlex"
+      ]
+    },
+    {
+      "headword": "reggie",
+      "pos": "noun",
+      "cefr_level": "B2",
+      "freq_rank": 4008,
+      "ipa": "/ˈrɛdʒi/",
+      "chunk_en": "Reggie's team",
+      "chunk_ru": "команда Реджи",
+      "cloze_sentence_en": "___'s team won the championship last year.",
+      "cloze_target": "Reggie",
+      "sentence_ru": "Команда Реджи выиграла чемпионат в прошлом году.",
+      "usage_tip_ru": "Имя собственное, часто мужское.",
+      "source": "subtlex",
+      "register": "neutral",
+      "slot_pattern": "Reggie's team",
+      "situation_tags": [
+        "subtlex"
+      ],
+      "contrasts": [
+        "Reggie's team"
+      ],
+      "source_layers": [
+        "subtlex"
+      ]
+    },
+    {
+      "headword": "bernard",
+      "pos": "noun",
+      "cefr_level": "B2",
+      "freq_rank": 4010,
+      "ipa": "/bɜːrˈnɑːrd/",
+      "chunk_en": "Saint Bernard dog",
+      "chunk_ru": "собака породы сенбернар",
+      "cloze_sentence_en": "The Saint ___ rescued the lost hiker.",
+      "cloze_target": "Bernard",
+      "sentence_ru": "Сенбернар спас заблудившегося туриста.",
+      "usage_tip_ru": "Имя собственное, часто в сочетании Saint Bernard (порода собак).",
+      "source": "subtlex",
+      "register": "neutral",
+      "slot_pattern": "Saint Bernard dog",
+      "situation_tags": [
+        "subtlex"
+      ],
+      "contrasts": [
+        "Saint Bernard dog"
+      ],
+      "source_layers": [
+        "subtlex"
+      ]
+    },
+    {
+      "headword": "blast",
+      "pos": "noun",
+      "cefr_level": "B2",
+      "freq_rank": 4011,
+      "ipa": "/blæst/",
+      "chunk_en": "a blast of wind",
+      "chunk_ru": "порыв ветра",
+      "cloze_sentence_en": "A sudden ___ of cold air hit us.",
+      "cloze_target": "blast",
+      "sentence_ru": "Внезапный порыв холодного воздуха ударил по нам.",
+      "usage_tip_ru": "Может быть существительным (взрыв, порыв) или глаголом (взорвать).",
+      "source": "subtlex",
+      "register": "neutral",
+      "slot_pattern": "a blast of wind",
+      "situation_tags": [
+        "subtlex"
+      ],
+      "contrasts": [
+        "a blast of wind"
+      ],
+      "source_layers": [
+        "subtlex"
+      ]
+    },
+    {
+      "headword": "highway",
+      "pos": "noun",
+      "cefr_level": "B2",
+      "freq_rank": 4012,
+      "ipa": "/ˈhaɪweɪ/",
+      "chunk_en": "drive on the highway",
+      "chunk_ru": "ехать по шоссе",
+      "cloze_sentence_en": "We took the ___ to avoid city traffic.",
+      "cloze_target": "highway",
+      "sentence_ru": "Мы поехали по шоссе, чтобы избежать городских пробок.",
+      "usage_tip_ru": "Американский термин для скоростной трассы; в Британии чаще motorway.",
+      "source": "subtlex",
+      "register": "neutral",
+      "slot_pattern": "drive on the highway",
+      "situation_tags": [
+        "subtlex"
+      ],
+      "contrasts": [
+        "drive on the highway"
+      ],
+      "source_layers": [
+        "subtlex"
+      ]
+    },
+    {
+      "headword": "marcie",
+      "pos": "noun",
+      "cefr_level": "B2",
+      "freq_rank": 4013,
+      "ipa": "/ˈmɑːrsi/",
+      "chunk_en": "Marcie is my friend",
+      "chunk_ru": "Марси - моя подруга",
+      "cloze_sentence_en": "___ always brings snacks to the party.",
+      "cloze_target": "Marcie",
+      "sentence_ru": "Марси всегда приносит закуски на вечеринку.",
+      "usage_tip_ru": "Женское имя собственное, пишется с заглавной буквы.",
+      "source": "subtlex",
+      "register": "neutral",
+      "slot_pattern": "Marcie is my friend",
+      "situation_tags": [
+        "subtlex"
+      ],
+      "contrasts": [
+        "Marcie is my friend"
+      ],
+      "source_layers": [
+        "subtlex"
+      ]
+    },
+    {
+      "headword": "prick",
+      "pos": "verb",
+      "cefr_level": "B2",
+      "freq_rank": 4014,
+      "ipa": "/prɪk/",
+      "chunk_en": "prick your finger",
+      "chunk_ru": "уколоть палец",
+      "cloze_sentence_en": "Be careful not to ___ yourself with the needle.",
+      "cloze_target": "prick",
+      "sentence_ru": "Будь осторожен, не уколись иглой.",
+      "usage_tip_ru": "Также грубое оскорбление (идиот), но в основном глагол 'колоть'.",
+      "source": "subtlex",
+      "register": "neutral",
+      "slot_pattern": "prick your finger",
+      "situation_tags": [
+        "subtlex"
+      ],
+      "contrasts": [
+        "prick your finger"
+      ],
+      "source_layers": [
+        "subtlex"
+      ]
+    },
+    {
+      "headword": "lauren",
+      "pos": "noun",
+      "cefr_level": "B2",
+      "freq_rank": 4015,
+      "ipa": "/ˈlɔːrən/",
+      "chunk_en": "Lauren's idea",
+      "chunk_ru": "идея Лорен",
+      "cloze_sentence_en": "___ suggested a new plan for the project.",
+      "cloze_target": "Lauren",
+      "sentence_ru": "Лорен предложила новый план для проекта.",
+      "usage_tip_ru": "Женское имя, произносится с ударением на первый слог.",
+      "source": "subtlex",
+      "register": "neutral",
+      "slot_pattern": "Lauren's idea",
+      "situation_tags": [
+        "subtlex"
+      ],
+      "contrasts": [
+        "Lauren's idea"
+      ],
+      "source_layers": [
+        "subtlex"
+      ]
+    },
+    {
+      "headword": "stephen",
+      "pos": "noun",
+      "cefr_level": "B2",
+      "freq_rank": 4018,
+      "ipa": "/ˈstiːvən/",
+      "chunk_en": "Stephen King's novel",
+      "chunk_ru": "роман Стивена Кинга",
+      "cloze_sentence_en": "___ is a common name in English-speaking countries.",
+      "cloze_target": "Stephen",
+      "sentence_ru": "Стивен - распространённое имя в англоязычных странах.",
+      "usage_tip_ru": "Пишется Stephen, но произносится как Steven (без 'ph' звука).",
+      "source": "subtlex",
+      "register": "neutral",
+      "slot_pattern": "Stephen King's novel",
+      "situation_tags": [
+        "subtlex"
+      ],
+      "contrasts": [
+        "Stephen King's novel"
+      ],
+      "source_layers": [
+        "subtlex"
+      ]
+    },
+    {
+      "headword": "suitcase",
+      "pos": "noun",
+      "cefr_level": "B2",
+      "freq_rank": 4019,
+      "ipa": "/ˈsuːtkeɪs/",
+      "chunk_en": "pack a suitcase",
+      "chunk_ru": "собирать чемодан",
+      "cloze_sentence_en": "She packed her ___ for the weekend trip.",
+      "cloze_target": "suitcase",
+      "sentence_ru": "Она собрала свой чемодан для поездки на выходные.",
+      "usage_tip_ru": "Состоит из suit (костюм) + case (чемодан), но используется для любой одежды.",
+      "source": "subtlex",
+      "register": "neutral",
+      "slot_pattern": "pack a suitcase",
+      "situation_tags": [
+        "subtlex"
+      ],
+      "contrasts": [
+        "pack a suitcase"
+      ],
+      "source_layers": [
+        "subtlex"
+      ]
+    },
+    {
+      "headword": "halloween",
+      "pos": "noun",
+      "cefr_level": "B2",
+      "freq_rank": 4021,
+      "ipa": "/ˌhæləˈwiːn/",
+      "chunk_en": "celebrate Halloween",
+      "chunk_ru": "праздновать Хэллоуин",
+      "cloze_sentence_en": "Children dress up in costumes on ___.",
+      "cloze_target": "Halloween",
+      "sentence_ru": "Дети наряжаются в костюмы на Хэллоуин.",
+      "usage_tip_ru": "Праздник 31 октября, пишется с заглавной буквы.",
+      "source": "subtlex",
+      "register": "neutral",
+      "slot_pattern": "celebrate Halloween",
+      "situation_tags": [
+        "subtlex"
+      ],
+      "contrasts": [
+        "celebrate Halloween"
+      ],
+      "source_layers": [
+        "subtlex"
+      ]
+    },
+    {
+      "headword": "intelligent",
+      "pos": "adjective",
+      "cefr_level": "B2",
+      "freq_rank": 4022,
+      "ipa": "/ɪnˈtelɪdʒənt/",
+      "chunk_en": "highly intelligent person",
+      "chunk_ru": "очень умный человек",
+      "cloze_sentence_en": "She is an ___ student who always asks good questions.",
+      "cloze_target": "intelligent",
+      "sentence_ru": "Она умная студентка, которая всегда задаёт хорошие вопросы.",
+      "usage_tip_ru": "Синоним smart, но более формальный; описывает способность к обучению.",
+      "source": "subtlex",
+      "register": "neutral",
+      "slot_pattern": "highly intelligent person",
+      "situation_tags": [
+        "subtlex"
+      ],
+      "contrasts": [
+        "highly intelligent person"
+      ],
+      "source_layers": [
+        "subtlex"
+      ]
+    },
+    {
+      "headword": "sonny",
+      "pos": "noun",
+      "cefr_level": "B2",
+      "freq_rank": 4023,
+      "ipa": "/ˈsʌni/",
+      "chunk_en": "listen here, sonny",
+      "chunk_ru": "послушай-ка, сынок",
+      "cloze_sentence_en": "Listen here, ___ , I've had enough of your excuses.",
+      "cloze_target": "sonny",
+      "sentence_ru": "Послушай-ка, сынок, с меня хватит твоих оправданий.",
+      "usage_tip_ru": "Используется как фамильярное обращение к младшему, часто с оттенком превосходства или раздражения.",
+      "source": "subtlex",
+      "register": "neutral",
+      "slot_pattern": "listen here, sonny",
+      "situation_tags": [
+        "subtlex"
+      ],
+      "contrasts": [
+        "listen here, sonny"
+      ],
+      "source_layers": [
+        "subtlex"
+      ]
+    },
+    {
+      "headword": "drill",
+      "pos": "noun",
+      "cefr_level": "B2",
+      "freq_rank": 4025,
+      "ipa": "/drɪl/",
+      "chunk_en": "fire drill",
+      "chunk_ru": "пожарная тревога/учение",
+      "cloze_sentence_en": "We had a fire ___ at school this morning.",
+      "cloze_target": "drill",
+      "sentence_ru": "У нас сегодня утром в школе была пожарная тревога.",
+      "usage_tip_ru": "Также может быть глаголом: to drill = сверлить, тренировать.",
+      "source": "subtlex",
+      "register": "neutral",
+      "slot_pattern": "fire drill",
+      "situation_tags": [
+        "subtlex"
+      ],
+      "contrasts": [
+        "fire drill"
+      ],
+      "source_layers": [
+        "subtlex"
+      ]
+    },
+    {
+      "headword": "jarod",
+      "pos": "noun",
+      "cefr_level": "B2",
+      "freq_rank": 4026,
+      "ipa": "/ˈdʒærəd/",
+      "chunk_en": "Jarod's idea",
+      "chunk_ru": "идея Джарода",
+      "cloze_sentence_en": "I think ___ 's idea is the best one.",
+      "cloze_target": "Jarod",
+      "sentence_ru": "Я думаю, идея Джарода самая лучшая.",
+      "usage_tip_ru": "Это имя собственное, обычно пишется с заглавной буквы. В словаре встречается как редкое имя.",
+      "source": "subtlex",
+      "register": "neutral",
+      "slot_pattern": "Jarod's idea",
+      "situation_tags": [
+        "subtlex"
+      ],
+      "contrasts": [
+        "Jarod's idea"
+      ],
+      "source_layers": [
+        "subtlex"
+      ]
+    },
+    {
+      "headword": "trauma",
+      "pos": "noun",
+      "cefr_level": "B2",
+      "freq_rank": 4027,
+      "ipa": "/ˈtrɔːmə/",
+      "chunk_en": "emotional trauma",
+      "chunk_ru": "эмоциональная травма",
+      "cloze_sentence_en": "She suffered severe emotional ___ after the accident.",
+      "cloze_target": "trauma",
+      "sentence_ru": "Она получила серьёзную эмоциональную травму после аварии.",
+      "usage_tip_ru": "Неисчисляемое существительное, обычно без артикля. Может быть и физическим, и психологическим.",
+      "source": "subtlex",
+      "register": "neutral",
+      "slot_pattern": "emotional trauma",
+      "situation_tags": [
+        "subtlex"
+      ],
+      "contrasts": [
+        "emotional trauma"
+      ],
+      "source_layers": [
+        "subtlex"
+      ]
+    },
+    {
+      "headword": "penny",
+      "pos": "noun",
+      "cefr_level": "B2",
+      "freq_rank": 4029,
+      "ipa": "/ˈpeni/",
+      "chunk_en": "a penny for your thoughts",
+      "chunk_ru": "о чём задумался?",
+      "cloze_sentence_en": "You look thoughtful — a ___ for your thoughts?",
+      "cloze_target": "penny",
+      "sentence_ru": "Ты выглядишь задумчивым — о чём задумался?",
+      "usage_tip_ru": "Множественное число: pennies (монеты) или pence (сумма). Идиома 'a penny for your thoughts' - 'о чём думаешь?'",
+      "source": "subtlex",
+      "register": "neutral",
+      "slot_pattern": "a penny for your thoughts",
+      "situation_tags": [
+        "subtlex"
+      ],
+      "contrasts": [
+        "a penny for your thoughts"
+      ],
+      "source_layers": [
+        "subtlex"
+      ]
+    },
+    {
+      "headword": "tapes",
+      "pos": "noun",
+      "cefr_level": "B2",
+      "freq_rank": 4031,
+      "ipa": "/teɪps/",
+      "chunk_en": "audio tapes",
+      "chunk_ru": "аудиокассеты",
+      "cloze_sentence_en": "He kept old audio ___ in a box under his bed.",
+      "cloze_target": "tapes",
+      "sentence_ru": "Он хранил старые аудиокассеты в коробке под кроватью.",
+      "usage_tip_ru": "Множественное число от tape. Также может означать 'записи' или 'ленты'.",
+      "source": "subtlex",
+      "register": "neutral",
+      "slot_pattern": "audio tapes",
+      "situation_tags": [
+        "subtlex"
+      ],
+      "contrasts": [
+        "audio tapes"
+      ],
+      "source_layers": [
+        "subtlex"
+      ]
+    },
+    {
+      "headword": "bishop",
+      "pos": "noun",
+      "cefr_level": "B2",
+      "freq_rank": 4033,
+      "ipa": "/ˈbɪʃəp/",
+      "chunk_en": "the bishop of Rome",
+      "chunk_ru": "епископ Рима",
+      "cloze_sentence_en": "The ___ gave a sermon at the cathedral.",
+      "cloze_target": "bishop",
+      "sentence_ru": "Епископ произнёс проповедь в соборе.",
+      "usage_tip_ru": "Также шахматная фигура 'слон'. В церковном контексте - высокий сан.",
+      "source": "subtlex",
+      "register": "neutral",
+      "slot_pattern": "the bishop of Rome",
+      "situation_tags": [
+        "subtlex"
+      ],
+      "contrasts": [
+        "the bishop of Rome"
+      ],
+      "source_layers": [
+        "subtlex"
+      ]
+    },
+    {
+      "headword": "accused",
+      "pos": "verb",
+      "cefr_level": "B2",
+      "freq_rank": 4034,
+      "ipa": "/əˈkjuːzd/",
+      "chunk_en": "accused of theft",
+      "chunk_ru": "обвинённый в краже",
+      "cloze_sentence_en": "He was ___ of stealing money from the company.",
+      "cloze_target": "accused",
+      "sentence_ru": "Его обвинили в краже денег из компании.",
+      "usage_tip_ru": "Прошедшее время от accuse. Часто используется с предлогом 'of'.",
+      "source": "subtlex",
+      "register": "neutral",
+      "slot_pattern": "accused of theft",
+      "situation_tags": [
+        "subtlex"
+      ],
+      "contrasts": [
+        "accused of theft"
+      ],
+      "source_layers": [
+        "subtlex"
+      ]
+    },
+    {
+      "headword": "barnes",
+      "pos": "noun",
+      "cefr_level": "B2",
+      "freq_rank": 4035,
+      "ipa": "/bɑːrnz/",
+      "chunk_en": "the Barnes family",
+      "chunk_ru": "семья Барнс",
+      "cloze_sentence_en": "The ___ family lives next door to us.",
+      "cloze_target": "Barnes",
+      "sentence_ru": "Семья Барнс живёт по соседству с нами.",
+      "usage_tip_ru": "Фамилия, пишется с заглавной буквы. Может быть и именем собственным.",
+      "source": "subtlex",
+      "register": "neutral",
+      "slot_pattern": "the Barnes family",
+      "situation_tags": [
+        "subtlex"
+      ],
+      "contrasts": [
+        "the Barnes family"
+      ],
+      "source_layers": [
+        "subtlex"
+      ]
+    },
+    {
+      "headword": "bombs",
+      "pos": "noun",
+      "cefr_level": "B2",
+      "freq_rank": 4036,
+      "ipa": "/bɒmz/",
+      "chunk_en": "drop bombs",
+      "chunk_ru": "сбрасывать бомбы",
+      "cloze_sentence_en": "The planes dropped ___ on the enemy base.",
+      "cloze_target": "bombs",
+      "sentence_ru": "Самолёты сбросили бомбы на вражескую базу.",
+      "usage_tip_ru": "Множественное число от bomb. Глагол 'to bomb' - бомбить.",
+      "source": "subtlex",
+      "register": "neutral",
+      "slot_pattern": "drop bombs",
+      "situation_tags": [
+        "subtlex"
+      ],
+      "contrasts": [
+        "drop bombs"
+      ],
+      "source_layers": [
+        "subtlex"
+      ]
+    },
+    {
+      "headword": "flies",
+      "pos": "verb",
+      "cefr_level": "B2",
+      "freq_rank": 4037,
+      "ipa": "/flaɪz/",
+      "chunk_en": "time flies",
+      "chunk_ru": "время летит",
+      "cloze_sentence_en": "Time ___ when you're having fun.",
+      "cloze_target": "flies",
+      "sentence_ru": "Время летит, когда тебе весело.",
+      "usage_tip_ru": "Используется как 3-е лицо ед.ч. от 'fly' (летать), часто в идиоме 'time flies'.",
+      "source": "subtlex",
+      "register": "neutral",
+      "slot_pattern": "time flies",
+      "situation_tags": [
+        "subtlex"
+      ],
+      "contrasts": [
+        "time flies"
+      ],
+      "source_layers": [
+        "subtlex"
+      ]
+    },
+    {
+      "headword": "drawer",
+      "pos": "noun",
+      "cefr_level": "B2",
+      "freq_rank": 4040,
+      "ipa": "/drɔːr/",
+      "chunk_en": "top drawer",
+      "chunk_ru": "верхний ящик",
+      "cloze_sentence_en": "She keeps her socks in the top ___.",
+      "cloze_target": "drawer",
+      "sentence_ru": "Она хранит носки в верхнем ящике.",
+      "usage_tip_ru": "Не путайте с 'draw' (рисовать) — произносится одинаково, но пишется по-разному.",
+      "source": "subtlex",
+      "register": "neutral",
+      "slot_pattern": "top drawer",
+      "situation_tags": [
+        "subtlex"
+      ],
+      "contrasts": [
+        "top drawer"
+      ],
+      "source_layers": [
+        "subtlex"
+      ]
+    },
+    {
+      "headword": "pages",
+      "pos": "noun",
+      "cefr_level": "B2",
+      "freq_rank": 4041,
+      "ipa": "/ˈpeɪdʒɪz/",
+      "chunk_en": "turn the pages",
+      "chunk_ru": "переворачивать страницы",
+      "cloze_sentence_en": "Please turn the ___ of the book carefully.",
+      "cloze_target": "pages",
+      "sentence_ru": "Пожалуйста, переворачивай страницы книги осторожно.",
+      "usage_tip_ru": "Множественное число от 'page'; часто используется с 'turn'.",
+      "source": "subtlex",
+      "register": "neutral",
+      "slot_pattern": "turn the pages",
+      "situation_tags": [
+        "subtlex"
+      ],
+      "contrasts": [
+        "turn the pages"
+      ],
+      "source_layers": [
+        "subtlex"
+      ]
+    },
+    {
+      "headword": "surrounded",
+      "pos": "verb",
+      "cefr_level": "B2",
+      "freq_rank": 4043,
+      "ipa": "/səˈraʊndɪd/",
+      "chunk_en": "surrounded by",
+      "chunk_ru": "окружён(а) чем-то/кем-то",
+      "cloze_sentence_en": "The house is ___ by tall trees.",
+      "cloze_target": "surrounded",
+      "sentence_ru": "Дом окружён высокими деревьями.",
+      "usage_tip_ru": "Часто используется в пассивном залоге с предлогом 'by'.",
+      "source": "subtlex",
+      "register": "neutral",
+      "slot_pattern": "surrounded by",
+      "situation_tags": [
+        "subtlex"
+      ],
+      "contrasts": [
+        "surrounded by"
+      ],
+      "source_layers": [
+        "subtlex"
+      ]
+    },
+    {
+      "headword": "twins",
+      "pos": "noun",
+      "cefr_level": "B2",
+      "freq_rank": 4044,
+      "ipa": "/twɪnz/",
+      "chunk_en": "identical twins",
+      "chunk_ru": "однояйцевые близнецы",
+      "cloze_sentence_en": "The ___ look exactly alike.",
+      "cloze_target": "twins",
+      "sentence_ru": "Близнецы выглядят совершенно одинаково.",
+      "usage_tip_ru": "Множественное число от 'twin'; 'identical twins' — однояйцевые, 'fraternal twins' — разнояйцевые.",
+      "source": "subtlex",
+      "register": "neutral",
+      "slot_pattern": "identical twins",
+      "situation_tags": [
+        "subtlex"
+      ],
+      "contrasts": [
+        "identical twins"
+      ],
+      "source_layers": [
+        "subtlex"
+      ]
+    },
+    {
+      "headword": "casey",
+      "pos": "noun",
+      "cefr_level": "B2",
+      "freq_rank": 4045,
+      "ipa": "/ˈkeɪsi/",
+      "chunk_en": "Casey is here",
+      "chunk_ru": "Кейси здесь",
+      "cloze_sentence_en": "___ is my best friend from school.",
+      "cloze_target": "Casey",
+      "sentence_ru": "Кейси — мой лучший друг из школы.",
+      "usage_tip_ru": "Это имя собственное (обычно мужское или женское), всегда пишется с заглавной буквы.",
+      "source": "subtlex",
+      "register": "neutral",
+      "slot_pattern": "Casey is here",
+      "situation_tags": [
+        "subtlex"
+      ],
+      "contrasts": [
+        "Casey is here"
+      ],
+      "source_layers": [
+        "subtlex"
+      ]
+    },
+    {
+      "headword": "nate",
+      "pos": "noun",
+      "cefr_level": "B2",
+      "freq_rank": 4046,
+      "ipa": "/neɪt/",
+      "chunk_en": "Nate's idea",
+      "chunk_ru": "идея Нейта",
+      "cloze_sentence_en": "___ suggested a new plan for the project.",
+      "cloze_target": "Nate",
+      "sentence_ru": "Нейт предложил новый план для проекта.",
+      "usage_tip_ru": "Сокращение от имени 'Nathan' (Натан), всегда с заглавной буквы.",
+      "source": "subtlex",
+      "register": "neutral",
+      "slot_pattern": "Nate's idea",
+      "situation_tags": [
+        "subtlex"
+      ],
+      "contrasts": [
+        "Nate's idea"
+      ],
+      "source_layers": [
+        "subtlex"
+      ]
+    },
+    {
+      "headword": "punishment",
+      "pos": "noun",
+      "cefr_level": "B2",
+      "freq_rank": 4047,
+      "ipa": "/ˈpʌnɪʃmənt/",
+      "chunk_en": "severe punishment",
+      "chunk_ru": "суровое наказание",
+      "cloze_sentence_en": "He received a severe ___ for breaking the rules.",
+      "cloze_target": "punishment",
+      "sentence_ru": "Он получил суровое наказание за нарушение правил.",
+      "usage_tip_ru": "Неисчисляемое существительное, часто с 'receive' или 'give'.",
+      "source": "subtlex",
+      "register": "neutral",
+      "slot_pattern": "severe punishment",
+      "situation_tags": [
+        "subtlex"
+      ],
+      "contrasts": [
+        "severe punishment"
+      ],
+      "source_layers": [
+        "subtlex"
+      ]
+    },
+    {
+      "headword": "doyle",
+      "pos": "noun",
+      "cefr_level": "B2",
+      "freq_rank": 4049,
+      "ipa": "/dɔɪl/",
+      "chunk_en": "Arthur Conan Doyle",
+      "chunk_ru": "Артур Конан Дойл",
+      "cloze_sentence_en": "___ wrote the Sherlock Holmes stories.",
+      "cloze_target": "Doyle",
+      "sentence_ru": "Дойл написал рассказы о Шерлоке Холмсе.",
+      "usage_tip_ru": "Фамилия, всегда с заглавной буквы; известна по писателю.",
+      "source": "subtlex",
+      "register": "neutral",
+      "slot_pattern": "Arthur Conan Doyle",
+      "situation_tags": [
+        "subtlex"
+      ],
+      "contrasts": [
+        "Arthur Conan Doyle"
+      ],
+      "source_layers": [
+        "subtlex"
+      ]
+    },
+    {
+      "headword": "refused",
+      "pos": "verb",
+      "cefr_level": "B2",
+      "freq_rank": 4050,
+      "ipa": "/rɪˈfjuːzd/",
+      "chunk_en": "refused to go",
+      "chunk_ru": "отказался идти",
+      "cloze_sentence_en": "She ___ to answer the question.",
+      "cloze_target": "refused",
+      "sentence_ru": "Она отказалась отвечать на вопрос.",
+      "usage_tip_ru": "Прошедшее время от 'refuse'; после него обычно идёт инфинитив с 'to'.",
+      "source": "subtlex",
+      "register": "neutral",
+      "slot_pattern": "refused to go",
+      "situation_tags": [
+        "subtlex"
+      ],
+      "contrasts": [
+        "refused to go"
+      ],
+      "source_layers": [
+        "subtlex"
+      ]
+    },
+    {
+      "headword": "survived",
+      "pos": "verb",
+      "cefr_level": "B2",
+      "freq_rank": 4051,
+      "ipa": "/sərˈvaɪvd/",
+      "chunk_en": "survived the accident",
+      "chunk_ru": "выжил в аварии",
+      "cloze_sentence_en": "He ___ the accident without any injuries.",
+      "cloze_target": "survived",
+      "sentence_ru": "Он выжил в аварии без каких-либо травм.",
+      "usage_tip_ru": "Глагол 'survive' часто используется с дополнением (что-то пережить) или без него.",
+      "source": "subtlex",
+      "register": "neutral",
+      "slot_pattern": "survived the accident",
+      "situation_tags": [
+        "subtlex"
+      ],
+      "contrasts": [
+        "survived the accident"
+      ],
+      "source_layers": [
+        "subtlex"
+      ]
+    },
+    {
+      "headword": "cried",
+      "pos": "verb",
+      "cefr_level": "B2",
+      "freq_rank": 4052,
+      "ipa": "/kraɪd/",
+      "chunk_en": "cried with joy",
+      "chunk_ru": "плакал от радости",
+      "cloze_sentence_en": "She ___ with joy when she heard the news.",
+      "cloze_target": "cried",
+      "sentence_ru": "Она заплакала от радости, когда услышала новость.",
+      "usage_tip_ru": "Прошедшая форма 'cry' - 'cried' (y меняется на i перед -ed).",
+      "source": "subtlex",
+      "register": "neutral",
+      "slot_pattern": "cried with joy",
+      "situation_tags": [
+        "subtlex"
+      ],
+      "contrasts": [
+        "cried with joy"
+      ],
+      "source_layers": [
+        "subtlex"
+      ]
+    },
+    {
+      "headword": "teddy",
+      "pos": "noun",
+      "cefr_level": "B2",
+      "freq_rank": 4053,
+      "ipa": "/ˈtedi/",
+      "chunk_en": "teddy bear",
+      "chunk_ru": "плюшевый мишка",
+      "cloze_sentence_en": "The little girl hugged her ___ bear tightly.",
+      "cloze_target": "teddy",
+      "sentence_ru": "Маленькая девочка крепко обняла своего плюшевого мишку.",
+      "usage_tip_ru": "'Teddy' обычно используется в сочетании 'teddy bear' (плюшевый мишка).",
+      "source": "subtlex",
+      "register": "neutral",
+      "slot_pattern": "teddy bear",
+      "situation_tags": [
+        "subtlex"
+      ],
+      "contrasts": [
+        "teddy bear"
+      ],
+      "source_layers": [
+        "subtlex"
+      ]
+    },
+    {
+      "headword": "wendy",
+      "pos": "noun",
+      "cefr_level": "B2",
+      "freq_rank": 4054,
+      "ipa": "/ˈwendi/",
+      "chunk_en": "Wendy's house",
+      "chunk_ru": "дом Венди",
+      "cloze_sentence_en": "___ is a common name for a girl.",
+      "cloze_target": "Wendy",
+      "sentence_ru": "Венди - распространенное имя для девочки.",
+      "usage_tip_ru": "Это имя собственное, всегда пишется с заглавной буквы.",
+      "source": "subtlex",
+      "register": "neutral",
+      "slot_pattern": "Wendy's house",
+      "situation_tags": [
+        "subtlex"
+      ],
+      "contrasts": [
+        "Wendy's house"
+      ],
+      "source_layers": [
+        "subtlex"
+      ]
+    },
+    {
+      "headword": "abandoned",
+      "pos": "adjective",
+      "cefr_level": "B2",
+      "freq_rank": 4055,
+      "ipa": "/əˈbændənd/",
+      "chunk_en": "abandoned building",
+      "chunk_ru": "заброшенное здание",
+      "cloze_sentence_en": "The ___ building was full of dust and cobwebs.",
+      "cloze_target": "abandoned",
+      "sentence_ru": "Заброшенное здание было полно пыли и паутины.",
+      "usage_tip_ru": "Как прилагательное означает 'заброшенный', 'покинутый'. Также может быть формой глагола.",
+      "source": "subtlex",
+      "register": "neutral",
+      "slot_pattern": "abandoned building",
+      "situation_tags": [
+        "subtlex"
+      ],
+      "contrasts": [
+        "abandoned building"
+      ],
+      "source_layers": [
+        "subtlex"
+      ]
+    },
+    {
+      "headword": "determined",
+      "pos": "adjective",
+      "cefr_level": "B2",
+      "freq_rank": 4058,
+      "ipa": "/dɪˈtɜːrmɪnd/",
+      "chunk_en": "determined to succeed",
+      "chunk_ru": "полный решимости добиться успеха",
+      "cloze_sentence_en": "She was ___ to succeed in her new job.",
+      "cloze_target": "determined",
+      "sentence_ru": "Она была полна решимости добиться успеха на новой работе.",
+      "usage_tip_ru": "Часто используется с 'to + инфинитив' для выражения решимости.",
+      "source": "subtlex",
+      "register": "neutral",
+      "slot_pattern": "determined to succeed",
+      "situation_tags": [
+        "subtlex"
+      ],
+      "contrasts": [
+        "determined to succeed"
+      ],
+      "source_layers": [
+        "subtlex"
+      ]
+    },
+    {
+      "headword": "packing",
+      "pos": "noun",
+      "cefr_level": "B2",
+      "freq_rank": 4060,
+      "ipa": "/ˈpækɪŋ/",
+      "chunk_en": "packing a suitcase",
+      "chunk_ru": "упаковка чемодана",
+      "cloze_sentence_en": "I need to finish my ___ before the flight.",
+      "cloze_target": "packing",
+      "sentence_ru": "Мне нужно закончить сборы перед полетом.",
+      "usage_tip_ru": "Как существительное означает 'упаковка', 'сборы'. Также может быть герундием от глагола 'pack'.",
+      "source": "subtlex",
+      "register": "neutral",
+      "slot_pattern": "packing a suitcase",
+      "situation_tags": [
+        "subtlex"
+      ],
+      "contrasts": [
+        "packing a suitcase"
+      ],
+      "source_layers": [
+        "subtlex"
+      ]
+    },
+    {
+      "headword": "engagement",
+      "pos": "noun",
+      "cefr_level": "B2",
+      "freq_rank": 4063,
+      "ipa": "/ɪnˈɡeɪdʒmənt/",
+      "chunk_en": "engagement ring",
+      "chunk_ru": "обручальное кольцо",
+      "cloze_sentence_en": "He gave her an ___ ring on their anniversary.",
+      "cloze_target": "engagement",
+      "sentence_ru": "Он подарил ей обручальное кольцо на их годовщину.",
+      "usage_tip_ru": "Означает 'помолвка' или 'обязательство'. В бизнесе может означать 'вовлеченность'.",
+      "source": "subtlex",
+      "register": "neutral",
+      "slot_pattern": "engagement ring",
+      "situation_tags": [
+        "subtlex"
+      ],
+      "contrasts": [
+        "engagement ring"
+      ],
+      "source_layers": [
+        "subtlex"
+      ]
+    },
+    {
+      "headword": "motive",
+      "pos": "noun",
+      "cefr_level": "B2",
+      "freq_rank": 4065,
+      "ipa": "/ˈmoʊtɪv/",
+      "chunk_en": "motive for the crime",
+      "chunk_ru": "мотив преступления",
+      "cloze_sentence_en": "The police are looking for a ___ for the crime.",
+      "cloze_target": "motive",
+      "sentence_ru": "Полиция ищет мотив преступления.",
+      "usage_tip_ru": "Означает 'мотив', 'причина'. Часто используется в юридическом контексте.",
+      "source": "subtlex",
+      "register": "neutral",
+      "slot_pattern": "motive for the crime",
+      "situation_tags": [
+        "subtlex"
+      ],
+      "contrasts": [
+        "motive for the crime"
+      ],
+      "source_layers": [
+        "subtlex"
+      ]
+    },
+    {
+      "headword": "thinkin",
+      "pos": "verb",
+      "cefr_level": "B2",
+      "freq_rank": 4066,
+      "ipa": "/ˈθɪŋkɪn/",
+      "chunk_en": "thinkin' about you",
+      "chunk_ru": "думаю о тебе",
+      "cloze_sentence_en": "I'm ___ about you all the time.",
+      "cloze_target": "thinkin'",
+      "sentence_ru": "Я думаю о тебе все время.",
+      "usage_tip_ru": "Это разговорное сокращение от 'thinking', часто используется в песнях и неформальной речи.",
+      "source": "subtlex",
+      "register": "neutral",
+      "slot_pattern": "thinkin' about you",
+      "situation_tags": [
+        "subtlex"
+      ],
+      "contrasts": [
+        "thinkin' about you"
+      ],
+      "source_layers": [
+        "subtlex"
+      ]
+    },
+    {
+      "headword": "mistaken",
+      "pos": "adjective",
+      "cefr_level": "B2",
+      "freq_rank": 4083,
+      "ipa": "/mɪˈsteɪkən/",
+      "chunk_en": "be mistaken about",
+      "chunk_ru": "ошибаться насчёт",
+      "cloze_sentence_en": "You are ___ about the time of the meeting.",
+      "cloze_target": "mistaken",
+      "sentence_ru": "Вы ошибаетесь насчёт времени встречи.",
+      "usage_tip_ru": "Используется с глаголом 'be' и предлогом 'about'.",
+      "source": "subtlex",
+      "register": "neutral",
+      "slot_pattern": "be mistaken about",
+      "situation_tags": [
+        "subtlex"
+      ],
+      "contrasts": [
+        "be mistaken about"
+      ],
+      "source_layers": [
+        "subtlex"
+      ]
+    },
+    {
+      "headword": "stink",
+      "pos": "verb",
+      "cefr_level": "B2",
+      "freq_rank": 4084,
+      "ipa": "/stɪŋk/",
+      "chunk_en": "stink of",
+      "chunk_ru": "вонять чем-то",
+      "cloze_sentence_en": "The garbage began to ___ in the heat.",
+      "cloze_target": "stink",
+      "sentence_ru": "Мусор начал вонять на жаре.",
+      "usage_tip_ru": "Глагол неправильный: stink - stank - stunk.",
+      "source": "subtlex",
+      "register": "neutral",
+      "slot_pattern": "stink of",
+      "situation_tags": [
+        "subtlex"
+      ],
+      "contrasts": [
+        "stink of"
+      ],
+      "source_layers": [
+        "subtlex"
+      ]
+    },
+    {
+      "headword": "ü",
+      "pos": "other",
+      "cefr_level": "B2",
+      "freq_rank": 4085,
+      "ipa": "/juː/",
+      "chunk_en": "letter ü",
+      "chunk_ru": "буква ü",
+      "cloze_sentence_en": "The German word 'für' contains the ___.",
+      "cloze_target": "ü",
+      "sentence_ru": "В немецком слове 'für' есть буква ü.",
+      "usage_tip_ru": "Это не английская буква, используется в заимствованиях.",
+      "source": "subtlex",
+      "register": "neutral",
+      "slot_pattern": "letter ü",
+      "situation_tags": [
+        "subtlex"
+      ],
+      "contrasts": [
+        "letter ü"
+      ],
+      "source_layers": [
+        "subtlex"
+      ]
+    },
+    {
+      "headword": "fifth",
+      "pos": "adjective",
+      "cefr_level": "B2",
+      "freq_rank": 4087,
+      "ipa": "/fɪfθ/",
+      "chunk_en": "fifth floor",
+      "chunk_ru": "пятый этаж",
+      "cloze_sentence_en": "Her office is on the ___ floor.",
+      "cloze_target": "fifth",
+      "sentence_ru": "Её офис на пятом этаже.",
+      "usage_tip_ru": "Порядковое числительное от five.",
+      "source": "subtlex",
+      "register": "neutral",
+      "slot_pattern": "fifth floor",
+      "situation_tags": [
+        "subtlex"
+      ],
+      "contrasts": [
+        "fifth floor"
+      ],
+      "source_layers": [
+        "subtlex"
+      ]
+    },
+    {
+      "headword": "inches",
+      "pos": "noun",
+      "cefr_level": "B2",
+      "freq_rank": 4088,
+      "ipa": "/ˈɪntʃɪz/",
+      "chunk_en": "a few inches",
+      "chunk_ru": "несколько дюймов",
+      "cloze_sentence_en": "The snow is about six ___ deep.",
+      "cloze_target": "inches",
+      "sentence_ru": "Снег глубиной около шести дюймов.",
+      "usage_tip_ru": "Множественное число от inch; 1 дюйм = 2.54 см.",
+      "source": "subtlex",
+      "register": "neutral",
+      "slot_pattern": "a few inches",
+      "situation_tags": [
+        "subtlex"
+      ],
+      "contrasts": [
+        "a few inches"
+      ],
+      "source_layers": [
+        "subtlex"
+      ]
+    },
+    {
+      "headword": "lnspector",
+      "pos": "noun",
+      "cefr_level": "B2",
+      "freq_rank": 4089,
+      "ipa": "/ɪnˈspektər/",
+      "chunk_en": "police inspector",
+      "chunk_ru": "полицейский инспектор",
+      "cloze_sentence_en": "The ___ examined the evidence carefully.",
+      "cloze_target": "inspector",
+      "sentence_ru": "Инспектор внимательно осмотрел улики.",
+      "usage_tip_ru": "Обратите внимание: правильное написание 'inspector', а не 'lnspector'.",
+      "source": "subtlex",
+      "register": "neutral",
+      "slot_pattern": "police inspector",
+      "situation_tags": [
+        "subtlex"
+      ],
+      "contrasts": [
+        "police inspector"
+      ],
+      "source_layers": [
+        "subtlex"
+      ]
+    },
+    {
+      "headword": "penis",
+      "pos": "noun",
+      "cefr_level": "B2",
+      "freq_rank": 4090,
+      "ipa": "/ˈpiːnɪs/",
+      "chunk_en": "male penis",
+      "chunk_ru": "мужской половой член",
+      "cloze_sentence_en": "The doctor explained the anatomy of the ___.",
+      "cloze_target": "penis",
+      "sentence_ru": "Врач объяснил анатомию полового члена.",
+      "usage_tip_ru": "Медицинский термин; в разговорной речи используют другие слова.",
+      "source": "subtlex",
+      "register": "neutral",
+      "slot_pattern": "male penis",
+      "situation_tags": [
+        "subtlex"
+      ],
+      "contrasts": [
+        "male penis"
+      ],
+      "source_layers": [
+        "subtlex"
+      ]
+    },
+    {
+      "headword": "shave",
+      "pos": "verb",
+      "cefr_level": "B2",
+      "freq_rank": 4091,
+      "ipa": "/ʃeɪv/",
+      "chunk_en": "shave off",
+      "chunk_ru": "сбривать",
+      "cloze_sentence_en": "He decided to ___ his beard for the summer.",
+      "cloze_target": "shave",
+      "sentence_ru": "Он решил сбрить бороду на лето.",
+      "usage_tip_ru": "Правильный глагол: shave - shaved - shaved.",
+      "source": "subtlex",
+      "register": "neutral",
+      "slot_pattern": "shave off",
+      "situation_tags": [
+        "subtlex"
+      ],
+      "contrasts": [
+        "shave off"
+      ],
+      "source_layers": [
+        "subtlex"
+      ]
+    },
+    {
+      "headword": "stuart",
+      "pos": "noun",
+      "cefr_level": "B2",
+      "freq_rank": 4092,
+      "ipa": "/ˈstjuːərt/",
+      "chunk_en": "Stuart Little",
+      "chunk_ru": "Стюарт Литтл",
+      "cloze_sentence_en": "___ is a popular character in children's books.",
+      "cloze_target": "Stuart",
+      "sentence_ru": "Стюарт — популярный персонаж детских книг.",
+      "usage_tip_ru": "Имя собственное, всегда с заглавной буквы.",
+      "source": "subtlex",
+      "register": "neutral",
+      "slot_pattern": "Stuart Little",
+      "situation_tags": [
+        "subtlex"
+      ],
+      "contrasts": [
+        "Stuart Little"
+      ],
+      "source_layers": [
+        "subtlex"
+      ]
+    },
+    {
+      "headword": "blanket",
+      "pos": "noun",
+      "cefr_level": "B2",
+      "freq_rank": 4094,
+      "ipa": "/ˈblæŋkɪt/",
+      "chunk_en": "warm blanket",
+      "chunk_ru": "тёплое одеяло",
+      "cloze_sentence_en": "She wrapped herself in a soft ___.",
+      "cloze_target": "blanket",
+      "sentence_ru": "Она укуталась в мягкое одеяло.",
+      "usage_tip_ru": "Исчисляемое существительное: a blanket, two blankets.",
+      "source": "subtlex",
+      "register": "neutral",
+      "slot_pattern": "warm blanket",
+      "situation_tags": [
+        "subtlex"
+      ],
+      "contrasts": [
+        "warm blanket"
+      ],
+      "source_layers": [
+        "subtlex"
+      ]
+    }
+  ]
+}

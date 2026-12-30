@@ -1,0 +1,347 @@
+{
+  "type": "unit",
+  "order_idx": 52,
+  "cefr_level": "A1",
+  "slug": "collocation-a1-vol-052",
+  "title": "COLLOCATION A1 · Volume 52",
+  "grammar_topic": "COLLOCATION vocabulary · A1",
+  "grammar_micro_note": "Отработка высокочастотной лексики в коротких контекстах и повторение по FSRS.",
+  "story_text": "Practice these high-frequency English words in short, clear everyday sentences. Read each example aloud and notice how the target word works in context.",
+  "story_translation": "Отработайте эти частотные английские слова в коротких и понятных предложениях. Читайте примеры вслух и обращайте внимание на употребление целевого слова в контексте.",
+  "sparring_prompt_seed": {
+    "scenario_title": "Vocabulary in everyday speech",
+    "ai_role": "friendly English coach",
+    "user_goal_ru": "Составь короткие предложения с новыми словами и обсуди их.",
+    "opening_line_en": "Let's practice a few new words together.",
+    "opening_line_ru": "Давай потренируем несколько новых слов вместе.",
+    "forbidden_grammar": [],
+    "max_words_per_sentence": 12
+  },
+  "lexicon_items": [
+    {
+      "headword": "have breakfast",
+      "pos": "phrase",
+      "cefr_level": "A1",
+      "freq_rank": 1446,
+      "ipa": "/hæv ˈbrekfəst/",
+      "chunk_en": "have breakfast together",
+      "chunk_ru": "завтракать вместе",
+      "cloze_sentence_en": "We ___ at seven.",
+      "cloze_target": "have breakfast",
+      "sentence_ru": "Мы завтракаем в семь.",
+      "usage_tip_ru": "Глагол 'have' используется с приемами пищи: have breakfast/lunch/dinner.",
+      "source": "collocation",
+      "register": "neutral",
+      "slot_pattern": "have breakfast together",
+      "situation_tags": [
+        "collocation"
+      ],
+      "contrasts": [
+        "have breakfast together"
+      ],
+      "source_layers": [
+        "collocation"
+      ]
+    },
+    {
+      "headword": "have lunch",
+      "pos": "phrase",
+      "cefr_level": "A1",
+      "freq_rank": 1003,
+      "ipa": "/hæv lʌntʃ/",
+      "chunk_en": "have lunch with friends",
+      "chunk_ru": "обедать с друзьями",
+      "cloze_sentence_en": "Let's ___ together.",
+      "cloze_target": "have lunch",
+      "sentence_ru": "Давай пообедаем вместе.",
+      "usage_tip_ru": "Не говорите 'eat lunch' в повседневной речи, используйте 'have lunch'.",
+      "source": "collocation",
+      "register": "neutral",
+      "slot_pattern": "have lunch with friends",
+      "situation_tags": [
+        "collocation"
+      ],
+      "contrasts": [
+        "have lunch with friends"
+      ],
+      "source_layers": [
+        "collocation"
+      ]
+    },
+    {
+      "headword": "have a drink",
+      "pos": "phrase",
+      "cefr_level": "A1",
+      "freq_rank": 579,
+      "ipa": "/hæv ə drɪŋk/",
+      "chunk_en": "have a drink after work",
+      "chunk_ru": "выпить после работы",
+      "cloze_sentence_en": "Do you want to ___ after work?",
+      "cloze_target": "have a drink",
+      "sentence_ru": "Хочешь выпить после работы?",
+      "usage_tip_ru": "Может означать любой напиток, но часто подразумевает алкоголь в неформальной беседе.",
+      "source": "collocation",
+      "register": "neutral",
+      "slot_pattern": "have a drink after work",
+      "situation_tags": [
+        "collocation"
+      ],
+      "contrasts": [
+        "have a drink after work"
+      ],
+      "source_layers": [
+        "collocation"
+      ]
+    },
+    {
+      "headword": "have a snack",
+      "pos": "phrase",
+      "cefr_level": "A1",
+      "freq_rank": 4417,
+      "ipa": "/hæv ə snæk/",
+      "chunk_en": "have a quick snack",
+      "chunk_ru": "перекусить на скорую руку",
+      "cloze_sentence_en": "I usually ___ at four.",
+      "cloze_target": "have a snack",
+      "sentence_ru": "Я обычно перекусываю в четыре.",
+      "usage_tip_ru": "Используется для легкой еды между основными приемами пищи.",
+      "source": "collocation",
+      "register": "neutral",
+      "slot_pattern": "have a quick snack",
+      "situation_tags": [
+        "collocation"
+      ],
+      "contrasts": [
+        "have a quick snack"
+      ],
+      "source_layers": [
+        "collocation"
+      ]
+    },
+    {
+      "headword": "have a good time",
+      "pos": "phrase",
+      "cefr_level": "A1",
+      "freq_rank": 90,
+      "ipa": "/hæv ə ɡʊd taɪm/",
+      "chunk_en": "have a really good time",
+      "chunk_ru": "отлично провести время",
+      "cloze_sentence_en": "Did you ___ at the concert?",
+      "cloze_target": "have a good time",
+      "sentence_ru": "Ты хорошо провел время на концерте?",
+      "usage_tip_ru": "Синоним 'enjoy yourself'. Часто используется в вопросах о впечатлениях.",
+      "source": "collocation",
+      "register": "neutral",
+      "slot_pattern": "have a really good time",
+      "situation_tags": [
+        "collocation"
+      ],
+      "contrasts": [
+        "have a really good time"
+      ],
+      "source_layers": [
+        "collocation"
+      ]
+    },
+    {
+      "headword": "have fun",
+      "pos": "phrase",
+      "cefr_level": "A1",
+      "freq_rank": 572,
+      "ipa": "/hæv fʌn/",
+      "chunk_en": "have fun",
+      "chunk_ru": "веселиться",
+      "cloze_sentence_en": "Let's ___ at the party tonight.",
+      "cloze_target": "have fun",
+      "sentence_ru": "Давай повеселимся на вечеринке сегодня вечером.",
+      "usage_tip_ru": "Используется как пожелание или призыв к действию, часто в повелительном наклонении.",
+      "source": "collocation",
+      "register": "neutral",
+      "slot_pattern": "have fun",
+      "situation_tags": [
+        "collocation"
+      ],
+      "contrasts": [
+        "have fun"
+      ],
+      "source_layers": [
+        "collocation"
+      ]
+    },
+    {
+      "headword": "have a meeting",
+      "pos": "phrase",
+      "cefr_level": "A1",
+      "freq_rank": 855,
+      "ipa": "/hæv ə ˈmiːtɪŋ/",
+      "chunk_en": "have a meeting",
+      "chunk_ru": "провести встречу",
+      "cloze_sentence_en": "We need to ___ about the project.",
+      "cloze_target": "have a meeting",
+      "sentence_ru": "Нам нужно провести встречу по проекту.",
+      "usage_tip_ru": "Обычно используется с предлогом 'about' для указания темы.",
+      "source": "collocation",
+      "register": "neutral",
+      "slot_pattern": "have a meeting",
+      "situation_tags": [
+        "collocation"
+      ],
+      "contrasts": [
+        "have a meeting"
+      ],
+      "source_layers": [
+        "collocation"
+      ]
+    },
+    {
+      "headword": "have a conversation",
+      "pos": "phrase",
+      "cefr_level": "A1",
+      "freq_rank": 1642,
+      "ipa": "/hæv ə ˌkɒnvəˈseɪʃən/",
+      "chunk_en": "have a conversation",
+      "chunk_ru": "поговорить",
+      "cloze_sentence_en": "I want to ___ with you about your plans.",
+      "cloze_target": "have a conversation",
+      "sentence_ru": "Я хочу поговорить с тобой о твоих планах.",
+      "usage_tip_ru": "Часто используется с 'with' для указания собеседника.",
+      "source": "collocation",
+      "register": "neutral",
+      "slot_pattern": "have a conversation",
+      "situation_tags": [
+        "collocation"
+      ],
+      "contrasts": [
+        "have a conversation"
+      ],
+      "source_layers": [
+        "collocation"
+      ]
+    },
+    {
+      "headword": "have a chat",
+      "pos": "phrase",
+      "cefr_level": "A1",
+      "freq_rank": 3594,
+      "ipa": "/hæv ə tʃæt/",
+      "chunk_en": "have a chat",
+      "chunk_ru": "поболтать",
+      "cloze_sentence_en": "Let's ___ over coffee.",
+      "cloze_target": "have a chat",
+      "sentence_ru": "Давай поболтаем за кофе.",
+      "usage_tip_ru": "Более неформально, чем 'have a conversation'.",
+      "source": "collocation",
+      "register": "neutral",
+      "slot_pattern": "have a chat",
+      "situation_tags": [
+        "collocation"
+      ],
+      "contrasts": [
+        "have a chat"
+      ],
+      "source_layers": [
+        "collocation"
+      ]
+    },
+    {
+      "headword": "have a look",
+      "pos": "phrase",
+      "cefr_level": "A1",
+      "freq_rank": 163,
+      "ipa": "/hæv ə lʊk/",
+      "chunk_en": "have a look",
+      "chunk_ru": "взглянуть",
+      "cloze_sentence_en": "Can you ___ at this document?",
+      "cloze_target": "have a look",
+      "sentence_ru": "Можешь взглянуть на этот документ?",
+      "usage_tip_ru": "Часто используется с 'at' для указания объекта.",
+      "source": "collocation",
+      "register": "neutral",
+      "slot_pattern": "have a look",
+      "situation_tags": [
+        "collocation"
+      ],
+      "contrasts": [
+        "have a look"
+      ],
+      "source_layers": [
+        "collocation"
+      ]
+    },
+    {
+      "headword": "have a problem",
+      "pos": "phrase",
+      "cefr_level": "A1",
+      "freq_rank": 421,
+      "ipa": "/hæv ə ˈprɒbləm/",
+      "chunk_en": "have a problem",
+      "chunk_ru": "иметь проблему",
+      "cloze_sentence_en": "I ___ with my computer.",
+      "cloze_target": "have a problem",
+      "sentence_ru": "У меня проблема с компьютером.",
+      "usage_tip_ru": "Используется с 'with' для указания источника проблемы.",
+      "source": "collocation",
+      "register": "neutral",
+      "slot_pattern": "have a problem",
+      "situation_tags": [
+        "collocation"
+      ],
+      "contrasts": [
+        "have a problem"
+      ],
+      "source_layers": [
+        "collocation"
+      ]
+    },
+    {
+      "headword": "have an idea",
+      "pos": "phrase",
+      "cefr_level": "A1",
+      "freq_rank": 394,
+      "ipa": "/hæv ən aɪˈdɪə/",
+      "chunk_en": "have an idea",
+      "chunk_ru": "придумать идею",
+      "cloze_sentence_en": "I ___ for the project.",
+      "cloze_target": "have an idea",
+      "sentence_ru": "У меня есть идея для проекта.",
+      "usage_tip_ru": "Используйте 'have an idea' для выражения внезапной мысли или предложения.",
+      "source": "collocation",
+      "register": "neutral",
+      "slot_pattern": "have an idea",
+      "situation_tags": [
+        "collocation"
+      ],
+      "contrasts": [
+        "have an idea"
+      ],
+      "source_layers": [
+        "collocation"
+      ]
+    },
+    {
+      "headword": "have a rest",
+      "pos": "phrase",
+      "cefr_level": "A1",
+      "freq_rank": 632,
+      "ipa": "/hæv ə rest/",
+      "chunk_en": "have a rest",
+      "chunk_ru": "отдохнуть",
+      "cloze_sentence_en": "You should ___ before the trip.",
+      "cloze_target": "have a rest",
+      "sentence_ru": "Тебе стоит отдохнуть перед поездкой.",
+      "usage_tip_ru": "Синоним 'take a break', но 'have a rest' чаще в британском английском.",
+      "source": "collocation",
+      "register": "neutral",
+      "slot_pattern": "have a rest",
+      "situation_tags": [
+        "collocation"
+      ],
+      "contrasts": [
+        "have a rest"
+      ],
+      "source_layers": [
+        "collocation"
+      ]
+    }
+  ]
+}

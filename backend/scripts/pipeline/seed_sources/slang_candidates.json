@@ -1,0 +1,676 @@
+{
+ "items": [
+  {
+   "word": "cool",
+   "cefr_level": "A2"
+  },
+  {
+   "word": "awesome",
+   "cefr_level": "A2"
+  },
+  {
+   "word": "dude",
+   "cefr_level": "A2"
+  },
+  {
+   "word": "bro",
+   "cefr_level": "A2"
+  },
+  {
+   "word": "buddy",
+   "cefr_level": "A2"
+  },
+  {
+   "word": "pal",
+   "cefr_level": "A2"
+  },
+  {
+   "word": "bucks",
+   "cefr_level": "A2"
+  },
+  {
+   "word": "big deal",
+   "cefr_level": "A2"
+  },
+  {
+   "word": "no way",
+   "cefr_level": "A2"
+  },
+  {
+   "word": "you bet",
+   "cefr_level": "A2"
+  },
+  {
+   "word": "sure thing",
+   "cefr_level": "A2"
+  },
+  {
+   "word": "hang out",
+   "cefr_level": "A2"
+  },
+  {
+   "word": "chill",
+   "cefr_level": "A2"
+  },
+  {
+   "word": "check out",
+   "cefr_level": "A2"
+  },
+  {
+   "word": "show up",
+   "cefr_level": "A2"
+  },
+  {
+   "word": "come on",
+   "cefr_level": "A2"
+  },
+  {
+   "word": "way to go",
+   "cefr_level": "A2"
+  },
+  {
+   "word": "good job",
+   "cefr_level": "A2"
+  },
+  {
+   "word": "take care",
+   "cefr_level": "A2"
+  },
+  {
+   "word": "no problem",
+   "cefr_level": "A2"
+  },
+  {
+   "word": "what's up",
+   "cefr_level": "A2"
+  },
+  {
+   "word": "how's it going",
+   "cefr_level": "A2"
+  },
+  {
+   "word": "see you later",
+   "cefr_level": "A2"
+  },
+  {
+   "word": "catch you later",
+   "cefr_level": "A2"
+  },
+  {
+   "word": "take it easy",
+   "cefr_level": "A2"
+  },
+  {
+   "word": "pretty good",
+   "cefr_level": "A2"
+  },
+  {
+   "word": "pretty much",
+   "cefr_level": "A2"
+  },
+  {
+   "word": "kind of",
+   "cefr_level": "A2"
+  },
+  {
+   "word": "sort of",
+   "cefr_level": "A2"
+  },
+  {
+   "word": "sounds good",
+   "cefr_level": "A2"
+  },
+  {
+   "word": "same here",
+   "cefr_level": "A2"
+  },
+  {
+   "word": "me neither",
+   "cefr_level": "A2"
+  },
+  {
+   "word": "fair enough",
+   "cefr_level": "A2"
+  },
+  {
+   "word": "that's cool",
+   "cefr_level": "A2"
+  },
+  {
+   "word": "for real",
+   "cefr_level": "A2"
+  },
+  {
+   "word": "you rock",
+   "cefr_level": "A2"
+  },
+  {
+   "word": "me too",
+   "cefr_level": "A2"
+  },
+  {
+   "word": "how come",
+   "cefr_level": "A2"
+  },
+  {
+   "word": "bail",
+   "cefr_level": "B1"
+  },
+  {
+   "word": "bummed",
+   "cefr_level": "B1"
+  },
+  {
+   "word": "bummer",
+   "cefr_level": "B1"
+  },
+  {
+   "word": "cheesy",
+   "cefr_level": "B1"
+  },
+  {
+   "word": "chick",
+   "cefr_level": "B1"
+  },
+  {
+   "word": "broke",
+   "cefr_level": "B1"
+  },
+  {
+   "word": "dough",
+   "cefr_level": "B1"
+  },
+  {
+   "word": "freak out",
+   "cefr_level": "B1"
+  },
+  {
+   "word": "hang in there",
+   "cefr_level": "B1"
+  },
+  {
+   "word": "hit the road",
+   "cefr_level": "B1"
+  },
+  {
+   "word": "hit up",
+   "cefr_level": "B1"
+  },
+  {
+   "word": "hyped",
+   "cefr_level": "B1"
+  },
+  {
+   "word": "kick back",
+   "cefr_level": "B1"
+  },
+  {
+   "word": "knock it off",
+   "cefr_level": "B1"
+  },
+  {
+   "word": "laid-back",
+   "cefr_level": "B1"
+  },
+  {
+   "word": "lame",
+   "cefr_level": "B1"
+  },
+  {
+   "word": "low-key",
+   "cefr_level": "B1"
+  },
+  {
+   "word": "mess around",
+   "cefr_level": "B1"
+  },
+  {
+   "word": "my bad",
+   "cefr_level": "B1"
+  },
+  {
+   "word": "no big deal",
+   "cefr_level": "B1"
+  },
+  {
+   "word": "no sweat",
+   "cefr_level": "B1"
+  },
+  {
+   "word": "out of nowhere",
+   "cefr_level": "B1"
+  },
+  {
+   "word": "pop in",
+   "cefr_level": "B1"
+  },
+  {
+   "word": "pull an all-nighter",
+   "cefr_level": "B1"
+  },
+  {
+   "word": "rip off",
+   "cefr_level": "B1"
+  },
+  {
+   "word": "screw up",
+   "cefr_level": "B1"
+  },
+  {
+   "word": "show off",
+   "cefr_level": "B1"
+  },
+  {
+   "word": "slack off",
+   "cefr_level": "B1"
+  },
+  {
+   "word": "sleep on it",
+   "cefr_level": "B1"
+  },
+  {
+   "word": "spill the beans",
+   "cefr_level": "B1"
+  },
+  {
+   "word": "stick around",
+   "cefr_level": "B1"
+  },
+  {
+   "word": "totally",
+   "cefr_level": "B1"
+  },
+  {
+   "word": "vibe",
+   "cefr_level": "B1"
+  },
+  {
+   "word": "wrap up",
+   "cefr_level": "B1"
+  },
+  {
+   "word": "zone out",
+   "cefr_level": "B1"
+  },
+  {
+   "word": "you nailed it",
+   "cefr_level": "B1"
+  },
+  {
+   "word": "flex",
+   "cefr_level": "B1"
+  },
+  {
+   "word": "ghost",
+   "cefr_level": "B1"
+  },
+  {
+   "word": "salty",
+   "cefr_level": "B1"
+  },
+  {
+   "word": "cringe",
+   "cefr_level": "B1"
+  },
+  {
+   "word": "sus",
+   "cefr_level": "B1"
+  },
+  {
+   "word": "no cap",
+   "cefr_level": "B1"
+  },
+  {
+   "word": "bet",
+   "cefr_level": "B1"
+  },
+  {
+   "word": "lit",
+   "cefr_level": "B1"
+  },
+  {
+   "word": "goat",
+   "cefr_level": "B1"
+  },
+  {
+   "word": "stan",
+   "cefr_level": "B1"
+  },
+  {
+   "word": "vibe check",
+   "cefr_level": "B1"
+  },
+  {
+   "word": "hits different",
+   "cefr_level": "B1"
+  },
+  {
+   "word": "clout",
+   "cefr_level": "B1"
+  },
+  {
+   "word": "tea",
+   "cefr_level": "B1"
+  },
+  {
+   "word": "spill the tea",
+   "cefr_level": "B1"
+  },
+  {
+   "word": "fire",
+   "cefr_level": "B1"
+  },
+  {
+   "word": "mid",
+   "cefr_level": "B1"
+  },
+  {
+   "word": "rizz",
+   "cefr_level": "B1"
+  },
+  {
+   "word": "based",
+   "cefr_level": "B1"
+  },
+  {
+   "word": "simp",
+   "cefr_level": "B1"
+  },
+  {
+   "word": "ghosted",
+   "cefr_level": "B1"
+  },
+  {
+   "word": "bite the bullet",
+   "cefr_level": "B2"
+  },
+  {
+   "word": "blow it",
+   "cefr_level": "B2"
+  },
+  {
+   "word": "blow off",
+   "cefr_level": "B2"
+  },
+  {
+   "word": "bounce",
+   "cefr_level": "B2"
+  },
+  {
+   "word": "busted",
+   "cefr_level": "B2"
+  },
+  {
+   "word": "call it a day",
+   "cefr_level": "B2"
+  },
+  {
+   "word": "couch potato",
+   "cefr_level": "B2"
+  },
+  {
+   "word": "cut it out",
+   "cefr_level": "B2"
+  },
+  {
+   "word": "ditch",
+   "cefr_level": "B2"
+  },
+  {
+   "word": "drag",
+   "cefr_level": "B2"
+  },
+  {
+   "word": "drop by",
+   "cefr_level": "B2"
+  },
+  {
+   "word": "get carried away",
+   "cefr_level": "B2"
+  },
+  {
+   "word": "get the hang of",
+   "cefr_level": "B2"
+  },
+  {
+   "word": "give it a shot",
+   "cefr_level": "B2"
+  },
+  {
+   "word": "goof off",
+   "cefr_level": "B2"
+  },
+  {
+   "word": "grab a bite",
+   "cefr_level": "B2"
+  },
+  {
+   "word": "in a nutshell",
+   "cefr_level": "B2"
+  },
+  {
+   "word": "it's a wrap",
+   "cefr_level": "B2"
+  },
+  {
+   "word": "jump the gun",
+   "cefr_level": "B2"
+  },
+  {
+   "word": "keep it together",
+   "cefr_level": "B2"
+  },
+  {
+   "word": "kick off",
+   "cefr_level": "B2"
+  },
+  {
+   "word": "miss the point",
+   "cefr_level": "B2"
+  },
+  {
+   "word": "on the same page",
+   "cefr_level": "B2"
+  },
+  {
+   "word": "piece of cake",
+   "cefr_level": "B2"
+  },
+  {
+   "word": "pump up",
+   "cefr_level": "B2"
+  },
+  {
+   "word": "rain check",
+   "cefr_level": "B2"
+  },
+  {
+   "word": "run into",
+   "cefr_level": "B2"
+  },
+  {
+   "word": "save face",
+   "cefr_level": "B2"
+  },
+  {
+   "word": "stand someone up",
+   "cefr_level": "B2"
+  },
+  {
+   "word": "step up",
+   "cefr_level": "B2"
+  },
+  {
+   "word": "take a rain check",
+   "cefr_level": "B2"
+  },
+  {
+   "word": "that's a stretch",
+   "cefr_level": "B2"
+  },
+  {
+   "word": "the real deal",
+   "cefr_level": "B2"
+  },
+  {
+   "word": "throw someone under the bus",
+   "cefr_level": "B2"
+  },
+  {
+   "word": "under the weather",
+   "cefr_level": "B2"
+  },
+  {
+   "word": "what's the catch",
+   "cefr_level": "B2"
+  },
+  {
+   "word": "back off",
+   "cefr_level": "B2"
+  },
+  {
+   "word": "big time",
+   "cefr_level": "B2"
+  },
+  {
+   "word": "break the ice",
+   "cefr_level": "B2"
+  },
+  {
+   "word": "butter someone up",
+   "cefr_level": "B2"
+  },
+  {
+   "word": "call the shots",
+   "cefr_level": "B2"
+  },
+  {
+   "word": "cut to the chase",
+   "cefr_level": "B2"
+  },
+  {
+   "word": "get cold feet",
+   "cefr_level": "B2"
+  },
+  {
+   "word": "go the extra mile",
+   "cefr_level": "B2"
+  },
+  {
+   "word": "hit the nail on the head",
+   "cefr_level": "B2"
+  },
+  {
+   "word": "keep your cool",
+   "cefr_level": "B2"
+  },
+  {
+   "word": "let someone off the hook",
+   "cefr_level": "B2"
+  },
+  {
+   "word": "make a long story short",
+   "cefr_level": "B2"
+  },
+  {
+   "word": "out of the blue",
+   "cefr_level": "B2"
+  },
+  {
+   "word": "pull someone's leg",
+   "cefr_level": "B2"
+  },
+  {
+   "word": "see eye to eye",
+   "cefr_level": "B2"
+  },
+  {
+   "word": "sit tight",
+   "cefr_level": "B2"
+  },
+  {
+   "word": "take it with a grain of salt",
+   "cefr_level": "B2"
+  },
+  {
+   "word": "the last straw",
+   "cefr_level": "B2"
+  },
+  {
+   "word": "up in the air",
+   "cefr_level": "B2"
+  },
+  {
+   "word": "walk on eggshells",
+   "cefr_level": "B2"
+  },
+  {
+   "word": "you betcha",
+   "cefr_level": "B2"
+  },
+  {
+   "word": "zilch",
+   "cefr_level": "B2"
+  },
+  {
+   "word": "y'all",
+   "cefr_level": "B2"
+  },
+  {
+   "word": "ain't",
+   "cefr_level": "B2"
+  },
+  {
+   "word": "gotta",
+   "cefr_level": "B2"
+  },
+  {
+   "word": "wanna",
+   "cefr_level": "B2"
+  },
+  {
+   "word": "gonna",
+   "cefr_level": "B2"
+  },
+  {
+   "word": "dunno",
+   "cefr_level": "B2"
+  },
+  {
+   "word": "lemme",
+   "cefr_level": "B2"
+  },
+  {
+   "word": "gimme",
+   "cefr_level": "B2"
+  },
+  {
+   "word": "kinda",
+   "cefr_level": "B2"
+  },
+  {
+   "word": "sorta",
+   "cefr_level": "B2"
+  },
+  {
+   "word": "what's the deal",
+   "cefr_level": "B2"
+  },
+  {
+   "word": "long story short",
+   "cefr_level": "B2"
+  },
+  {
+   "word": "it's giving",
+   "cefr_level": "B2"
+  },
+  {
+   "word": "situationship",
+   "cefr_level": "B2"
+  },
+  {
+   "word": "main character energy",
+   "cefr_level": "B2"
+  }
+ ]
+}

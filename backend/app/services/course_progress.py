@@ -9,7 +9,7 @@ from typing import Any
 
 from app.schemas.course import MarkWatchedResponse
 
-VALID_LEVELS: tuple[str, ...] = ("A1", "A2", "B1", "B2", "C1")
+VALID_LEVELS: tuple[str, ...] = ("A0", "A1", "A2", "B1", "B2", "C1")
 PROGRESS_DDL = """
 CREATE TABLE IF NOT EXISTS course_video_progress (
     user_id INTEGER NOT NULL DEFAULT 1,

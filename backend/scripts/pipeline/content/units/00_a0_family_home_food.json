@@ -1,0 +1,353 @@
+{
+  "type": "unit",
+  "order_idx": 19,
+  "cefr_level": "A1",
+  "slug": "a0-unit-04-family-home-food",
+  "title": "A1 · Семья, дом и простая еда",
+  "grammar_topic": "Артикли a/an, множественное число (-s/-es) и притяжательные my/your/his/her",
+  "grammar_micro_note": "Перед исчисляемым предметом в ед. числе нужен артикль 'a' (перед согласным звуком) или 'an' (перед гласным): a book, an apple. Принадлежность: my/your/his/her/our/their.",
+  "story_text": "My family is small. I live at home with my mom and dad. We have a big kitchen and a small room. In the morning, I drink water and eat bread with cheese. My friend has a cat at home. It sleeps near the door every night.",
+  "story_translation": "Моя семья небольшая. Я живу дома с мамой и папой. У нас большая кухня и маленькая комната. Утром я пью воду и ем хлеб с сыром. У моего друга дома есть кот. Он спит у двери каждую ночь.",
+  "sparring_prompt_seed": {
+    "scenario_title": "Home and Simple Food",
+    "ai_role": "Friendly language partner asking about your home and meals",
+    "user_goal_ru": "Назови 2 членов семьи, опиши комнату и скажи, что ты ешь утром.",
+    "opening_line_en": "Hi! Who do you live with at home?",
+    "opening_line_ru": "Привет! С кем ты живёшь дома?",
+    "forbidden_grammar": [
+      "Present Perfect",
+      "Conditionals",
+      "Passive Voice"
+    ],
+    "max_words_per_sentence": 8
+  },
+  "lexicon_items": [
+    {
+      "headword": "family",
+      "pos": "noun",
+      "cefr_level": "A1",
+      "freq_rank": 403,
+      "ipa": "/ˈfæməli/",
+      "chunk_en": "my family",
+      "chunk_ru": "моя семья",
+      "cloze_sentence_en": "I love ___ very much.",
+      "cloze_target": "my family",
+      "sentence_ru": "Я очень люблю свою семью.",
+      "usage_tip_ru": "В английском 'family' обычно согласуется с единственным числом (is).",
+      "source": "ngsl",
+      "register": "neutral",
+      "slot_pattern": "my/your + family",
+      "situation_tags": [
+        "A0",
+        "семья"
+      ],
+      "contrasts": [
+        "relative — родственник"
+      ],
+      "source_layers": [
+        "ngsl",
+        "subtlex"
+      ]
+    },
+    {
+      "headword": "home",
+      "pos": "noun",
+      "cefr_level": "A1",
+      "freq_rank": 216,
+      "ipa": "/hoʊm/",
+      "chunk_en": "at home",
+      "chunk_ru": "дома",
+      "cloze_sentence_en": "Today I stay ___ .",
+      "cloze_target": "at home",
+      "sentence_ru": "Сегодня я остаюсь дома.",
+      "usage_tip_ru": "Без артикля и без 'to' в 'go home'!",
+      "source": "ngsl_s",
+      "register": "neutral",
+      "slot_pattern": "at home / go home",
+      "situation_tags": [
+        "A0",
+        "дом"
+      ],
+      "contrasts": [
+        "house — здание"
+      ],
+      "source_layers": [
+        "ngsl_s",
+        "subtlex"
+      ]
+    },
+    {
+      "headword": "room",
+      "pos": "noun",
+      "cefr_level": "A1",
+      "freq_rank": 346,
+      "ipa": "/ruːm/",
+      "chunk_en": "a small room",
+      "chunk_ru": "маленькая комната",
+      "cloze_sentence_en": "I clean ___ on Sunday.",
+      "cloze_target": "my room",
+      "sentence_ru": "Я убираюсь в комнате в воскресенье.",
+      "usage_tip_ru": "Ещё значение: 'free space' (свободное место).",
+      "source": "ngsl",
+      "register": "neutral",
+      "slot_pattern": "a/my + room",
+      "situation_tags": [
+        "A0",
+        "дом"
+      ],
+      "contrasts": [
+        "flat — квартира (BrE)"
+      ],
+      "source_layers": [
+        "ngsl",
+        "subtlex"
+      ]
+    },
+    {
+      "headword": "door",
+      "pos": "noun",
+      "cefr_level": "A1",
+      "freq_rank": 480,
+      "ipa": "/dɔːr/",
+      "chunk_en": "open the door",
+      "chunk_ru": "открыть дверь",
+      "cloze_sentence_en": "Please ___ for me.",
+      "cloze_target": "open the door",
+      "sentence_ru": "Пожалуйста, открой для меня дверь.",
+      "usage_tip_ru": "Противоположное: close/shut the door.",
+      "source": "ngsl",
+      "register": "neutral",
+      "slot_pattern": "open/close + the door",
+      "situation_tags": [
+        "A0",
+        "дом"
+      ],
+      "contrasts": [
+        "window — окно"
+      ],
+      "source_layers": [
+        "ngsl",
+        "subtlex"
+      ]
+    },
+    {
+      "headword": "water",
+      "pos": "noun",
+      "cefr_level": "A1",
+      "freq_rank": 628,
+      "ipa": "/ˈwɔːtər/",
+      "chunk_en": "some water",
+      "chunk_ru": "немного воды",
+      "cloze_sentence_en": "Can I have ___ , please?",
+      "cloze_target": "some water",
+      "sentence_ru": "Можно мне воды, пожалуйста?",
+      "usage_tip_ru": "Неисчисляемое: не говори 'a water' в строгой грамматике.",
+      "source": "ngsl_s",
+      "register": "neutral",
+      "slot_pattern": "some/cold + water",
+      "situation_tags": [
+        "A0",
+        "еда"
+      ],
+      "contrasts": [
+        "milk — молоко"
+      ],
+      "source_layers": [
+        "ngsl_s",
+        "subtlex"
+      ]
+    },
+    {
+      "headword": "bread",
+      "pos": "noun",
+      "cefr_level": "A1",
+      "freq_rank": 2508,
+      "ipa": "/bred/",
+      "chunk_en": "fresh bread",
+      "chunk_ru": "свежий хлеб",
+      "cloze_sentence_en": "We buy ___ every day.",
+      "cloze_target": "fresh bread",
+      "sentence_ru": "Мы покупаем свежий хлеб каждый день.",
+      "usage_tip_ru": "Неисчисляемое: кусок хлеба — 'a slice of bread'.",
+      "source": "ngsl",
+      "register": "neutral",
+      "slot_pattern": "fresh + bread",
+      "situation_tags": [
+        "A0",
+        "еда"
+      ],
+      "contrasts": [
+        "loaf — буханка"
+      ],
+      "source_layers": [
+        "ngsl",
+        "subtlex"
+      ]
+    },
+    {
+      "headword": "eat",
+      "pos": "verb",
+      "cefr_level": "A1",
+      "freq_rank": 574,
+      "ipa": "/iːt/",
+      "chunk_en": "eat dinner",
+      "chunk_ru": "ужинать / есть ужин",
+      "cloze_sentence_en": "We ___ at seven.",
+      "cloze_target": "eat dinner",
+      "sentence_ru": "Мы ужинаем в семь.",
+      "usage_tip_ru": "Вместо 'eat' часто используют 'have': have breakfast/lunch/dinner.",
+      "source": "ngsl_s",
+      "register": "neutral",
+      "slot_pattern": "eat + [food/meal]",
+      "situation_tags": [
+        "A0",
+        "еда",
+        "рутина"
+      ],
+      "contrasts": [
+        "drink — пить"
+      ],
+      "source_layers": [
+        "ngsl_s",
+        "subtlex"
+      ]
+    },
+    {
+      "headword": "drink",
+      "pos": "verb",
+      "cefr_level": "A1",
+      "freq_rank": 578,
+      "ipa": "/drɪŋk/",
+      "chunk_en": "drink milk",
+      "chunk_ru": "пить молоко",
+      "cloze_sentence_en": "I ___ every morning.",
+      "cloze_target": "drink milk",
+      "sentence_ru": "Я пью молоко каждое утро.",
+      "usage_tip_ru": "Может быть и глаголом 'пить', и существительным 'напиток'.",
+      "source": "ngsl_s",
+      "register": "neutral",
+      "slot_pattern": "drink + [liquid]",
+      "situation_tags": [
+        "A0",
+        "еда",
+        "рутина"
+      ],
+      "contrasts": [
+        "eat — есть"
+      ],
+      "source_layers": [
+        "ngsl_s",
+        "subtlex"
+      ]
+    },
+    {
+      "headword": "friend",
+      "pos": "noun",
+      "cefr_level": "A1",
+      "freq_rank": 353,
+      "ipa": "/frend/",
+      "chunk_en": "a good friend",
+      "chunk_ru": "хороший друг",
+      "cloze_sentence_en": "Sam is ___ from school.",
+      "cloze_target": "a good friend",
+      "sentence_ru": "Сэм — хороший друг со школы.",
+      "usage_tip_ru": "Во множественном числе — friends.",
+      "source": "ngsl_s",
+      "register": "neutral",
+      "slot_pattern": "a + [adj] + friend",
+      "situation_tags": [
+        "A0",
+        "люди"
+      ],
+      "contrasts": [
+        "classmate — одногруппник"
+      ],
+      "source_layers": [
+        "ngsl_s",
+        "subtlex"
+      ]
+    },
+    {
+      "headword": "mother",
+      "pos": "noun",
+      "cefr_level": "A1",
+      "freq_rank": 380,
+      "ipa": "/ˈmʌðər/",
+      "chunk_en": "my mother",
+      "chunk_ru": "моя мама / мать",
+      "cloze_sentence_en": "___ cooks great food.",
+      "cloze_target": "My mother",
+      "sentence_ru": "Моя мама отлично готовит.",
+      "usage_tip_ru": "В живой речи обычно говорят 'mom' (US) или 'mum' (UK).",
+      "source": "ngsl",
+      "register": "neutral",
+      "slot_pattern": "my/his + mother",
+      "situation_tags": [
+        "A0",
+        "семья"
+      ],
+      "contrasts": [
+        "mom — разговорное"
+      ],
+      "source_layers": [
+        "ngsl",
+        "subtlex"
+      ]
+    },
+    {
+      "headword": "father",
+      "pos": "noun",
+      "cefr_level": "A1",
+      "freq_rank": 341,
+      "ipa": "/ˈfɑːðər/",
+      "chunk_en": "my father",
+      "chunk_ru": "мой папа / отец",
+      "cloze_sentence_en": "___ works near the park.",
+      "cloze_target": "My father",
+      "sentence_ru": "Мой папа работает рядом с парком.",
+      "usage_tip_ru": "В разговоре чаще звучит 'dad'.",
+      "source": "ngsl",
+      "register": "neutral",
+      "slot_pattern": "my/his + father",
+      "situation_tags": [
+        "A0",
+        "семья"
+      ],
+      "contrasts": [
+        "dad — разговорное"
+      ],
+      "source_layers": [
+        "ngsl",
+        "subtlex"
+      ]
+    },
+    {
+      "headword": "live",
+      "pos": "verb",
+      "cefr_level": "A1",
+      "freq_rank": 413,
+      "ipa": "/lɪv/",
+      "chunk_en": "live in a city",
+      "chunk_ru": "жить в городе",
+      "cloze_sentence_en": "I ___ with my parents.",
+      "cloze_target": "live",
+      "sentence_ru": "Я живу с родителями.",
+      "usage_tip_ru": "Долгий звук /iː/ в слове 'leave' (уезжать) — не путай!",
+      "source": "ngsl",
+      "register": "neutral",
+      "slot_pattern": "live + in/with + [place/person]",
+      "situation_tags": [
+        "A0",
+        "дом",
+        "база"
+      ],
+      "contrasts": [
+        "leave — уходить / покидать"
+      ],
+      "source_layers": [
+        "ngsl",
+        "subtlex"
+      ]
+    }
+  ]
+}

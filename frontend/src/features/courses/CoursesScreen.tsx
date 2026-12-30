@@ -1,7 +1,8 @@
 import { useCallback, useState } from "react";
-import { Check, CirclePlay, LibraryBig, Lightbulb, Route, X } from "lucide-react";
+import { Check, CirclePlay, Compass, LibraryBig, Lightbulb, Route, X } from "lucide-react";
 import { apiRequest, isQueuedResponse } from "../../shared/api/client";
 import type { CourseLevel, CourseVideo } from "../../shared/types/courses";
+import { PlacementTestSheet } from "../placement/PlacementTestSheet";
 import { CourseStackTab } from "./CourseStackTab";
 import { MethodTab } from "./MethodTab";
 import { PlanTab } from "./PlanTab";
@@ -30,6 +31,7 @@ export function CoursesScreen({ onProgressChanged }: CoursesScreenProps) {
   const [activeVideo, setActiveVideo] = useState<CourseVideo | null>(null);
   const [stageLevel, setStageLevel] = useState<CourseLevel | null>(null);
   const [notice, setNotice] = useState<string | null>(null);
+  const [placementOpen, setPlacementOpen] = useState(false);
 
   const handleApplyLevel = useCallback(
     async (level: CourseLevel): Promise<boolean> => {
@@ -133,9 +135,19 @@ export function CoursesScreen({ onProgressChanged }: CoursesScreenProps) {
         </div>
       </header>
 
-      <p className="-mt-2 text-[11px] leading-relaxed text-ink-secondary">
-        Бесплатные курсы, видео и методики — в одном маршруте под ваш уровень.
-      </p>
+      <div className="-mt-2 flex items-center justify-between gap-2">
+        <p className="text-[11px] leading-relaxed text-ink-secondary">
+          Бесплатные курсы, видео и методики — под ваш уровень.
+        </p>
+        <button
+          type="button"
+          onClick={() => setPlacementOpen(true)}
+          className="btn-secondary tap-press inline-flex h-8 shrink-0 items-center gap-1 rounded-full px-2.5 text-[10px] font-medium text-brand-soft"
+        >
+          <Compass className="h-3 w-3" strokeWidth={1.8} />
+          <span>Тест уровня</span>
+        </button>
+      </div>
 
       <div
         role="tablist"
@@ -220,6 +232,17 @@ export function CoursesScreen({ onProgressChanged }: CoursesScreenProps) {
           stage={stage}
           onClose={() => setStageLevel(null)}
           onApplyLevel={handleApplyLevel}
+        />
+      )}
+      {placementOpen && (
+        <PlacementTestSheet
+          onClose={() => setPlacementOpen(false)}
+          onApplied={(lvl) => {
+            setPlacementOpen(false);
+            void reload(true);
+            onProgressChanged();
+            setNotice(`Диагностика завершена: установлен уровень ${lvl}.`);
+          }}
         />
       )}
     </div>

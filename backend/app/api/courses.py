@@ -6,7 +6,9 @@ from fastapi import APIRouter, HTTPException
 
 from app.core.config import get_settings
 from app.schemas.course import CourseOverviewResponse, MarkWatchedResponse
+from app.schemas.roadmap import Roadmap365Response
 from app.services import course_service
+from app.services.roadmap_service import build_roadmap_365
 from app.services.course_catalog import video_exists
 from app.services.db_path import resolve_sqlite_path
 
@@ -27,3 +29,8 @@ async def mark_video_watched(video_id: str) -> MarkWatchedResponse:
     if not video_exists(video_id):
         raise HTTPException(status_code=404, detail="Unknown video")
     return await course_service.mark_video_watched(_db_path(), video_id)
+
+
+@router.get("/roadmap-365", response_model=Roadmap365Response)
+async def read_roadmap_365() -> Roadmap365Response:
+    return build_roadmap_365()

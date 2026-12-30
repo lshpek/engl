@@ -1,0 +1,47 @@
+{
+  "type": "unit",
+  "order_idx": 51,
+  "cefr_level": "B2",
+  "slug": "phrasal-c1-vol-051",
+  "title": "PHRASAL B2 · Volume 51",
+  "grammar_topic": "PHRASAL vocabulary · B2",
+  "grammar_micro_note": "Отработка высокочастотной лексики в коротких контекстах и повторение по FSRS.",
+  "story_text": "Practice these high-frequency English words in short, clear everyday sentences. Read each example aloud and notice how the target word works in context.",
+  "story_translation": "Отработайте эти частотные английские слова в коротких и понятных предложениях. Читайте примеры вслух и обращайте внимание на употребление целевого слова в контексте.",
+  "sparring_prompt_seed": {
+    "scenario_title": "Vocabulary in everyday speech",
+    "ai_role": "friendly English coach",
+    "user_goal_ru": "Составь короткие предложения с новыми словами и обсуди их.",
+    "opening_line_en": "Let's practice a few new words together.",
+    "opening_line_ru": "Давай потренируем несколько новых слов вместе.",
+    "forbidden_grammar": [],
+    "max_words_per_sentence": 12
+  },
+  "lexicon_items": [
+    {
+      "headword": "bring about",
+      "pos": "phrasal_verb",
+      "cefr_level": "B2",
+      "freq_rank": 503,
+      "ipa": "/brɪŋ əˈbaʊt/",
+      "chunk_en": "bring about change",
+      "chunk_ru": "вызвать изменения",
+      "cloze_sentence_en": "The internet ___ huge changes in education.",
+      "cloze_target": "brought about",
+      "sentence_ru": "Интернет вызвал огромные изменения в образовании.",
+      "usage_tip_ru": "Формальный синоним 'cause'.",
+      "source": "phrasal",
+      "register": "neutral",
+      "slot_pattern": "bring about change",
+      "situation_tags": [
+        "phrasal"
+      ],
+      "contrasts": [
+        "bring about change"
+      ],
+      "source_layers": [
+        "phrasal"
+      ]
+    }
+  ]
+}

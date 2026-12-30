@@ -8,7 +8,7 @@ from pydantic import BaseModel, ConfigDict, Field, field_validator, model_valida
 
 SourceId = Literal["ngsl", "ngsl_s", "subtlex", "phrasal", "collocation"]
 Register = Literal["neutral", "spoken", "formal", "slang"]
-CefrLevel = Literal["A1", "A2", "B1", "B2", "C1", "C2"]
+CefrLevel = Literal["A0", "A1", "A2", "B1", "B2", "C1", "C2"]
 
 DEFAULT_PACK_PATH = Path(__file__).resolve().parents[1] / "data" / "content_pack.jsonl"
 REQUIRED_SOURCES: tuple[SourceId, ...] = (

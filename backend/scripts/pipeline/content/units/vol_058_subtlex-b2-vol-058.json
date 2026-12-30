@@ -1,0 +1,1272 @@
+{
+  "type": "unit",
+  "order_idx": 58,
+  "cefr_level": "B2",
+  "slug": "subtlex-b2-vol-058",
+  "title": "SUBTLEX B2 · Volume 58",
+  "grammar_topic": "SUBTLEX vocabulary · B2",
+  "grammar_micro_note": "Отработка высокочастотной лексики в коротких контекстах и повторение по FSRS.",
+  "story_text": "Practice these high-frequency English words in short, clear everyday sentences. Read each example aloud and notice how the target word works in context.",
+  "story_translation": "Отработайте эти частотные английские слова в коротких и понятных предложениях. Читайте примеры вслух и обращайте внимание на употребление целевого слова в контексте.",
+  "sparring_prompt_seed": {
+    "scenario_title": "Vocabulary in everyday speech",
+    "ai_role": "friendly English coach",
+    "user_goal_ru": "Составь короткие предложения с новыми словами и обсуди их.",
+    "opening_line_en": "Let's practice a few new words together.",
+    "opening_line_ru": "Давай потренируем несколько новых слов вместе.",
+    "forbidden_grammar": [],
+    "max_words_per_sentence": 12
+  },
+  "lexicon_items": [
+    {
+      "headword": "bounce",
+      "pos": "slang",
+      "cefr_level": "B2",
+      "freq_rank": 4399,
+      "ipa": "/baʊns/",
+      "chunk_en": "let's bounce",
+      "chunk_ru": "давай сваливать",
+      "cloze_sentence_en": "This party is boring — let's ___ .",
+      "cloze_target": "bounce",
+      "sentence_ru": "Эта вечеринка скучная — давай сваливать.",
+      "usage_tip_ru": "Сленг для 'уходить, уезжать'. Часто используется в неформальной обстановке.",
+      "source": "subtlex",
+      "register": "slang",
+      "slot_pattern": "let's bounce",
+      "situation_tags": [
+        "subtlex"
+      ],
+      "contrasts": [
+        "let's bounce"
+      ],
+      "source_layers": [
+        "subtlex"
+      ]
+    },
+    {
+      "headword": "call it a day",
+      "pos": "slang",
+      "cefr_level": "B2",
+      "freq_rank": 213,
+      "ipa": "/kɔːl ɪt ə deɪ/",
+      "chunk_en": "call it a day",
+      "chunk_ru": "закончить на сегодня",
+      "cloze_sentence_en": "We've worked enough, let's ___",
+      "cloze_target": "call it a day",
+      "sentence_ru": "Мы достаточно поработали, давай закончим на сегодня.",
+      "usage_tip_ru": "Используется, когда решают прекратить работу или деятельность на текущий день.",
+      "source": "subtlex",
+      "register": "slang",
+      "slot_pattern": "call it a day",
+      "situation_tags": [
+        "subtlex"
+      ],
+      "contrasts": [
+        "call it a day"
+      ],
+      "source_layers": [
+        "subtlex"
+      ]
+    },
+    {
+      "headword": "couch potato",
+      "pos": "slang",
+      "cefr_level": "B2",
+      "freq_rank": 4306,
+      "ipa": "/kaʊtʃ pəˈteɪtoʊ/",
+      "chunk_en": "a couch potato",
+      "chunk_ru": "лежебока, домосед",
+      "cloze_sentence_en": "He's a real ___ who watches TV all day.",
+      "cloze_target": "couch potato",
+      "sentence_ru": "Он настоящий лежебока, который весь день смотрит телевизор.",
+      "usage_tip_ru": "Шутливое прозвище для ленивого человека, проводящего много времени на диване.",
+      "source": "subtlex",
+      "register": "slang",
+      "slot_pattern": "a couch potato",
+      "situation_tags": [
+        "subtlex"
+      ],
+      "contrasts": [
+        "a couch potato"
+      ],
+      "source_layers": [
+        "subtlex"
+      ]
+    },
+    {
+      "headword": "cut it out",
+      "pos": "slang",
+      "cefr_level": "B2",
+      "freq_rank": 694,
+      "ipa": "/kʌt ɪt aʊt/",
+      "chunk_en": "cut it out",
+      "chunk_ru": "прекрати это",
+      "cloze_sentence_en": "Stop making that noise, ___!",
+      "cloze_target": "cut it out",
+      "sentence_ru": "Прекрати шуметь, хватит!",
+      "usage_tip_ru": "Повелительное выражение, чтобы попросить кого-то прекратить раздражающее действие.",
+      "source": "subtlex",
+      "register": "slang",
+      "slot_pattern": "cut it out",
+      "situation_tags": [
+        "subtlex"
+      ],
+      "contrasts": [
+        "cut it out"
+      ],
+      "source_layers": [
+        "subtlex"
+      ]
+    },
+    {
+      "headword": "ditch",
+      "pos": "slang",
+      "cefr_level": "B2",
+      "freq_rank": 5300,
+      "ipa": "/dɪtʃ/",
+      "chunk_en": "ditch class",
+      "chunk_ru": "прогулять занятие",
+      "cloze_sentence_en": "He decided to ___ class and go to the beach.",
+      "cloze_target": "ditch",
+      "sentence_ru": "Он решил прогулять занятие и пойти на пляж.",
+      "usage_tip_ru": "Означает 'бросить, избавиться' или 'прогулять' (что-то).",
+      "source": "subtlex",
+      "register": "slang",
+      "slot_pattern": "ditch class",
+      "situation_tags": [
+        "subtlex"
+      ],
+      "contrasts": [
+        "ditch class"
+      ],
+      "source_layers": [
+        "subtlex"
+      ]
+    },
+    {
+      "headword": "get carried away",
+      "pos": "slang",
+      "cefr_level": "B2",
+      "freq_rank": 3064,
+      "ipa": "/ɡet ˈkærid əˈweɪ/",
+      "chunk_en": "get carried away",
+      "chunk_ru": "увлечься, потерять чувство меры",
+      "cloze_sentence_en": "Don't ___ with the decorations, keep it simple.",
+      "cloze_target": "get carried away",
+      "sentence_ru": "Не увлекайся с украшениями, сделай проще.",
+      "usage_tip_ru": "Означает 'слишком увлечься' чем-то, перестараться.",
+      "source": "subtlex",
+      "register": "slang",
+      "slot_pattern": "get carried away",
+      "situation_tags": [
+        "subtlex"
+      ],
+      "contrasts": [
+        "get carried away"
+      ],
+      "source_layers": [
+        "subtlex"
+      ]
+    },
+    {
+      "headword": "get the hang of",
+      "pos": "slang",
+      "cefr_level": "B2",
+      "freq_rank": 997,
+      "ipa": "/ɡet ðə hæŋ əv/",
+      "chunk_en": "get the hang of it",
+      "chunk_ru": "освоиться, понять суть",
+      "cloze_sentence_en": "It took me a while to ___ the new software.",
+      "cloze_target": "get the hang of",
+      "sentence_ru": "Мне потребовалось время, чтобы освоить новое программное обеспечение.",
+      "usage_tip_ru": "Означает 'научиться делать что-то' после практики.",
+      "source": "subtlex",
+      "register": "slang",
+      "slot_pattern": "get the hang of it",
+      "situation_tags": [
+        "subtlex"
+      ],
+      "contrasts": [
+        "get the hang of it"
+      ],
+      "source_layers": [
+        "subtlex"
+      ]
+    },
+    {
+      "headword": "give it a shot",
+      "pos": "slang",
+      "cefr_level": "B2",
+      "freq_rank": 589,
+      "ipa": "/ɡɪv ɪt ə ʃɒt/",
+      "chunk_en": "give it a shot",
+      "chunk_ru": "попробовать, рискнуть",
+      "cloze_sentence_en": "I've never tried surfing, but I'll ___",
+      "cloze_target": "give it a shot",
+      "sentence_ru": "Я никогда не пробовал серфинг, но попробую.",
+      "usage_tip_ru": "Означает 'попытаться сделать что-то', даже если есть сомнения.",
+      "source": "subtlex",
+      "register": "slang",
+      "slot_pattern": "give it a shot",
+      "situation_tags": [
+        "subtlex"
+      ],
+      "contrasts": [
+        "give it a shot"
+      ],
+      "source_layers": [
+        "subtlex"
+      ]
+    },
+    {
+      "headword": "grab a bite",
+      "pos": "slang",
+      "cefr_level": "B2",
+      "freq_rank": 2027,
+      "ipa": "/ɡræb ə baɪt/",
+      "chunk_en": "grab a bite to eat",
+      "chunk_ru": "перекусить",
+      "cloze_sentence_en": "Let's ___ before the movie starts.",
+      "cloze_target": "grab a bite",
+      "sentence_ru": "Давай перекусим перед началом фильма.",
+      "usage_tip_ru": "Неформальное выражение, используется в разговорной речи. Можно сказать 'grab a quick bite' для подчеркивания быстроты.",
+      "source": "subtlex",
+      "register": "slang",
+      "slot_pattern": "grab a bite to eat",
+      "situation_tags": [
+        "subtlex"
+      ],
+      "contrasts": [
+        "grab a bite to eat"
+      ],
+      "source_layers": [
+        "subtlex"
+      ]
+    },
+    {
+      "headword": "in a nutshell",
+      "pos": "slang",
+      "cefr_level": "B2",
+      "freq_rank": 5254,
+      "ipa": "/ɪn ə ˈnʌtʃɛl/",
+      "chunk_en": "in a nutshell, it's simple",
+      "chunk_ru": "в двух словах, это просто",
+      "cloze_sentence_en": "___, the plan failed because of poor timing.",
+      "cloze_target": "In a nutshell",
+      "sentence_ru": "В двух словах, план провалился из-за неудачного времени.",
+      "usage_tip_ru": "Используется для краткого резюме. Часто стоит в начале предложения.",
+      "source": "subtlex",
+      "register": "slang",
+      "slot_pattern": "in a nutshell, it's simple",
+      "situation_tags": [
+        "subtlex"
+      ],
+      "contrasts": [
+        "in a nutshell, it's simple"
+      ],
+      "source_layers": [
+        "subtlex"
+      ]
+    },
+    {
+      "headword": "it's a wrap",
+      "pos": "slang",
+      "cefr_level": "B2",
+      "freq_rank": 5255,
+      "ipa": "/ɪts ə ræp/",
+      "chunk_en": "it's a wrap for today",
+      "chunk_ru": "на сегодня всё",
+      "cloze_sentence_en": "We've finished filming, so ___ for today.",
+      "cloze_target": "it's a wrap",
+      "sentence_ru": "Мы закончили съемки, так что на сегодня всё.",
+      "usage_tip_ru": "Происходит из киноиндустрии, означает 'закончено'. Можно сказать 'that's a wrap'.",
+      "source": "subtlex",
+      "register": "slang",
+      "slot_pattern": "it's a wrap for today",
+      "situation_tags": [
+        "subtlex"
+      ],
+      "contrasts": [
+        "it's a wrap for today"
+      ],
+      "source_layers": [
+        "subtlex"
+      ]
+    },
+    {
+      "headword": "jump the gun",
+      "pos": "slang",
+      "cefr_level": "B2",
+      "freq_rank": 1523,
+      "ipa": "/dʒʌmp ðə ɡʌn/",
+      "chunk_en": "jump the gun and act",
+      "chunk_ru": "забегать вперед и действовать",
+      "cloze_sentence_en": "Don't ___; wait for the official announcement.",
+      "cloze_target": "jump the gun",
+      "sentence_ru": "Не забегай вперед; подожди официального объявления.",
+      "usage_tip_ru": "Означает действовать преждевременно. Часто используется в повелительном наклонении.",
+      "source": "subtlex",
+      "register": "slang",
+      "slot_pattern": "jump the gun and act",
+      "situation_tags": [
+        "subtlex"
+      ],
+      "contrasts": [
+        "jump the gun and act"
+      ],
+      "source_layers": [
+        "subtlex"
+      ]
+    },
+    {
+      "headword": "keep it together",
+      "pos": "slang",
+      "cefr_level": "B2",
+      "freq_rank": 385,
+      "ipa": "/kiːp ɪt təˈɡɛðər/",
+      "chunk_en": "keep it together under pressure",
+      "chunk_ru": "держать себя в руках под давлением",
+      "cloze_sentence_en": "Try to ___ during the interview.",
+      "cloze_target": "keep it together",
+      "sentence_ru": "Постарайся держать себя в руках во время собеседования.",
+      "usage_tip_ru": "Означает сохранять спокойствие и контроль. Часто используется как ободрение.",
+      "source": "subtlex",
+      "register": "slang",
+      "slot_pattern": "keep it together under pressure",
+      "situation_tags": [
+        "subtlex"
+      ],
+      "contrasts": [
+        "keep it together under pressure"
+      ],
+      "source_layers": [
+        "subtlex"
+      ]
+    },
+    {
+      "headword": "on the same page",
+      "pos": "slang",
+      "cefr_level": "B2",
+      "freq_rank": 2307,
+      "ipa": "/ɒn ðə seɪm peɪdʒ/",
+      "chunk_en": "get on the same page",
+      "chunk_ru": "прийти к общему мнению",
+      "cloze_sentence_en": "We need to be ___ before we proceed.",
+      "cloze_target": "on the same page",
+      "sentence_ru": "Нам нужно быть на одной волне, прежде чем продолжить.",
+      "usage_tip_ru": "Означает 'иметь одинаковое понимание'. Часто используется в деловом контексте.",
+      "source": "subtlex",
+      "register": "slang",
+      "slot_pattern": "get on the same page",
+      "situation_tags": [
+        "subtlex"
+      ],
+      "contrasts": [
+        "get on the same page"
+      ],
+      "source_layers": [
+        "subtlex"
+      ]
+    },
+    {
+      "headword": "piece of cake",
+      "pos": "slang",
+      "cefr_level": "B2",
+      "freq_rank": 1825,
+      "ipa": "/piːs əv keɪk/",
+      "chunk_en": "a piece of cake to solve",
+      "chunk_ru": "пара пустяков решить",
+      "cloze_sentence_en": "The math test was a ___ for her.",
+      "cloze_target": "a piece of cake",
+      "sentence_ru": "Тест по математике был для нее проще простого.",
+      "usage_tip_ru": "Означает 'очень легко'. Можно сказать 'easy as pie' как синоним.",
+      "source": "subtlex",
+      "register": "slang",
+      "slot_pattern": "a piece of cake to solve",
+      "situation_tags": [
+        "subtlex"
+      ],
+      "contrasts": [
+        "a piece of cake to solve"
+      ],
+      "source_layers": [
+        "subtlex"
+      ]
+    },
+    {
+      "headword": "pump up",
+      "pos": "slang",
+      "cefr_level": "B2",
+      "freq_rank": 4223,
+      "ipa": "/pʌmp ʌp/",
+      "chunk_en": "pump up the crowd",
+      "chunk_ru": "завести толпу",
+      "cloze_sentence_en": "The DJ knows how to ___ the crowd.",
+      "cloze_target": "pump up",
+      "sentence_ru": "Ди-джей умеет заводить толпу.",
+      "usage_tip_ru": "Означает 'воодушевлять, заряжать энергией'. Также может означать 'накачать мышцы' в фитнесе.",
+      "source": "subtlex",
+      "register": "slang",
+      "slot_pattern": "pump up the crowd",
+      "situation_tags": [
+        "subtlex"
+      ],
+      "contrasts": [
+        "pump up the crowd"
+      ],
+      "source_layers": [
+        "subtlex"
+      ]
+    },
+    {
+      "headword": "rain check",
+      "pos": "slang",
+      "cefr_level": "B2",
+      "freq_rank": 1788,
+      "ipa": "/reɪn tʃek/",
+      "chunk_en": "take a rain check",
+      "chunk_ru": "взять отсрочку (перенести на потом)",
+      "cloze_sentence_en": "I can't come tonight, but can I take a ___?",
+      "cloze_target": "rain check",
+      "sentence_ru": "Я не могу прийти сегодня, но можно перенести на потом?",
+      "usage_tip_ru": "Используется, когда вежливо отказываешься от приглашения, но хочешь перенести его на другое время.",
+      "source": "subtlex",
+      "register": "slang",
+      "slot_pattern": "take a rain check",
+      "situation_tags": [
+        "subtlex"
+      ],
+      "contrasts": [
+        "take a rain check"
+      ],
+      "source_layers": [
+        "subtlex"
+      ]
+    },
+    {
+      "headword": "step up",
+      "pos": "slang",
+      "cefr_level": "B2",
+      "freq_rank": 1068,
+      "ipa": "/step ʌp/",
+      "chunk_en": "step up to the challenge",
+      "chunk_ru": "взяться за вызов (проявить себя)",
+      "cloze_sentence_en": "When the leader quit, someone had to ___ and take charge.",
+      "cloze_target": "step up",
+      "sentence_ru": "Когда лидер ушёл, кто-то должен был взять на себя ответственность.",
+      "usage_tip_ru": "Означает взять на себя больше ответственности или действовать решительно в трудной ситуации.",
+      "source": "subtlex",
+      "register": "slang",
+      "slot_pattern": "step up to the challenge",
+      "situation_tags": [
+        "subtlex"
+      ],
+      "contrasts": [
+        "step up to the challenge"
+      ],
+      "source_layers": [
+        "subtlex"
+      ]
+    },
+    {
+      "headword": "take a rain check",
+      "pos": "slang",
+      "cefr_level": "B2",
+      "freq_rank": 1787,
+      "ipa": "/teɪk ə reɪn tʃek/",
+      "chunk_en": "take a rain check on that",
+      "chunk_ru": "перенести это на потом",
+      "cloze_sentence_en": "I'm busy now, but let's ___ on dinner.",
+      "cloze_target": "take a rain check",
+      "sentence_ru": "Я сейчас занят, но давай перенесём ужин на потом.",
+      "usage_tip_ru": "Идиома: вежливо отложить приглашение или предложение, не отказываясь от него полностью.",
+      "source": "subtlex",
+      "register": "slang",
+      "slot_pattern": "take a rain check on that",
+      "situation_tags": [
+        "subtlex"
+      ],
+      "contrasts": [
+        "take a rain check on that"
+      ],
+      "source_layers": [
+        "subtlex"
+      ]
+    },
+    {
+      "headword": "that's a stretch",
+      "pos": "slang",
+      "cefr_level": "B2",
+      "freq_rank": 5263,
+      "ipa": "/ðæts ə stretʃ/",
+      "chunk_en": "that's a stretch to believe",
+      "chunk_ru": "это натянуто (трудно поверить)",
+      "cloze_sentence_en": "You think he's a genius? ___, honestly.",
+      "cloze_target": "that's a stretch",
+      "sentence_ru": "Ты думаешь, он гений? Это натянуто, честно говоря.",
+      "usage_tip_ru": "Говорится, когда утверждение кажется преувеличенным или маловероятным.",
+      "source": "subtlex",
+      "register": "slang",
+      "slot_pattern": "that's a stretch to believe",
+      "situation_tags": [
+        "subtlex"
+      ],
+      "contrasts": [
+        "that's a stretch to believe"
+      ],
+      "source_layers": [
+        "subtlex"
+      ]
+    },
+    {
+      "headword": "the real deal",
+      "pos": "slang",
+      "cefr_level": "B2",
+      "freq_rank": 529,
+      "ipa": "/ðə rɪəl diːl/",
+      "chunk_en": "the real deal",
+      "chunk_ru": "настоящий (подлинный)",
+      "cloze_sentence_en": "This new player is ___, not just hype.",
+      "cloze_target": "the real deal",
+      "sentence_ru": "Этот новый игрок — настоящий талант, а не просто шумиха.",
+      "usage_tip_ru": "Означает, что кто-то или что-то действительно качественное, а не подделка или пустые обещания.",
+      "source": "subtlex",
+      "register": "slang",
+      "slot_pattern": "the real deal",
+      "situation_tags": [
+        "subtlex"
+      ],
+      "contrasts": [
+        "the real deal"
+      ],
+      "source_layers": [
+        "subtlex"
+      ]
+    },
+    {
+      "headword": "under the weather",
+      "pos": "slang",
+      "cefr_level": "B2",
+      "freq_rank": 2194,
+      "ipa": "/ˈʌndər ðə ˈweðər/",
+      "chunk_en": "feel under the weather",
+      "chunk_ru": "чувствовать недомогание",
+      "cloze_sentence_en": "I'm feeling a bit ___, so I'll stay home.",
+      "cloze_target": "under the weather",
+      "sentence_ru": "Я чувствую небольшое недомогание, так что останусь дома.",
+      "usage_tip_ru": "Идиома для лёгкого недомогания или болезни, не слишком серьёзной.",
+      "source": "subtlex",
+      "register": "slang",
+      "slot_pattern": "feel under the weather",
+      "situation_tags": [
+        "subtlex"
+      ],
+      "contrasts": [
+        "feel under the weather"
+      ],
+      "source_layers": [
+        "subtlex"
+      ]
+    },
+    {
+      "headword": "what's the catch",
+      "pos": "slang",
+      "cefr_level": "B2",
+      "freq_rank": 5246,
+      "ipa": "/wɒts ðə kætʃ/",
+      "chunk_en": "what's the catch here",
+      "chunk_ru": "в чём подвох",
+      "cloze_sentence_en": "The offer seems too good — what's the ___?",
+      "cloze_target": "catch",
+      "sentence_ru": "Предложение кажется слишком хорошим — в чём подвох?",
+      "usage_tip_ru": "Используется, когда подозреваете скрытый недостаток.",
+      "source": "subtlex",
+      "register": "slang",
+      "slot_pattern": "what's the catch here",
+      "situation_tags": [
+        "subtlex"
+      ],
+      "contrasts": [
+        "what's the catch here"
+      ],
+      "source_layers": [
+        "subtlex"
+      ]
+    },
+    {
+      "headword": "back off",
+      "pos": "slang",
+      "cefr_level": "B2",
+      "freq_rank": 160,
+      "ipa": "/bæk ɒf/",
+      "chunk_en": "back off a bit",
+      "chunk_ru": "отстань немного",
+      "cloze_sentence_en": "Please ___ — you're too close to me.",
+      "cloze_target": "back off",
+      "sentence_ru": "Пожалуйста, отстань — ты слишком близко ко мне.",
+      "usage_tip_ru": "Команда или просьба отойти, часто в конфликте.",
+      "source": "subtlex",
+      "register": "slang",
+      "slot_pattern": "back off a bit",
+      "situation_tags": [
+        "subtlex"
+      ],
+      "contrasts": [
+        "back off a bit"
+      ],
+      "source_layers": [
+        "subtlex"
+      ]
+    },
+    {
+      "headword": "big time",
+      "pos": "slang",
+      "cefr_level": "B2",
+      "freq_rank": 264,
+      "ipa": "/bɪɡ taɪm/",
+      "chunk_en": "failed big time",
+      "chunk_ru": "провалился по-крупному",
+      "cloze_sentence_en": "He messed up ___ at the interview.",
+      "cloze_target": "big time",
+      "sentence_ru": "Он сильно облажался на собеседовании.",
+      "usage_tip_ru": "Усиливает глагол, значит 'очень сильно'.",
+      "source": "subtlex",
+      "register": "slang",
+      "slot_pattern": "failed big time",
+      "situation_tags": [
+        "subtlex"
+      ],
+      "contrasts": [
+        "failed big time"
+      ],
+      "source_layers": [
+        "subtlex"
+      ]
+    },
+    {
+      "headword": "butter someone up",
+      "pos": "slang",
+      "cefr_level": "B2",
+      "freq_rank": 3171,
+      "ipa": "/ˈbʌtər sʌmwʌn ʌp/",
+      "chunk_en": "butter up the boss",
+      "chunk_ru": "подлизаться к начальнику",
+      "cloze_sentence_en": "He always ___ before asking for a raise.",
+      "cloze_target": "butters up the boss",
+      "sentence_ru": "Он всегда подлизывается к начальнику перед тем, как просить о повышении.",
+      "usage_tip_ru": "Глагол с разделяемым предлогом: butter someone up.",
+      "source": "subtlex",
+      "register": "slang",
+      "slot_pattern": "butter up the boss",
+      "situation_tags": [
+        "subtlex"
+      ],
+      "contrasts": [
+        "butter up the boss"
+      ],
+      "source_layers": [
+        "subtlex"
+      ]
+    },
+    {
+      "headword": "call the shots",
+      "pos": "slang",
+      "cefr_level": "B2",
+      "freq_rank": 2492,
+      "ipa": "/kɔːl ðə ʃɒts/",
+      "chunk_en": "call the shots here",
+      "chunk_ru": "здесь главный",
+      "cloze_sentence_en": "The manager ___ in this department.",
+      "cloze_target": "calls the shots",
+      "sentence_ru": "Менеджер здесь главный.",
+      "usage_tip_ru": "Означает принимать решения и контролировать ситуацию.",
+      "source": "subtlex",
+      "register": "slang",
+      "slot_pattern": "call the shots here",
+      "situation_tags": [
+        "subtlex"
+      ],
+      "contrasts": [
+        "call the shots here"
+      ],
+      "source_layers": [
+        "subtlex"
+      ]
+    },
+    {
+      "headword": "get cold feet",
+      "pos": "slang",
+      "cefr_level": "B2",
+      "freq_rank": 890,
+      "ipa": "/ɡet kəʊld fiːt/",
+      "chunk_en": "get cold feet before wedding",
+      "chunk_ru": "струсить перед свадьбой",
+      "cloze_sentence_en": "She got ___ and cancelled the trip.",
+      "cloze_target": "cold feet",
+      "sentence_ru": "Она струсила и отменила поездку.",
+      "usage_tip_ru": "Означает внезапную неуверенность или страх перед событием.",
+      "source": "subtlex",
+      "register": "slang",
+      "slot_pattern": "get cold feet before wedding",
+      "situation_tags": [
+        "subtlex"
+      ],
+      "contrasts": [
+        "get cold feet before wedding"
+      ],
+      "source_layers": [
+        "subtlex"
+      ]
+    },
+    {
+      "headword": "go the extra mile",
+      "pos": "slang",
+      "cefr_level": "B2",
+      "freq_rank": 3159,
+      "ipa": "/ɡəʊ ði ˈekstrə maɪl/",
+      "chunk_en": "go the extra mile for clients",
+      "chunk_ru": "сделать больше, чем требуется, для клиентов",
+      "cloze_sentence_en": "Our team always ___ to satisfy customers.",
+      "cloze_target": "goes the extra mile",
+      "sentence_ru": "Наша команда всегда делает больше, чем требуется, чтобы удовлетворить клиентов.",
+      "usage_tip_ru": "Означает приложить дополнительные усилия.",
+      "source": "subtlex",
+      "register": "slang",
+      "slot_pattern": "go the extra mile for clients",
+      "situation_tags": [
+        "subtlex"
+      ],
+      "contrasts": [
+        "go the extra mile for clients"
+      ],
+      "source_layers": [
+        "subtlex"
+      ]
+    },
+    {
+      "headword": "hit the nail on the head",
+      "pos": "slang",
+      "cefr_level": "B2",
+      "freq_rank": 3420,
+      "ipa": "/hɪt ðə neɪl ɒn ðə hed/",
+      "chunk_en": "hit the nail on the head exactly",
+      "chunk_ru": "попасть в точку",
+      "cloze_sentence_en": "Your analysis ___ — that's the real problem.",
+      "cloze_target": "hit the nail on the head",
+      "sentence_ru": "Твой анализ попал в точку — вот настоящая проблема.",
+      "usage_tip_ru": "Означает точно определить суть проблемы.",
+      "source": "subtlex",
+      "register": "slang",
+      "slot_pattern": "hit the nail on the head exactly",
+      "situation_tags": [
+        "subtlex"
+      ],
+      "contrasts": [
+        "hit the nail on the head exactly"
+      ],
+      "source_layers": [
+        "subtlex"
+      ]
+    },
+    {
+      "headword": "keep your cool",
+      "pos": "slang",
+      "cefr_level": "B2",
+      "freq_rank": 772,
+      "ipa": "/kiːp jɔːr kuːl/",
+      "chunk_en": "keep your cool in a crisis",
+      "chunk_ru": "сохранять спокойствие в кризисной ситуации",
+      "cloze_sentence_en": "Even when angry, try to ___ in public.",
+      "cloze_target": "keep your cool",
+      "sentence_ru": "Даже когда злишься, старайся сохранять спокойствие на людях.",
+      "usage_tip_ru": "Идиома, означает 'не терять самообладание'. Используется с притяжательными местоимениями (my, his, her).",
+      "source": "subtlex",
+      "register": "slang",
+      "slot_pattern": "keep your cool in a crisis",
+      "situation_tags": [
+        "subtlex"
+      ],
+      "contrasts": [
+        "keep your cool in a crisis"
+      ],
+      "source_layers": [
+        "subtlex"
+      ]
+    },
+    {
+      "headword": "let someone off the hook",
+      "pos": "slang",
+      "cefr_level": "B2",
+      "freq_rank": 2225,
+      "ipa": "/let ˈsʌmwʌn ɒf ðə hʊk/",
+      "chunk_en": "let him off the hook",
+      "chunk_ru": "отпустить его с миром / не наказывать",
+      "cloze_sentence_en": "The teacher decided to ___ and not give detention.",
+      "cloze_target": "let him off the hook",
+      "sentence_ru": "Учитель решил не наказывать его и не оставлять после уроков.",
+      "usage_tip_ru": "Означает 'освободить от ответственности или наказания'. Часто используется в переносном смысле, как 'снять с крючка'.",
+      "source": "subtlex",
+      "register": "slang",
+      "slot_pattern": "let him off the hook",
+      "situation_tags": [
+        "subtlex"
+      ],
+      "contrasts": [
+        "let him off the hook"
+      ],
+      "source_layers": [
+        "subtlex"
+      ]
+    },
+    {
+      "headword": "make a long story short",
+      "pos": "slang",
+      "cefr_level": "B2",
+      "freq_rank": 1179,
+      "ipa": "/meɪk ə lɒŋ ˈstɔːri ʃɔːt/",
+      "chunk_en": "make a long story short, we won",
+      "chunk_ru": "короче говоря, мы выиграли",
+      "cloze_sentence_en": "To ___, we missed the flight.",
+      "cloze_target": "make a long story short",
+      "sentence_ru": "Короче говоря, мы опоздали на рейс.",
+      "usage_tip_ru": "Используется в начале предложения, чтобы сократить рассказ. Часто вводная фраза, отделяется запятой.",
+      "source": "subtlex",
+      "register": "slang",
+      "slot_pattern": "make a long story short, we won",
+      "situation_tags": [
+        "subtlex"
+      ],
+      "contrasts": [
+        "make a long story short, we won"
+      ],
+      "source_layers": [
+        "subtlex"
+      ]
+    },
+    {
+      "headword": "out of the blue",
+      "pos": "slang",
+      "cefr_level": "B2",
+      "freq_rank": 1248,
+      "ipa": "/aʊt əv ðə bluː/",
+      "chunk_en": "call out of the blue",
+      "chunk_ru": "позвонить внезапно, как гром среди ясного неба",
+      "cloze_sentence_en": "She received a job offer ___.",
+      "cloze_target": "out of the blue",
+      "sentence_ru": "Она получила предложение о работе совершенно неожиданно.",
+      "usage_tip_ru": "Означает 'неожиданно, без предупреждения'. Часто стоит в конце предложения.",
+      "source": "subtlex",
+      "register": "slang",
+      "slot_pattern": "call out of the blue",
+      "situation_tags": [
+        "subtlex"
+      ],
+      "contrasts": [
+        "call out of the blue"
+      ],
+      "source_layers": [
+        "subtlex"
+      ]
+    },
+    {
+      "headword": "pull someone's leg",
+      "pos": "slang",
+      "cefr_level": "B2",
+      "freq_rank": 5271,
+      "ipa": "/pʊl ˈsʌmwʌnz leɡ/",
+      "chunk_en": "just pulling your leg",
+      "chunk_ru": "просто шучу, разыгрываю тебя",
+      "cloze_sentence_en": "Don't worry, I'm just ___ — it's a joke.",
+      "cloze_target": "pulling your leg",
+      "sentence_ru": "Не волнуйся, я просто шучу — это шутка.",
+      "usage_tip_ru": "Означает 'подшучивать, разыгрывать'. Часто используется в настоящем продолженном времени.",
+      "source": "subtlex",
+      "register": "slang",
+      "slot_pattern": "just pulling your leg",
+      "situation_tags": [
+        "subtlex"
+      ],
+      "contrasts": [
+        "just pulling your leg"
+      ],
+      "source_layers": [
+        "subtlex"
+      ]
+    },
+    {
+      "headword": "see eye to eye",
+      "pos": "slang",
+      "cefr_level": "B2",
+      "freq_rank": 941,
+      "ipa": "/siː aɪ tə aɪ/",
+      "chunk_en": "see eye to eye on politics",
+      "chunk_ru": "сходиться во взглядах на политику",
+      "cloze_sentence_en": "We rarely ___ about money matters.",
+      "cloze_target": "see eye to eye",
+      "sentence_ru": "Мы редко сходимся во мнениях по денежным вопросам.",
+      "usage_tip_ru": "Означает 'соглашаться, иметь одинаковое мнение'. Обычно используется в отрицательных предложениях или с 'rarely'.",
+      "source": "subtlex",
+      "register": "slang",
+      "slot_pattern": "see eye to eye on politics",
+      "situation_tags": [
+        "subtlex"
+      ],
+      "contrasts": [
+        "see eye to eye on politics"
+      ],
+      "source_layers": [
+        "subtlex"
+      ]
+    },
+    {
+      "headword": "sit tight",
+      "pos": "slang",
+      "cefr_level": "B2",
+      "freq_rank": 1648,
+      "ipa": "/sɪt taɪt/",
+      "chunk_en": "sit tight and wait",
+      "chunk_ru": "сидеть смирно и ждать",
+      "cloze_sentence_en": "Just ___ until the doctor calls you.",
+      "cloze_target": "sit tight",
+      "sentence_ru": "Просто сиди и жди, пока врач тебя вызовет.",
+      "usage_tip_ru": "Означает 'не предпринимать действий, ждать'. Часто используется в повелительном наклонении.",
+      "source": "subtlex",
+      "register": "slang",
+      "slot_pattern": "sit tight and wait",
+      "situation_tags": [
+        "subtlex"
+      ],
+      "contrasts": [
+        "sit tight and wait"
+      ],
+      "source_layers": [
+        "subtlex"
+      ]
+    },
+    {
+      "headword": "take it with a grain of salt",
+      "pos": "slang",
+      "cefr_level": "B2",
+      "freq_rank": 5278,
+      "ipa": "/teɪk ɪt wɪð ə ɡreɪn əv sɔːlt/",
+      "chunk_en": "take his advice with a grain of salt",
+      "chunk_ru": "относиться к его совету скептически",
+      "cloze_sentence_en": "Take what he says ___ — he exaggerates.",
+      "cloze_target": "with a grain of salt",
+      "sentence_ru": "Относись к его словам скептически — он преувеличивает.",
+      "usage_tip_ru": "Означает 'не принимать всерьёз, с недоверием'. Часто используется с 'take'.",
+      "source": "subtlex",
+      "register": "slang",
+      "slot_pattern": "take his advice with a grain of salt",
+      "situation_tags": [
+        "subtlex"
+      ],
+      "contrasts": [
+        "take his advice with a grain of salt"
+      ],
+      "source_layers": [
+        "subtlex"
+      ]
+    },
+    {
+      "headword": "the last straw",
+      "pos": "slang",
+      "cefr_level": "B2",
+      "freq_rank": 5245,
+      "ipa": "/ðə lɑːst strɔː/",
+      "chunk_en": "the last straw for me",
+      "chunk_ru": "последняя капля для меня",
+      "cloze_sentence_en": "His rude comment was ___ that broke our friendship.",
+      "cloze_target": "the last straw",
+      "sentence_ru": "Его грубый комментарий был последней каплей, разрушившей нашу дружбу.",
+      "usage_tip_ru": "Означает 'предел терпения, последняя капля'. Часто используется с 'that broke the camel's back'.",
+      "source": "subtlex",
+      "register": "slang",
+      "slot_pattern": "the last straw for me",
+      "situation_tags": [
+        "subtlex"
+      ],
+      "contrasts": [
+        "the last straw for me"
+      ],
+      "source_layers": [
+        "subtlex"
+      ]
+    },
+    {
+      "headword": "up in the air",
+      "pos": "slang",
+      "cefr_level": "B2",
+      "freq_rank": 893,
+      "ipa": "/ʌp ɪn ðə eər/",
+      "chunk_en": "plans are up in the air",
+      "chunk_ru": "планы неопределённы, висят в воздухе",
+      "cloze_sentence_en": "Our vacation plans are still ___ until we get the visas.",
+      "cloze_target": "up in the air",
+      "sentence_ru": "Наши планы на отпуск всё ещё неопределённы, пока мы не получим визы.",
+      "usage_tip_ru": "Означает 'нерешённый, неопределённый'. Часто используется с 'still'.",
+      "source": "subtlex",
+      "register": "slang",
+      "slot_pattern": "plans are up in the air",
+      "situation_tags": [
+        "subtlex"
+      ],
+      "contrasts": [
+        "plans are up in the air"
+      ],
+      "source_layers": [
+        "subtlex"
+      ]
+    },
+    {
+      "headword": "walk on eggshells",
+      "pos": "slang",
+      "cefr_level": "B2",
+      "freq_rank": 5265,
+      "ipa": "/wɔːk ɒn ˈeɡʃelz/",
+      "chunk_en": "walk on eggshells around him",
+      "chunk_ru": "ходить на цыпочках вокруг него",
+      "cloze_sentence_en": "I always have to ___ around my boss.",
+      "cloze_target": "walk on eggshells",
+      "sentence_ru": "Мне всегда приходится ходить на цыпочках вокруг моего начальника.",
+      "usage_tip_ru": "Идиома: означает быть крайне осторожным, чтобы не обидеть или не разозлить кого-то.",
+      "source": "subtlex",
+      "register": "slang",
+      "slot_pattern": "walk on eggshells around him",
+      "situation_tags": [
+        "subtlex"
+      ],
+      "contrasts": [
+        "walk on eggshells around him"
+      ],
+      "source_layers": [
+        "subtlex"
+      ]
+    },
+    {
+      "headword": "you betcha",
+      "pos": "slang",
+      "cefr_level": "B2",
+      "freq_rank": 5208,
+      "ipa": "/juː ˈbɛtʃə/",
+      "chunk_en": "you betcha, I'll do it",
+      "chunk_ru": "ещё бы, я сделаю это",
+      "cloze_sentence_en": "Can you help me? ___!",
+      "cloze_target": "You betcha",
+      "sentence_ru": "Ты можешь мне помочь? Ещё бы!",
+      "usage_tip_ru": "Неформальное усиление 'you bet' (конечно, ещё бы). Часто с восклицанием.",
+      "source": "subtlex",
+      "register": "slang",
+      "slot_pattern": "you betcha, I'll do it",
+      "situation_tags": [
+        "subtlex"
+      ],
+      "contrasts": [
+        "you betcha, I'll do it"
+      ],
+      "source_layers": [
+        "subtlex"
+      ]
+    },
+    {
+      "headword": "zilch",
+      "pos": "slang",
+      "cefr_level": "B2",
+      "freq_rank": 5301,
+      "ipa": "/zɪltʃ/",
+      "chunk_en": "know zilch about it",
+      "chunk_ru": "не знать ни черта об этом",
+      "cloze_sentence_en": "I got ___ for my birthday.",
+      "cloze_target": "zilch",
+      "sentence_ru": "Я не получил ничего на день рождения.",
+      "usage_tip_ru": "Сленг, означает 'ничего, ноль'. Часто в разговорной речи.",
+      "source": "subtlex",
+      "register": "slang",
+      "slot_pattern": "know zilch about it",
+      "situation_tags": [
+        "subtlex"
+      ],
+      "contrasts": [
+        "know zilch about it"
+      ],
+      "source_layers": [
+        "subtlex"
+      ]
+    },
+    {
+      "headword": "y'all",
+      "pos": "slang",
+      "cefr_level": "B2",
+      "freq_rank": 5302,
+      "ipa": "/jɔːl/",
+      "chunk_en": "y'all are welcome",
+      "chunk_ru": "вы все желанные гости",
+      "cloze_sentence_en": "Are ___ coming to the party?",
+      "cloze_target": "y'all",
+      "sentence_ru": "Вы все придёте на вечеринку?",
+      "usage_tip_ru": "Сокращение 'you all', используется в южных диалектах США для множественного 'вы'.",
+      "source": "subtlex",
+      "register": "slang",
+      "slot_pattern": "y'all are welcome",
+      "situation_tags": [
+        "subtlex"
+      ],
+      "contrasts": [
+        "y'all are welcome"
+      ],
+      "source_layers": [
+        "subtlex"
+      ]
+    },
+    {
+      "headword": "ain't",
+      "pos": "slang",
+      "cefr_level": "B2",
+      "freq_rank": 5303,
+      "ipa": "/eɪnt/",
+      "chunk_en": "ain't got no money",
+      "chunk_ru": "нет ни гроша",
+      "cloze_sentence_en": "He ___ going to school today.",
+      "cloze_target": "ain't",
+      "sentence_ru": "Он не пойдёт сегодня в школу.",
+      "usage_tip_ru": "Нестандартное сокращение 'am not', 'is not', 'are not', 'have not', 'has not'. Неформально, часто в песнях.",
+      "source": "subtlex",
+      "register": "slang",
+      "slot_pattern": "ain't got no money",
+      "situation_tags": [
+        "subtlex"
+      ],
+      "contrasts": [
+        "ain't got no money"
+      ],
+      "source_layers": [
+        "subtlex"
+      ]
+    },
+    {
+      "headword": "what's the deal",
+      "pos": "slang",
+      "cefr_level": "B2",
+      "freq_rank": 5247,
+      "ipa": "/wʌts ðə diːl/",
+      "chunk_en": "what's the deal with",
+      "chunk_ru": "в чём дело с",
+      "cloze_sentence_en": "___ with all this noise?",
+      "cloze_target": "what's the deal",
+      "sentence_ru": "В чём дело со всем этим шумом?",
+      "usage_tip_ru": "Идиома для вопроса 'что происходит?', часто с 'with'.",
+      "source": "subtlex",
+      "register": "slang",
+      "slot_pattern": "what's the deal with",
+      "situation_tags": [
+        "subtlex"
+      ],
+      "contrasts": [
+        "what's the deal with"
+      ],
+      "source_layers": [
+        "subtlex"
+      ]
+    },
+    {
+      "headword": "long story short",
+      "pos": "slang",
+      "cefr_level": "B2",
+      "freq_rank": 1180,
+      "ipa": "/lɔːŋ ˈstɔːri ʃɔːrt/",
+      "chunk_en": "long story short",
+      "chunk_ru": "короче говоря",
+      "cloze_sentence_en": "___ , we missed the flight.",
+      "cloze_target": "long story short",
+      "sentence_ru": "Короче говоря, мы опоздали на рейс.",
+      "usage_tip_ru": "Используется для краткого итога длинного рассказа.",
+      "source": "subtlex",
+      "register": "slang",
+      "slot_pattern": "long story short",
+      "situation_tags": [
+        "subtlex"
+      ],
+      "contrasts": [
+        "long story short"
+      ],
+      "source_layers": [
+        "subtlex"
+      ]
+    },
+    {
+      "headword": "it's giving",
+      "pos": "slang",
+      "cefr_level": "B2",
+      "freq_rank": 5227,
+      "ipa": "/ɪts ˈɡɪvɪŋ/",
+      "chunk_en": "it's giving main character",
+      "chunk_ru": "это выдаёт главного героя",
+      "cloze_sentence_en": "That outfit ___ 90s vibes.",
+      "cloze_target": "it's giving",
+      "sentence_ru": "Этот наряд выдаёт атмосферу 90-х.",
+      "usage_tip_ru": "Современный сленг для описания впечатления, часто с 'vibes'.",
+      "source": "subtlex",
+      "register": "slang",
+      "slot_pattern": "it's giving main character",
+      "situation_tags": [
+        "subtlex"
+      ],
+      "contrasts": [
+        "it's giving main character"
+      ],
+      "source_layers": [
+        "subtlex"
+      ]
+    },
+    {
+      "headword": "situationship",
+      "pos": "slang",
+      "cefr_level": "B2",
+      "freq_rank": 5307,
+      "ipa": "/ˌsɪtʃuˈeɪʃənʃɪp/",
+      "chunk_en": "in a situationship",
+      "chunk_ru": "в неопределённых отношениях",
+      "cloze_sentence_en": "They're in a ___ , not a real relationship.",
+      "cloze_target": "situationship",
+      "sentence_ru": "Они в неопределённых отношениях, не в настоящих.",
+      "usage_tip_ru": "Означает отношения без обязательств, неформальный термин.",
+      "source": "subtlex",
+      "register": "slang",
+      "slot_pattern": "in a situationship",
+      "situation_tags": [
+        "subtlex"
+      ],
+      "contrasts": [
+        "in a situationship"
+      ],
+      "source_layers": [
+        "subtlex"
+      ]
+    },
+    {
+      "headword": "main character energy",
+      "pos": "slang",
+      "cefr_level": "B2",
+      "freq_rank": 2241,
+      "ipa": "/meɪn ˈkærəktər ˈenərdʒi/",
+      "chunk_en": "has main character energy",
+      "chunk_ru": "обладает харизмой главного героя",
+      "cloze_sentence_en": "She walks in with ___ .",
+      "cloze_target": "main character energy",
+      "sentence_ru": "Она входит с харизмой главного героя.",
+      "usage_tip_ru": "Описывает уверенность и яркость, как у главного героя фильма.",
+      "source": "subtlex",
+      "register": "slang",
+      "slot_pattern": "has main character energy",
+      "situation_tags": [
+        "subtlex"
+      ],
+      "contrasts": [
+        "has main character energy"
+      ],
+      "source_layers": [
+        "subtlex"
+      ]
+    }
+  ]
+}

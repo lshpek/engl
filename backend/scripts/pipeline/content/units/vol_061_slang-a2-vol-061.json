@@ -1,0 +1,97 @@
+{
+  "type": "unit",
+  "order_idx": 61,
+  "cefr_level": "A2",
+  "slug": "slang-a2-vol-061",
+  "title": "Slang US A2 · Volume 61",
+  "grammar_topic": "Slang US vocabulary · A2",
+  "grammar_micro_note": "Отработка высокочастотной лексики в коротких контекстах и повторение по FSRS.",
+  "story_text": "Practice these high-frequency English words in short, clear everyday sentences. Read each example aloud and notice how the target word works in context.",
+  "story_translation": "Отработайте эти частотные английские слова в коротких и понятных предложениях. Читайте примеры вслух и обращайте внимание на употребление целевого слова в контексте.",
+  "sparring_prompt_seed": {
+    "scenario_title": "Vocabulary in everyday speech",
+    "ai_role": "friendly English coach",
+    "user_goal_ru": "Составь короткие предложения с новыми словами и обсуди их.",
+    "opening_line_en": "Let's practice a few new words together.",
+    "opening_line_ru": "Давай потренируем несколько новых слов вместе.",
+    "forbidden_grammar": [],
+    "max_words_per_sentence": 12
+  },
+  "lexicon_items": [
+    {
+      "headword": "big deal",
+      "pos": "slang",
+      "cefr_level": "A2",
+      "freq_rank": 530,
+      "ipa": "/bɪɡ diːl/",
+      "chunk_en": "not a big deal",
+      "chunk_ru": "не проблема",
+      "cloze_sentence_en": "It's not a ___ if you're late.",
+      "cloze_target": "big deal",
+      "sentence_ru": "Не проблема, если ты опоздаешь.",
+      "usage_tip_ru": "Часто в отрицании 'not a big deal'.",
+      "source": "subtlex",
+      "register": "slang",
+      "slot_pattern": "not a big deal",
+      "situation_tags": [
+        "subtlex"
+      ],
+      "contrasts": [
+        "not a big deal"
+      ],
+      "source_layers": [
+        "subtlex"
+      ]
+    },
+    {
+      "headword": "no way",
+      "pos": "slang",
+      "cefr_level": "A2",
+      "freq_rank": 128,
+      "ipa": "/noʊ weɪ/",
+      "chunk_en": "no way!",
+      "chunk_ru": "не может быть!",
+      "cloze_sentence_en": "___! I can't believe it.",
+      "cloze_target": "no way",
+      "sentence_ru": "Не может быть! Я не могу в это поверить.",
+      "usage_tip_ru": "Выражение удивления или недоверия.",
+      "source": "subtlex",
+      "register": "slang",
+      "slot_pattern": "no way!",
+      "situation_tags": [
+        "subtlex"
+      ],
+      "contrasts": [
+        "no way!"
+      ],
+      "source_layers": [
+        "subtlex"
+      ]
+    },
+    {
+      "headword": "you bet",
+      "pos": "slang",
+      "cefr_level": "A2",
+      "freq_rank": 746,
+      "ipa": "/juː bɛt/",
+      "chunk_en": "you bet!",
+      "chunk_ru": "конечно!",
+      "cloze_sentence_en": "Can you help me? ___!",
+      "cloze_target": "you bet",
+      "sentence_ru": "Ты можешь помочь мне? Конечно!",
+      "usage_tip_ru": "Энергичное согласие, означает 'конечно'.",
+      "source": "subtlex",
+      "register": "slang",
+      "slot_pattern": "you bet!",
+      "situation_tags": [
+        "subtlex"
+      ],
+      "contrasts": [
+        "you bet!"
+      ],
+      "source_layers": [
+        "subtlex"
+      ]
+    }
+  ]
+}

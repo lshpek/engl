@@ -13,6 +13,7 @@ FOCUS_LABELS: dict[str, str] = {
 
 LEVEL_ORDER: tuple[str, ...] = ("A1", "A2", "B1", "B2")
 ADJACENT_LEVELS: dict[str, tuple[str, ...]] = {
+    "A0": ("A1",),
     "A1": ("A2",),
     "A2": ("A1", "B1"),
     "B1": ("A2", "B2"),
@@ -26,7 +27,9 @@ def focus_label(focus: str) -> str:
 
 
 def effective_level(level: str) -> str:
-    """Video catalog covers A1-B2; C1 learners are matched to B2 material."""
+    """Video catalog covers A1-B2; A0 maps to A1, C1 maps to B2."""
+    if level == "A0":
+        return "A1"
     return level if level in LEVEL_ORDER else "B2"
 
 

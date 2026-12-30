@@ -1,4 +1,5 @@
 {
+  "type": "unit",
   "order_idx": 5,
   "cefr_level": "A2",
   "slug": "a2-conversation-chunks",
@@ -13,19 +14,295 @@
     "user_goal_ru": "Уточни задачу, мягко возрази и переспроси, используя минимум три чанка из урока.",
     "opening_line_en": "Could you send me the final numbers today?",
     "opening_line_ru": "Не могли бы вы прислать мне финальные цифры сегодня?",
-    "forbidden_grammar": ["Past Perfect Continuous", "Third Conditional"],
+    "forbidden_grammar": [
+      "Past Perfect Continuous",
+      "Third Conditional"
+    ],
     "max_words_per_sentence": 12
   },
   "lexicon_items": [
-    {"headword": "what I mean is", "pos": "phrase", "cefr_level": "A2", "ipa": "/wɑːt aɪ ˈmiːn ɪz/", "chunk_en": "what I mean is (that) + clause", "chunk_ru": "я имею в виду, что…", "cloze_sentence_en": "___ we need more time, not more people.", "cloze_target": "What I mean is", "sentence_ru": "Я имею в виду, что нам нужно больше времени, а не больше людей.", "usage_tip_ru": "Конструкция для уточнения мысли; после неё идёт целое предложение. Звучит естественнее, чем повторять I think.", "source": "ngsl_s", "register": "spoken", "slot_pattern": "What I mean is + clause", "situation_tags": ["уточнение", "дискуссия"], "contrasts": ["I mean — короче и разговорнее", "in other words — формальнее"], "source_layers": ["ngsl_s", "subtlex"]},
-    {"headword": "to be fair", "pos": "phrase", "cefr_level": "A2", "ipa": "/tə bi ˈfer/", "chunk_en": "to be fair, + clause", "chunk_ru": "честно говоря; справедливости ради", "cloze_sentence_en": "___, the first draft wasn't bad at all.", "cloze_target": "To be fair", "sentence_ru": "Справедливости ради, первый черновик был совсем неплох.", "usage_tip_ru": "Используйте, чтобы признать аргумент другой стороны перед возражением.", "source": "ngsl_s", "register": "neutral", "slot_pattern": "To be fair, + clause", "situation_tags": ["дискуссия", "вежливость"], "contrasts": ["to be honest — акцент на искренности", "in fairness — более формально"], "source_layers": ["ngsl_s", "subtlex"]},
-    {"headword": "fair enough", "pos": "phrase", "cefr_level": "A2", "ipa": "/fer ɪˈnʌf/", "chunk_en": "fair enough (standalone)", "chunk_ru": "ладно, справедливо; понятно", "cloze_sentence_en": "You're busy tonight? ___, let's talk tomorrow.", "cloze_target": "Fair enough", "sentence_ru": "Ты занят сегодня? Ладно, поговорим завтра.", "usage_tip_ru": "Признаёте аргумент или соглашаетесь, не обязательно полностью. Не значит «достаточно справедливый».", "source": "ngsl_s", "register": "spoken", "slot_pattern": "Fair enough (standalone)", "situation_tags": ["согласие", "диалог"], "contrasts": ["that's fair — похоже", "I see — просто понял"], "source_layers": ["ngsl_s", "subtlex"]},
-    {"headword": "sounds good", "pos": "phrase", "cefr_level": "A2", "ipa": "/saʊndz ɡʊd/", "chunk_en": "sounds good (standalone)", "chunk_ru": "звучит хорошо; договорились", "cloze_sentence_en": "Let's meet at seven. — ___.", "cloze_target": "Sounds good", "sentence_ru": "Давай встретимся в семь. — Отлично.", "usage_tip_ru": "Быстрое согласие с планом; для формального ответа — That works for me.", "source": "ngsl_s", "register": "spoken", "slot_pattern": "Sounds good (standalone)", "situation_tags": ["согласие", "планы"], "contrasts": ["looks good — о внешнем виде или варианте", "that works for me — нейтральнее"], "source_layers": ["ngsl_s", "subtlex"]},
-    {"headword": "that makes sense", "pos": "phrase", "cefr_level": "A2", "ipa": "/ðæt meɪks sens/", "chunk_en": "that makes sense", "chunk_ru": "это логично; теперь понятно", "cloze_sentence_en": "So the price includes delivery? — Yes. — Ah, ___.", "cloze_target": "that makes sense", "sentence_ru": "Значит, цена включает доставку? — Да. — А, теперь понятно.", "usage_tip_ru": "Показывает, что новая информация объясняет ситуацию. Не используйте как «я согласен» в споре без аргумента.", "source": "ngsl_s", "register": "neutral", "slot_pattern": "That makes sense (standalone)", "situation_tags": ["понимание", "диалог"], "contrasts": ["I agree — согласие с мнением", "that's clear — понятно, но без оценки логики"], "source_layers": ["ngsl_s", "subtlex"]},
-    {"headword": "that said", "pos": "phrase", "cefr_level": "B1", "ipa": "/ðæt sed/", "chunk_en": "that said, + clause", "chunk_ru": "тем не менее, с учётом сказанного", "cloze_sentence_en": "___, we still need to check the budget.", "cloze_target": "That said", "sentence_ru": "Тем не менее, нам всё ещё нужно проверить бюджет.", "usage_tip_ru": "Нейтральный маркер контраста после согласия; аналог having said that, но короче.", "source": "ngsl_s", "register": "neutral", "slot_pattern": "That said, + clause", "situation_tags": ["контраст", "дискуссия"], "contrasts": ["having said that — более формально", "however — суше и письменнее"], "source_layers": ["ngsl_s", "subtlex"]},
-    {"headword": "on the flip side", "pos": "phrase", "cefr_level": "B1", "ipa": "/ɑːn ðə ˈflɪp saɪd/", "chunk_en": "on the flip side, + clause", "chunk_ru": "с другой стороны, зато", "cloze_sentence_en": "___, remote work saves me two hours a day.", "cloze_target": "On the flip side", "sentence_ru": "С другой стороны, удалённая работа экономит мне два часа в день.", "usage_tip_ru": "Разговорный способ добавить противоположный плюс или минус; чуть неформальнее on the other hand.", "source": "ngsl_s", "register": "spoken", "slot_pattern": "On the flip side, + clause", "situation_tags": ["контраст", "мнение"], "contrasts": ["on the other hand — нейтрально", "then again — разговорно, с сомнением"], "source_layers": ["ngsl_s", "subtlex"]},
-    {"headword": "having said that", "pos": "phrase", "cefr_level": "B1", "ipa": "/ˈhævɪŋ sed ðæt/", "chunk_en": "having said that, + clause", "chunk_ru": "сказав это; тем не менее", "cloze_sentence_en": "___, I'd still recommend waiting a week.", "cloze_target": "Having said that", "sentence_ru": "Тем не менее, я всё же рекомендую подождать неделю.", "usage_tip_ru": "Более формальный письменный и устный маркер; после него обычно ставится запятая.", "source": "ngsl_s", "register": "formal", "slot_pattern": "Having said that, + clause", "situation_tags": ["контраст", "формальность"], "contrasts": ["that said — короче", "nevertheless — ещё формальнее"], "source_layers": ["ngsl_s", "ngsl", "subtlex"]},
-    {"headword": "could you run that by me again?", "pos": "phrase", "cefr_level": "B1", "ipa": "/kʊd juː rʌn ðæt baɪ miː əˈɡen/", "chunk_en": "Could you run that by me again?", "chunk_ru": "не могли бы вы повторить или объяснить это ещё раз?", "cloze_sentence_en": "Sorry, I missed the last step. ___?", "cloze_target": "Could you run that by me again", "sentence_ru": "Извините, я пропустил последний шаг. Не могли бы вы ещё раз это объяснить?", "usage_tip_ru": "Run something by someone = объяснить или показать кому-то для проверки. Здесь — вежливо переспросить. В быту чаще Could you say that again?", "source": "ngsl_s", "register": "neutral", "slot_pattern": "Could you run that by me again?", "situation_tags": ["переспрос", "вежливость"], "contrasts": ["Could you say that again? — повторить слова", "Could you explain that again? — объяснить заново"], "source_layers": ["ngsl_s", "ngsl", "subtlex"]},
-    {"headword": "let me rephrase that", "pos": "phrase", "cefr_level": "B1", "ipa": "/let miː ˌriːˈfreɪz ðæt/", "chunk_en": "let me rephrase that", "chunk_ru": "позвольте переформулировать", "cloze_sentence_en": "That came out wrong. ___.", "cloze_target": "Let me rephrase that", "sentence_ru": "Это прозвучало не так. Давайте я переформулирую.", "usage_tip_ru": "Используйте, когда хотите исправить неудачную формулировку, не отказываясь от мысли.", "source": "ngsl_s", "register": "neutral", "slot_pattern": "Let me rephrase that.", "situation_tags": ["уточнение", "публичная речь"], "contrasts": ["in other words — просто иначе", "let me put it another way — более развёрнуто"], "source_layers": ["ngsl_s", "ngsl", "subtlex"]}
+    {
+      "headword": "what I mean is",
+      "pos": "phrase",
+      "cefr_level": "A2",
+      "freq_rank": 145,
+      "ipa": "/wɑːt aɪ ˈmiːn ɪz/",
+      "chunk_en": "what I mean is (that) + clause",
+      "chunk_ru": "я имею в виду, что…",
+      "cloze_sentence_en": "___ we need more time, not more people.",
+      "cloze_target": "What I mean is",
+      "sentence_ru": "Я имею в виду, что нам нужно больше времени, а не больше людей.",
+      "usage_tip_ru": "Конструкция для уточнения мысли; после неё идёт целое предложение. Звучит естественнее, чем повторять I think.",
+      "source": "ngsl_s",
+      "register": "spoken",
+      "slot_pattern": "What I mean is + clause",
+      "situation_tags": [
+        "уточнение",
+        "дискуссия"
+      ],
+      "contrasts": [
+        "I mean — короче и разговорнее",
+        "in other words — формальнее"
+      ],
+      "source_layers": [
+        "ngsl_s",
+        "subtlex"
+      ]
+    },
+    {
+      "headword": "to be fair",
+      "pos": "phrase",
+      "cefr_level": "A2",
+      "freq_rank": 1133,
+      "ipa": "/tə bi ˈfer/",
+      "chunk_en": "to be fair, + clause",
+      "chunk_ru": "честно говоря; справедливости ради",
+      "cloze_sentence_en": "___, the first draft wasn't bad at all.",
+      "cloze_target": "To be fair",
+      "sentence_ru": "Справедливости ради, первый черновик был совсем неплох.",
+      "usage_tip_ru": "Используйте, чтобы признать аргумент другой стороны перед возражением.",
+      "source": "ngsl_s",
+      "register": "neutral",
+      "slot_pattern": "To be fair, + clause",
+      "situation_tags": [
+        "дискуссия",
+        "вежливость"
+      ],
+      "contrasts": [
+        "to be honest — акцент на искренности",
+        "in fairness — более формально"
+      ],
+      "source_layers": [
+        "ngsl_s",
+        "subtlex"
+      ]
+    },
+    {
+      "headword": "fair enough",
+      "pos": "phrase",
+      "cefr_level": "A2",
+      "freq_rank": 1134,
+      "ipa": "/fer ɪˈnʌf/",
+      "chunk_en": "fair enough (standalone)",
+      "chunk_ru": "ладно, справедливо; понятно",
+      "cloze_sentence_en": "You're busy tonight? ___, let's talk tomorrow.",
+      "cloze_target": "Fair enough",
+      "sentence_ru": "Ты занят сегодня? Ладно, поговорим завтра.",
+      "usage_tip_ru": "Признаёте аргумент или соглашаетесь, не обязательно полностью. Не значит «достаточно справедливый».",
+      "source": "ngsl_s",
+      "register": "spoken",
+      "slot_pattern": "Fair enough (standalone)",
+      "situation_tags": [
+        "согласие",
+        "диалог"
+      ],
+      "contrasts": [
+        "that's fair — похоже",
+        "I see — просто понял"
+      ],
+      "source_layers": [
+        "ngsl_s",
+        "subtlex"
+      ]
+    },
+    {
+      "headword": "sounds good",
+      "pos": "phrase",
+      "cefr_level": "A2",
+      "freq_rank": 982,
+      "ipa": "/saʊndz ɡʊd/",
+      "chunk_en": "sounds good (standalone)",
+      "chunk_ru": "звучит хорошо; договорились",
+      "cloze_sentence_en": "Let's meet at seven. — ___.",
+      "cloze_target": "Sounds good",
+      "sentence_ru": "Давай встретимся в семь. — Отлично.",
+      "usage_tip_ru": "Быстрое согласие с планом; для формального ответа — That works for me.",
+      "source": "ngsl_s",
+      "register": "spoken",
+      "slot_pattern": "Sounds good (standalone)",
+      "situation_tags": [
+        "согласие",
+        "планы"
+      ],
+      "contrasts": [
+        "looks good — о внешнем виде или варианте",
+        "that works for me — нейтральнее"
+      ],
+      "source_layers": [
+        "ngsl_s",
+        "subtlex"
+      ]
+    },
+    {
+      "headword": "that makes sense",
+      "pos": "phrase",
+      "cefr_level": "A2",
+      "freq_rank": 850,
+      "ipa": "/ðæt meɪks sens/",
+      "chunk_en": "that makes sense",
+      "chunk_ru": "это логично; теперь понятно",
+      "cloze_sentence_en": "So the price includes delivery? — Yes. — Ah, ___.",
+      "cloze_target": "that makes sense",
+      "sentence_ru": "Значит, цена включает доставку? — Да. — А, теперь понятно.",
+      "usage_tip_ru": "Показывает, что новая информация объясняет ситуацию. Не используйте как «я согласен» в споре без аргумента.",
+      "source": "ngsl_s",
+      "register": "neutral",
+      "slot_pattern": "That makes sense (standalone)",
+      "situation_tags": [
+        "понимание",
+        "диалог"
+      ],
+      "contrasts": [
+        "I agree — согласие с мнением",
+        "that's clear — понятно, но без оценки логики"
+      ],
+      "source_layers": [
+        "ngsl_s",
+        "subtlex"
+      ]
+    },
+    {
+      "headword": "that said",
+      "pos": "phrase",
+      "cefr_level": "B1",
+      "freq_rank": 170,
+      "ipa": "/ðæt sed/",
+      "chunk_en": "that said, + clause",
+      "chunk_ru": "тем не менее, с учётом сказанного",
+      "cloze_sentence_en": "___, we still need to check the budget.",
+      "cloze_target": "That said",
+      "sentence_ru": "Тем не менее, нам всё ещё нужно проверить бюджет.",
+      "usage_tip_ru": "Нейтральный маркер контраста после согласия; аналог having said that, но короче.",
+      "source": "ngsl_s",
+      "register": "neutral",
+      "slot_pattern": "That said, + clause",
+      "situation_tags": [
+        "контраст",
+        "дискуссия"
+      ],
+      "contrasts": [
+        "having said that — более формально",
+        "however — суше и письменнее"
+      ],
+      "source_layers": [
+        "ngsl_s",
+        "subtlex"
+      ]
+    },
+    {
+      "headword": "on the flip side",
+      "pos": "phrase",
+      "cefr_level": "B1",
+      "freq_rank": 4196,
+      "ipa": "/ɑːn ðə ˈflɪp saɪd/",
+      "chunk_en": "on the flip side, + clause",
+      "chunk_ru": "с другой стороны, зато",
+      "cloze_sentence_en": "___, remote work saves me two hours a day.",
+      "cloze_target": "On the flip side",
+      "sentence_ru": "С другой стороны, удалённая работа экономит мне два часа в день.",
+      "usage_tip_ru": "Разговорный способ добавить противоположный плюс или минус; чуть неформальнее on the other hand.",
+      "source": "ngsl_s",
+      "register": "spoken",
+      "slot_pattern": "On the flip side, + clause",
+      "situation_tags": [
+        "контраст",
+        "мнение"
+      ],
+      "contrasts": [
+        "on the other hand — нейтрально",
+        "then again — разговорно, с сомнением"
+      ],
+      "source_layers": [
+        "ngsl_s",
+        "subtlex"
+      ]
+    },
+    {
+      "headword": "having said that",
+      "pos": "phrase",
+      "cefr_level": "B1",
+      "freq_rank": 489,
+      "ipa": "/ˈhævɪŋ sed ðæt/",
+      "chunk_en": "having said that, + clause",
+      "chunk_ru": "сказав это; тем не менее",
+      "cloze_sentence_en": "___, I'd still recommend waiting a week.",
+      "cloze_target": "Having said that",
+      "sentence_ru": "Тем не менее, я всё же рекомендую подождать неделю.",
+      "usage_tip_ru": "Более формальный письменный и устный маркер; после него обычно ставится запятая.",
+      "source": "ngsl_s",
+      "register": "formal",
+      "slot_pattern": "Having said that, + clause",
+      "situation_tags": [
+        "контраст",
+        "формальность"
+      ],
+      "contrasts": [
+        "that said — короче",
+        "nevertheless — ещё формальнее"
+      ],
+      "source_layers": [
+        "ngsl_s",
+        "ngsl",
+        "subtlex"
+      ]
+    },
+    {
+      "headword": "could you run that by me again?",
+      "pos": "phrase",
+      "cefr_level": "B1",
+      "freq_rank": 458,
+      "ipa": "/kʊd juː rʌn ðæt baɪ miː əˈɡen/",
+      "chunk_en": "Could you run that by me again?",
+      "chunk_ru": "не могли бы вы повторить или объяснить это ещё раз?",
+      "cloze_sentence_en": "Sorry, I missed the last step. ___?",
+      "cloze_target": "Could you run that by me again",
+      "sentence_ru": "Извините, я пропустил последний шаг. Не могли бы вы ещё раз это объяснить?",
+      "usage_tip_ru": "Run something by someone = объяснить или показать кому-то для проверки. Здесь — вежливо переспросить. В быту чаще Could you say that again?",
+      "source": "ngsl_s",
+      "register": "neutral",
+      "slot_pattern": "Could you run that by me again?",
+      "situation_tags": [
+        "переспрос",
+        "вежливость"
+      ],
+      "contrasts": [
+        "Could you say that again? — повторить слова",
+        "Could you explain that again? — объяснить заново"
+      ],
+      "source_layers": [
+        "ngsl_s",
+        "ngsl",
+        "subtlex"
+      ]
+    },
+    {
+      "headword": "let me rephrase that",
+      "pos": "phrase",
+      "cefr_level": "B1",
+      "freq_rank": 5275,
+      "ipa": "/let miː ˌriːˈfreɪz ðæt/",
+      "chunk_en": "let me rephrase that",
+      "chunk_ru": "позвольте переформулировать",
+      "cloze_sentence_en": "That came out wrong. ___.",
+      "cloze_target": "Let me rephrase that",
+      "sentence_ru": "Это прозвучало не так. Давайте я переформулирую.",
+      "usage_tip_ru": "Используйте, когда хотите исправить неудачную формулировку, не отказываясь от мысли.",
+      "source": "ngsl_s",
+      "register": "neutral",
+      "slot_pattern": "Let me rephrase that.",
+      "situation_tags": [
+        "уточнение",
+        "публичная речь"
+      ],
+      "contrasts": [
+        "in other words — просто иначе",
+        "let me put it another way — более развёрнуто"
+      ],
+      "source_layers": [
+        "ngsl_s",
+        "ngsl",
+        "subtlex"
+      ]
+    }
   ]
 }

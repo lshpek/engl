@@ -1,0 +1,247 @@
+{
+  "type": "unit",
+  "order_idx": 60,
+  "cefr_level": "B1",
+  "slug": "collocation-b1-vol-060",
+  "title": "COLLOCATION B1 · Volume 60",
+  "grammar_topic": "COLLOCATION vocabulary · B1",
+  "grammar_micro_note": "Отработка высокочастотной лексики в коротких контекстах и повторение по FSRS.",
+  "story_text": "Practice these high-frequency English words in short, clear everyday sentences. Read each example aloud and notice how the target word works in context.",
+  "story_translation": "Отработайте эти частотные английские слова в коротких и понятных предложениях. Читайте примеры вслух и обращайте внимание на употребление целевого слова в контексте.",
+  "sparring_prompt_seed": {
+    "scenario_title": "Vocabulary in everyday speech",
+    "ai_role": "friendly English coach",
+    "user_goal_ru": "Составь короткие предложения с новыми словами и обсуди их.",
+    "opening_line_en": "Let's practice a few new words together.",
+    "opening_line_ru": "Давай потренируем несколько новых слов вместе.",
+    "forbidden_grammar": [],
+    "max_words_per_sentence": 12
+  },
+  "lexicon_items": [
+    {
+      "headword": "heavy losses",
+      "pos": "phrase",
+      "cefr_level": "B1",
+      "freq_rank": 5235,
+      "ipa": "/ˈhevi ˈlɒsɪz/",
+      "chunk_en": "suffer heavy losses",
+      "chunk_ru": "нести тяжелые потери",
+      "cloze_sentence_en": "The company reported ___ last year.",
+      "cloze_target": "heavy losses",
+      "sentence_ru": "Компания сообщила о тяжелых потерях в прошлом году.",
+      "usage_tip_ru": "Используется для больших потерь денег или жизней, часто в деловом или военном контексте.",
+      "source": "collocation",
+      "register": "neutral",
+      "slot_pattern": "suffer heavy losses",
+      "situation_tags": [
+        "collocation"
+      ],
+      "contrasts": [
+        "suffer heavy losses"
+      ],
+      "source_layers": [
+        "collocation"
+      ]
+    },
+    {
+      "headword": "heavy workload",
+      "pos": "phrase",
+      "cefr_level": "B1",
+      "freq_rank": 5237,
+      "ipa": "/ˈhevi ˈwɜːkloʊd/",
+      "chunk_en": "have a heavy workload",
+      "chunk_ru": "иметь большую нагрузку",
+      "cloze_sentence_en": "Teachers have a ___ in June.",
+      "cloze_target": "heavy workload",
+      "sentence_ru": "У учителей большая нагрузка в июне.",
+      "usage_tip_ru": "Означает большой объем работы, часто в профессиональном контексте.",
+      "source": "collocation",
+      "register": "neutral",
+      "slot_pattern": "have a heavy workload",
+      "situation_tags": [
+        "collocation"
+      ],
+      "contrasts": [
+        "have a heavy workload"
+      ],
+      "source_layers": [
+        "collocation"
+      ]
+    },
+    {
+      "headword": "heavy meal",
+      "pos": "phrase",
+      "cefr_level": "B1",
+      "freq_rank": 2396,
+      "ipa": "/ˈhevi miːl/",
+      "chunk_en": "eat a heavy meal",
+      "chunk_ru": "съесть плотную еду",
+      "cloze_sentence_en": "I don't sleep well after a ___.",
+      "cloze_target": "heavy meal",
+      "sentence_ru": "Я плохо сплю после плотной еды.",
+      "usage_tip_ru": "Описывает большую, трудно перевариваемую еду, например, жирную или обильную.",
+      "source": "collocation",
+      "register": "neutral",
+      "slot_pattern": "eat a heavy meal",
+      "situation_tags": [
+        "collocation"
+      ],
+      "contrasts": [
+        "eat a heavy meal"
+      ],
+      "source_layers": [
+        "collocation"
+      ]
+    },
+    {
+      "headword": "heavy breathing",
+      "pos": "phrase",
+      "cefr_level": "B1",
+      "freq_rank": 2487,
+      "ipa": "/ˈhevi ˈbriːðɪŋ/",
+      "chunk_en": "hear heavy breathing",
+      "chunk_ru": "слышать тяжелое дыхание",
+      "cloze_sentence_en": "I could hear ___ behind the door.",
+      "cloze_target": "heavy breathing",
+      "sentence_ru": "Я слышал тяжелое дыхание за дверью.",
+      "usage_tip_ru": "Обычно указывает на усталость, волнение или опасность.",
+      "source": "collocation",
+      "register": "neutral",
+      "slot_pattern": "hear heavy breathing",
+      "situation_tags": [
+        "collocation"
+      ],
+      "contrasts": [
+        "hear heavy breathing"
+      ],
+      "source_layers": [
+        "collocation"
+      ]
+    },
+    {
+      "headword": "heavy eyes",
+      "pos": "phrase",
+      "cefr_level": "B1",
+      "freq_rank": 1811,
+      "ipa": "/ˈhevi aɪz/",
+      "chunk_en": "feel heavy eyes",
+      "chunk_ru": "чувствовать тяжесть в глазах",
+      "cloze_sentence_en": "My eyes felt ___ after the long drive.",
+      "cloze_target": "heavy",
+      "sentence_ru": "Мои глаза были тяжелыми после долгой поездки.",
+      "usage_tip_ru": "Обычно используется с глаголом 'feel' для описания усталости.",
+      "source": "collocation",
+      "register": "neutral",
+      "slot_pattern": "feel heavy eyes",
+      "situation_tags": [
+        "collocation"
+      ],
+      "contrasts": [
+        "feel heavy eyes"
+      ],
+      "source_layers": [
+        "collocation"
+      ]
+    },
+    {
+      "headword": "heavy heart",
+      "pos": "phrase",
+      "cefr_level": "B1",
+      "freq_rank": 1810,
+      "ipa": "/ˈhevi hɑːt/",
+      "chunk_en": "with a heavy heart",
+      "chunk_ru": "с тяжелым сердцем",
+      "cloze_sentence_en": "She left her hometown with a ___.",
+      "cloze_target": "heavy heart",
+      "sentence_ru": "Она покинула родной город с тяжелым сердцем.",
+      "usage_tip_ru": "Идиоматическое выражение для грусти или сожаления.",
+      "source": "collocation",
+      "register": "neutral",
+      "slot_pattern": "with a heavy heart",
+      "situation_tags": [
+        "collocation"
+      ],
+      "contrasts": [
+        "with a heavy heart"
+      ],
+      "source_layers": [
+        "collocation"
+      ]
+    },
+    {
+      "headword": "heavy fine",
+      "pos": "phrase",
+      "cefr_level": "B1",
+      "freq_rank": 1809,
+      "ipa": "/ˈhevi faɪn/",
+      "chunk_en": "face a heavy fine",
+      "chunk_ru": "столкнуться с крупным штрафом",
+      "cloze_sentence_en": "Companies that pollute face ___.",
+      "cloze_target": "heavy fines",
+      "sentence_ru": "Компании, которые загрязняют окружающую среду, сталкиваются с крупными штрафами.",
+      "usage_tip_ru": "Часто используется во множественном числе 'fines'.",
+      "source": "collocation",
+      "register": "neutral",
+      "slot_pattern": "face a heavy fine",
+      "situation_tags": [
+        "collocation"
+      ],
+      "contrasts": [
+        "face a heavy fine"
+      ],
+      "source_layers": [
+        "collocation"
+      ]
+    },
+    {
+      "headword": "heavy sentence",
+      "pos": "phrase",
+      "cefr_level": "B1",
+      "freq_rank": 3022,
+      "ipa": "/ˈhevi ˈsentəns/",
+      "chunk_en": "give a heavy sentence",
+      "chunk_ru": "вынести суровый приговор",
+      "cloze_sentence_en": "The judge gave him a ___.",
+      "cloze_target": "heavy sentence",
+      "sentence_ru": "Судья вынес ему суровый приговор.",
+      "usage_tip_ru": "Означает длительное тюремное заключение, используется в юридическом контексте.",
+      "source": "collocation",
+      "register": "neutral",
+      "slot_pattern": "give a heavy sentence",
+      "situation_tags": [
+        "collocation"
+      ],
+      "contrasts": [
+        "give a heavy sentence"
+      ],
+      "source_layers": [
+        "collocation"
+      ]
+    },
+    {
+      "headword": "heavy blow",
+      "pos": "phrase",
+      "cefr_level": "B1",
+      "freq_rank": 1813,
+      "ipa": "/ˈhevi bləʊ/",
+      "chunk_en": "be a heavy blow",
+      "chunk_ru": "быть тяжелым ударом",
+      "cloze_sentence_en": "Losing the contract was a ___.",
+      "cloze_target": "heavy blow",
+      "sentence_ru": "Потеря контракта была тяжелым ударом.",
+      "usage_tip_ru": "Переносное значение: серьезный шок или проблема.",
+      "source": "collocation",
+      "register": "neutral",
+      "slot_pattern": "be a heavy blow",
+      "situation_tags": [
+        "collocation"
+      ],
+      "contrasts": [
+        "be a heavy blow"
+      ],
+      "source_layers": [
+        "collocation"
+      ]
+    }
+  ]
+}

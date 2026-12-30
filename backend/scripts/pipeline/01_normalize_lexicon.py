@@ -11,7 +11,7 @@ from typing import Any
 ALLOWED_SOURCES: frozenset[str] = frozenset(
     {"ngsl", "ngsl_s", "phrasal", "collocation", "subtlex"}
 )
-ALLOWED_CEFR: frozenset[str] = frozenset({"A1", "A2", "B1", "B2", "C1", "C2"})
+ALLOWED_CEFR: frozenset[str] = frozenset({"A0", "A1", "A2", "B1", "B2", "C1", "C2"})
 
 _SPACE_RE = re.compile(r"\s+")
 

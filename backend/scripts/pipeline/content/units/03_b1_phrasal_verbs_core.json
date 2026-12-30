@@ -1,4 +1,5 @@
 {
+  "type": "unit",
   "order_idx": 6,
   "cefr_level": "B1",
   "slug": "b1-phrasal-verbs-core",
@@ -13,35 +14,766 @@
     "user_goal_ru": "Объясни задержку, предложи решение и используй минимум пять фразовых глаголов из урока.",
     "opening_line_en": "The launch is less than a week away. What went wrong?",
     "opening_line_ru": "До запуска меньше недели. Что пошло не так?",
-    "forbidden_grammar": ["Third Conditional", "Future Perfect"],
+    "forbidden_grammar": [
+      "Third Conditional",
+      "Future Perfect"
+    ],
     "max_words_per_sentence": 14
   },
   "lexicon_items": [
-    {"headword": "figure out", "pos": "phrasal_verb", "cefr_level": "B1", "ipa": "/ˈfɪɡjər aʊt/", "chunk_en": "figure out how/why/object", "chunk_ru": "понять, разобраться, вычислить", "cloze_sentence_en": "I can't ___ how to set up the new router.", "cloze_target": "figure out", "sentence_ru": "Я не могу разобраться, как настроить новый роутер.", "usage_tip_ru": "Figure out = понять или решить после размышлений. Не путайте с find out — узнать факт из внешнего источника.", "source": "phrasal", "register": "neutral", "slot_pattern": "figure + out + how/why/object", "situation_tags": ["планы", "проблемы"], "contrasts": ["find out — узнать факт", "work out — вычислить или получить результат"], "source_layers": ["phrasal", "ngsl_s", "subtlex"]},
-    {"headword": "set up", "pos": "phrasal_verb", "cefr_level": "A2", "ipa": "/set ʌp/", "chunk_en": "set up + object", "chunk_ru": "настроить, организовать", "cloze_sentence_en": "We need to ___ a meeting with the whole team.", "cloze_target": "set up", "sentence_ru": "Нам нужно организовать встречу со всей командой.", "usage_tip_ru": "Set up = организовать или настроить; set up a company — основать компанию. Separable: set it up.", "source": "phrasal", "register": "neutral", "slot_pattern": "set + up + object / set + object + up", "situation_tags": ["организация", "технологии"], "contrasts": ["install — установить программу", "arrange — договориться о встрече"], "source_layers": ["phrasal", "ngsl_s", "subtlex"]},
-    {"headword": "pick up", "pos": "phrasal_verb", "cefr_level": "A2", "ipa": "/pɪk ʌp/", "chunk_en": "pick up + object", "chunk_ru": "забрать; подобрать; подхватить", "cloze_sentence_en": "Can you ___ the parcel from the post office?", "cloze_target": "pick up", "sentence_ru": "Можешь забрать посылку из почты?", "usage_tip_ru": "Много значений: забрать, подвезти, подхватить навык или болезнь. Контекст решает. pick it up — местоимение в середине.", "source": "phrasal", "register": "neutral", "slot_pattern": "pick + up + object / pick + object + up", "situation_tags": ["повседневность", "транспорт"], "contrasts": ["take — взять и унести", "collect — более формально «забрать»"], "source_layers": ["phrasal", "ngsl_s", "subtlex"]},
-    {"headword": "sort out", "pos": "phrasal_verb", "cefr_level": "B1", "ipa": "/sɔːrt aʊt/", "chunk_en": "sort out + object", "chunk_ru": "разобраться, уладить", "cloze_sentence_en": "Don't worry about the invoice — I'll ___ it.", "cloze_target": "sort out", "sentence_ru": "Не беспокойся о счёте — я с ним разберусь.", "usage_tip_ru": "Sort out = решить проблему или организовать. Нейтрально и по-британски; в США чаще figure out или fix.", "source": "phrasal", "register": "neutral", "slot_pattern": "sort + out + object / sort + object + out", "situation_tags": ["проблемы", "работа"], "contrasts": ["solve — решить задачу", "fix — починить или исправить"], "source_layers": ["phrasal", "ngsl_s", "subtlex"]},
-    {"headword": "kick off", "pos": "phrasal_verb", "cefr_level": "B1", "ipa": "/kɪk ɔːf/", "chunk_en": "kick off + object", "chunk_ru": "начать проект или встречу; стартовать", "cloze_sentence_en": "Let's ___ the campaign with a short video.", "cloze_target": "kick off", "sentence_ru": "Давайте начнём кампанию с короткого видео.", "usage_tip_ru": "Kick off — разговорное «стартовать» проект, встречу или матч. В формальном тексте — launch или begin.", "source": "phrasal", "register": "spoken", "slot_pattern": "kick + off + object", "situation_tags": ["проекты", "встречи"], "contrasts": ["start — нейтрально", "launch — запуск продукта"], "source_layers": ["phrasal", "ngsl_s", "subtlex"]},
-    {"headword": "wrap up", "pos": "phrasal_verb", "cefr_level": "B1", "ipa": "/ræp ʌp/", "chunk_en": "wrap up + object", "chunk_ru": "завершить; подвести итоги", "cloze_sentence_en": "We should ___ the meeting by five.", "cloze_target": "wrap up", "sentence_ru": "Нам стоит завершить встречу к пяти.", "usage_tip_ru": "Wrap up = закончить встречу, проект или разговор. Wrap up warm — тепло одеться.", "source": "phrasal", "register": "neutral", "slot_pattern": "wrap + up + object / wrap + object + up", "situation_tags": ["встречи", "завершение"], "contrasts": ["finish — нейтрально", "end — просто закончить"], "source_layers": ["phrasal", "ngsl_s", "subtlex"]},
-    {"headword": "end up", "pos": "phrasal_verb", "cefr_level": "B1", "ipa": "/end ʌp/", "chunk_en": "end up + -ing/place/adjective", "chunk_ru": "в итоге оказаться", "cloze_sentence_en": "We ___ staying at a hotel near the airport.", "cloze_target": "ended up", "sentence_ru": "В итоге мы остановились в отеле у аэропорта.", "usage_tip_ru": "End up + -ing, место или прилагательное — непредвиденный результат. После end up не ставится to + verb.", "source": "phrasal", "register": "neutral", "slot_pattern": "subject + end up + -ing/place/adjective", "situation_tags": ["результат", "планы"], "contrasts": ["finally — наконец, не про результат действия", "turn out — оказаться (о факте)"], "source_layers": ["phrasal", "ngsl_s", "subtlex"]},
-    {"headword": "turn out", "pos": "phrasal_verb", "cefr_level": "B1", "ipa": "/tɜːrn aʊt/", "chunk_en": "turn out (to be) + adjective/noun", "chunk_ru": "оказаться; выясниться", "cloze_sentence_en": "The cheap laptop ___ to be much faster than I expected.", "cloze_target": "turned out", "sentence_ru": "Дешёвый ноутбук оказался намного быстрее, чем я ожидал.", "usage_tip_ru": "Turn out (to be) — результат превзошёл или не оправдал ожидания. It turned out that… — выяснилось, что…", "source": "phrasal", "register": "neutral", "slot_pattern": "turn out (to be) + adjective/noun", "situation_tags": ["результат", "мнение"], "contrasts": ["find out — узнать из внешнего источника", "end up — закончить чем-то"], "source_layers": ["phrasal", "ngsl_s", "subtlex"]},
-    {"headword": "get used to", "pos": "phrasal_verb", "cefr_level": "B1", "ipa": "/ɡet ˈjuːst tuː/", "chunk_en": "get used to + noun/-ing", "chunk_ru": "привыкнуть к чему-то", "cloze_sentence_en": "It took me a month to ___ working early.", "cloze_target": "get used to", "sentence_ru": "Мне понадобился месяц, чтобы привыкнуть работать рано.", "usage_tip_ru": "Get used to + noun/-ing — привыкать. Be used to + noun/-ing — уже привык. Used to + bare verb — раньше делал.", "source": "phrasal", "register": "neutral", "slot_pattern": "get used to + noun/-ing", "situation_tags": ["адаптация", "привычки"], "contrasts": ["be used to — уже привык", "used to + verb — раньше"], "source_layers": ["phrasal", "ngsl_s", "subtlex"]},
-    {"headword": "fall behind", "pos": "phrasal_verb", "cefr_level": "B1", "ipa": "/fɔːl bɪˈhaɪnd/", "chunk_en": "fall behind (with/in) + noun", "chunk_ru": "отставать по графику или учёбе", "cloze_sentence_en": "If you miss two lessons, you may ___ the rest of the class.", "cloze_target": "fall behind", "sentence_ru": "Если пропустишь два занятия, можешь отстать от остальных.", "usage_tip_ru": "Fall behind with work / on rent — не успевать. Fall behind schedule — выбиться из графика.", "source": "phrasal", "register": "neutral", "slot_pattern": "fall behind + (with/in) noun", "situation_tags": ["учёба", "работа"], "contrasts": ["be behind — уже отставание", "lag — технический или формальный термин"], "source_layers": ["phrasal", "ngsl_s", "subtlex"]},
-    {"headword": "catch up on", "pos": "phrasal_verb", "cefr_level": "B1", "ipa": "/kætʃ ʌp ɑːn/", "chunk_en": "catch up on + noun", "chunk_ru": "наверстать пропущенное", "cloze_sentence_en": "I spent the weekend trying to ___ the sleep I lost.", "cloze_target": "catch up on", "sentence_ru": "Я провёл выходные, пытаясь отоспаться за потерянное время.", "usage_tip_ru": "Catch up on sleep/work/news — наверстать. Catch up with a person — встретиться и поговорить. Не путайте предлоги.", "source": "phrasal", "register": "neutral", "slot_pattern": "catch up on + noun", "situation_tags": ["восстановление", "учёба"], "contrasts": ["catch up with — догнать человека или встретиться", "keep up with — не отставать"], "source_layers": ["phrasal", "ngsl_s", "subtlex"]},
-    {"headword": "break down", "pos": "phrasal_verb", "cefr_level": "B1", "ipa": "/breɪk daʊn/", "chunk_en": "break down (intransitive)", "chunk_ru": "сломаться; не выдержать эмоционально; разбить на части", "cloze_sentence_en": "My car ___ on the way to work this morning.", "cloze_target": "broke down", "sentence_ru": "Моя машина сломалась по дороге на работу.", "usage_tip_ru": "Break down: машина или переговоры срываются; человек не выдерживает; также разбить задачу на части — break it down.", "source": "phrasal", "register": "neutral", "slot_pattern": "break down (intr.) / break down + object", "situation_tags": ["поломки", "эмоции"], "contrasts": ["break off — прекратить или отломить", "break up — расстаться или разойтись"], "source_layers": ["phrasal", "ngsl_s", "subtlex"]},
-    {"headword": "run out of", "pos": "phrasal_verb", "cefr_level": "B1", "ipa": "/rʌn aʊt əv/", "chunk_en": "run out of + noun", "chunk_ru": "закончиться, исчерпать запас", "cloze_sentence_en": "We've almost ___ coffee — could you buy some?", "cloze_target": "run out of", "sentence_ru": "У нас почти закончился кофе — не мог бы ты купить?", "usage_tip_ru": "Run out of + существительное (запас): time, money, patience. Не говорите run out of + verb.", "source": "phrasal", "register": "neutral", "slot_pattern": "run out of + noun", "situation_tags": ["покупки", "ресурсы"], "contrasts": ["run out (intr.) — закончиться без объекта", "use up — израсходовать полностью"], "source_layers": ["phrasal", "ngsl_s", "subtlex"]},
-    {"headword": "rule out", "pos": "phrasal_verb", "cefr_level": "B2", "ipa": "/ruːl aʊt/", "chunk_en": "rule out + object/-ing", "chunk_ru": "исключить вариант или причину", "cloze_sentence_en": "The doctor ___ a broken bone, so you can relax.", "cloze_target": "ruled out", "sentence_ru": "Врач исключил перелом, так что можешь расслабиться.", "usage_tip_ru": "Rule out a possibility or option — исключить. Часто в пассиве: not ruled out. Нейтральное, чуть формальное.", "source": "phrasal", "register": "neutral", "slot_pattern": "rule + out + object / rule + object + out", "situation_tags": ["решения", "диагностика"], "contrasts": ["exclude — формальнее", "turn down — отклонить предложение"], "source_layers": ["phrasal", "ngsl", "subtlex"]},
-    {"headword": "narrow down", "pos": "phrasal_verb", "cefr_level": "B2", "ipa": "/ˈnæroʊ daʊn/", "chunk_en": "narrow down + object (+ to)", "chunk_ru": "сузить круг вариантов", "cloze_sentence_en": "We need to ___ the list to three candidates.", "cloze_target": "narrow down", "sentence_ru": "Нам нужно сузить список до трёх кандидатов.", "usage_tip_ru": "Narrow down the options/list to X — сократить выбор. Часто в пассиве: was narrowed down to…", "source": "phrasal", "register": "neutral", "slot_pattern": "narrow + down + object + to + number", "situation_tags": ["выбор", "переговоры"], "contrasts": ["reduce — уменьшить количество", "cut down — сократить объём или расходы"], "source_layers": ["phrasal", "ngsl", "subtlex"]},
-    {"headword": "double down on", "pos": "phrasal_verb", "cefr_level": "B2", "ipa": "/ˈdʌbəl daʊn ɑːn/", "chunk_en": "double down on + noun/-ing", "chunk_ru": "удвоить ставку на; усилить приверженность", "cloze_sentence_en": "Instead of changing course, they decided to ___ the same strategy.", "cloze_target": "double down on", "sentence_ru": "Вместо смены курса они решили усилить ту же стратегию.", "usage_tip_ru": "Double down on = упорно продолжать или усиливать спорную стратегию. Часто о риске или плохом совете.", "source": "phrasal", "register": "neutral", "slot_pattern": "double down on + noun/-ing", "situation_tags": ["стратегия", "риск"], "contrasts": ["back down — отступить", "reinforce — усилить (нейтрально)"], "source_layers": ["phrasal", "ngsl", "subtlex"]},
-    {"headword": "put off", "pos": "phrasal_verb", "cefr_level": "B1", "ipa": "/pʊt ɔːf/", "chunk_en": "put off + object/-ing", "chunk_ru": "отложить; отбить желание", "cloze_sentence_en": "Don't ___ the dentist appointment again.", "cloze_target": "put off", "sentence_ru": "Не откладывай снова визит к стоматологу.", "usage_tip_ru": "Put off = postpone (отложить). Put someone off — отбить желание или сбить с толку. Put it off — местоимение в середине.", "source": "phrasal", "register": "neutral", "slot_pattern": "put + off + object/-ing / put + object + off", "situation_tags": ["планы", "привычки"], "contrasts": ["postpone — формальнее", "call off — отменить совсем"], "source_layers": ["phrasal", "ngsl_s", "subtlex"]},
-    {"headword": "call off", "pos": "phrasal_verb", "cefr_level": "B1", "ipa": "/kɔːl ɔːf/", "chunk_en": "call off + object", "chunk_ru": "отменить мероприятие или заказ", "cloze_sentence_en": "They had to ___ the picnic because of the storm.", "cloze_target": "call off", "sentence_ru": "Им пришлось отменить пикник из-за грозы.", "usage_tip_ru": "Call off = cancel: встречу, забастовку, поиски. Не путайте с put off — перенести на позже.", "source": "phrasal", "register": "neutral", "slot_pattern": "call + off + object / call + object + off", "situation_tags": ["планы", "мероприятия"], "contrasts": ["put off — отложить на позже", "cancel — нейтральный синоним"], "source_layers": ["phrasal", "ngsl_s", "subtlex"]},
-    {"headword": "bring up", "pos": "phrasal_verb", "cefr_level": "B1", "ipa": "/brɪŋ ʌp/", "chunk_en": "bring up + object", "chunk_ru": "поднять тему; воспитать ребёнка", "cloze_sentence_en": "I didn't want to ___ the money issue at dinner.", "cloze_target": "bring up", "sentence_ru": "Я не хотел поднимать денежный вопрос за ужином.", "usage_tip_ru": "Bring up a topic — начать разговор о теме. Bring up children — воспитывать. Bring it up — местоимение в середине.", "source": "phrasal", "register": "neutral", "slot_pattern": "bring + up + object / bring + object + up", "situation_tags": ["разговор", "семья"], "contrasts": ["mention — просто упомянуть", "raise — поднять вопрос (формальнее)"], "source_layers": ["phrasal", "ngsl_s", "subtlex"]},
-    {"headword": "find out", "pos": "phrasal_verb", "cefr_level": "A2", "ipa": "/faɪnd aʊt/", "chunk_en": "find out + clause/noun", "chunk_ru": "узнать, выяснить факт", "cloze_sentence_en": "Did you ___ whether the library is open on Sunday?", "cloze_target": "find out", "sentence_ru": "Ты узнал, работает ли библиотека в воскресенье?", "usage_tip_ru": "Find out = получить информацию из письма, разговора или другого источника. Find out that… / find out how…", "source": "phrasal", "register": "neutral", "slot_pattern": "find + out + clause/noun", "situation_tags": ["информация", "учёба"], "contrasts": ["figure out — понять самому", "discover — формальнее, часто случайно"], "source_layers": ["phrasal", "ngsl_s", "subtlex"]},
-    {"headword": "give up", "pos": "phrasal_verb", "cefr_level": "A2", "ipa": "/ɡɪv ʌp/", "chunk_en": "give up + object/-ing", "chunk_ru": "сдаться; отказаться от привычки", "cloze_sentence_en": "Don't ___ just because the first attempt was difficult.", "cloze_target": "give up", "sentence_ru": "Не сдавайся только из-за того, что первая попытка была трудной.", "usage_tip_ru": "Give up + noun/-ing — бросить или отказаться. Give up on someone — потерять надежду на человека. Give it up.", "source": "phrasal", "register": "neutral", "slot_pattern": "give + up + object/-ing", "situation_tags": ["мотивация", "привычки"], "contrasts": ["quit — бросить (часто о работе или привычке)", "stop — прекратить действие"], "source_layers": ["phrasal", "ngsl_s", "subtlex"]},
-    {"headword": "look up", "pos": "phrasal_verb", "cefr_level": "A2", "ipa": "/lʊk ʌp/", "chunk_en": "look up + object", "chunk_ru": "посмотреть информацию; навестить; улучшаться", "cloze_sentence_en": "You should ___ the address before you leave.", "cloze_target": "look up", "sentence_ru": "Тебе стоит посмотреть адрес перед уходом.", "usage_tip_ru": "Look up a word or address — найти информацию. Look it up — местоимение в середине. Look up to someone — уважать.", "source": "phrasal", "register": "neutral", "slot_pattern": "look + up + object / look + object + up", "situation_tags": ["учёба", "технологии"], "contrasts": ["look for — искать", "look after — заботиться"], "source_layers": ["phrasal", "ngsl_s", "subtlex"]},
-    {"headword": "take off", "pos": "phrasal_verb", "cefr_level": "B1", "ipa": "/teɪk ɔːf/", "chunk_en": "take off (intransitive) / take off + object", "chunk_ru": "взлететь; снять одежду; взять выходной", "cloze_sentence_en": "The plane ___ an hour late because of the fog.", "cloze_target": "took off", "sentence_ru": "Самолёт взлетел на час позже из-за тумана.", "usage_tip_ru": "Take off: самолёт взлетает; одежду снять; карьера или продажи растут; take a day off — взять выходной.", "source": "phrasal", "register": "neutral", "slot_pattern": "take off (intr.) / take off + object", "situation_tags": ["путешествия", "одежда"], "contrasts": ["take out — вынуть или вывести", "land — приземлиться"], "source_layers": ["phrasal", "ngsl_s", "subtlex"]},
-    {"headword": "work out", "pos": "phrasal_verb", "cefr_level": "B1", "ipa": "/wɜːrk aʊt/", "chunk_en": "work out (intransitive) / work out + object", "chunk_ru": "тренироваться; получиться; решить расчёт", "cloze_sentence_en": "I hope things ___ at your new job.", "cloze_target": "work out", "sentence_ru": "Надеюсь, на новой работе всё сложится.", "usage_tip_ru": "Work out = тренироваться; всё устроится (things work out); вычислить или найти решение (work out the answer).", "source": "phrasal", "register": "neutral", "slot_pattern": "work out (intr.) / work out + object", "situation_tags": ["спорт", "результат"], "contrasts": ["figure out — понять", "exercise — тренироваться (формальнее)"], "source_layers": ["phrasal", "ngsl_s", "subtlex"]},
-    {"headword": "hold on", "pos": "phrasal_verb", "cefr_level": "A2", "ipa": "/hoʊld ɑːn/", "chunk_en": "hold on (standalone)", "chunk_ru": "подождать; держаться", "cloze_sentence_en": "___ — I need to check the address first.", "cloze_target": "Hold on", "sentence_ru": "Подожди — мне сначала нужно проверить адрес.", "usage_tip_ru": "Hold on — подождать, особенно по телефону. Hold on to something — держаться за что-то.", "source": "phrasal", "register": "spoken", "slot_pattern": "Hold on (standalone)", "situation_tags": ["телефон", "просьбы"], "contrasts": ["hang on — более разговорно", "wait — нейтрально"], "source_layers": ["phrasal", "ngsl_s", "subtlex"]},
-    {"headword": "carry on", "pos": "phrasal_verb", "cefr_level": "B1", "ipa": "/ˈkæri ɑːn/", "chunk_en": "carry on (with) + noun/-ing", "chunk_ru": "продолжать; вести себя шумно (BrE)", "cloze_sentence_en": "Please ___ with your work while I answer the phone.", "cloze_target": "carry on", "sentence_ru": "Пожалуйста, продолжайте работать, пока я отвечу по телефону.", "usage_tip_ru": "Carry on (with) = continue. Carry on + -ing. В британском английском также «скандалить» — смотрите контекст.", "source": "phrasal", "register": "neutral", "slot_pattern": "carry on (with) + noun/-ing", "situation_tags": ["работа", "продолжение"], "contrasts": ["continue — нейтрально или формально", "keep on — разговорно, + -ing"], "source_layers": ["phrasal", "ngsl_s", "subtlex"]}
+    {
+      "headword": "figure out",
+      "pos": "phrasal_verb",
+      "cefr_level": "B1",
+      "freq_rank": 868,
+      "ipa": "/ˈfɪɡjər aʊt/",
+      "chunk_en": "figure out how/why/object",
+      "chunk_ru": "понять, разобраться, вычислить",
+      "cloze_sentence_en": "I can't ___ how to set up the new router.",
+      "cloze_target": "figure out",
+      "sentence_ru": "Я не могу разобраться, как настроить новый роутер.",
+      "usage_tip_ru": "Figure out = понять или решить после размышлений. Не путайте с find out — узнать факт из внешнего источника.",
+      "source": "phrasal",
+      "register": "neutral",
+      "slot_pattern": "figure + out + how/why/object",
+      "situation_tags": [
+        "планы",
+        "проблемы"
+      ],
+      "contrasts": [
+        "find out — узнать факт",
+        "work out — вычислить или получить результат"
+      ],
+      "source_layers": [
+        "phrasal",
+        "ngsl_s",
+        "subtlex"
+      ]
+    },
+    {
+      "headword": "set up",
+      "pos": "phrasal_verb",
+      "cefr_level": "A2",
+      "freq_rank": 618,
+      "ipa": "/set ʌp/",
+      "chunk_en": "set up + object",
+      "chunk_ru": "настроить, организовать",
+      "cloze_sentence_en": "We need to ___ a meeting with the whole team.",
+      "cloze_target": "set up",
+      "sentence_ru": "Нам нужно организовать встречу со всей командой.",
+      "usage_tip_ru": "Set up = организовать или настроить; set up a company — основать компанию. Separable: set it up.",
+      "source": "phrasal",
+      "register": "neutral",
+      "slot_pattern": "set + up + object / set + object + up",
+      "situation_tags": [
+        "организация",
+        "технологии"
+      ],
+      "contrasts": [
+        "install — установить программу",
+        "arrange — договориться о встрече"
+      ],
+      "source_layers": [
+        "phrasal",
+        "ngsl_s",
+        "subtlex"
+      ]
+    },
+    {
+      "headword": "pick up",
+      "pos": "phrasal_verb",
+      "cefr_level": "A2",
+      "freq_rank": 727,
+      "ipa": "/pɪk ʌp/",
+      "chunk_en": "pick up + object",
+      "chunk_ru": "забрать; подобрать; подхватить",
+      "cloze_sentence_en": "Can you ___ the parcel from the post office?",
+      "cloze_target": "pick up",
+      "sentence_ru": "Можешь забрать посылку из почты?",
+      "usage_tip_ru": "Много значений: забрать, подвезти, подхватить навык или болезнь. Контекст решает. pick it up — местоимение в середине.",
+      "source": "phrasal",
+      "register": "neutral",
+      "slot_pattern": "pick + up + object / pick + object + up",
+      "situation_tags": [
+        "повседневность",
+        "транспорт"
+      ],
+      "contrasts": [
+        "take — взять и унести",
+        "collect — более формально «забрать»"
+      ],
+      "source_layers": [
+        "phrasal",
+        "ngsl_s",
+        "subtlex"
+      ]
+    },
+    {
+      "headword": "sort out",
+      "pos": "phrasal_verb",
+      "cefr_level": "B1",
+      "freq_rank": 825,
+      "ipa": "/sɔːrt aʊt/",
+      "chunk_en": "sort out + object",
+      "chunk_ru": "разобраться, уладить",
+      "cloze_sentence_en": "Don't worry about the invoice — I'll ___ it.",
+      "cloze_target": "sort out",
+      "sentence_ru": "Не беспокойся о счёте — я с ним разберусь.",
+      "usage_tip_ru": "Sort out = решить проблему или организовать. Нейтрально и по-британски; в США чаще figure out или fix.",
+      "source": "phrasal",
+      "register": "neutral",
+      "slot_pattern": "sort + out + object / sort + object + out",
+      "situation_tags": [
+        "проблемы",
+        "работа"
+      ],
+      "contrasts": [
+        "solve — решить задачу",
+        "fix — починить или исправить"
+      ],
+      "source_layers": [
+        "phrasal",
+        "ngsl_s",
+        "subtlex"
+      ]
+    },
+    {
+      "headword": "kick off",
+      "pos": "phrasal_verb",
+      "cefr_level": "B1",
+      "freq_rank": 1384,
+      "ipa": "/kɪk ɔːf/",
+      "chunk_en": "kick off + object",
+      "chunk_ru": "начать проект или встречу; стартовать",
+      "cloze_sentence_en": "Let's ___ the campaign with a short video.",
+      "cloze_target": "kick off",
+      "sentence_ru": "Давайте начнём кампанию с короткого видео.",
+      "usage_tip_ru": "Kick off — разговорное «стартовать» проект, встречу или матч. В формальном тексте — launch или begin.",
+      "source": "phrasal",
+      "register": "spoken",
+      "slot_pattern": "kick + off + object",
+      "situation_tags": [
+        "проекты",
+        "встречи"
+      ],
+      "contrasts": [
+        "start — нейтрально",
+        "launch — запуск продукта"
+      ],
+      "source_layers": [
+        "phrasal",
+        "ngsl_s",
+        "subtlex"
+      ]
+    },
+    {
+      "headword": "wrap up",
+      "pos": "phrasal_verb",
+      "cefr_level": "B1",
+      "freq_rank": 3700,
+      "ipa": "/ræp ʌp/",
+      "chunk_en": "wrap up + object",
+      "chunk_ru": "завершить; подвести итоги",
+      "cloze_sentence_en": "We should ___ the meeting by five.",
+      "cloze_target": "wrap up",
+      "sentence_ru": "Нам стоит завершить встречу к пяти.",
+      "usage_tip_ru": "Wrap up = закончить встречу, проект или разговор. Wrap up warm — тепло одеться.",
+      "source": "phrasal",
+      "register": "neutral",
+      "slot_pattern": "wrap + up + object / wrap + object + up",
+      "situation_tags": [
+        "встречи",
+        "завершение"
+      ],
+      "contrasts": [
+        "finish — нейтрально",
+        "end — просто закончить"
+      ],
+      "source_layers": [
+        "phrasal",
+        "ngsl_s",
+        "subtlex"
+      ]
+    },
+    {
+      "headword": "end up",
+      "pos": "phrasal_verb",
+      "cefr_level": "B1",
+      "freq_rank": 518,
+      "ipa": "/end ʌp/",
+      "chunk_en": "end up + -ing/place/adjective",
+      "chunk_ru": "в итоге оказаться",
+      "cloze_sentence_en": "We ___ staying at a hotel near the airport.",
+      "cloze_target": "ended up",
+      "sentence_ru": "В итоге мы остановились в отеле у аэропорта.",
+      "usage_tip_ru": "End up + -ing, место или прилагательное — непредвиденный результат. После end up не ставится to + verb.",
+      "source": "phrasal",
+      "register": "neutral",
+      "slot_pattern": "subject + end up + -ing/place/adjective",
+      "situation_tags": [
+        "результат",
+        "планы"
+      ],
+      "contrasts": [
+        "finally — наконец, не про результат действия",
+        "turn out — оказаться (о факте)"
+      ],
+      "source_layers": [
+        "phrasal",
+        "ngsl_s",
+        "subtlex"
+      ]
+    },
+    {
+      "headword": "turn out",
+      "pos": "phrasal_verb",
+      "cefr_level": "B1",
+      "freq_rank": 538,
+      "ipa": "/tɜːrn aʊt/",
+      "chunk_en": "turn out (to be) + adjective/noun",
+      "chunk_ru": "оказаться; выясниться",
+      "cloze_sentence_en": "The cheap laptop ___ to be much faster than I expected.",
+      "cloze_target": "turned out",
+      "sentence_ru": "Дешёвый ноутбук оказался намного быстрее, чем я ожидал.",
+      "usage_tip_ru": "Turn out (to be) — результат превзошёл или не оправдал ожидания. It turned out that… — выяснилось, что…",
+      "source": "phrasal",
+      "register": "neutral",
+      "slot_pattern": "turn out (to be) + adjective/noun",
+      "situation_tags": [
+        "результат",
+        "мнение"
+      ],
+      "contrasts": [
+        "find out — узнать из внешнего источника",
+        "end up — закончить чем-то"
+      ],
+      "source_layers": [
+        "phrasal",
+        "ngsl_s",
+        "subtlex"
+      ]
+    },
+    {
+      "headword": "get used to",
+      "pos": "phrasal_verb",
+      "cefr_level": "B1",
+      "freq_rank": 409,
+      "ipa": "/ɡet ˈjuːst tuː/",
+      "chunk_en": "get used to + noun/-ing",
+      "chunk_ru": "привыкнуть к чему-то",
+      "cloze_sentence_en": "It took me a month to ___ working early.",
+      "cloze_target": "get used to",
+      "sentence_ru": "Мне понадобился месяц, чтобы привыкнуть работать рано.",
+      "usage_tip_ru": "Get used to + noun/-ing — привыкать. Be used to + noun/-ing — уже привык. Used to + bare verb — раньше делал.",
+      "source": "phrasal",
+      "register": "neutral",
+      "slot_pattern": "get used to + noun/-ing",
+      "situation_tags": [
+        "адаптация",
+        "привычки"
+      ],
+      "contrasts": [
+        "be used to — уже привык",
+        "used to + verb — раньше"
+      ],
+      "source_layers": [
+        "phrasal",
+        "ngsl_s",
+        "subtlex"
+      ]
+    },
+    {
+      "headword": "fall behind",
+      "pos": "phrasal_verb",
+      "cefr_level": "B1",
+      "freq_rank": 934,
+      "ipa": "/fɔːl bɪˈhaɪnd/",
+      "chunk_en": "fall behind (with/in) + noun",
+      "chunk_ru": "отставать по графику или учёбе",
+      "cloze_sentence_en": "If you miss two lessons, you may ___ the rest of the class.",
+      "cloze_target": "fall behind",
+      "sentence_ru": "Если пропустишь два занятия, можешь отстать от остальных.",
+      "usage_tip_ru": "Fall behind with work / on rent — не успевать. Fall behind schedule — выбиться из графика.",
+      "source": "phrasal",
+      "register": "neutral",
+      "slot_pattern": "fall behind + (with/in) noun",
+      "situation_tags": [
+        "учёба",
+        "работа"
+      ],
+      "contrasts": [
+        "be behind — уже отставание",
+        "lag — технический или формальный термин"
+      ],
+      "source_layers": [
+        "phrasal",
+        "ngsl_s",
+        "subtlex"
+      ]
+    },
+    {
+      "headword": "catch up on",
+      "pos": "phrasal_verb",
+      "cefr_level": "B1",
+      "freq_rank": 873,
+      "ipa": "/kætʃ ʌp ɑːn/",
+      "chunk_en": "catch up on + noun",
+      "chunk_ru": "наверстать пропущенное",
+      "cloze_sentence_en": "I spent the weekend trying to ___ the sleep I lost.",
+      "cloze_target": "catch up on",
+      "sentence_ru": "Я провёл выходные, пытаясь отоспаться за потерянное время.",
+      "usage_tip_ru": "Catch up on sleep/work/news — наверстать. Catch up with a person — встретиться и поговорить. Не путайте предлоги.",
+      "source": "phrasal",
+      "register": "neutral",
+      "slot_pattern": "catch up on + noun",
+      "situation_tags": [
+        "восстановление",
+        "учёба"
+      ],
+      "contrasts": [
+        "catch up with — догнать человека или встретиться",
+        "keep up with — не отставать"
+      ],
+      "source_layers": [
+        "phrasal",
+        "ngsl_s",
+        "subtlex"
+      ]
+    },
+    {
+      "headword": "break down",
+      "pos": "phrasal_verb",
+      "cefr_level": "B1",
+      "freq_rank": 650,
+      "ipa": "/breɪk daʊn/",
+      "chunk_en": "break down (intransitive)",
+      "chunk_ru": "сломаться; не выдержать эмоционально; разбить на части",
+      "cloze_sentence_en": "My car ___ on the way to work this morning.",
+      "cloze_target": "broke down",
+      "sentence_ru": "Моя машина сломалась по дороге на работу.",
+      "usage_tip_ru": "Break down: машина или переговоры срываются; человек не выдерживает; также разбить задачу на части — break it down.",
+      "source": "phrasal",
+      "register": "neutral",
+      "slot_pattern": "break down (intr.) / break down + object",
+      "situation_tags": [
+        "поломки",
+        "эмоции"
+      ],
+      "contrasts": [
+        "break off — прекратить или отломить",
+        "break up — расстаться или разойтись"
+      ],
+      "source_layers": [
+        "phrasal",
+        "ngsl_s",
+        "subtlex"
+      ]
+    },
+    {
+      "headword": "run out of",
+      "pos": "phrasal_verb",
+      "cefr_level": "B1",
+      "freq_rank": 457,
+      "ipa": "/rʌn aʊt əv/",
+      "chunk_en": "run out of + noun",
+      "chunk_ru": "закончиться, исчерпать запас",
+      "cloze_sentence_en": "We've almost ___ coffee — could you buy some?",
+      "cloze_target": "run out of",
+      "sentence_ru": "У нас почти закончился кофе — не мог бы ты купить?",
+      "usage_tip_ru": "Run out of + существительное (запас): time, money, patience. Не говорите run out of + verb.",
+      "source": "phrasal",
+      "register": "neutral",
+      "slot_pattern": "run out of + noun",
+      "situation_tags": [
+        "покупки",
+        "ресурсы"
+      ],
+      "contrasts": [
+        "run out (intr.) — закончиться без объекта",
+        "use up — израсходовать полностью"
+      ],
+      "source_layers": [
+        "phrasal",
+        "ngsl_s",
+        "subtlex"
+      ]
+    },
+    {
+      "headword": "rule out",
+      "pos": "phrasal_verb",
+      "cefr_level": "B2",
+      "freq_rank": 1829,
+      "ipa": "/ruːl aʊt/",
+      "chunk_en": "rule out + object/-ing",
+      "chunk_ru": "исключить вариант или причину",
+      "cloze_sentence_en": "The doctor ___ a broken bone, so you can relax.",
+      "cloze_target": "ruled out",
+      "sentence_ru": "Врач исключил перелом, так что можешь расслабиться.",
+      "usage_tip_ru": "Rule out a possibility or option — исключить. Часто в пассиве: not ruled out. Нейтральное, чуть формальное.",
+      "source": "phrasal",
+      "register": "neutral",
+      "slot_pattern": "rule + out + object / rule + object + out",
+      "situation_tags": [
+        "решения",
+        "диагностика"
+      ],
+      "contrasts": [
+        "exclude — формальнее",
+        "turn down — отклонить предложение"
+      ],
+      "source_layers": [
+        "phrasal",
+        "ngsl",
+        "subtlex"
+      ]
+    },
+    {
+      "headword": "narrow down",
+      "pos": "phrasal_verb",
+      "cefr_level": "B2",
+      "freq_rank": 5215,
+      "ipa": "/ˈnæroʊ daʊn/",
+      "chunk_en": "narrow down + object (+ to)",
+      "chunk_ru": "сузить круг вариантов",
+      "cloze_sentence_en": "We need to ___ the list to three candidates.",
+      "cloze_target": "narrow down",
+      "sentence_ru": "Нам нужно сузить список до трёх кандидатов.",
+      "usage_tip_ru": "Narrow down the options/list to X — сократить выбор. Часто в пассиве: was narrowed down to…",
+      "source": "phrasal",
+      "register": "neutral",
+      "slot_pattern": "narrow + down + object + to + number",
+      "situation_tags": [
+        "выбор",
+        "переговоры"
+      ],
+      "contrasts": [
+        "reduce — уменьшить количество",
+        "cut down — сократить объём или расходы"
+      ],
+      "source_layers": [
+        "phrasal",
+        "ngsl",
+        "subtlex"
+      ]
+    },
+    {
+      "headword": "double down on",
+      "pos": "phrasal_verb",
+      "cefr_level": "B2",
+      "freq_rank": 1621,
+      "ipa": "/ˈdʌbəl daʊn ɑːn/",
+      "chunk_en": "double down on + noun/-ing",
+      "chunk_ru": "удвоить ставку на; усилить приверженность",
+      "cloze_sentence_en": "Instead of changing course, they decided to ___ the same strategy.",
+      "cloze_target": "double down on",
+      "sentence_ru": "Вместо смены курса они решили усилить ту же стратегию.",
+      "usage_tip_ru": "Double down on = упорно продолжать или усиливать спорную стратегию. Часто о риске или плохом совете.",
+      "source": "phrasal",
+      "register": "neutral",
+      "slot_pattern": "double down on + noun/-ing",
+      "situation_tags": [
+        "стратегия",
+        "риск"
+      ],
+      "contrasts": [
+        "back down — отступить",
+        "reinforce — усилить (нейтрально)"
+      ],
+      "source_layers": [
+        "phrasal",
+        "ngsl",
+        "subtlex"
+      ]
+    },
+    {
+      "headword": "put off",
+      "pos": "phrasal_verb",
+      "cefr_level": "B1",
+      "freq_rank": 242,
+      "ipa": "/pʊt ɔːf/",
+      "chunk_en": "put off + object/-ing",
+      "chunk_ru": "отложить; отбить желание",
+      "cloze_sentence_en": "Don't ___ the dentist appointment again.",
+      "cloze_target": "put off",
+      "sentence_ru": "Не откладывай снова визит к стоматологу.",
+      "usage_tip_ru": "Put off = postpone (отложить). Put someone off — отбить желание или сбить с толку. Put it off — местоимение в середине.",
+      "source": "phrasal",
+      "register": "neutral",
+      "slot_pattern": "put + off + object/-ing / put + object + off",
+      "situation_tags": [
+        "планы",
+        "привычки"
+      ],
+      "contrasts": [
+        "postpone — формальнее",
+        "call off — отменить совсем"
+      ],
+      "source_layers": [
+        "phrasal",
+        "ngsl_s",
+        "subtlex"
+      ]
+    },
+    {
+      "headword": "call off",
+      "pos": "phrasal_verb",
+      "cefr_level": "B1",
+      "freq_rank": 214,
+      "ipa": "/kɔːl ɔːf/",
+      "chunk_en": "call off + object",
+      "chunk_ru": "отменить мероприятие или заказ",
+      "cloze_sentence_en": "They had to ___ the picnic because of the storm.",
+      "cloze_target": "call off",
+      "sentence_ru": "Им пришлось отменить пикник из-за грозы.",
+      "usage_tip_ru": "Call off = cancel: встречу, забастовку, поиски. Не путайте с put off — перенести на позже.",
+      "source": "phrasal",
+      "register": "neutral",
+      "slot_pattern": "call + off + object / call + object + off",
+      "situation_tags": [
+        "планы",
+        "мероприятия"
+      ],
+      "contrasts": [
+        "put off — отложить на позже",
+        "cancel — нейтральный синоним"
+      ],
+      "source_layers": [
+        "phrasal",
+        "ngsl_s",
+        "subtlex"
+      ]
+    },
+    {
+      "headword": "bring up",
+      "pos": "phrasal_verb",
+      "cefr_level": "B1",
+      "freq_rank": 502,
+      "ipa": "/brɪŋ ʌp/",
+      "chunk_en": "bring up + object",
+      "chunk_ru": "поднять тему; воспитать ребёнка",
+      "cloze_sentence_en": "I didn't want to ___ the money issue at dinner.",
+      "cloze_target": "bring up",
+      "sentence_ru": "Я не хотел поднимать денежный вопрос за ужином.",
+      "usage_tip_ru": "Bring up a topic — начать разговор о теме. Bring up children — воспитывать. Bring it up — местоимение в середине.",
+      "source": "phrasal",
+      "register": "neutral",
+      "slot_pattern": "bring + up + object / bring + object + up",
+      "situation_tags": [
+        "разговор",
+        "семья"
+      ],
+      "contrasts": [
+        "mention — просто упомянуть",
+        "raise — поднять вопрос (формальнее)"
+      ],
+      "source_layers": [
+        "phrasal",
+        "ngsl_s",
+        "subtlex"
+      ]
+    },
+    {
+      "headword": "find out",
+      "pos": "phrasal_verb",
+      "cefr_level": "A2",
+      "freq_rank": 201,
+      "ipa": "/faɪnd aʊt/",
+      "chunk_en": "find out + clause/noun",
+      "chunk_ru": "узнать, выяснить факт",
+      "cloze_sentence_en": "Did you ___ whether the library is open on Sunday?",
+      "cloze_target": "find out",
+      "sentence_ru": "Ты узнал, работает ли библиотека в воскресенье?",
+      "usage_tip_ru": "Find out = получить информацию из письма, разговора или другого источника. Find out that… / find out how…",
+      "source": "phrasal",
+      "register": "neutral",
+      "slot_pattern": "find + out + clause/noun",
+      "situation_tags": [
+        "информация",
+        "учёба"
+      ],
+      "contrasts": [
+        "figure out — понять самому",
+        "discover — формальнее, часто случайно"
+      ],
+      "source_layers": [
+        "phrasal",
+        "ngsl_s",
+        "subtlex"
+      ]
+    },
+    {
+      "headword": "give up",
+      "pos": "phrasal_verb",
+      "cefr_level": "A2",
+      "freq_rank": 187,
+      "ipa": "/ɡɪv ʌp/",
+      "chunk_en": "give up + object/-ing",
+      "chunk_ru": "сдаться; отказаться от привычки",
+      "cloze_sentence_en": "Don't ___ just because the first attempt was difficult.",
+      "cloze_target": "give up",
+      "sentence_ru": "Не сдавайся только из-за того, что первая попытка была трудной.",
+      "usage_tip_ru": "Give up + noun/-ing — бросить или отказаться. Give up on someone — потерять надежду на человека. Give it up.",
+      "source": "phrasal",
+      "register": "neutral",
+      "slot_pattern": "give + up + object/-ing",
+      "situation_tags": [
+        "мотивация",
+        "привычки"
+      ],
+      "contrasts": [
+        "quit — бросить (часто о работе или привычке)",
+        "stop — прекратить действие"
+      ],
+      "source_layers": [
+        "phrasal",
+        "ngsl_s",
+        "subtlex"
+      ]
+    },
+    {
+      "headword": "look up",
+      "pos": "phrasal_verb",
+      "cefr_level": "A2",
+      "freq_rank": 166,
+      "ipa": "/lʊk ʌp/",
+      "chunk_en": "look up + object",
+      "chunk_ru": "посмотреть информацию; навестить; улучшаться",
+      "cloze_sentence_en": "You should ___ the address before you leave.",
+      "cloze_target": "look up",
+      "sentence_ru": "Тебе стоит посмотреть адрес перед уходом.",
+      "usage_tip_ru": "Look up a word or address — найти информацию. Look it up — местоимение в середине. Look up to someone — уважать.",
+      "source": "phrasal",
+      "register": "neutral",
+      "slot_pattern": "look + up + object / look + object + up",
+      "situation_tags": [
+        "учёба",
+        "технологии"
+      ],
+      "contrasts": [
+        "look for — искать",
+        "look after — заботиться"
+      ],
+      "source_layers": [
+        "phrasal",
+        "ngsl_s",
+        "subtlex"
+      ]
+    },
+    {
+      "headword": "take off",
+      "pos": "phrasal_verb",
+      "cefr_level": "B1",
+      "freq_rank": 161,
+      "ipa": "/teɪk ɔːf/",
+      "chunk_en": "take off (intransitive) / take off + object",
+      "chunk_ru": "взлететь; снять одежду; взять выходной",
+      "cloze_sentence_en": "The plane ___ an hour late because of the fog.",
+      "cloze_target": "took off",
+      "sentence_ru": "Самолёт взлетел на час позже из-за тумана.",
+      "usage_tip_ru": "Take off: самолёт взлетает; одежду снять; карьера или продажи растут; take a day off — взять выходной.",
+      "source": "phrasal",
+      "register": "neutral",
+      "slot_pattern": "take off (intr.) / take off + object",
+      "situation_tags": [
+        "путешествия",
+        "одежда"
+      ],
+      "contrasts": [
+        "take out — вынуть или вывести",
+        "land — приземлиться"
+      ],
+      "source_layers": [
+        "phrasal",
+        "ngsl_s",
+        "subtlex"
+      ]
+    },
+    {
+      "headword": "work out",
+      "pos": "phrasal_verb",
+      "cefr_level": "B1",
+      "freq_rank": 206,
+      "ipa": "/wɜːrk aʊt/",
+      "chunk_en": "work out (intransitive) / work out + object",
+      "chunk_ru": "тренироваться; получиться; решить расчёт",
+      "cloze_sentence_en": "I hope things ___ at your new job.",
+      "cloze_target": "work out",
+      "sentence_ru": "Надеюсь, на новой работе всё сложится.",
+      "usage_tip_ru": "Work out = тренироваться; всё устроится (things work out); вычислить или найти решение (work out the answer).",
+      "source": "phrasal",
+      "register": "neutral",
+      "slot_pattern": "work out (intr.) / work out + object",
+      "situation_tags": [
+        "спорт",
+        "результат"
+      ],
+      "contrasts": [
+        "figure out — понять",
+        "exercise — тренироваться (формальнее)"
+      ],
+      "source_layers": [
+        "phrasal",
+        "ngsl_s",
+        "subtlex"
+      ]
+    },
+    {
+      "headword": "hold on",
+      "pos": "phrasal_verb",
+      "cefr_level": "A2",
+      "freq_rank": 569,
+      "ipa": "/hoʊld ɑːn/",
+      "chunk_en": "hold on (standalone)",
+      "chunk_ru": "подождать; держаться",
+      "cloze_sentence_en": "___ — I need to check the address first.",
+      "cloze_target": "Hold on",
+      "sentence_ru": "Подожди — мне сначала нужно проверить адрес.",
+      "usage_tip_ru": "Hold on — подождать, особенно по телефону. Hold on to something — держаться за что-то.",
+      "source": "phrasal",
+      "register": "spoken",
+      "slot_pattern": "Hold on (standalone)",
+      "situation_tags": [
+        "телефон",
+        "просьбы"
+      ],
+      "contrasts": [
+        "hang on — более разговорно",
+        "wait — нейтрально"
+      ],
+      "source_layers": [
+        "phrasal",
+        "ngsl_s",
+        "subtlex"
+      ]
+    },
+    {
+      "headword": "carry on",
+      "pos": "phrasal_verb",
+      "cefr_level": "B1",
+      "freq_rank": 1464,
+      "ipa": "/ˈkæri ɑːn/",
+      "chunk_en": "carry on (with) + noun/-ing",
+      "chunk_ru": "продолжать; вести себя шумно (BrE)",
+      "cloze_sentence_en": "Please ___ with your work while I answer the phone.",
+      "cloze_target": "carry on",
+      "sentence_ru": "Пожалуйста, продолжайте работать, пока я отвечу по телефону.",
+      "usage_tip_ru": "Carry on (with) = continue. Carry on + -ing. В британском английском также «скандалить» — смотрите контекст.",
+      "source": "phrasal",
+      "register": "neutral",
+      "slot_pattern": "carry on (with) + noun/-ing",
+      "situation_tags": [
+        "работа",
+        "продолжение"
+      ],
+      "contrasts": [
+        "continue — нейтрально или формально",
+        "keep on — разговорно, + -ing"
+      ],
+      "source_layers": [
+        "phrasal",
+        "ngsl_s",
+        "subtlex"
+      ]
+    }
   ]
 }

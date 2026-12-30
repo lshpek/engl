@@ -1,0 +1,355 @@
+{
+  "type": "unit",
+  "order_idx": 17,
+  "cefr_level": "A1",
+  "slug": "a0-unit-03-numbers-time-basics",
+  "title": "A1 · Числа, время, цена и базовые ориентиры",
+  "grammar_topic": "Вопросы What time is it? / How much is it? / Where is...?",
+  "grammar_micro_note": "Для времени используй 'It is...' + 'at' (at seven o'clock). Для цены: 'How much is it?' (единственное число) и 'How much are they?' (множественное).",
+  "story_text": "Today is Monday. Tomorrow is Tuesday. What time is it now? It is nine o'clock in the morning. The shop is open here, and the bus stop is there. How much is this ticket? It is two dollars. Yesterday it was closed, but today everything works.",
+  "story_translation": "Сегодня понедельник. Завтра вторник. Который сейчас час? Девять часов утра. Магазин открыт здесь, а остановка там. Сколько стоит этот билет? Два доллара. Вчера он был закрыт, но сегодня всё работает.",
+  "sparring_prompt_seed": {
+    "scenario_title": "Time and Price Check",
+    "ai_role": "Shop clerk at a small train station",
+    "user_goal_ru": "Спроси время, узнай цену билета и уточни, открыт ли магазин.",
+    "opening_line_en": "Hello! What can I help you find?",
+    "opening_line_ru": "Здравствуйте! Что помочь вам найти?",
+    "forbidden_grammar": [
+      "Present Perfect",
+      "Conditionals",
+      "Passive Voice"
+    ],
+    "max_words_per_sentence": 8
+  },
+  "lexicon_items": [
+    {
+      "headword": "today",
+      "pos": "adv",
+      "cefr_level": "A1",
+      "freq_rank": 368,
+      "ipa": "/təˈdeɪ/",
+      "chunk_en": "today is busy",
+      "chunk_ru": "сегодня загруженный день",
+      "cloze_sentence_en": "___ , so I have no time.",
+      "cloze_target": "Today is busy",
+      "sentence_ru": "Сегодня загруженный день, так что у меня нет времени.",
+      "usage_tip_ru": "Дни недели в английском всегда пишутся с заглавной буквы.",
+      "source": "ngsl",
+      "register": "neutral",
+      "slot_pattern": "today + is + [adj]",
+      "situation_tags": [
+        "A0",
+        "время"
+      ],
+      "contrasts": [
+        "now — прямо сейчас"
+      ],
+      "source_layers": [
+        "ngsl",
+        "subtlex"
+      ]
+    },
+    {
+      "headword": "tomorrow",
+      "pos": "adv",
+      "cefr_level": "A1",
+      "freq_rank": 473,
+      "ipa": "/təˈmɒroʊ/",
+      "chunk_en": "see you tomorrow",
+      "chunk_ru": "увидимся завтра",
+      "cloze_sentence_en": "Good night, ___ at nine.",
+      "cloze_target": "see you tomorrow",
+      "sentence_ru": "Спокойной ночи, увидимся завтра в девять.",
+      "usage_tip_ru": "Без предлога 'in/on': не говори 'in tomorrow'.",
+      "source": "ngsl_s",
+      "register": "neutral",
+      "slot_pattern": "see you + tomorrow",
+      "situation_tags": [
+        "A0",
+        "время",
+        "прощание"
+      ],
+      "contrasts": [
+        "yesterday — вчера"
+      ],
+      "source_layers": [
+        "ngsl_s",
+        "subtlex"
+      ]
+    },
+    {
+      "headword": "yesterday",
+      "pos": "adv",
+      "cefr_level": "A1",
+      "freq_rank": 1123,
+      "ipa": "/ˈjestərdeɪ/",
+      "chunk_en": "yesterday morning",
+      "chunk_ru": "вчера утром",
+      "cloze_sentence_en": "I saw him ___ .",
+      "cloze_target": "yesterday morning",
+      "sentence_ru": "Я видел его вчера утром.",
+      "usage_tip_ru": "Тоже без предлога перед 'yesterday'.",
+      "source": "ngsl",
+      "register": "neutral",
+      "slot_pattern": "yesterday + [part of day]",
+      "situation_tags": [
+        "A0",
+        "время"
+      ],
+      "contrasts": [
+        "tomorrow — завтра"
+      ],
+      "source_layers": [
+        "ngsl",
+        "subtlex"
+      ]
+    },
+    {
+      "headword": "time",
+      "pos": "noun",
+      "cefr_level": "A1",
+      "freq_rank": 84,
+      "ipa": "/taɪm/",
+      "chunk_en": "what time is it",
+      "chunk_ru": "который час?",
+      "cloze_sentence_en": "Excuse me, ___ ?",
+      "cloze_target": "what time is it",
+      "sentence_ru": "Извините, который сейчас час?",
+      "usage_tip_ru": "Самый частый способ спросить время.",
+      "source": "ngsl_s",
+      "register": "neutral",
+      "slot_pattern": "what time is + [it/event]?",
+      "situation_tags": [
+        "A0",
+        "время",
+        "диалог"
+      ],
+      "contrasts": [
+        "hour — час (60 минут)"
+      ],
+      "source_layers": [
+        "ngsl_s",
+        "subtlex"
+      ]
+    },
+    {
+      "headword": "morning",
+      "pos": "noun",
+      "cefr_level": "A1",
+      "freq_rank": 367,
+      "ipa": "/ˈmɔːrnɪŋ/",
+      "chunk_en": "in the morning",
+      "chunk_ru": "утром",
+      "cloze_sentence_en": "I train early ___ .",
+      "cloze_target": "in the morning",
+      "sentence_ru": "Я тренируюсь рано утром.",
+      "usage_tip_ru": "Предлог с частями дня: in the morning, in the afternoon, at night.",
+      "source": "ngsl",
+      "register": "neutral",
+      "slot_pattern": "in the morning",
+      "situation_tags": [
+        "A0",
+        "время"
+      ],
+      "contrasts": [
+        "at night — ночью"
+      ],
+      "source_layers": [
+        "ngsl",
+        "subtlex"
+      ]
+    },
+    {
+      "headword": "night",
+      "pos": "noun",
+      "cefr_level": "A1",
+      "freq_rank": 192,
+      "ipa": "/naɪt/",
+      "chunk_en": "at night",
+      "chunk_ru": "ночью",
+      "cloze_sentence_en": "The city is quiet ___ .",
+      "cloze_target": "at night",
+      "sentence_ru": "Ночью в городе тихо.",
+      "usage_tip_ru": "Ловушка предлога: строго 'at night', не 'in night'.",
+      "source": "ngsl",
+      "register": "neutral",
+      "slot_pattern": "at + night",
+      "situation_tags": [
+        "A0",
+        "время"
+      ],
+      "contrasts": [
+        "in the evening — вечером"
+      ],
+      "source_layers": [
+        "ngsl",
+        "subtlex"
+      ]
+    },
+    {
+      "headword": "much",
+      "pos": "det",
+      "cefr_level": "A1",
+      "freq_rank": 180,
+      "ipa": "/mʌtʃ/",
+      "chunk_en": "how much is it",
+      "chunk_ru": "сколько это стоит?",
+      "cloze_sentence_en": "Nice jacket! ___ ?",
+      "cloze_target": "How much is it",
+      "sentence_ru": "Классная куртка! Сколько она стоит?",
+      "usage_tip_ru": "Спросить цену одной вещи: 'How much is it?'",
+      "source": "ngsl_s",
+      "register": "neutral",
+      "slot_pattern": "how much is + [noun]?",
+      "situation_tags": [
+        "A0",
+        "покупки",
+        "выживание"
+      ],
+      "contrasts": [
+        "how many — сколько штук"
+      ],
+      "source_layers": [
+        "ngsl_s",
+        "subtlex"
+      ]
+    },
+    {
+      "headword": "here",
+      "pos": "adv",
+      "cefr_level": "A1",
+      "freq_rank": 36,
+      "ipa": "/hɪər/",
+      "chunk_en": "right here",
+      "chunk_ru": "прямо здесь",
+      "cloze_sentence_en": "Put your bag ___ , please.",
+      "cloze_target": "right here",
+      "sentence_ru": "Поставьте сумку прямо здесь, пожалуйста.",
+      "usage_tip_ru": "Слово 'right' усиливает точность: прямо здесь.",
+      "source": "ngsl_s",
+      "register": "neutral",
+      "slot_pattern": "right + here",
+      "situation_tags": [
+        "A0",
+        "место"
+      ],
+      "contrasts": [
+        "there — там"
+      ],
+      "source_layers": [
+        "ngsl_s",
+        "subtlex"
+      ]
+    },
+    {
+      "headword": "there",
+      "pos": "adv",
+      "cefr_level": "A1",
+      "freq_rank": 58,
+      "ipa": "/ðeər/",
+      "chunk_en": "over there",
+      "chunk_ru": "вон там",
+      "cloze_sentence_en": "The bus stop is ___ .",
+      "cloze_target": "over there",
+      "sentence_ru": "Автобусная остановка вон там.",
+      "usage_tip_ru": "Очень частая связка при показе направления.",
+      "source": "ngsl_s",
+      "register": "spoken",
+      "slot_pattern": "over + there",
+      "situation_tags": [
+        "A0",
+        "место"
+      ],
+      "contrasts": [
+        "here — здесь"
+      ],
+      "source_layers": [
+        "ngsl_s",
+        "subtlex"
+      ]
+    },
+    {
+      "headword": "open",
+      "pos": "adj",
+      "cefr_level": "A1",
+      "freq_rank": 550,
+      "ipa": "/ˈoʊpən/",
+      "chunk_en": "open right now",
+      "chunk_ru": "сейчас открыто",
+      "cloze_sentence_en": "Is the store ___ ?",
+      "cloze_target": "open right now",
+      "sentence_ru": "Магазин сейчас открыт?",
+      "usage_tip_ru": "В значении 'открыто' используется прилагательное 'open', не 'opened'.",
+      "source": "ngsl",
+      "register": "neutral",
+      "slot_pattern": "be + open",
+      "situation_tags": [
+        "A0",
+        "выживание",
+        "город"
+      ],
+      "contrasts": [
+        "closed — закрыто"
+      ],
+      "source_layers": [
+        "ngsl",
+        "subtlex"
+      ]
+    },
+    {
+      "headword": "closed",
+      "pos": "adj",
+      "cefr_level": "A1",
+      "freq_rank": 1586,
+      "ipa": "/kloʊzd/",
+      "chunk_en": "closed today",
+      "chunk_ru": "сегодня закрыто",
+      "cloze_sentence_en": "Sorry, we are ___ .",
+      "cloze_target": "closed today",
+      "sentence_ru": "Извините, сегодня мы закрыты.",
+      "usage_tip_ru": "Звук в конце /d/: не забывай окончание -ed.",
+      "source": "ngsl",
+      "register": "neutral",
+      "slot_pattern": "be + closed",
+      "situation_tags": [
+        "A0",
+        "выживание",
+        "город"
+      ],
+      "contrasts": [
+        "open — открыто"
+      ],
+      "source_layers": [
+        "ngsl",
+        "subtlex"
+      ]
+    },
+    {
+      "headword": "price",
+      "pos": "noun",
+      "cefr_level": "A1",
+      "freq_rank": 1707,
+      "ipa": "/praɪs/",
+      "chunk_en": "a good price",
+      "chunk_ru": "хорошая цена",
+      "cloze_sentence_en": "Five dollars is ___ .",
+      "cloze_target": "a good price",
+      "sentence_ru": "Пять долларов — хорошая цена.",
+      "usage_tip_ru": "Для описания цены используй 'low/high', не 'cheap/expensive price'.",
+      "source": "ngsl",
+      "register": "neutral",
+      "slot_pattern": "a + [adj] + price",
+      "situation_tags": [
+        "A0",
+        "покупки"
+      ],
+      "contrasts": [
+        "cost — стоить / затраты"
+      ],
+      "source_layers": [
+        "ngsl",
+        "subtlex"
+      ]
+    }
+  ]
+}

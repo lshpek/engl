@@ -136,6 +136,17 @@ def _apply_pack(
     rows = _item_rows(pack, slug_to_id)
     adopted = adopt_legacy_items(conn, rows)
     conn.executemany(ITEM_UPSERT_SQL, rows)
+    valid_keys = {pack_item_key(unit.slug, item) for unit in pack.units for item in unit.lexicon_items}
+    referenced = {
+        int(row[0]) for row in conn.execute("SELECT DISTINCT lexicon_item_id FROM fsrs_cards").fetchall()
+    }
+    stale_ids = [
+        int(row["id"])
+        for row in conn.execute("SELECT id, content_key FROM lexicon_items").fetchall()
+        if str(row["content_key"] or "") not in valid_keys and int(row["id"]) not in referenced
+    ]
+    if stale_ids:
+        conn.executemany("DELETE FROM lexicon_items WHERE id = ?", [(item_id,) for item_id in stale_ids])
     write_pack_state(
         conn,
         pack.meta.content_pack_version,

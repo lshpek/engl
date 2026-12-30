@@ -8,19 +8,19 @@ from typing import Literal
 
 from pydantic import BaseModel, Field
 
-CefrLevel = Literal["A1", "A2", "B1", "B2", "C1"]
-ALLOWED_CEFR: tuple[CefrLevel, ...] = ("A1", "A2", "B1", "B2", "C1")
+CefrLevel = Literal["A1", "A2", "B1", "B2"]
+ALLOWED_CEFR: tuple[CefrLevel, ...] = ("A1", "A2", "B1", "B2")
 
 
 def _coerce_cefr(value: str) -> CefrLevel:
+    if value == "A0":
+        return "A1"
     if value == "A2":
         return "A2"
     if value == "B1":
         return "B1"
-    if value == "B2":
+    if value in {"B2", "C1"}:
         return "B2"
-    if value == "C1":
-        return "C1"
     return "A1"
 
 
@@ -167,6 +167,9 @@ def _get_settings_sync(db_path: Path) -> ProfileSettingsResponse:
     try:
         cefr, daily_limit, slug, updated = _read_or_init_row(conn)
         safe_cefr: CefrLevel = _coerce_cefr(cefr)
+        if safe_cefr != cefr:
+            conn.execute("UPDATE user_settings SET cefr_level = ? WHERE id = 1", (safe_cefr,))
+            conn.commit()
         return ProfileSettingsResponse(
             cefr_level=safe_cefr,
             daily_new_limit=daily_limit,

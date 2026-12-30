@@ -1,0 +1,321 @@
+{
+  "type": "unit",
+  "order_idx": 18,
+  "cefr_level": "A2",
+  "slug": "a2-modals-and-equivalents",
+  "title": "A2 · Модальные глаголы и их эквиваленты",
+  "grammar_topic": "can/could, may/might, must/have to, should/ought to, will/would, shall, need, dare, be able to, be allowed to, used to",
+  "grammar_micro_note": "После чистых модальных (can, must, should, may, might, will, would, shall) НЕ ставится частица 'to' и не добавляется '-s' в 3-м лице: 'He can swim', не 'He cans to swim'. Эквиваленты (have to, be able to, be allowed to, used to) нужны для будущего и прошедшего времени.",
+  "story_text": "You can start small today, and soon you will be able to speak easily. At work, we must be on time and have to send a short report. You should rest when you feel tired, or you ought to take a short walk. It might rain later, so you may want a jacket. I used to be shy, and I never dared to speak first. Now I am allowed to lead the meeting. Shall we begin?",
+  "story_translation": "Ты можешь начать с малого сегодня, и скоро сможешь говорить легко. На работе мы должны приходить вовремя и обязаны отправлять короткий отчёт. Тебе стоит отдыхать, когда ты устал, или выйти на короткую прогулку. Позже может пойти дождь, так что может понадобиться куртка. Раньше я стеснялся и не смел заговорить первым. Теперь мне разрешено вести встречу. Начнём?",
+  "sparring_prompt_seed": {
+    "scenario_title": "Rules, Advice and Plans",
+    "ai_role": "Friendly coworker explaining office rules and giving advice",
+    "user_goal_ru": "Спроси, что можно и нельзя делать, и дай 1 совет с should.",
+    "opening_line_en": "Welcome! Do you have any questions about our team rules?",
+    "opening_line_ru": "Добро пожаловать! Есть вопросы по правилам нашей команды?",
+    "forbidden_grammar": [
+      "Passive Voice"
+    ],
+    "max_words_per_sentence": 12
+  },
+  "lexicon_items": [
+    {
+      "headword": "can",
+      "pos": "modal",
+      "cefr_level": "A2",
+      "freq_rank": 32,
+      "ipa": "/kæn/",
+      "chunk_en": "can / could",
+      "chunk_ru": "мочь / мог бы (вежливая просьба)",
+      "cloze_sentence_en": "___ you speak a bit louder?",
+      "cloze_target": "Could",
+      "sentence_ru": "Не могли бы вы говорить чуть громче?",
+      "usage_tip_ru": "can — умение/разрешение; could — прошлое или более вежливая просьба.",
+      "source": "ngsl_s",
+      "register": "neutral",
+      "slot_pattern": "can/could + [V1]",
+      "situation_tags": [
+        "модальные",
+        "база",
+        "диалог"
+      ],
+      "contrasts": [
+        "be able to — будущее и сложные времена"
+      ],
+      "source_layers": [
+        "ngsl_s",
+        "ngsl"
+      ]
+    },
+    {
+      "headword": "may",
+      "pos": "modal",
+      "cefr_level": "A2",
+      "freq_rank": 373,
+      "ipa": "/meɪ/",
+      "chunk_en": "may / might",
+      "chunk_ru": "может быть / позвольте",
+      "cloze_sentence_en": "Take an umbrella, it ___ rain.",
+      "cloze_target": "might",
+      "sentence_ru": "Возьми зонт, возможно, пойдёт дождь.",
+      "usage_tip_ru": "may — разрешение или заметный шанс; might — меньшая уверенность.",
+      "source": "ngsl",
+      "register": "neutral",
+      "slot_pattern": "may/might + [V1]",
+      "situation_tags": [
+        "модальные",
+        "вероятность"
+      ],
+      "contrasts": [
+        "must — почти 100% уверенность"
+      ],
+      "source_layers": [
+        "ngsl",
+        "subtlex"
+      ]
+    },
+    {
+      "headword": "must",
+      "pos": "modal",
+      "cefr_level": "A2",
+      "freq_rank": 244,
+      "ipa": "/mʌst/",
+      "chunk_en": "must / have to",
+      "chunk_ru": "должен (внутренне) / вынужден (правило)",
+      "cloze_sentence_en": "We ___ wear helmets on site.",
+      "cloze_target": "have to",
+      "sentence_ru": "Мы обязаны носить каски на объекте.",
+      "usage_tip_ru": "В отрицании разные смыслы: mustn't = запрещено; don't have to = не обязательно.",
+      "source": "ngsl",
+      "register": "neutral",
+      "slot_pattern": "must / have to + [V1]",
+      "situation_tags": [
+        "модальные",
+        "правила"
+      ],
+      "contrasts": [
+        "don't have to — нет необходимости"
+      ],
+      "source_layers": [
+        "ngsl",
+        "subtlex"
+      ]
+    },
+    {
+      "headword": "should",
+      "pos": "modal",
+      "cefr_level": "A2",
+      "freq_rank": 177,
+      "ipa": "/ʃʊd/",
+      "chunk_en": "should / ought to",
+      "chunk_ru": "следует / стоит (совет)",
+      "cloze_sentence_en": "You ___ check the logs first.",
+      "cloze_target": "should",
+      "sentence_ru": "Тебе стоит сначала проверить логи.",
+      "usage_tip_ru": "should — обычный совет; ought to — чуть строже и формальнее (с 'to'!).",
+      "source": "ngsl_s",
+      "register": "neutral",
+      "slot_pattern": "should + [V1] / ought to + [V1]",
+      "situation_tags": [
+        "модальные",
+        "совет"
+      ],
+      "contrasts": [
+        "must — жёсткое требование"
+      ],
+      "source_layers": [
+        "ngsl_s",
+        "ngsl"
+      ]
+    },
+    {
+      "headword": "will",
+      "pos": "modal",
+      "cefr_level": "A2",
+      "freq_rank": 83,
+      "ipa": "/wɪl/",
+      "chunk_en": "will / would",
+      "chunk_ru": "буду (решение) / бы (вежливость)",
+      "cloze_sentence_en": "I ___ call you after lunch.",
+      "cloze_target": "will",
+      "sentence_ru": "Я позвоню тебе после обеда.",
+      "usage_tip_ru": "would используется для вежливых просьб (would you) и гипотетических ситуаций.",
+      "source": "ngsl_s",
+      "register": "neutral",
+      "slot_pattern": "will/would + [V1]",
+      "situation_tags": [
+        "модальные",
+        "будущее"
+      ],
+      "contrasts": [
+        "going to — заранее спланировано"
+      ],
+      "source_layers": [
+        "ngsl_s",
+        "subtlex"
+      ]
+    },
+    {
+      "headword": "shall",
+      "pos": "modal",
+      "cefr_level": "A2",
+      "freq_rank": 802,
+      "ipa": "/ʃæl/",
+      "chunk_en": "shall we...?",
+      "chunk_ru": "давай(те)...? (предложение)",
+      "cloze_sentence_en": "___ start the call now?",
+      "cloze_target": "Shall we",
+      "sentence_ru": "Начнём звонок сейчас?",
+      "usage_tip_ru": "В современном английском 'shall' чаще всего живёт в вопросах-предложениях 'Shall I / Shall we?'.",
+      "source": "ngsl",
+      "register": "formal",
+      "slot_pattern": "shall I/we + [V1]?",
+      "situation_tags": [
+        "модальные",
+        "предложение"
+      ],
+      "contrasts": [
+        "let's — утвердительное 'давай'"
+      ],
+      "source_layers": [
+        "ngsl"
+      ]
+    },
+    {
+      "headword": "need",
+      "pos": "modal",
+      "cefr_level": "A2",
+      "freq_rank": 137,
+      "ipa": "/niːd/",
+      "chunk_en": "need to / needn't",
+      "chunk_ru": "нужно / не нужно",
+      "cloze_sentence_en": "You ___ worry about that bug.",
+      "cloze_target": "needn't",
+      "sentence_ru": "Тебе не нужно переживать из-за этого бага.",
+      "usage_tip_ru": "Чаще говорят 'don't need to', но 'needn't + V1' до сих пор часто встречается в речи.",
+      "source": "ngsl_s",
+      "register": "neutral",
+      "slot_pattern": "need to + [V1] / needn't + [V1]",
+      "situation_tags": [
+        "модальные",
+        "необходимость"
+      ],
+      "contrasts": [
+        "mustn't — строго нельзя"
+      ],
+      "source_layers": [
+        "ngsl_s",
+        "ngsl"
+      ]
+    },
+    {
+      "headword": "dare",
+      "pos": "modal",
+      "cefr_level": "A2",
+      "freq_rank": 1558,
+      "ipa": "/deər/",
+      "chunk_en": "dare to...",
+      "chunk_ru": "осмелиться / посметь",
+      "cloze_sentence_en": "I didn't ___ ask him twice.",
+      "cloze_target": "dare",
+      "sentence_ru": "Я не осмелился спросить его дважды.",
+      "usage_tip_ru": "Полезный глагол-полумодал: 'How dare you!' (Как ты смеешь!).",
+      "source": "ngsl",
+      "register": "neutral",
+      "slot_pattern": "dare (to) + [V1]",
+      "situation_tags": [
+        "модальные",
+        "эмоции"
+      ],
+      "contrasts": [
+        "try — пытаться"
+      ],
+      "source_layers": [
+        "ngsl"
+      ]
+    },
+    {
+      "headword": "be able to",
+      "pos": "phrase",
+      "cefr_level": "A2",
+      "freq_rank": 759,
+      "ipa": "/bi ˈeɪbəl tə/",
+      "chunk_en": "be able to",
+      "chunk_ru": "быть в состоянии / смочь",
+      "cloze_sentence_en": "Soon you will ___ read fast.",
+      "cloze_target": "be able to",
+      "sentence_ru": "Скоро ты сможешь читать быстро.",
+      "usage_tip_ru": "Заменяет 'can' там, где нужен инфинитив или будущее время (will be able to).",
+      "source": "ngsl",
+      "register": "neutral",
+      "slot_pattern": "be able to + [V1]",
+      "situation_tags": [
+        "модальные",
+        "эквиваленты"
+      ],
+      "contrasts": [
+        "can — только настоящее"
+      ],
+      "source_layers": [
+        "ngsl",
+        "subtlex"
+      ]
+    },
+    {
+      "headword": "be allowed to",
+      "pos": "phrase",
+      "cefr_level": "A2",
+      "freq_rank": 1766,
+      "ipa": "/bi əˈlaʊd tə/",
+      "chunk_en": "be allowed to",
+      "chunk_ru": "иметь разрешение / можно",
+      "cloze_sentence_en": "We are not ___ park here.",
+      "cloze_target": "allowed to",
+      "sentence_ru": "Нам не разрешено здесь парковаться.",
+      "usage_tip_ru": "Вежливый эквивалент 'can/may' для правил и запретов.",
+      "source": "ngsl",
+      "register": "neutral",
+      "slot_pattern": "be (not) allowed to + [V1]",
+      "situation_tags": [
+        "модальные",
+        "эквиваленты",
+        "правила"
+      ],
+      "contrasts": [
+        "mustn't — жёсткий запрет"
+      ],
+      "source_layers": [
+        "ngsl"
+      ]
+    },
+    {
+      "headword": "used to",
+      "pos": "phrase",
+      "cefr_level": "A2",
+      "freq_rank": 410,
+      "ipa": "/ˈjuːst tə/",
+      "chunk_en": "used to + V1",
+      "chunk_ru": "раньше (привычка в прошлом)",
+      "cloze_sentence_en": "I ___ live near the park.",
+      "cloze_target": "used to",
+      "sentence_ru": "Раньше я жил рядом с парком.",
+      "usage_tip_ru": "Не путай с 'get used to + V-ing' (привыкать к чему-то).",
+      "source": "ngsl_s",
+      "register": "spoken",
+      "slot_pattern": "used to + [V1]",
+      "situation_tags": [
+        "модальные",
+        "эквиваленты",
+        "прошлое"
+      ],
+      "contrasts": [
+        "get used to — привыкнуть"
+      ],
+      "source_layers": [
+        "ngsl_s",
+        "subtlex"
+      ]
+    }
+  ]
+}

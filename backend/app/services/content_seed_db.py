@@ -54,6 +54,24 @@ def table_columns(conn: sqlite3.Connection, table: str) -> set[str]:
     return {str(row[1]) for row in conn.execute(f"PRAGMA table_info({table})").fetchall()}
 
 
+def _create_index_if_columns_exist(
+    conn: sqlite3.Connection,
+    table: str,
+    index_name: str,
+    required_cols: tuple[str, ...],
+    *,
+    unique: bool = False,
+) -> bool:
+    """Create an index only when every referenced column exists in the table."""
+    existing = table_columns(conn, table)
+    if not all(col in existing for col in required_cols):
+        return False
+    uniq_sql = "UNIQUE " if unique else ""
+    cols_sql = ", ".join(required_cols)
+    conn.execute(f"CREATE {uniq_sql}INDEX IF NOT EXISTS {index_name} ON {table}({cols_sql})")
+    return True
+
+
 def ensure_content_columns(conn: sqlite3.Connection) -> None:
     """Additive, PRAGMA-verified migration for existing app.db files."""
     columns = table_columns(conn, "lexicon_items")
@@ -62,10 +80,19 @@ def ensure_content_columns(conn: sqlite3.Connection) -> None:
     for name, ddl in LEXICON_EXTRA_COLUMNS.items():
         if name not in columns:
             conn.execute(f"ALTER TABLE lexicon_items ADD COLUMN {name} {ddl}")
-    conn.execute(
-        "CREATE UNIQUE INDEX IF NOT EXISTS ix_lexicon_items_content_key "
-        "ON lexicon_items(content_key)"
+    _create_index_if_columns_exist(
+        conn, "lexicon_items", "ix_lexicon_items_content_key", ("content_key",), unique=True
     )
+    _create_index_if_columns_exist(
+        conn, "lexicon_items", "ix_lexicon_items_cefr_freq", ("cefr_level", "freq_rank", "id")
+    )
+    if table_columns(conn, "fsrs_cards"):
+        _create_index_if_columns_exist(
+            conn, "fsrs_cards", "ix_fsrs_cards_user_due", ("user_id", "is_suspended", "due")
+        )
+        _create_index_if_columns_exist(
+            conn, "fsrs_cards", "ix_fsrs_cards_lex_user", ("lexicon_item_id", "user_id")
+        )
     conn.execute(STATE_DDL)
 
 

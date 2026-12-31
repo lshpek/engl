@@ -20,8 +20,8 @@ FOCUSES = {"pronunciation", "listening", "vocabulary", "grammar", "speaking", "w
 
 def test_catalog_is_curated_and_internally_consistent() -> None:
     catalog = load_catalog()
-    assert catalog["version"] == "2026.12.28.1"
-    assert catalog["verified_on"] == "2026-12-28"
+    assert catalog["version"] == "2026.12.31.1"
+    assert catalog["verified_on"] == "2026-12-31"
     assert [stage["level"] for stage in catalog["stages"]] == ["A1", "A2", "B1", "B2"]
     assert catalog["goal"]["target_level"] == "B2"
     assert len(catalog["strands"]) == 4
@@ -53,8 +53,16 @@ def test_catalog_is_curated_and_internally_consistent() -> None:
         assert video["title"] and video["description"] and video["task"] and video["duration"]
         assert all(slug in catalog["unit_focus"] for slug in video["unit_slugs"])
         assert ".mp4" not in video["title"].lower()
-    assert len(ids) == len(set(ids)) == 43
+    assert len(ids) == len(set(ids)) == 205
     assert {video["focus"] for video in catalog["videos"]} == FOCUSES
+    coverage = {
+        level
+        for video in catalog["videos"]
+        for level in video["levels"]
+    }
+    assert coverage == {"A1", "A2", "B1", "B2"}
+    for level, minimum in {"A1": 40, "A2": 60, "B1": 150, "B2": 130}.items():
+        assert sum(level in video["levels"] for video in catalog["videos"]) >= minimum
 
 
 def test_ranker_prefers_current_unit_then_rotates_watched_videos() -> None:
@@ -114,7 +122,7 @@ async def test_overview_is_personalized_and_progress_is_idempotent(tmp_path: Pat
     assert [stage.level for stage in overview.stages] == ["A1", "A2", "B1", "B2"]
     assert [stage.state for stage in overview.stages] == ["current", "next", "next", "next"]
     assert [len(stage.units) for stage in overview.stages] == [17, 14, 20, 11]
-    assert overview.stats.videos_total == len(overview.videos) == 43
+    assert overview.stats.videos_total == len(overview.videos) == 205
     assert overview.stats.videos_watched == 0
     assert overview.recommendations
     assert overview.recommendations[0].video.embed_url.startswith(
@@ -165,7 +173,7 @@ async def test_courses_api_reads_overview_and_rejects_unknown_video(
         assert response.status_code == 200
         data = response.json()
         assert data["goal"]["target_level"] == "B2"
-        assert len(data["videos"]) == 43
+        assert len(data["videos"]) == 205
         assert data["stages"][0]["plan"]
 
         video_id = data["recommendations"][0]["video"]["id"]

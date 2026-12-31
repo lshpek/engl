@@ -1,4 +1,4 @@
-import { SlidersHorizontal } from "lucide-react";
+import { ChevronRight, Play, SlidersHorizontal } from "lucide-react";
 import { useCallback, useEffect, useRef, useState } from "react";
 import { apiGet, apiPost } from "../../shared/api/client";
 import type {
@@ -10,11 +10,13 @@ import type {
 import { VaultLexiconList, type LexiconSectionFilter } from "./VaultLexiconList";
 import { VaultMetricsPanel } from "./VaultMetricsPanel";
 import { VaultSettingsSheet } from "./VaultSettingsSheet";
+import { StudyStartSheet, type StudyFilter } from "./StudyStartSheet";
 
 interface VaultProgressScreenProps {
   currentVoice: string;
   onSelectVoice: (voice: string) => void;
   onPlayAudio: (audioUrl: string | null, fallbackText: string, voice?: string) => void;
+  onStartStudy?: (filter: StudyFilter) => void;
 }
 
 const PAGE_SIZE = 50;
@@ -23,6 +25,7 @@ export function VaultProgressScreen({
   currentVoice,
   onSelectVoice,
   onPlayAudio,
+  onStartStudy,
 }: VaultProgressScreenProps) {
   const [overview, setOverview] = useState<VaultOverviewResponse | null>(null);
   const [lexicon, setLexicon] = useState<VaultLexiconRow[]>([]);
@@ -36,6 +39,7 @@ export function VaultProgressScreen({
   const [settingsOpen, setSettingsOpen] = useState(false);
   const [optMsg, setOptMsg] = useState<string | null>(null);
   const [optimizing, setOptimizing] = useState(false);
+  const [studyOpen, setStudyOpen] = useState(false);
 
   const overviewAbortRef = useRef<AbortController | null>(null);
   const lexiconAbortRef = useRef<AbortController | null>(null);
@@ -167,6 +171,22 @@ export function VaultProgressScreen({
         Слова и фразы из твоих текстов и разговоров — в одном месте.
       </p>
 
+      <button
+        type="button"
+        onClick={() => setStudyOpen(true)}
+        className="tap-press group relative flex w-full items-center gap-3.5 overflow-hidden rounded-[24px] border border-brand-soft/25 bg-gradient-to-br from-[#173d31] via-[#102a22] to-[#0b1512] p-4 text-left shadow-[0_18px_45px_-22px_rgba(134,199,174,0.55)]"
+      >
+        <span aria-hidden="true" className="pointer-events-none absolute -right-8 -top-12 h-36 w-36 rounded-full bg-brand-soft/10 blur-2xl" />
+        <span className="flex h-12 w-12 shrink-0 items-center justify-center rounded-[17px] bg-brand-soft text-[#07120e] shadow-lg shadow-brand-soft/20">
+          <Play className="ml-0.5 h-5 w-5" fill="currentColor" strokeWidth={1.5} />
+        </span>
+        <span className="min-w-0 flex-1">
+          <span className="block text-[17px] font-semibold tracking-[-0.01em] text-ink-primary">Начать учить</span>
+          <span className="mt-0.5 block text-[11px] leading-snug text-ink-secondary">Сначала повторение · потом новые слова, фразы или сленг</span>
+        </span>
+        <ChevronRight className="h-5 w-5 shrink-0 text-brand-soft transition-transform group-hover:translate-x-0.5" strokeWidth={1.75} />
+      </button>
+
       {optMsg && !settingsOpen && (
         <div
           role="status"
@@ -220,6 +240,16 @@ export function VaultProgressScreen({
           onPreviewVoice={(v) => onPlayAudio(null, "Ready to practice English today?", v)}
           onOptimize={() => void handleOptimize()}
           onClose={() => setSettingsOpen(false)}
+        />
+      )}
+      {studyOpen && overview && (
+        <StudyStartSheet
+          currentLevel={overview.cefr_level}
+          onClose={() => setStudyOpen(false)}
+          onStart={(filter) => {
+            setStudyOpen(false);
+            onStartStudy?.(filter);
+          }}
         />
       )}
     </div>

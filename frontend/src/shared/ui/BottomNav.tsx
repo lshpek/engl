@@ -1,4 +1,4 @@
-import { BookOpen, Home, Layers, NotebookPen, Route } from "lucide-react";
+import { BookOpen, Home, Layers, Route, Sparkles } from "lucide-react";
 
 export type RootTab = "today" | "practice" | "courses" | "vault" | "notebook";
 
@@ -13,7 +13,7 @@ const TAB_ITEMS: Array<{ id: RootTab; label: string; icon: typeof Home }> = [
   { id: "practice", label: "Практика", icon: Layers },
   { id: "courses", label: "Курсы", icon: Route },
   { id: "vault", label: "Словарь", icon: BookOpen },
-  { id: "notebook", label: "Блокнот", icon: NotebookPen },
+  { id: "notebook", label: "ИИ-учитель", icon: Sparkles },
 ];
 
 export function BottomNav({ activeTab, dueCount, onSelect }: BottomNavProps) {

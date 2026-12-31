@@ -11,7 +11,8 @@ from app.schemas.fsrs import (
     FSRSSuspendResponse,
 )
 from app.schemas.quiz import QuizAnswerRequest, QuizAnswerResponse, QuizSessionResponse
-from app.services import fsrs_service, quiz_service
+from app.schemas.study import StudyStartRequest, StudyStartResponse
+from app.services import fsrs_service, quiz_service, study_service
 
 router = APIRouter(prefix="/api/v1/fsrs", tags=["fsrs"], dependencies=[Depends(require_tma_auth)])
 
@@ -52,9 +53,19 @@ async def post_fsrs_suspend(
 @router.get("/quiz", response_model=QuizSessionResponse)
 async def read_fsrs_quiz(
     limit: int = Query(default=20, ge=1, le=30),
+    cefr: str | None = Query(default=None, pattern="^(A1|A2|B1|B2)$"),
+    unit_type: str = Query(default="all", pattern="^(all|word|phrase|slang)$"),
     db: AsyncSession = Depends(get_db),
 ) -> QuizSessionResponse:
-    return await quiz_service.build_quiz(db, limit=limit)
+    return await quiz_service.build_quiz(db, limit=limit, cefr=cefr, unit_type=unit_type)
+
+
+@router.post("/start-study", response_model=StudyStartResponse)
+async def post_start_study(
+    payload: StudyStartRequest,
+    db: AsyncSession = Depends(get_db),
+) -> StudyStartResponse:
+    return await study_service.start_study(db, payload)
 
 
 @router.post("/quiz/answer", response_model=QuizAnswerResponse)

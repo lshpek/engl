@@ -6,12 +6,14 @@ import { CardSkeleton } from "../../shared/ui/SkeletonCard";
 import { TopAppBar } from "../../shared/ui/TopAppBar";
 import { hapticSuccess, hapticTap, hapticWarning } from "../../shared/utils/haptics";
 import { QuizQuestionCard } from "./QuizQuestionCard";
+import type { StudyFilter } from "../vault/StudyStartSheet";
 
 interface QuizScreenProps {
   onPlayAudio: (audioUrl: string | null, fallbackText: string) => void;
   onProgressChanged: () => void;
   onGoToInput: () => void;
   onBack: () => void;
+  studyFilter?: StudyFilter | null;
 }
 
 interface QuizStats {
@@ -20,7 +22,7 @@ interface QuizStats {
   mistakes: number;
 }
 
-export function QuizScreen({ onPlayAudio, onProgressChanged, onGoToInput, onBack }: QuizScreenProps) {
+export function QuizScreen({ onPlayAudio, onProgressChanged, onGoToInput, onBack, studyFilter = null }: QuizScreenProps) {
   const [limit] = useState(() => {
     if (typeof window === "undefined") return 20;
     const stored = Number(window.localStorage.getItem("bringl_quiz_limit"));
@@ -48,7 +50,12 @@ export function QuizScreen({ onPlayAudio, onProgressChanged, onGoToInput, onBack
     setLoading(true);
     setError(null);
     try {
-      const data = await apiGet<QuizSessionResponse>(`/api/v1/fsrs/quiz?limit=${limit}`, {
+      const params = new URLSearchParams({ limit: String(limit) });
+      if (studyFilter) {
+        params.set("unit_type", studyFilter.unitType);
+        params.set("cefr", studyFilter.cefr);
+      }
+      const data = await apiGet<QuizSessionResponse>(`/api/v1/fsrs/quiz?${params.toString()}`, {
         signal: controller.signal,
       });
       setQueue(data.questions);
@@ -66,7 +73,7 @@ export function QuizScreen({ onPlayAudio, onProgressChanged, onGoToInput, onBack
     } finally {
       if (!controller.signal.aborted) setLoading(false);
     }
-  }, [limit]);
+  }, [limit, studyFilter]);
 
   useEffect(() => {
     void loadQuiz();
@@ -149,7 +156,7 @@ export function QuizScreen({ onPlayAudio, onProgressChanged, onGoToInput, onBack
   return (
     <div className="flex min-h-0 flex-1 flex-col">
       <TopAppBar
-        title="Умная тренировка"
+          title={studyFilter ? "Повторение из словаря" : "Умная тренировка"}
         onBack={onBack}
         rightSlot={
           !loading && current ? (

@@ -174,12 +174,20 @@ async def _make_question(
     )
 
 
-async def build_quiz(db: AsyncSession, user_id: int = 1, limit: int = 20) -> QuizSessionResponse:
+async def build_quiz(
+    db: AsyncSession,
+    user_id: int = 1,
+    limit: int = 20,
+    cefr: str | None = None,
+    unit_type: str = "all",
+) -> QuizSessionResponse:
     today = datetime.now(timezone.utc).date()
     quest = await quest_repo.get_daily_quest(db, user_id, today)
     if quest is not None and quest.is_mini_mode:
         limit = min(limit, 5)
-    queue = await fsrs_service.get_review_queue(db, user_id=user_id, limit=limit)
+    queue = await fsrs_service.get_review_queue(
+        db, user_id=user_id, limit=limit, cefr=cefr, unit_type=unit_type
+    )
     if not queue.cards:
         return QuizSessionResponse(total_due=queue.total_due, questions=[])
     ids = [card.lexicon_item_id for card in queue.cards]

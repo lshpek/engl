@@ -3,7 +3,8 @@ import { CoursesScreen } from "./features/courses/CoursesScreen";
 import { FluencyDrillScreen } from "./features/fluency/FluencyDrillScreen";
 import { FSRSReviewScreen } from "./features/fsrs/FSRSReviewScreen";
 import { UnitInputScreen } from "./features/input/UnitInputScreen";
-import { NotebookScreen } from "./features/notebook/NotebookScreen";
+import { TutorReminderBridge } from "./features/tutor/TutorReminderBridge";
+import { TutorScreen } from "./features/tutor/TutorScreen";
 import { PracticeHubScreen } from "./features/practice/PracticeHubScreen";
 import { QuizScreen } from "./features/quiz/QuizScreen";
 import { LearningSettingsSheet } from "./features/settings/LearningSettingsSheet";
@@ -11,6 +12,7 @@ import { QuestHubScreen } from "./features/quest/QuestHubScreen";
 import { ShadowingLabScreen } from "./features/shadowing/ShadowingLabScreen";
 import { SparringQuestScreen } from "./features/sparring/SparringQuestScreen";
 import { VaultProgressScreen } from "./features/vault/VaultProgressScreen";
+import type { StudyFilter } from "./features/vault/StudyStartSheet";
 import { apiGet } from "./shared/api/client";
 import { useAudioPlayer } from "./shared/hooks/useAudioPlayer";
 import type { QuestTodayResponse } from "./shared/types/mvp";
@@ -35,6 +37,7 @@ export function App() {
     return saved === null ? true : saved === "true";
   });
   const [learningSettingsOpen, setLearningSettingsOpen] = useState(false);
+  const [studyFilter, setStudyFilter] = useState<StudyFilter | null>(null);
 
   const { isPlaying, currentTime, voice, setVoice, play, stop, unlockAudio } = useAudioPlayer();
 
@@ -94,6 +97,7 @@ export function App() {
       unlockAudio();
       stop();
       setSession(next);
+      setStudyFilter(null);
     },
     [stop, unlockAudio]
   );
@@ -101,14 +105,26 @@ export function App() {
   const exitSession = useCallback(() => {
     stop();
     setSession("none");
+    setStudyFilter(null);
   }, [stop]);
+
+  const startVaultStudy = useCallback(
+    (filter: StudyFilter) => {
+      unlockAudio();
+      stop();
+      setStudyFilter(filter);
+      setSession("quiz");
+    },
+    [stop, unlockAudio]
+  );
 
   const handleSimplePlay = useCallback(
     (url: string | null, text: string) => play({ audioUrl: url, fallbackText: text }),
     [play]
   );
 
-  const isFixedSession = session === "sparring" || session === "fsrs";
+  const isFixedSession =
+    session === "sparring" || session === "fsrs" || (session === "none" && rootTab === "notebook");
 
   return (
     <PhoneFrameShell phoneFrameMode={phoneFrameMode} onTogglePhoneFrame={togglePhoneFrame}>
@@ -180,10 +196,11 @@ export function App() {
                   currentVoice={voice}
                   onSelectVoice={setVoice}
                   onPlayAudio={(url, text, v) => play({ audioUrl: url, fallbackText: text, voice: v })}
+                  onStartStudy={startVaultStudy}
                 />
               )}
               {quest && session === "none" && rootTab === "notebook" && (
-                <NotebookScreen
+                <TutorScreen
                   onPlayAudio={handleSimplePlay}
                   onProgressChanged={() => void refreshQuest()}
                 />
@@ -202,6 +219,7 @@ export function App() {
                   onProgressChanged={() => void refreshQuest()}
                   onGoToInput={() => openSession("input")}
                   onBack={exitSession}
+                  studyFilter={studyFilter}
                 />
               )}
               {quest && session === "input" && (
@@ -260,6 +278,7 @@ export function App() {
             onSettingsChanged={() => void refreshQuest()}
           />
         )}
+        <TutorReminderBridge />
       </div>
     </PhoneFrameShell>
   );

@@ -1,4 +1,4 @@
-import { AlertTriangle, RefreshCw, Search, Volume2 } from "lucide-react";
+import { AlertTriangle, RefreshCw, Search, Volume2, X } from "lucide-react";
 import { useState } from "react";
 import type { VaultLexiconRow, VocabStatus } from "../../shared/types/vault";
 
@@ -154,9 +154,17 @@ export function VaultLexiconList({
   );
 
   const remaining = Math.max(0, overallTotal - items.length);
+  const hasActiveFilters = section !== "all" || cefrFilter !== "ALL" || statusFilter !== "all" || search.trim().length > 0;
+  const resetFilters = () => {
+    setSection("all");
+    onCefrChange?.("ALL");
+    onStatusChange("all");
+    onSearchChange("");
+  };
 
   return (
     <section className="space-y-3">
+      <div className="sticky top-0 z-10 -mx-1 space-y-2.5 rounded-[22px] border border-white/[0.06] bg-[#080d0b]/95 p-2 shadow-[0_14px_30px_-24px_rgba(0,0,0,0.9)] backdrop-blur-xl">
       <div className="surface-l1 grid grid-cols-4 gap-1 rounded-[18px] p-1">
         {sections.map((s) => (
           <button
@@ -178,17 +186,18 @@ export function VaultLexiconList({
           className="pointer-events-none absolute left-3.5 top-1/2 h-4 w-4 -translate-y-1/2 text-ink-tertiary"
           strokeWidth={1.75}
         />
-        <input
+      <input
           type="search"
           value={search}
           onChange={(e) => onSearchChange(e.target.value)}
           aria-label="Найти слово или фразу"
           placeholder="Найди слово или фразу..."
           className="surface-well h-11 w-full rounded-control pl-10 pr-3.5 text-sm text-ink-primary placeholder:text-ink-tertiary"
-        />
+      />
       </div>
 
-      <div className="flex flex-wrap gap-1.5">
+      <div className="no-scrollbar -mx-0.5 flex items-center gap-1.5 overflow-x-auto px-0.5">
+        <span className="shrink-0 pr-0.5 text-[9px] font-medium uppercase tracking-[0.12em] text-ink-tertiary">Уровень</span>
         {levelTabs.map((lv) => (
           <button
             key={lv.id}
@@ -206,7 +215,8 @@ export function VaultLexiconList({
         ))}
       </div>
 
-      <div className="flex flex-wrap gap-1.5">
+      <div className="no-scrollbar -mx-0.5 flex items-center gap-1.5 overflow-x-auto px-0.5">
+        <span className="shrink-0 pr-0.5 text-[9px] font-medium uppercase tracking-[0.12em] text-ink-tertiary">Статус</span>
         {filters.map((f) => (
           <button
             key={f.id}
@@ -223,6 +233,27 @@ export function VaultLexiconList({
             <span>{f.label}</span>
           </button>
         ))}
+        {hasActiveFilters && (
+          <button
+            type="button"
+            onClick={resetFilters}
+            aria-label="Сбросить все фильтры словаря"
+            className="tap-press inline-flex h-9 shrink-0 items-center gap-1 rounded-control px-2.5 text-[10px] font-medium text-ink-tertiary hover:text-ink-primary"
+          >
+            <X className="h-3 w-3" />
+            Сбросить
+          </button>
+        )}
+      </div>
+      </div>
+
+      <div className="flex items-center justify-between px-1">
+        <span className="font-mono text-[9px] uppercase tracking-[0.14em] text-ink-tertiary">
+          {sectionTitles[section]} · по частоте
+        </span>
+        <span className="tabular-nums font-mono text-[9px] text-ink-tertiary">
+          показано {items.length} из {overallTotal}
+        </span>
       </div>
 
       {items.length === 0 ? (

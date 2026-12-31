@@ -25,7 +25,9 @@ export function VideoGallery({
   onOpenVideo,
 }: VideoGalleryProps) {
   const [focus, setFocus] = useState<FocusFilter>("all");
-  const [onlyMyLevel, setOnlyMyLevel] = useState(true);
+  const [levelFilter, setLevelFilter] = useState<CourseLevel | "all">(
+    currentLevel === "C1" ? "B2" : currentLevel
+  );
   const [visible, setVisible] = useState(8);
   const myLevel: CourseLevel = currentLevel === "C1" ? "B2" : currentLevel;
 
@@ -33,7 +35,7 @@ export function VideoGallery({
     const recRank = new Map(recommendations.map((item, index) => [item.video.id, index]));
     return videos
       .filter((video) => focus === "all" || video.focus === focus)
-      .filter((video) => !onlyMyLevel || video.levels.includes(myLevel))
+      .filter((video) => levelFilter === "all" || video.levels.includes(levelFilter))
       .slice()
       .sort((a, b) => {
         const aRank = recRank.get(a.id);
@@ -43,7 +45,7 @@ export function VideoGallery({
         if (bRank !== undefined) return 1;
         return 0;
       });
-  }, [videos, recommendations, focus, onlyMyLevel, myLevel]);
+  }, [videos, recommendations, focus, levelFilter]);
 
   const shown = sorted.slice(0, visible);
 
@@ -52,10 +54,21 @@ export function VideoGallery({
     setVisible(8);
   };
 
-  const toggleLevel = (): void => {
-    setOnlyMyLevel((value) => !value);
-    setVisible(8);
-  };
+  const levelCounts = useMemo(
+    () =>
+      videos.reduce<Record<string, number>>((acc, video) => {
+        for (const level of video.levels) acc[level] = (acc[level] ?? 0) + 1;
+        return acc;
+      }, {}),
+    [videos]
+  );
+  const levelOptions: Array<{ id: CourseLevel | "all"; label: string }> = [
+    { id: "all", label: "Все" },
+    { id: "A1", label: "A1" },
+    { id: "A2", label: "A2" },
+    { id: "B1", label: "B1" },
+    { id: "B2", label: "B2" },
+  ];
 
   return (
     <div className="panel-in space-y-6">
@@ -125,18 +138,37 @@ export function VideoGallery({
               {sorted.length} {plural(sorted.length, "ролик", "ролика", "роликов")} по фильтру
             </p>
           </div>
-          <button
-            type="button"
-            aria-pressed={onlyMyLevel}
-            onClick={toggleLevel}
-            className={`tap-press shrink-0 rounded-full px-3 py-1.5 text-[10px] font-semibold ${
-              onlyMyLevel ? "surface-active text-brand-soft" : "surface-l1 text-ink-secondary"
-            }`}
-          >
-            {onlyMyLevel ? "✓ " : ""}
-            Только {myLevel}
-          </button>
+          <span className="shrink-0 rounded-full border border-white/10 px-2.5 py-1 font-mono text-[9px] text-ink-tertiary">
+            {videos.length} видео
+          </span>
         </div>
+
+        <div className="surface-l1 grid grid-cols-5 gap-1 rounded-[18px] p-1">
+          {levelOptions.map((option) => {
+            const active = levelFilter === option.id;
+            const count = option.id === "all" ? videos.length : (levelCounts[option.id] ?? 0);
+            return (
+              <button
+                key={option.id}
+                type="button"
+                aria-pressed={active}
+                onClick={() => {
+                  setLevelFilter(option.id);
+                  setVisible(8);
+                }}
+                className={`tap-press flex flex-col items-center justify-center rounded-[13px] py-1.5 text-[11px] font-semibold ${
+                  active ? "app-tab-active" : "text-ink-secondary"
+                }`}
+              >
+                <span>{option.label}</span>
+                <span className="mt-0.5 font-mono text-[8px] font-normal opacity-60">{count}</span>
+              </button>
+            );
+          })}
+        </div>
+        <p className="px-1 text-[10px] leading-relaxed text-ink-tertiary">
+          Мой уровень — {myLevel}. Выбери другой, чтобы посмотреть путь A1 → B2.
+        </p>
 
         <div className="no-scrollbar -mx-4 flex gap-1.5 overflow-x-auto px-4 pb-0.5">
           <button
@@ -221,7 +253,7 @@ export function VideoGallery({
           </div>
         ) : (
           <div className="surface-l1 rounded-[20px] p-4 text-center text-xs leading-relaxed text-ink-secondary">
-            Для этого фильтра пока нет роликов. Снимите «Только {myLevel}» или выберите другую тему.
+            Для этого фильтра пока нет роликов. Выбери другой уровень или тему.
           </div>
         )}
 

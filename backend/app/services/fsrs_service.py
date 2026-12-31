@@ -102,11 +102,17 @@ async def get_review_queue(
     db: AsyncSession,
     user_id: int = 1,
     limit: int = 20,
+    cefr: str | None = None,
+    unit_type: str = "all",
 ) -> FSRSQueueResponse:
     now_utc = datetime.now(timezone.utc)
     user = await fsrs_repo.get_user_or_default(db, user_id)
-    rows = await fsrs_repo.get_due_cards_with_lexicon(db, user.id, now_utc, limit=limit)
-    total_due = await fsrs_repo.count_due_cards(db, user.id, now_utc)
+    rows = await fsrs_repo.get_due_cards_with_lexicon(
+        db, user.id, now_utc, limit=limit, cefr=cefr, unit_type=unit_type
+    )
+    total_due = await fsrs_repo.count_due_cards(
+        db, user.id, now_utc, cefr=cefr, unit_type=unit_type
+    )
     lapses_map = await vault_repo.count_lapses_by_card(db, user.id)
 
     cards: list[FSRSQueueCard] = []

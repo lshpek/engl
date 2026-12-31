@@ -21,6 +21,7 @@ from app.api.shadowing import router as shadowing_router
 from app.api.sparring import router as sparring_router
 from app.api.tts import router as tts_router
 from app.api.units import router as units_router
+from app.api.tutor import router as tutor_router
 from app.api.settings import router as settings_router
 from app.api.vault import api_router as vault_api_router
 from app.api.vault import router as vault_router
@@ -86,6 +87,7 @@ app.include_router(tts_router)
 app.include_router(settings_router)
 app.include_router(courses_router)
 app.include_router(placement_router)
+app.include_router(tutor_router)
 
 app.mount(
     "/media",

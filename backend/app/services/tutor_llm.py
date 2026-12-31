@@ -21,15 +21,19 @@ HISTORY_OLDER_CHARS = 400
 
 
 async def generate_tutor_reply(
-    system_prompt: str, messages: list[dict[str, str]]
+    system_prompt: str,
+    messages: list[dict[str, str]],
+    *,
+    temperature: float = TUTOR_TEMPERATURE,
+    max_tokens: int = TUTOR_MAX_TOKENS,
 ) -> tuple[TutorLLMReply, AIMeta]:
     return await complete_json(
         task="sparring",
         system_prompt=system_prompt,
         messages=messages,
         schema_cls=TutorLLMReply,
-        temperature=TUTOR_TEMPERATURE,
-        max_tokens=TUTOR_MAX_TOKENS,
+        temperature=temperature,
+        max_tokens=max_tokens,
     )
 
 

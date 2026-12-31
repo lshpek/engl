@@ -1,4 +1,4 @@
-import { BarChart3, Bell, History, Loader2, Sparkles, SquarePen, X } from "lucide-react";
+import { BarChart3, Bell, History, Loader2, PhoneCall, Sparkles, SquarePen, X } from "lucide-react";
 import { useCallback, useEffect, useState } from "react";
 import { tutorApi } from "../../shared/api/tutor";
 import type { TutorMessage, TutorSession } from "../../shared/types/tutor";
@@ -7,6 +7,7 @@ import { TutorChat } from "./TutorChat";
 import { TutorHistorySheet } from "./TutorHistorySheet";
 import { TutorRemindersSheet } from "./TutorRemindersSheet";
 import { TutorStatsSheet } from "./TutorStatsSheet";
+import { TutorVoiceOverlay } from "./TutorVoiceOverlay";
 
 interface TutorScreenProps {
   onPlayAudio: (audioUrl: string | null, fallbackText: string) => void;
@@ -26,6 +27,7 @@ export function TutorScreen({ onPlayAudio, onProgressChanged }: TutorScreenProps
   const [statsOpen, setStatsOpen] = useState(false);
   const [remindersOpen, setRemindersOpen] = useState(false);
   const [notesOpen, setNotesOpen] = useState(false);
+  const [voiceOpen, setVoiceOpen] = useState(false);
 
   const loadSessions = useCallback(async () => {
     try {
@@ -161,8 +163,11 @@ export function TutorScreen({ onPlayAudio, onProgressChanged }: TutorScreenProps
             <Sparkles className="h-3.5 w-3.5 text-brand-soft" strokeWidth={1.9} />
             <h1 className="truncate text-[15px] font-semibold tracking-[-0.01em] text-ink-primary">ИИ-учитель</h1>
           </div>
-          <p className="mt-0.5 truncate text-[9.5px] text-ink-tertiary">English-тренер · отвечает кратко</p>
+          <p className="mt-0.5 truncate text-[9.5px] text-ink-tertiary">Angry-режим · жёстко, но по делу</p>
         </div>
+        <button type="button" onClick={() => setVoiceOpen(true)} aria-label="Голосовой Angry-режим" className="tap-press flex h-10 w-10 shrink-0 items-center justify-center rounded-full bg-gradient-to-br from-[#F05236] to-[#FF7A45] text-[#1C0905] shadow-[0_8px_20px_-8px_rgba(255,90,53,0.9)] hover:brightness-110">
+          <PhoneCall className="h-[17px] w-[17px]" strokeWidth={2.1} />
+        </button>
         <button type="button" onClick={() => setRemindersOpen(true)} aria-label="Напоминания" className="tap-press flex h-10 w-10 shrink-0 items-center justify-center rounded-full text-ink-secondary hover:bg-white/[0.06] hover:text-brand-soft">
           <Bell className="h-[18px] w-[18px]" strokeWidth={1.75} />
         </button>
@@ -213,6 +218,16 @@ export function TutorScreen({ onPlayAudio, onProgressChanged }: TutorScreenProps
         />
       )}
       {remindersOpen && <TutorRemindersSheet onClose={() => setRemindersOpen(false)} />}
+      {voiceOpen && (
+        <TutorVoiceOverlay
+          onClose={() => setVoiceOpen(false)}
+          onCallEnded={(id) => {
+            setVoiceOpen(false);
+            void openSession(id);
+            void loadSessions();
+          }}
+        />
+      )}
       {notesOpen && (
         <div className="fixed inset-0 z-[70] overflow-y-auto bg-surface-canvas px-4 pb-10 pt-5">
           <button type="button" onClick={() => { setNotesOpen(false); onProgressChanged(); }} aria-label="Закрыть блокнот" className="fixed right-4 top-4 z-[80] flex h-10 w-10 items-center justify-center rounded-full border border-white/10 bg-[#0f1a15]/90 text-ink-secondary shadow-lg backdrop-blur-xl hover:text-ink-primary">

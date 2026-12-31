@@ -9,6 +9,9 @@ TutorReminderText = Annotated[
 ]
 NonEmptyText = Annotated[str, StringConstraints(strip_whitespace=True, min_length=1)]
 RepeatRule = Literal["once", "daily"]
+TutorRole = Literal["classic", "angry", "kind", "sarcastic"]
+VoiceMode = Literal["chat", "voice"]
+TutorVoiceName = Literal["onyx", "echo", "fable", "alloy", "nova", "shimmer"]
 
 
 class TutorSessionCreateIn(BaseModel):
@@ -66,6 +69,8 @@ class TutorSendMessageIn(BaseModel):
     text: str = Field(default="", max_length=4000)
     active_ms: int = 0
     attachment_ids: list[int] = Field(default_factory=list)
+    role: TutorRole = "angry"
+    mode: VoiceMode = "chat"
 
     @field_validator("active_ms", mode="before")
     @classmethod
@@ -78,6 +83,10 @@ class TutorLLMReply(BaseModel):
     reminder_text: str | None = None
     reminder_at: str | None = None
     reminder_repeat: str | None = None
+    mood: str = "neutral"
+    gesture: str = "idle"
+    anger: int = 2
+    sfx: str = "none"
 
 
 class TutorExplainLLM(BaseModel):
@@ -87,6 +96,10 @@ class TutorExplainLLM(BaseModel):
 class TutorSendMessageOut(BaseModel):
     user_message: TutorMessageOut
     assistant_message: TutorMessageOut
+    assistant_mood: str = "neutral"
+    assistant_gesture: str = "idle"
+    assistant_anger: int = 2
+    assistant_sfx: str = "none"
 
 
 class TutorExplainIn(BaseModel):
@@ -151,3 +164,68 @@ class TutorReminderPatchIn(BaseModel):
     notified: bool | None = None
     text: TutorReminderText | None = None
     remind_at: datetime | None = None
+
+
+class TutorVoiceRoleOut(BaseModel):
+    id: TutorRole
+    label: str
+    description: str
+    sample: str
+    default_voice: TutorVoiceName
+    warning: str | None = None
+
+
+class TutorVoiceToneOut(BaseModel):
+    id: TutorVoiceName
+    label: str
+    description: str
+    gender: str
+
+
+class TutorVoiceOptionsOut(BaseModel):
+    roles: list[TutorVoiceRoleOut]
+    voices: list[TutorVoiceToneOut]
+
+
+class TutorVoicePreviewIn(BaseModel):
+    role: TutorRole = "angry"
+    voice: TutorVoiceName | None = None
+
+
+class TutorVoicePreviewOut(BaseModel):
+    role: TutorRole
+    voice: TutorVoiceName
+    audio_url: str
+    text: str
+
+
+class TutorVoiceStartIn(BaseModel):
+    role: TutorRole = "angry"
+    voice: TutorVoiceName | None = None
+
+
+class TutorVoiceStartOut(BaseModel):
+    session_id: int
+    role: TutorRole
+    voice: TutorVoiceName
+    greeting_text: str
+    audio_url: str | None = None
+    assistant_message: TutorMessageOut
+    mood: str = "neutral"
+    gesture: str = "idle"
+    anger: int = 2
+    sfx: str = "none"
+
+
+class TutorVoiceTurnOut(BaseModel):
+    session_id: int
+    role: TutorRole
+    voice: TutorVoiceName
+    user_text: str
+    user_message: TutorMessageOut
+    assistant_message: TutorMessageOut
+    audio_url: str | None = None
+    mood: str = "neutral"
+    gesture: str = "idle"
+    anger: int = 2
+    sfx: str = "none"

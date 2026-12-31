@@ -5,6 +5,10 @@ import type {
   TutorSendResponse,
   TutorSession,
   TutorSessionDetail,
+  TutorVoiceOptions,
+  TutorVoicePreview,
+  TutorVoiceStart,
+  TutorVoiceTurn,
 } from "../types/tutor";
 import { apiGet, apiPost, apiRequest } from "./client";
 
@@ -58,10 +62,29 @@ export const tutorApi = {
     patchOrDelete<TutorReminder>(`/api/v1/tutor/reminders/${id}`, "PATCH", patch),
   deleteReminder: (id: number) =>
     patchOrDelete<{ ok: boolean }>(`/api/v1/tutor/reminders/${id}`, "DELETE"),
+  voiceOptions: () => apiGet<TutorVoiceOptions>("/api/v1/tutor/voice/options"),
+  voicePreview: (role = "angry", voice = "onyx") =>
+    apiPost<Record<string, unknown>, TutorVoicePreview>("/api/v1/tutor/voice/preview", { role, voice }, { skipOfflineQueue: true }),
+  voiceStart: () =>
+    apiPost<Record<string, unknown>, TutorVoiceStart>("/api/v1/tutor/voice/start", { role: "angry", voice: "onyx" }, { skipOfflineQueue: true }),
+  voiceTurn: async (sessionId: number, audio: Blob, activeMs: number): Promise<TutorVoiceTurn> => {
+    const form = new FormData();
+    form.append("session_id", String(sessionId));
+    form.append("role", "angry");
+    form.append("voice", "onyx");
+    form.append("active_ms", String(activeMs));
+    const extension = audio.type.includes("wav") ? "wav" : audio.type.includes("mp4") ? "mp4" : "webm";
+    form.append("audio", audio, `turn.${extension}`);
+    return apiPostMultipart<TutorVoiceTurn>("/api/v1/tutor/voice/turn", form);
+  },
 };
 
 async function apiPostForUpload(form: FormData): Promise<TutorAttachmentUpload> {
-  const resp = await fetch("/api/v1/tutor/attachments", {
+  return apiPostMultipart<TutorAttachmentUpload>("/api/v1/tutor/attachments", form);
+}
+
+async function apiPostMultipart<T>(url: string, form: FormData): Promise<T> {
+  const resp = await fetch(url, {
     method: "POST",
     headers: { Accept: "application/json" },
     body: form,
@@ -71,10 +94,14 @@ async function apiPostForUpload(form: FormData): Promise<TutorAttachmentUpload> 
     try {
       const data = (await resp.json()) as { detail?: unknown };
       if (typeof data.detail === "string") detail = data.detail;
+      else if (data.detail && typeof data.detail === "object" && "detail" in data.detail) {
+        const nested = (data.detail as { detail?: unknown }).detail;
+        if (typeof nested === "string") detail = nested;
+      }
     } catch {
       // keep status fallback
     }
     throw new Error(detail);
   }
-  return (await resp.json()) as TutorAttachmentUpload;
+  return (await resp.json()) as T;
 }

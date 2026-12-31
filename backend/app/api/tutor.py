@@ -1,5 +1,5 @@
 from app.api.telegram_auth import require_tma_auth
-from fastapi import APIRouter, Depends, File, Query, UploadFile
+from fastapi import APIRouter, Depends, File, Form, Query, UploadFile
 from sqlalchemy.ext.asyncio import AsyncSession
 
 from app.core.database import get_db
@@ -19,8 +19,14 @@ from app.schemas.tutor import (
     TutorSessionListOut,
     TutorSessionOut,
     TutorSessionPatchIn,
+    TutorVoiceOptionsOut,
+    TutorVoicePreviewIn,
+    TutorVoicePreviewOut,
+    TutorVoiceStartIn,
+    TutorVoiceStartOut,
+    TutorVoiceTurnOut,
 )
-from app.services import tutor_analytics, tutor_reminders, tutor_service
+from app.services import tutor_analytics, tutor_reminders, tutor_service, tutor_voice
 
 router = APIRouter(
     prefix="/api/v1/tutor", tags=["tutor"], dependencies=[Depends(require_tma_auth)]
@@ -112,3 +118,42 @@ async def remove_reminder(
     reminder_id: int, db: AsyncSession = Depends(get_db)
 ) -> dict[str, bool]:
     return await tutor_reminders.delete_reminder(db, reminder_id)
+
+
+@router.get("/voice/options", response_model=TutorVoiceOptionsOut)
+async def read_voice_options() -> TutorVoiceOptionsOut:
+    return tutor_voice.voice_options()
+
+
+@router.post("/voice/preview", response_model=TutorVoicePreviewOut)
+async def post_voice_preview(payload: TutorVoicePreviewIn) -> TutorVoicePreviewOut:
+    return await tutor_voice.preview(payload)
+
+
+@router.post("/voice/start", response_model=TutorVoiceStartOut)
+async def post_voice_start(
+    payload: TutorVoiceStartIn,
+    db: AsyncSession = Depends(get_db),
+) -> TutorVoiceStartOut:
+    return await tutor_voice.start_call(db, payload)
+
+
+@router.post("/voice/turn", response_model=TutorVoiceTurnOut)
+async def post_voice_turn(
+    session_id: int = Form(...),
+    audio: UploadFile = File(...),
+    role: str = Form(default="angry"),
+    voice: str | None = Form(default=None),
+    active_ms: int = Form(default=0),
+    db: AsyncSession = Depends(get_db),
+) -> TutorVoiceTurnOut:
+    audio_bytes = await audio.read()
+    return await tutor_voice.voice_turn(
+        db,
+        session_id=session_id,
+        audio_bytes=audio_bytes,
+        filename=audio.filename or "speech.webm",
+        role=role,
+        voice=voice or "",
+        active_ms=active_ms,
+    )

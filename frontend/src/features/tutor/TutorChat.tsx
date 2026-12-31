@@ -3,6 +3,7 @@ import { useEffect, useRef, useState } from "react";
 import { tutorApi, type TutorAttachmentUpload } from "../../shared/api/tutor";
 import type { TutorMessage } from "../../shared/types/tutor";
 import { TutorMessageItem } from "./TutorMessageItem";
+import { TutorAvatar3D } from "./TutorAvatar3D";
 
 interface TutorChatProps {
   sessionId: number | null;
@@ -92,10 +93,11 @@ export function TutorChat({
       <div ref={scrollRef} className="no-scrollbar flex-1 overflow-x-hidden overflow-y-auto overscroll-contain px-4 pb-3">
         {messages.length === 0 && !sending ? (
           <div className="flex min-h-full flex-col items-center justify-center py-8 text-center">
-            <div className="flex h-14 w-14 items-center justify-center rounded-[20px] border border-brand-soft/25 bg-gradient-to-br from-brand-soft/20 to-brand-soft/[0.04] text-brand-soft shadow-[0_14px_35px_-18px_rgba(134,199,174,0.7)]">
-              <Sparkles className="h-6 w-6" strokeWidth={1.7} />
+            <div className="relative h-[132px] w-[132px]">
+              <div aria-hidden="true" className="absolute inset-3 rounded-full bg-[#FF5A3D]/15 blur-2xl" />
+              <TutorAvatar3D mood="angry" className="relative h-full w-full" />
             </div>
-            <h2 className="mt-4 font-display text-[26px] leading-tight tracking-[-0.01em] text-ink-primary">Твой English-тренер</h2>
+            <h2 className="mt-1 font-display text-[26px] leading-tight tracking-[-0.01em] text-ink-primary">Твой English-тренер</h2>
             <p className="mt-2 max-w-[290px] text-[12px] leading-relaxed text-ink-secondary">
               Объяснит грамматику, разберёт ошибки, проверит фразу, составит план по твоей статистике или просто поболтает по-английски.
             </p>

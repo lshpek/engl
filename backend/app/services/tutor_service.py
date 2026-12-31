@@ -235,9 +235,11 @@ async def send_message(
     messages = await tutor_repo.list_messages(db, user_id, session.id)
     all_attachments = await tutor_repo.list_session_attachments(db, user_id, session.id)
     history = fit_history(history_entries(messages, all_attachments))
-    system_prompt = build_tutor_system_prompt(user.cefr_level, compact_stats_context(analytics))
+    system_prompt = build_tutor_system_prompt(
+        user.cefr_level, compact_stats_context(analytics), role=payload.role, voice=payload.mode == "voice"
+    )
     try:
-        reply, meta = await generate_tutor_reply(system_prompt, history)
+        reply, meta = await generate_tutor_reply(system_prompt, history, **({"temperature": 0.85, "max_tokens": 170} if payload.mode == "voice" else {}))
     except AIRouterError as exc:
         raise llm_http_error(exc) from exc
 
@@ -253,7 +255,9 @@ async def send_message(
         await tutor_repo.create_reminder(db, user_id, **reminder)
     await db.commit()
     return TutorSendMessageOut(
-        user_message=_message_out(user_message), assistant_message=_message_out(assistant_message)
+        user_message=_message_out(user_message),
+        assistant_message=_message_out(assistant_message),
+        assistant_mood=reply.mood, assistant_gesture=reply.gesture, assistant_anger=reply.anger, assistant_sfx=reply.sfx,
     )
 
 
